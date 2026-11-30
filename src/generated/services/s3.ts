@@ -153,6 +153,9 @@ export class S3Actions {
 	static readonly actionGetBucketAcl = "s3:GetBucketAcl";
 	/** [Read] s3:GetBucketCORS */
 	static readonly actionGetBucketCORS = "s3:GetBucketCORS";
+	/** [Read] s3:GetBucketDefaultStorageClass */
+	static readonly actionGetBucketDefaultStorageClass =
+		"s3:GetBucketDefaultStorageClass";
 	/** [Read] s3:GetBucketLocation */
 	static readonly actionGetBucketLocation = "s3:GetBucketLocation";
 	/** [Read] s3:GetBucketLogging */
@@ -188,6 +191,8 @@ export class S3Actions {
 	/** [Read] s3:GetEncryptionConfiguration */
 	static readonly actionGetEncryptionConfiguration =
 		"s3:GetEncryptionConfiguration";
+	/** [Read] s3:GetIncompleteUpload */
+	static readonly actionGetIncompleteUpload = "s3:GetIncompleteUpload";
 	/** [Read] s3:GetIntelligentTieringConfiguration */
 	static readonly actionGetIntelligentTieringConfiguration =
 		"s3:GetIntelligentTieringConfiguration";
@@ -336,6 +341,9 @@ export class S3Actions {
 	static readonly PutBucketAcl = "s3:PutBucketAcl";
 	/** [Write] s3:PutBucketCORS */
 	static readonly PutBucketCORS = "s3:PutBucketCORS";
+	/** [Write] s3:PutBucketDefaultStorageClass */
+	static readonly PutBucketDefaultStorageClass =
+		"s3:PutBucketDefaultStorageClass";
 	/** [Write] s3:PutBucketLogging */
 	static readonly PutBucketLogging = "s3:PutBucketLogging";
 	/** [Write] s3:PutBucketNotification */
@@ -460,6 +468,7 @@ export class S3Actions {
 		S3Actions.actionGetBucketAbac,
 		S3Actions.actionGetBucketAcl,
 		S3Actions.actionGetBucketCORS,
+		S3Actions.actionGetBucketDefaultStorageClass,
 		S3Actions.actionGetBucketLocation,
 		S3Actions.actionGetBucketLogging,
 		S3Actions.actionGetBucketMetadataTableConfiguration,
@@ -475,6 +484,7 @@ export class S3Actions {
 		S3Actions.actionGetBucketWebsite,
 		S3Actions.actionGetDataAccess,
 		S3Actions.actionGetEncryptionConfiguration,
+		S3Actions.actionGetIncompleteUpload,
 		S3Actions.actionGetIntelligentTieringConfiguration,
 		S3Actions.actionGetInventoryConfiguration,
 		S3Actions.actionGetJobTagging,
@@ -535,6 +545,7 @@ export class S3Actions {
 		S3Actions.PutAnalyticsConfiguration,
 		S3Actions.PutBucketAbac,
 		S3Actions.PutBucketCORS,
+		S3Actions.PutBucketDefaultStorageClass,
 		S3Actions.PutBucketLogging,
 		S3Actions.PutBucketNotification,
 		S3Actions.PutBucketObjectLockConfiguration,
@@ -1765,6 +1776,8 @@ export class S3Operations {
 	];
 	/** IAM actions required for the GetBucketCors API call. */
 	static readonly opGetBucketCors: string[] = ["s3:GetBucketCORS"];
+	/** IAM actions required for the GetBucketDefaultStorageClass API call. */
+	static readonly opGetBucketDefaultStorageClass: string[] = [];
 	/** IAM actions required for the GetBucketEncryption API call. */
 	static readonly opGetBucketEncryption: string[] = [
 		"s3:GetEncryptionConfiguration",
@@ -1898,6 +1911,8 @@ export class S3Operations {
 	];
 	/** IAM actions required for the GetObjectTorrent API call. */
 	static readonly opGetObjectTorrent: string[] = ["s3:GetObject"];
+	/** IAM actions required for the GetPart API call. */
+	static readonly opGetPart: string[] = [];
 	/** IAM actions required for the GetPublicAccessBlock API call. */
 	static readonly opGetPublicAccessBlock: string[] = [
 		"s3:GetBucketPublicAccessBlock",
@@ -2037,6 +2052,8 @@ export class S3Operations {
 	];
 	/** IAM actions required for the PutBucketCors API call. */
 	static readonly PutBucketCors: string[] = ["s3:PutBucketCORS"];
+	/** IAM actions required for the PutBucketDefaultStorageClass API call. */
+	static readonly PutBucketDefaultStorageClass: string[] = [];
 	/** IAM actions required for the PutBucketEncryption API call. */
 	static readonly PutBucketEncryption: string[] = [
 		"s3:PutEncryptionConfiguration",
@@ -2876,6 +2893,15 @@ export class S3Conditions {
 		"s3:signatureversion",
 		"s3:x-amz-content-sha256",
 	];
+	/** Condition keys applicable to the GetBucketDefaultStorageClass action. */
+	static readonly actionGetBucketDefaultStorageClassConditionKeys: string[] = [
+		"s3:ResourceAccount",
+		"s3:TlsVersion",
+		"s3:authType",
+		"s3:signatureAge",
+		"s3:signatureversion",
+		"s3:x-amz-content-sha256",
+	];
 	/** Condition keys applicable to the GetBucketLocation action. */
 	static readonly actionGetBucketLocationConditionKeys: string[] = [
 		"s3:ResourceAccount",
@@ -3007,6 +3033,16 @@ export class S3Conditions {
 	];
 	/** Condition keys applicable to the GetEncryptionConfiguration action. */
 	static readonly actionGetEncryptionConfigurationConditionKeys: string[] = [
+		"s3:ResourceAccount",
+		"s3:TlsVersion",
+		"s3:authType",
+		"s3:signatureAge",
+		"s3:signatureversion",
+		"s3:x-amz-content-sha256",
+	];
+	/** Condition keys applicable to the GetIncompleteUpload action. */
+	static readonly actionGetIncompleteUploadConditionKeys: string[] = [
+		"s3:ExistingObjectTag/<key>",
 		"s3:ResourceAccount",
 		"s3:TlsVersion",
 		"s3:authType",
@@ -3626,6 +3662,15 @@ export class S3Conditions {
 	];
 	/** Condition keys applicable to the PutBucketCORS action. */
 	static readonly PutBucketCORSConditionKeys: string[] = [
+		"s3:ResourceAccount",
+		"s3:TlsVersion",
+		"s3:authType",
+		"s3:signatureAge",
+		"s3:signatureversion",
+		"s3:x-amz-content-sha256",
+	];
+	/** Condition keys applicable to the PutBucketDefaultStorageClass action. */
+	static readonly PutBucketDefaultStorageClassConditionKeys: string[] = [
 		"s3:ResourceAccount",
 		"s3:TlsVersion",
 		"s3:authType",

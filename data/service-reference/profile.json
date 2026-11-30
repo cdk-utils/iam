@@ -66,6 +66,27 @@
       }
     },
     {
+      "Name": "BatchGetIntentForProfile",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "intents"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "BatchGetProfile",
       "Annotations": {
         "Properties": {
@@ -591,6 +612,27 @@
       }
     },
     {
+      "Name": "DeleteIntentDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "intents"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteProfile",
       "Annotations": {
         "Properties": {
@@ -1053,6 +1095,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "GetIntentDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "intents"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -1737,6 +1800,22 @@
       }
     },
     {
+      "Name": "ListIntentTypes",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListObjectTypeAttributeValues",
       "Annotations": {
         "Properties": {
@@ -2054,6 +2133,9 @@
           "Name": "integrations"
         },
         {
+          "Name": "intents"
+        },
+        {
           "Name": "layouts"
         },
         {
@@ -2188,6 +2270,31 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "PutIntentDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "intents",
+          "ConditionKeys": [
+            "aws:RequestTag/${TagKey}",
+            "aws:TagKeys"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2400,6 +2507,9 @@
           "Name": "integrations"
         },
         {
+          "Name": "intents"
+        },
+        {
           "Name": "layouts"
         },
         {
@@ -2455,6 +2565,9 @@
         },
         {
           "Name": "integrations"
+        },
+        {
+          "Name": "intents"
         },
         {
           "Name": "layouts"
@@ -2672,6 +2785,22 @@
         {
           "Name": "customer-profiles",
           "Method": "batch_get_calculated_attribute_for_profile",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetIntentForProfile",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetIntentForProfile",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "batch_get_intent_for_profile",
           "Package": "Boto3"
         }
       ]
@@ -3093,6 +3222,22 @@
       ]
     },
     {
+      "Name": "DeleteIntentDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteIntentDefinition",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "delete_intent_definition",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteProfile",
       "AuthorizedActions": [
         {
@@ -3440,6 +3585,22 @@
         {
           "Name": "customer-profiles",
           "Method": "get_integration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetIntentDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "GetIntentDefinition",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "get_intent_definition",
           "Package": "Boto3"
         }
       ]
@@ -3925,6 +4086,22 @@
       ]
     },
     {
+      "Name": "ListIntentTypes",
+      "AuthorizedActions": [
+        {
+          "Name": "ListIntentTypes",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "list_intent_types",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListObjectTypeAttributeValues",
       "AuthorizedActions": [
         {
@@ -4253,6 +4430,26 @@
       ]
     },
     {
+      "Name": "PutIntentDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "PutIntentDefinition",
+          "Service": "profile"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "put_intent_definition",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "PutProfileObject",
       "AuthorizedActions": [
         {
@@ -4573,6 +4770,15 @@
       "Name": "integrations",
       "ARNFormats": [
         "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/integrations/${Uri}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "intents",
+      "ARNFormats": [
+        "arn:${Partition}:profile:${Region}:${Account}:domains/${DomainName}/intents/${IntentDomain}"
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}"

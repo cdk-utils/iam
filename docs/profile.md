@@ -1021,6 +1021,180 @@ Defaults to "*".
 
 ---
 
+### ProfileIntentsArnComponents <a name="ProfileIntentsArnComponents" id="@cdk_utils/iam.profile.ProfileIntentsArnComponents"></a>
+
+Parsed components of a intents ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.profile.ProfileIntentsArnComponents.Initializer"></a>
+
+```typescript
+import { profile } from '@cdk_utils/iam'
+
+const profileIntentsArnComponents: profile.ProfileIntentsArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.domainName">domainName</a></code> | <code>string</code> | The DomainName component. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.intentDomain">intentDomain</a></code> | <code>string</code> | The IntentDomain component. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `domainName`<sup>Required</sup> <a name="domainName" id="@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.domainName"></a>
+
+```typescript
+public readonly domainName: string;
+```
+
+- *Type:* string
+
+The DomainName component.
+
+---
+
+##### `intentDomain`<sup>Required</sup> <a name="intentDomain" id="@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.intentDomain"></a>
+
+```typescript
+public readonly intentDomain: string;
+```
+
+- *Type:* string
+
+The IntentDomain component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.profile.ProfileIntentsArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ProfileIntentsArnProps <a name="ProfileIntentsArnProps" id="@cdk_utils/iam.profile.ProfileIntentsArnProps"></a>
+
+Properties for building a intents ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.profile.ProfileIntentsArnProps.Initializer"></a>
+
+```typescript
+import { profile } from '@cdk_utils/iam'
+
+const profileIntentsArnProps: profile.ProfileIntentsArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnProps.property.domainName">domainName</a></code> | <code>string</code> | The DomainName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnProps.property.intentDomain">intentDomain</a></code> | <code>string</code> | The IntentDomain component of the ARN. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileIntentsArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `domainName`<sup>Required</sup> <a name="domainName" id="@cdk_utils/iam.profile.ProfileIntentsArnProps.property.domainName"></a>
+
+```typescript
+public readonly domainName: string;
+```
+
+- *Type:* string
+
+The DomainName component of the ARN.
+
+---
+
+##### `intentDomain`<sup>Required</sup> <a name="intentDomain" id="@cdk_utils/iam.profile.ProfileIntentsArnProps.property.intentDomain"></a>
+
+```typescript
+public readonly intentDomain: string;
+```
+
+- *Type:* string
+
+The IntentDomain component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.profile.ProfileIntentsArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.profile.ProfileIntentsArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.profile.ProfileIntentsArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### ProfileLayoutsArnComponents <a name="ProfileLayoutsArnComponents" id="@cdk_utils/iam.profile.ProfileLayoutsArnComponents"></a>
 
 Parsed components of a layouts ARN.
@@ -2101,6 +2275,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetEventTrigger">actionGetEventTrigger</a></code> | <code>string</code> | [Read] profile:GetEventTrigger. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetIdentityResolutionJob">actionGetIdentityResolutionJob</a></code> | <code>string</code> | [Read] profile:GetIdentityResolutionJob. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetIntegration">actionGetIntegration</a></code> | <code>string</code> | [Read] profile:GetIntegration. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetIntentDefinition">actionGetIntentDefinition</a></code> | <code>string</code> | [Read] profile:GetIntentDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetMatches">actionGetMatches</a></code> | <code>string</code> | [List] profile:GetMatches. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetObjectTypeAttributeStatistics">actionGetObjectTypeAttributeStatistics</a></code> | <code>string</code> | [Read] profile:GetObjectTypeAttributeStatistics. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetProfileHistoryRecord">actionGetProfileHistoryRecord</a></code> | <code>string</code> | [Read] profile:GetProfileHistoryRecord. |
@@ -2131,6 +2306,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.AssociateStreamForSegments">AssociateStreamForSegments</a></code> | <code>string</code> | [Write] profile:AssociateStreamForSegments. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.BatchGetCalculatedAttributeForProfile">BatchGetCalculatedAttributeForProfile</a></code> | <code>string</code> | [Read] profile:BatchGetCalculatedAttributeForProfile. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.BatchGetIntentForProfile">BatchGetIntentForProfile</a></code> | <code>string</code> | [Read] profile:BatchGetIntentForProfile. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.BatchGetProfile">BatchGetProfile</a></code> | <code>string</code> | [Read] profile:BatchGetProfile. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateCalculatedAttributeDefinition">CreateCalculatedAttributeDefinition</a></code> | <code>string</code> | [Write] profile:CreateCalculatedAttributeDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateDomain">CreateDomain</a></code> | <code>string</code> | [Write] profile:CreateDomain. |
@@ -2154,6 +2330,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.DeleteEventStream">DeleteEventStream</a></code> | <code>string</code> | [Write] profile:DeleteEventStream. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.DeleteEventTrigger">DeleteEventTrigger</a></code> | <code>string</code> | [Write] profile:DeleteEventTrigger. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string</code> | [Write] profile:DeleteIntegration. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.DeleteIntentDefinition">DeleteIntentDefinition</a></code> | <code>string</code> | [Write] profile:DeleteIntentDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.DeleteProfile">DeleteProfile</a></code> | <code>string</code> | [Write] profile:DeleteProfile. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.DeleteProfileKey">DeleteProfileKey</a></code> | <code>string</code> | [Write] profile:DeleteProfileKey. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.DeleteProfileObject">DeleteProfileObject</a></code> | <code>string</code> | [Write] profile:DeleteProfileObject. |
@@ -2177,6 +2354,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListEventTriggers">ListEventTriggers</a></code> | <code>string</code> | [List] profile:ListEventTriggers. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListIdentityResolutionJobs">ListIdentityResolutionJobs</a></code> | <code>string</code> | [List] profile:ListIdentityResolutionJobs. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListIntegrations">ListIntegrations</a></code> | <code>string</code> | [List] profile:ListIntegrations. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListIntentTypes">ListIntentTypes</a></code> | <code>string</code> | [List] profile:ListIntentTypes. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListObjectTypeAttributes">ListObjectTypeAttributes</a></code> | <code>string</code> | [List] profile:ListObjectTypeAttributes. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListObjectTypeAttributeValues">ListObjectTypeAttributeValues</a></code> | <code>string</code> | [List] profile:ListObjectTypeAttributeValues. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListProfileAttributeValues">ListProfileAttributeValues</a></code> | <code>string</code> | [List] profile:ListProfileAttributeValues. |
@@ -2197,6 +2375,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.MergeProfiles">MergeProfiles</a></code> | <code>string</code> | [Write] profile:MergeProfiles. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.PutDomainObjectType">PutDomainObjectType</a></code> | <code>string</code> | [Write] profile:PutDomainObjectType. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.PutIntegration">PutIntegration</a></code> | <code>string</code> | [Write] profile:PutIntegration. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.PutIntentDefinition">PutIntentDefinition</a></code> | <code>string</code> | [Write] profile:PutIntentDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.PutProfileObject">PutProfileObject</a></code> | <code>string</code> | [Write] profile:PutProfileObject. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.PutProfileObjectType">PutProfileObjectType</a></code> | <code>string</code> | [Write] profile:PutProfileObjectType. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.PutSegmentSubscription">PutSegmentSubscription</a></code> | <code>string</code> | [Write] profile:PutSegmentSubscription. |
@@ -2334,6 +2513,18 @@ public readonly actionGetIntegration: string;
 - *Type:* string
 
 [Read] profile:GetIntegration.
+
+---
+
+##### `actionGetIntentDefinition`<sup>Required</sup> <a name="actionGetIntentDefinition" id="@cdk_utils/iam.profile.ProfileActions.property.actionGetIntentDefinition"></a>
+
+```typescript
+public readonly actionGetIntentDefinition: string;
+```
+
+- *Type:* string
+
+[Read] profile:GetIntentDefinition.
 
 ---
 
@@ -2697,6 +2888,18 @@ public readonly BatchGetCalculatedAttributeForProfile: string;
 
 ---
 
+##### `BatchGetIntentForProfile`<sup>Required</sup> <a name="BatchGetIntentForProfile" id="@cdk_utils/iam.profile.ProfileActions.property.BatchGetIntentForProfile"></a>
+
+```typescript
+public readonly BatchGetIntentForProfile: string;
+```
+
+- *Type:* string
+
+[Read] profile:BatchGetIntentForProfile.
+
+---
+
 ##### `BatchGetProfile`<sup>Required</sup> <a name="BatchGetProfile" id="@cdk_utils/iam.profile.ProfileActions.property.BatchGetProfile"></a>
 
 ```typescript
@@ -2970,6 +3173,18 @@ public readonly DeleteIntegration: string;
 - *Type:* string
 
 [Write] profile:DeleteIntegration.
+
+---
+
+##### `DeleteIntentDefinition`<sup>Required</sup> <a name="DeleteIntentDefinition" id="@cdk_utils/iam.profile.ProfileActions.property.DeleteIntentDefinition"></a>
+
+```typescript
+public readonly DeleteIntentDefinition: string;
+```
+
+- *Type:* string
+
+[Write] profile:DeleteIntentDefinition.
 
 ---
 
@@ -3249,6 +3464,18 @@ public readonly ListIntegrations: string;
 
 ---
 
+##### `ListIntentTypes`<sup>Required</sup> <a name="ListIntentTypes" id="@cdk_utils/iam.profile.ProfileActions.property.ListIntentTypes"></a>
+
+```typescript
+public readonly ListIntentTypes: string;
+```
+
+- *Type:* string
+
+[List] profile:ListIntentTypes.
+
+---
+
 ##### `ListObjectTypeAttributes`<sup>Required</sup> <a name="ListObjectTypeAttributes" id="@cdk_utils/iam.profile.ProfileActions.property.ListObjectTypeAttributes"></a>
 
 ```typescript
@@ -3486,6 +3713,18 @@ public readonly PutIntegration: string;
 - *Type:* string
 
 [Write] profile:PutIntegration.
+
+---
+
+##### `PutIntentDefinition`<sup>Required</sup> <a name="PutIntentDefinition" id="@cdk_utils/iam.profile.ProfileActions.property.PutIntentDefinition"></a>
+
+```typescript
+public readonly PutIntentDefinition: string;
+```
+
+- *Type:* string
+
+[Write] profile:PutIntentDefinition.
 
 ---
 
@@ -3895,6 +4134,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.AddProfileKey">AddProfileKey</a></code> | <code>string[]</code> | IAM actions required for the AddProfileKey API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.AssociateStreamForSegments">AssociateStreamForSegments</a></code> | <code>string[]</code> | IAM actions required for the AssociateStreamForSegments API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.BatchGetCalculatedAttributeForProfile">BatchGetCalculatedAttributeForProfile</a></code> | <code>string[]</code> | IAM actions required for the BatchGetCalculatedAttributeForProfile API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.BatchGetIntentForProfile">BatchGetIntentForProfile</a></code> | <code>string[]</code> | IAM actions required for the BatchGetIntentForProfile API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.BatchGetProfile">BatchGetProfile</a></code> | <code>string[]</code> | IAM actions required for the BatchGetProfile API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.BatchPutProfileObject">BatchPutProfileObject</a></code> | <code>string[]</code> | IAM actions required for the BatchPutProfileObject API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.CreateCalculatedAttributeDefinition">CreateCalculatedAttributeDefinition</a></code> | <code>string[]</code> | IAM actions required for the CreateCalculatedAttributeDefinition API call. |
@@ -3918,6 +4158,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.DeleteEventStream">DeleteEventStream</a></code> | <code>string[]</code> | IAM actions required for the DeleteEventStream API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.DeleteEventTrigger">DeleteEventTrigger</a></code> | <code>string[]</code> | IAM actions required for the DeleteEventTrigger API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string[]</code> | IAM actions required for the DeleteIntegration API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.DeleteIntentDefinition">DeleteIntentDefinition</a></code> | <code>string[]</code> | IAM actions required for the DeleteIntentDefinition API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.DeleteProfile">DeleteProfile</a></code> | <code>string[]</code> | IAM actions required for the DeleteProfile API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.DeleteProfileKey">DeleteProfileKey</a></code> | <code>string[]</code> | IAM actions required for the DeleteProfileKey API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.DeleteProfileObject">DeleteProfileObject</a></code> | <code>string[]</code> | IAM actions required for the DeleteProfileObject API call. |
@@ -3940,6 +4181,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListEventTriggers">ListEventTriggers</a></code> | <code>string[]</code> | IAM actions required for the ListEventTriggers API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListIdentityResolutionJobs">ListIdentityResolutionJobs</a></code> | <code>string[]</code> | IAM actions required for the ListIdentityResolutionJobs API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListIntegrations">ListIntegrations</a></code> | <code>string[]</code> | IAM actions required for the ListIntegrations API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListIntentTypes">ListIntentTypes</a></code> | <code>string[]</code> | IAM actions required for the ListIntentTypes API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListObjectTypeAttributes">ListObjectTypeAttributes</a></code> | <code>string[]</code> | IAM actions required for the ListObjectTypeAttributes API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListObjectTypeAttributeValues">ListObjectTypeAttributeValues</a></code> | <code>string[]</code> | IAM actions required for the ListObjectTypeAttributeValues API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListProfileAttributeValues">ListProfileAttributeValues</a></code> | <code>string[]</code> | IAM actions required for the ListProfileAttributeValues API call. |
@@ -3968,6 +4210,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetEventTrigger">opGetEventTrigger</a></code> | <code>string[]</code> | IAM actions required for the GetEventTrigger API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetIdentityResolutionJob">opGetIdentityResolutionJob</a></code> | <code>string[]</code> | IAM actions required for the GetIdentityResolutionJob API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetIntegration">opGetIntegration</a></code> | <code>string[]</code> | IAM actions required for the GetIntegration API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetIntentDefinition">opGetIntentDefinition</a></code> | <code>string[]</code> | IAM actions required for the GetIntentDefinition API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetMatches">opGetMatches</a></code> | <code>string[]</code> | IAM actions required for the GetMatches API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetObjectTypeAttributeStatistics">opGetObjectTypeAttributeStatistics</a></code> | <code>string[]</code> | IAM actions required for the GetObjectTypeAttributeStatistics API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetProfileHistoryRecord">opGetProfileHistoryRecord</a></code> | <code>string[]</code> | IAM actions required for the GetProfileHistoryRecord API call. |
@@ -3990,6 +4233,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetWorkflowSteps">opGetWorkflowSteps</a></code> | <code>string[]</code> | IAM actions required for the GetWorkflowSteps API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.PutDomainObjectType">PutDomainObjectType</a></code> | <code>string[]</code> | IAM actions required for the PutDomainObjectType API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.PutIntegration">PutIntegration</a></code> | <code>string[]</code> | IAM actions required for the PutIntegration API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.PutIntentDefinition">PutIntentDefinition</a></code> | <code>string[]</code> | IAM actions required for the PutIntentDefinition API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.PutProfileObject">PutProfileObject</a></code> | <code>string[]</code> | IAM actions required for the PutProfileObject API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.PutProfileObjectType">PutProfileObjectType</a></code> | <code>string[]</code> | IAM actions required for the PutProfileObjectType API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.PutSegmentSubscription">PutSegmentSubscription</a></code> | <code>string[]</code> | IAM actions required for the PutSegmentSubscription API call. |
@@ -4043,6 +4287,18 @@ public readonly BatchGetCalculatedAttributeForProfile: string[];
 - *Type:* string[]
 
 IAM actions required for the BatchGetCalculatedAttributeForProfile API call.
+
+---
+
+##### `BatchGetIntentForProfile`<sup>Required</sup> <a name="BatchGetIntentForProfile" id="@cdk_utils/iam.profile.ProfileOperations.property.BatchGetIntentForProfile"></a>
+
+```typescript
+public readonly BatchGetIntentForProfile: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetIntentForProfile API call.
 
 ---
 
@@ -4322,6 +4578,18 @@ IAM actions required for the DeleteIntegration API call.
 
 ---
 
+##### `DeleteIntentDefinition`<sup>Required</sup> <a name="DeleteIntentDefinition" id="@cdk_utils/iam.profile.ProfileOperations.property.DeleteIntentDefinition"></a>
+
+```typescript
+public readonly DeleteIntentDefinition: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteIntentDefinition API call.
+
+---
+
 ##### `DeleteProfile`<sup>Required</sup> <a name="DeleteProfile" id="@cdk_utils/iam.profile.ProfileOperations.property.DeleteProfile"></a>
 
 ```typescript
@@ -4583,6 +4851,18 @@ public readonly ListIntegrations: string[];
 - *Type:* string[]
 
 IAM actions required for the ListIntegrations API call.
+
+---
+
+##### `ListIntentTypes`<sup>Required</sup> <a name="ListIntentTypes" id="@cdk_utils/iam.profile.ProfileOperations.property.ListIntentTypes"></a>
+
+```typescript
+public readonly ListIntentTypes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListIntentTypes API call.
 
 ---
 
@@ -4922,6 +5202,18 @@ IAM actions required for the GetIntegration API call.
 
 ---
 
+##### `opGetIntentDefinition`<sup>Required</sup> <a name="opGetIntentDefinition" id="@cdk_utils/iam.profile.ProfileOperations.property.opGetIntentDefinition"></a>
+
+```typescript
+public readonly opGetIntentDefinition: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetIntentDefinition API call.
+
+---
+
 ##### `opGetMatches`<sup>Required</sup> <a name="opGetMatches" id="@cdk_utils/iam.profile.ProfileOperations.property.opGetMatches"></a>
 
 ```typescript
@@ -5186,6 +5478,18 @@ IAM actions required for the PutIntegration API call.
 
 ---
 
+##### `PutIntentDefinition`<sup>Required</sup> <a name="PutIntentDefinition" id="@cdk_utils/iam.profile.ProfileOperations.property.PutIntentDefinition"></a>
+
+```typescript
+public readonly PutIntentDefinition: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutIntentDefinition API call.
+
+---
+
 ##### `PutProfileObject`<sup>Required</sup> <a name="PutProfileObject" id="@cdk_utils/iam.profile.ProfileOperations.property.PutProfileObject"></a>
 
 ```typescript
@@ -5418,12 +5722,14 @@ new profile.ProfileResources()
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.eventStreams">eventStreams</a></code> | Builds an ARN for the event-streams resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.eventTriggers">eventTriggers</a></code> | Builds an ARN for the event-triggers resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.integrations">integrations</a></code> | Builds an ARN for the integrations resource. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileResources.intents">intents</a></code> | Builds an ARN for the intents resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidCalculatedAttributesArn">isValidCalculatedAttributesArn</a></code> | Validates whether a string is a valid ARN for the calculated-attributes resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidDomainObjectTypesArn">isValidDomainObjectTypesArn</a></code> | Validates whether a string is a valid ARN for the domain-object-types resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidDomainsArn">isValidDomainsArn</a></code> | Validates whether a string is a valid ARN for the domains resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidEventStreamsArn">isValidEventStreamsArn</a></code> | Validates whether a string is a valid ARN for the event-streams resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidEventTriggersArn">isValidEventTriggersArn</a></code> | Validates whether a string is a valid ARN for the event-triggers resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidIntegrationsArn">isValidIntegrationsArn</a></code> | Validates whether a string is a valid ARN for the integrations resource. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidIntentsArn">isValidIntentsArn</a></code> | Validates whether a string is a valid ARN for the intents resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidLayoutsArn">isValidLayoutsArn</a></code> | Validates whether a string is a valid ARN for the layouts resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidObjectTypesArn">isValidObjectTypesArn</a></code> | Validates whether a string is a valid ARN for the object-types resource. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.isValidRecommenderFiltersArn">isValidRecommenderFiltersArn</a></code> | Validates whether a string is a valid ARN for the recommender-filters resource. |
@@ -5438,6 +5744,7 @@ new profile.ProfileResources()
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.parseEventStreamsArn">parseEventStreamsArn</a></code> | Parses a event-streams ARN into its components. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.parseEventTriggersArn">parseEventTriggersArn</a></code> | Parses a event-triggers ARN into its components. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.parseIntegrationsArn">parseIntegrationsArn</a></code> | Parses a integrations ARN into its components. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileResources.parseIntentsArn">parseIntentsArn</a></code> | Parses a intents ARN into its components. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.parseLayoutsArn">parseLayoutsArn</a></code> | Parses a layouts ARN into its components. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.parseObjectTypesArn">parseObjectTypesArn</a></code> | Parses a object-types ARN into its components. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileResources.parseRecommenderFiltersArn">parseRecommenderFiltersArn</a></code> | Parses a recommender-filters ARN into its components. |
@@ -5547,6 +5854,22 @@ Builds an ARN for the integrations resource.
 
 ---
 
+##### `intents` <a name="intents" id="@cdk_utils/iam.profile.ProfileResources.intents"></a>
+
+```typescript
+import { profile } from '@cdk_utils/iam'
+
+profile.ProfileResources.intents(props: ProfileIntentsArnProps)
+```
+
+Builds an ARN for the intents resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.profile.ProfileResources.intents.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.profile.ProfileIntentsArnProps">ProfileIntentsArnProps</a>
+
+---
+
 ##### `isValidCalculatedAttributesArn` <a name="isValidCalculatedAttributesArn" id="@cdk_utils/iam.profile.ProfileResources.isValidCalculatedAttributesArn"></a>
 
 ```typescript
@@ -5638,6 +5961,22 @@ profile.ProfileResources.isValidIntegrationsArn(arn: string)
 Validates whether a string is a valid ARN for the integrations resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.profile.ProfileResources.isValidIntegrationsArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidIntentsArn` <a name="isValidIntentsArn" id="@cdk_utils/iam.profile.ProfileResources.isValidIntentsArn"></a>
+
+```typescript
+import { profile } from '@cdk_utils/iam'
+
+profile.ProfileResources.isValidIntentsArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the intents resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.profile.ProfileResources.isValidIntentsArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -5862,6 +6201,22 @@ profile.ProfileResources.parseIntegrationsArn(arn: string)
 Parses a integrations ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.profile.ProfileResources.parseIntegrationsArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseIntentsArn` <a name="parseIntentsArn" id="@cdk_utils/iam.profile.ProfileResources.parseIntentsArn"></a>
+
+```typescript
+import { profile } from '@cdk_utils/iam'
+
+profile.ProfileResources.parseIntentsArn(arn: string)
+```
+
+Parses a intents ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.profile.ProfileResources.parseIntentsArn.parameter.arn"></a>
 
 - *Type:* string
 

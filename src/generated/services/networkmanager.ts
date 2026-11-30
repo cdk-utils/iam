@@ -24,6 +24,9 @@ export class NetworkManagerActions {
 		"networkmanager:AssociateCustomerGateway";
 	/** [Write] networkmanager:AssociateLink */
 	static readonly AssociateLink = "networkmanager:AssociateLink";
+	/** [Write] networkmanager:AssociateNetworkScopePrincipal */
+	static readonly AssociateNetworkScopePrincipal =
+		"networkmanager:AssociateNetworkScopePrincipal";
 	/** [Write] networkmanager:AssociateTransitGatewayConnectPeer */
 	static readonly AssociateTransitGatewayConnectPeer =
 		"networkmanager:AssociateTransitGatewayConnectPeer";
@@ -50,11 +53,21 @@ export class NetworkManagerActions {
 	static readonly CreateGlobalNetwork = "networkmanager:CreateGlobalNetwork";
 	/** [Write] networkmanager:CreateLink */
 	static readonly CreateLink = "networkmanager:CreateLink";
+	/** [Write] networkmanager:CreateNetworkScope */
+	static readonly CreateNetworkScope = "networkmanager:CreateNetworkScope";
 	/** [Write] networkmanager:CreateSite */
 	static readonly CreateSite = "networkmanager:CreateSite";
 	/** [Write] networkmanager:CreateSiteToSiteVpnAttachment */
 	static readonly CreateSiteToSiteVpnAttachment =
 		"networkmanager:CreateSiteToSiteVpnAttachment";
+	/** [Write] networkmanager:CreateSseConnect */
+	static readonly CreateSseConnect = "networkmanager:CreateSseConnect";
+	/** [Write] networkmanager:CreateSseConnectAttachment */
+	static readonly CreateSseConnectAttachment =
+		"networkmanager:CreateSseConnectAttachment";
+	/** [Write] networkmanager:CreateSseConnectTransitGatewayAttachment */
+	static readonly CreateSseConnectTransitGatewayAttachment =
+		"networkmanager:CreateSseConnectTransitGatewayAttachment";
 	/** [Write] networkmanager:CreateTransitGatewayPeering */
 	static readonly CreateTransitGatewayPeering =
 		"networkmanager:CreateTransitGatewayPeering";
@@ -85,12 +98,19 @@ export class NetworkManagerActions {
 	static readonly DeleteGlobalNetwork = "networkmanager:DeleteGlobalNetwork";
 	/** [Write] networkmanager:DeleteLink */
 	static readonly DeleteLink = "networkmanager:DeleteLink";
+	/** [Write] networkmanager:DeleteNetworkScope */
+	static readonly DeleteNetworkScope = "networkmanager:DeleteNetworkScope";
 	/** [Write] networkmanager:DeletePeering */
 	static readonly DeletePeering = "networkmanager:DeletePeering";
 	/** [PermissionManagement] networkmanager:DeleteResourcePolicy */
 	static readonly DeleteResourcePolicy = "networkmanager:DeleteResourcePolicy";
 	/** [Write] networkmanager:DeleteSite */
 	static readonly DeleteSite = "networkmanager:DeleteSite";
+	/** [Write] networkmanager:DeleteSseConnect */
+	static readonly DeleteSseConnect = "networkmanager:DeleteSseConnect";
+	/** [Write] networkmanager:DeleteSseConnectTransitGatewayAttachment */
+	static readonly DeleteSseConnectTransitGatewayAttachment =
+		"networkmanager:DeleteSseConnectTransitGatewayAttachment";
 	/** [Write] networkmanager:DeregisterTransitGateway */
 	static readonly DeregisterTransitGateway =
 		"networkmanager:DeregisterTransitGateway";
@@ -108,6 +128,9 @@ export class NetworkManagerActions {
 		"networkmanager:DisassociateCustomerGateway";
 	/** [Write] networkmanager:DisassociateLink */
 	static readonly DisassociateLink = "networkmanager:DisassociateLink";
+	/** [Write] networkmanager:DisassociateNetworkScopePrincipal */
+	static readonly DisassociateNetworkScopePrincipal =
+		"networkmanager:DisassociateNetworkScopePrincipal";
 	/** [Write] networkmanager:DisassociateTransitGatewayConnectPeer */
 	static readonly DisassociateTransitGatewayConnectPeer =
 		"networkmanager:DisassociateTransitGatewayConnectPeer";
@@ -166,6 +189,8 @@ export class NetworkManagerActions {
 		"networkmanager:GetNetworkResources";
 	/** [Read] networkmanager:GetNetworkRoutes */
 	static readonly actionGetNetworkRoutes = "networkmanager:GetNetworkRoutes";
+	/** [Read] networkmanager:GetNetworkScope */
+	static readonly actionGetNetworkScope = "networkmanager:GetNetworkScope";
 	/** [Read] networkmanager:GetNetworkTelemetry */
 	static readonly actionGetNetworkTelemetry =
 		"networkmanager:GetNetworkTelemetry";
@@ -178,6 +203,17 @@ export class NetworkManagerActions {
 		"networkmanager:GetSiteToSiteVpnAttachment";
 	/** [List] networkmanager:GetSites */
 	static readonly actionGetSites = "networkmanager:GetSites";
+	/** [Read] networkmanager:GetSseConnect */
+	static readonly actionGetSseConnect = "networkmanager:GetSseConnect";
+	/** [Read] networkmanager:GetSseConnectAttachment */
+	static readonly actionGetSseConnectAttachment =
+		"networkmanager:GetSseConnectAttachment";
+	/** [Read] networkmanager:GetSseConnectRoutes */
+	static readonly actionGetSseConnectRoutes =
+		"networkmanager:GetSseConnectRoutes";
+	/** [Read] networkmanager:GetSseConnectTransitGatewayAttachment */
+	static readonly actionGetSseConnectTransitGatewayAttachment =
+		"networkmanager:GetSseConnectTransitGatewayAttachment";
 	/** [List] networkmanager:GetTransitGatewayConnectPeerAssociations */
 	static readonly actionGetTransitGatewayConnectPeerAssociations =
 		"networkmanager:GetTransitGatewayConnectPeerAssociations";
@@ -211,6 +247,9 @@ export class NetworkManagerActions {
 	static readonly ListContextStores = "networkmanager:ListContextStores";
 	/** [Read] networkmanager:ListContexts */
 	static readonly ListContexts = "networkmanager:ListContexts";
+	/** [List] networkmanager:ListCoreNetworkDryRunRoutes */
+	static readonly ListCoreNetworkDryRunRoutes =
+		"networkmanager:ListCoreNetworkDryRunRoutes";
 	/** [List] networkmanager:ListCoreNetworkPolicyVersions */
 	static readonly ListCoreNetworkPolicyVersions =
 		"networkmanager:ListCoreNetworkPolicyVersions";
@@ -222,11 +261,25 @@ export class NetworkManagerActions {
 		"networkmanager:ListCoreNetworkRoutingInformation";
 	/** [List] networkmanager:ListCoreNetworks */
 	static readonly ListCoreNetworks = "networkmanager:ListCoreNetworks";
+	/** [List] networkmanager:ListFindings */
+	static readonly ListFindings = "networkmanager:ListFindings";
+	/** [List] networkmanager:ListNetworkScopePrincipals */
+	static readonly ListNetworkScopePrincipals =
+		"networkmanager:ListNetworkScopePrincipals";
+	/** [List] networkmanager:ListNetworkScopes */
+	static readonly ListNetworkScopes = "networkmanager:ListNetworkScopes";
 	/** [List] networkmanager:ListOrganizationServiceAccessStatus */
 	static readonly ListOrganizationServiceAccessStatus =
 		"networkmanager:ListOrganizationServiceAccessStatus";
 	/** [List] networkmanager:ListPeerings */
 	static readonly ListPeerings = "networkmanager:ListPeerings";
+	/** [List] networkmanager:ListSSERegions */
+	static readonly ListSSERegions = "networkmanager:ListSSERegions";
+	/** [List] networkmanager:ListSseConnectTransitGatewayAttachments */
+	static readonly ListSseConnectTransitGatewayAttachments =
+		"networkmanager:ListSseConnectTransitGatewayAttachments";
+	/** [List] networkmanager:ListSseConnects */
+	static readonly ListSseConnects = "networkmanager:ListSseConnects";
 	/** [Read] networkmanager:ListTagsForResource */
 	static readonly ListTagsForResource = "networkmanager:ListTagsForResource";
 	/** [Write] networkmanager:PutAttachmentRoutingPolicyLabel */
@@ -236,6 +289,8 @@ export class NetworkManagerActions {
 	static readonly PutCoreNetworkPolicy = "networkmanager:PutCoreNetworkPolicy";
 	/** [PermissionManagement] networkmanager:PutResourcePolicy */
 	static readonly PutResourcePolicy = "networkmanager:PutResourcePolicy";
+	/** [Read] networkmanager:QueryTopology */
+	static readonly QueryTopology = "networkmanager:QueryTopology";
 	/** [Write] networkmanager:RegisterTransitGateway */
 	static readonly RegisterTransitGateway =
 		"networkmanager:RegisterTransitGateway";
@@ -247,6 +302,9 @@ export class NetworkManagerActions {
 	/** [Write] networkmanager:RestoreCoreNetworkPolicyVersion */
 	static readonly RestoreCoreNetworkPolicyVersion =
 		"networkmanager:RestoreCoreNetworkPolicyVersion";
+	/** [Write] networkmanager:StartCoreNetworkPolicyDryRun */
+	static readonly StartCoreNetworkPolicyDryRun =
+		"networkmanager:StartCoreNetworkPolicyDryRun";
 	/** [PermissionManagement] networkmanager:StartOrganizationServiceAccessUpdate */
 	static readonly StartOrganizationServiceAccessUpdate =
 		"networkmanager:StartOrganizationServiceAccessUpdate";
@@ -277,8 +335,12 @@ export class NetworkManagerActions {
 	/** [Write] networkmanager:UpdateNetworkResourceMetadata */
 	static readonly UpdateNetworkResourceMetadata =
 		"networkmanager:UpdateNetworkResourceMetadata";
+	/** [Write] networkmanager:UpdateNetworkScope */
+	static readonly UpdateNetworkScope = "networkmanager:UpdateNetworkScope";
 	/** [Write] networkmanager:UpdateSite */
 	static readonly UpdateSite = "networkmanager:UpdateSite";
+	/** [Write] networkmanager:UpdateSseConnect */
+	static readonly UpdateSseConnect = "networkmanager:UpdateSseConnect";
 	/** [Write] networkmanager:UpdateVpcAttachment */
 	static readonly UpdateVpcAttachment = "networkmanager:UpdateVpcAttachment";
 
@@ -299,16 +361,22 @@ export class NetworkManagerActions {
 		NetworkManagerActions.actionGetNetworkResourceRelationships,
 		NetworkManagerActions.actionGetNetworkResources,
 		NetworkManagerActions.actionGetNetworkRoutes,
+		NetworkManagerActions.actionGetNetworkScope,
 		NetworkManagerActions.actionGetNetworkTelemetry,
 		NetworkManagerActions.actionGetResourcePolicy,
 		NetworkManagerActions.actionGetRouteAnalysis,
 		NetworkManagerActions.actionGetSiteToSiteVpnAttachment,
+		NetworkManagerActions.actionGetSseConnect,
+		NetworkManagerActions.actionGetSseConnectAttachment,
+		NetworkManagerActions.actionGetSseConnectRoutes,
+		NetworkManagerActions.actionGetSseConnectTransitGatewayAttachment,
 		NetworkManagerActions.actionGetTransitGatewayPeering,
 		NetworkManagerActions.actionGetTransitGatewayRouteTableAttachment,
 		NetworkManagerActions.actionGetVpcAttachment,
 		NetworkManagerActions.ListContextChanges,
 		NetworkManagerActions.ListContexts,
 		NetworkManagerActions.ListTagsForResource,
+		NetworkManagerActions.QueryTopology,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
@@ -317,6 +385,7 @@ export class NetworkManagerActions {
 		NetworkManagerActions.AssociateContextStore,
 		NetworkManagerActions.AssociateCustomerGateway,
 		NetworkManagerActions.AssociateLink,
+		NetworkManagerActions.AssociateNetworkScopePrincipal,
 		NetworkManagerActions.AssociateTransitGatewayConnectPeer,
 		NetworkManagerActions.CreateConnectAttachment,
 		NetworkManagerActions.CreateConnectPeer,
@@ -328,8 +397,12 @@ export class NetworkManagerActions {
 		NetworkManagerActions.CreateDirectConnectGatewayAttachment,
 		NetworkManagerActions.CreateGlobalNetwork,
 		NetworkManagerActions.CreateLink,
+		NetworkManagerActions.CreateNetworkScope,
 		NetworkManagerActions.CreateSite,
 		NetworkManagerActions.CreateSiteToSiteVpnAttachment,
+		NetworkManagerActions.CreateSseConnect,
+		NetworkManagerActions.CreateSseConnectAttachment,
+		NetworkManagerActions.CreateSseConnectTransitGatewayAttachment,
 		NetworkManagerActions.CreateTransitGatewayPeering,
 		NetworkManagerActions.CreateTransitGatewayRouteTableAttachment,
 		NetworkManagerActions.CreateVpcAttachment,
@@ -343,13 +416,17 @@ export class NetworkManagerActions {
 		NetworkManagerActions.DeleteDevice,
 		NetworkManagerActions.DeleteGlobalNetwork,
 		NetworkManagerActions.DeleteLink,
+		NetworkManagerActions.DeleteNetworkScope,
 		NetworkManagerActions.DeletePeering,
 		NetworkManagerActions.DeleteSite,
+		NetworkManagerActions.DeleteSseConnect,
+		NetworkManagerActions.DeleteSseConnectTransitGatewayAttachment,
 		NetworkManagerActions.DeregisterTransitGateway,
 		NetworkManagerActions.DisassociateConnectPeer,
 		NetworkManagerActions.DisassociateContextStore,
 		NetworkManagerActions.DisassociateCustomerGateway,
 		NetworkManagerActions.DisassociateLink,
+		NetworkManagerActions.DisassociateNetworkScopePrincipal,
 		NetworkManagerActions.DisassociateTransitGatewayConnectPeer,
 		NetworkManagerActions.ExecuteCoreNetworkChangeSet,
 		NetworkManagerActions.PutAttachmentRoutingPolicyLabel,
@@ -358,6 +435,7 @@ export class NetworkManagerActions {
 		NetworkManagerActions.RejectAttachment,
 		NetworkManagerActions.RemoveAttachmentRoutingPolicyLabel,
 		NetworkManagerActions.RestoreCoreNetworkPolicyVersion,
+		NetworkManagerActions.StartCoreNetworkPolicyDryRun,
 		NetworkManagerActions.StartRouteAnalysis,
 		NetworkManagerActions.UpdateAttachmentNatConfiguration,
 		NetworkManagerActions.UpdateConnection,
@@ -368,7 +446,9 @@ export class NetworkManagerActions {
 		NetworkManagerActions.UpdateGlobalNetwork,
 		NetworkManagerActions.UpdateLink,
 		NetworkManagerActions.UpdateNetworkResourceMetadata,
+		NetworkManagerActions.UpdateNetworkScope,
 		NetworkManagerActions.UpdateSite,
+		NetworkManagerActions.UpdateSseConnect,
 		NetworkManagerActions.UpdateVpcAttachment,
 	];
 	/** All list-level actions. */
@@ -388,12 +468,19 @@ export class NetworkManagerActions {
 		NetworkManagerActions.ListConnectPeers,
 		NetworkManagerActions.ListContextStoreAssociations,
 		NetworkManagerActions.ListContextStores,
+		NetworkManagerActions.ListCoreNetworkDryRunRoutes,
 		NetworkManagerActions.ListCoreNetworkPolicyVersions,
 		NetworkManagerActions.ListCoreNetworkPrefixListAssociations,
 		NetworkManagerActions.ListCoreNetworkRoutingInformation,
 		NetworkManagerActions.ListCoreNetworks,
+		NetworkManagerActions.ListFindings,
+		NetworkManagerActions.ListNetworkScopePrincipals,
+		NetworkManagerActions.ListNetworkScopes,
 		NetworkManagerActions.ListOrganizationServiceAccessStatus,
 		NetworkManagerActions.ListPeerings,
+		NetworkManagerActions.ListSSERegions,
+		NetworkManagerActions.ListSseConnectTransitGatewayAttachments,
+		NetworkManagerActions.ListSseConnects,
 	];
 	/** All permission-management-level actions. */
 	static readonly AllPermissionManagementActions: string[] = [
@@ -692,6 +779,54 @@ export interface NetworkManagerSiteArnComponents {
 	readonly resourceId: string;
 }
 
+/**
+ * Properties for building a sse-connect ARN.
+ */
+export interface NetworkManagerSseConnectArnProps {
+	/** The ResourceId component of the ARN. */
+	readonly resourceId: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a sse-connect ARN.
+ */
+export interface NetworkManagerSseConnectArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ResourceId component. */
+	readonly resourceId: string;
+}
+
+/**
+ * Properties for building a sse-connect-tgw-attachment ARN.
+ */
+export interface NetworkManagerSseConnectTgwAttachmentArnProps {
+	/** The ResourceId component of the ARN. */
+	readonly resourceId: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a sse-connect-tgw-attachment ARN.
+ */
+export interface NetworkManagerSseConnectTgwAttachmentArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ResourceId component. */
+	readonly resourceId: string;
+}
+
 const AttachmentArnRegex =
 	/^arn:(?<partition>[^:]+):networkmanager::(?<account>[^:]*):attachment\/(?<resourceId>[^:/?]+)$/;
 const ConnectPeerArnRegex =
@@ -714,6 +849,10 @@ const PeeringArnRegex =
 	/^arn:(?<partition>[^:]+):networkmanager::(?<account>[^:]*):peering\/(?<resourceId>[^:/?]+)$/;
 const SiteArnRegex =
 	/^arn:(?<partition>[^:]+):networkmanager::(?<account>[^:]*):site\/(?<globalNetworkId>[^:/?]+)\/(?<resourceId>[^:/?]+)$/;
+const SseConnectArnRegex =
+	/^arn:(?<partition>[^:]+):networkmanager::(?<account>[^:]*):sse-connect\/(?<resourceId>[^:/?]+)$/;
+const SseConnectTgwAttachmentArnRegex =
+	/^arn:(?<partition>[^:]+):networkmanager::(?<account>[^:]*):sse-connect-tgw-attachment\/(?<resourceId>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for networkmanager resources.
@@ -1067,6 +1206,72 @@ export class NetworkManagerResources {
 			resourceId: match.groups!.resourceId,
 		};
 	}
+
+	/**
+	 * Builds an ARN for the sse-connect resource.
+	 */
+	static sseConnect(props: NetworkManagerSseConnectArnProps): string {
+		return `arn:${props.partition ?? "aws"}:networkmanager::${props.account ?? "*"}:sse-connect/${props.resourceId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the sse-connect resource.
+	 */
+	static isValidSseConnectArn(arn: string): boolean {
+		return SseConnectArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a sse-connect ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseSseConnectArn(
+		arn: string,
+	): NetworkManagerSseConnectArnComponents {
+		const match = SseConnectArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid sse-connect ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			account: match.groups.account,
+			resourceId: match.groups!.resourceId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the sse-connect-tgw-attachment resource.
+	 */
+	static sseConnectTgwAttachment(
+		props: NetworkManagerSseConnectTgwAttachmentArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:networkmanager::${props.account ?? "*"}:sse-connect-tgw-attachment/${props.resourceId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the sse-connect-tgw-attachment resource.
+	 */
+	static isValidSseConnectTgwAttachmentArn(arn: string): boolean {
+		return SseConnectTgwAttachmentArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a sse-connect-tgw-attachment ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseSseConnectTgwAttachmentArn(
+		arn: string,
+	): NetworkManagerSseConnectTgwAttachmentArnComponents {
+		const match = SseConnectTgwAttachmentArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid sse-connect-tgw-attachment ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			account: match.groups.account,
+			resourceId: match.groups!.resourceId,
+		};
+	}
 }
 
 /**
@@ -1160,6 +1365,20 @@ export class NetworkManagerOperations {
 		"networkmanager:TagResource",
 		"networkmanager:UpdateAttachmentNatConfiguration",
 	];
+	/** IAM actions required for the CreateSseConnect API call. */
+	static readonly CreateSseConnect: string[] = [
+		"networkmanager:CreateSseConnect",
+		"networkmanager:TagResource",
+	];
+	/** IAM actions required for the CreateSseConnectAttachment API call. */
+	static readonly CreateSseConnectAttachment: string[] = [
+		"networkmanager:CreateSseConnectAttachment",
+	];
+	/** IAM actions required for the CreateSseConnectTransitGatewayAttachment API call. */
+	static readonly CreateSseConnectTransitGatewayAttachment: string[] = [
+		"networkmanager:CreateSseConnectTransitGatewayAttachment",
+		"networkmanager:TagResource",
+	];
 	/** IAM actions required for the CreateTransitGatewayPeering API call. */
 	static readonly CreateTransitGatewayPeering: string[] = [
 		"networkmanager:CreateTransitGatewayPeering",
@@ -1222,6 +1441,14 @@ export class NetworkManagerOperations {
 	];
 	/** IAM actions required for the DeleteSite API call. */
 	static readonly DeleteSite: string[] = ["networkmanager:DeleteSite"];
+	/** IAM actions required for the DeleteSseConnect API call. */
+	static readonly DeleteSseConnect: string[] = [
+		"networkmanager:DeleteSseConnect",
+	];
+	/** IAM actions required for the DeleteSseConnectTransitGatewayAttachment API call. */
+	static readonly DeleteSseConnectTransitGatewayAttachment: string[] = [
+		"networkmanager:DeleteSseConnectTransitGatewayAttachment",
+	];
 	/** IAM actions required for the DeregisterTransitGateway API call. */
 	static readonly DeregisterTransitGateway: string[] = [
 		"networkmanager:DeregisterTransitGateway",
@@ -1348,6 +1575,24 @@ export class NetworkManagerOperations {
 	];
 	/** IAM actions required for the GetSites API call. */
 	static readonly opGetSites: string[] = ["networkmanager:GetSites"];
+	/** IAM actions required for the GetSseConnect API call. */
+	static readonly opGetSseConnect: string[] = [
+		"networkmanager:GetSseConnect",
+		"networkmanager:ListTagsForResource",
+	];
+	/** IAM actions required for the GetSseConnectAttachment API call. */
+	static readonly opGetSseConnectAttachment: string[] = [
+		"networkmanager:GetSseConnectAttachment",
+	];
+	/** IAM actions required for the GetSseConnectRoutes API call. */
+	static readonly opGetSseConnectRoutes: string[] = [
+		"networkmanager:GetSseConnectRoutes",
+	];
+	/** IAM actions required for the GetSseConnectTransitGatewayAttachment API call. */
+	static readonly opGetSseConnectTransitGatewayAttachment: string[] = [
+		"networkmanager:GetSseConnectTransitGatewayAttachment",
+		"networkmanager:ListTagsForResource",
+	];
 	/** IAM actions required for the GetTransitGatewayConnectPeerAssociations API call. */
 	static readonly opGetTransitGatewayConnectPeerAssociations: string[] = [
 		"networkmanager:GetTransitGatewayConnectPeerAssociations",
@@ -1420,6 +1665,18 @@ export class NetworkManagerOperations {
 	];
 	/** IAM actions required for the ListPeerings API call. */
 	static readonly ListPeerings: string[] = ["networkmanager:ListPeerings"];
+	/** IAM actions required for the ListSSERegions API call. */
+	static readonly ListSSERegions: string[] = ["networkmanager:ListSSERegions"];
+	/** IAM actions required for the ListSseConnectTransitGatewayAttachments API call. */
+	static readonly ListSseConnectTransitGatewayAttachments: string[] = [
+		"networkmanager:ListSseConnectTransitGatewayAttachments",
+		"networkmanager:ListTagsForResource",
+	];
+	/** IAM actions required for the ListSseConnects API call. */
+	static readonly ListSseConnects: string[] = [
+		"networkmanager:ListSseConnects",
+		"networkmanager:ListTagsForResource",
+	];
 	/** IAM actions required for the ListTagsForResource API call. */
 	static readonly ListTagsForResource: string[] = [
 		"networkmanager:ListTagsForResource",
@@ -1498,6 +1755,11 @@ export class NetworkManagerOperations {
 	];
 	/** IAM actions required for the UpdateSite API call. */
 	static readonly UpdateSite: string[] = ["networkmanager:UpdateSite"];
+	/** IAM actions required for the UpdateSseConnect API call. */
+	static readonly UpdateSseConnect: string[] = [
+		"networkmanager:ListTagsForResource",
+		"networkmanager:UpdateSseConnect",
+	];
 	/** IAM actions required for the UpdateVpcAttachment API call. */
 	static readonly UpdateVpcAttachment: string[] = [
 		"networkmanager:UpdateVpcAttachment",
@@ -1516,6 +1778,11 @@ export class NetworkManagerConditions {
 	/** Condition keys applicable to the AssociateCustomerGateway action. */
 	static readonly AssociateCustomerGatewayConditionKeys: string[] = [
 		"networkmanager:cgwArn",
+	];
+	/** Condition keys applicable to the AssociateNetworkScopePrincipal action. */
+	static readonly AssociateNetworkScopePrincipalConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"networkmanager:ManagedBy",
 	];
 	/** Condition keys applicable to the AssociateTransitGatewayConnectPeer action. */
 	static readonly AssociateTransitGatewayConnectPeerConditionKeys: string[] = [
@@ -1569,6 +1836,11 @@ export class NetworkManagerConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the CreateNetworkScope action. */
+	static readonly CreateNetworkScopeConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the CreateSite action. */
 	static readonly CreateSiteConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -1580,6 +1852,19 @@ export class NetworkManagerConditions {
 		"aws:TagKeys",
 		"networkmanager:vpnConnectionArn",
 	];
+	/** Condition keys applicable to the CreateSseConnect action. */
+	static readonly CreateSseConnectConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateSseConnectAttachment action. */
+	static readonly CreateSseConnectAttachmentConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateSseConnectTransitGatewayAttachment action. */
+	static readonly CreateSseConnectTransitGatewayAttachmentConditionKeys: string[] =
+		["aws:RequestTag/${TagKey}", "aws:TagKeys", "networkmanager:tgwArn"];
 	/** Condition keys applicable to the CreateTransitGatewayPeering action. */
 	static readonly CreateTransitGatewayPeeringConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -1600,6 +1885,11 @@ export class NetworkManagerConditions {
 	static readonly DeleteContextStoreConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 	];
+	/** Condition keys applicable to the DeleteNetworkScope action. */
+	static readonly DeleteNetworkScopeConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"networkmanager:ManagedBy",
+	];
 	/** Condition keys applicable to the DeregisterTransitGateway action. */
 	static readonly DeregisterTransitGatewayConditionKeys: string[] = [
 		"networkmanager:tgwArn",
@@ -1612,6 +1902,11 @@ export class NetworkManagerConditions {
 	/** Condition keys applicable to the DisassociateCustomerGateway action. */
 	static readonly DisassociateCustomerGatewayConditionKeys: string[] = [
 		"networkmanager:cgwArn",
+	];
+	/** Condition keys applicable to the DisassociateNetworkScopePrincipal action. */
+	static readonly DisassociateNetworkScopePrincipalConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"networkmanager:ManagedBy",
 	];
 	/** Condition keys applicable to the DisassociateTransitGatewayConnectPeer action. */
 	static readonly DisassociateTransitGatewayConnectPeerConditionKeys: string[] =
@@ -1629,6 +1924,11 @@ export class NetworkManagerConditions {
 	static readonly actionGetContextVersionConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 	];
+	/** Condition keys applicable to the GetNetworkScope action. */
+	static readonly actionGetNetworkScopeConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"networkmanager:ManagedBy",
+	];
 	/** Condition keys applicable to the ListContextChanges action. */
 	static readonly ListContextChangesConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
@@ -1640,6 +1940,11 @@ export class NetworkManagerConditions {
 	/** Condition keys applicable to the ListContexts action. */
 	static readonly ListContextsConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
+	];
+	/** Condition keys applicable to the ListNetworkScopePrincipals action. */
+	static readonly ListNetworkScopePrincipalsConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"networkmanager:ManagedBy",
 	];
 	/** Condition keys applicable to the ListTagsForResource action. */
 	static readonly ListTagsForResourceConditionKeys: string[] = [
@@ -1664,6 +1969,11 @@ export class NetworkManagerConditions {
 	/** Condition keys applicable to the UpdateDirectConnectGatewayAttachment action. */
 	static readonly UpdateDirectConnectGatewayAttachmentConditionKeys: string[] =
 		["aws:RequestTag/${TagKey}", "aws:TagKeys", "networkmanager:edgeLocations"];
+	/** Condition keys applicable to the UpdateNetworkScope action. */
+	static readonly UpdateNetworkScopeConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"networkmanager:ManagedBy",
+	];
 	/** Condition keys applicable to the UpdateVpcAttachment action. */
 	static readonly UpdateVpcAttachmentConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",

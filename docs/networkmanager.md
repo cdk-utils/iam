@@ -1455,6 +1455,246 @@ Defaults to "aws".
 
 ---
 
+### NetworkManagerSseConnectArnComponents <a name="NetworkManagerSseConnectArnComponents" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnComponents"></a>
+
+Parsed components of a sse-connect ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnComponents.Initializer"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+const networkManagerSseConnectArnComponents: networkmanager.NetworkManagerSseConnectArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnComponents.property.resourceId">resourceId</a></code> | <code>string</code> | The ResourceId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `resourceId`<sup>Required</sup> <a name="resourceId" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnComponents.property.resourceId"></a>
+
+```typescript
+public readonly resourceId: string;
+```
+
+- *Type:* string
+
+The ResourceId component.
+
+---
+
+### NetworkManagerSseConnectArnProps <a name="NetworkManagerSseConnectArnProps" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps"></a>
+
+Properties for building a sse-connect ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps.Initializer"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+const networkManagerSseConnectArnProps: networkmanager.NetworkManagerSseConnectArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps.property.resourceId">resourceId</a></code> | <code>string</code> | The ResourceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+
+---
+
+##### `resourceId`<sup>Required</sup> <a name="resourceId" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps.property.resourceId"></a>
+
+```typescript
+public readonly resourceId: string;
+```
+
+- *Type:* string
+
+The ResourceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+### NetworkManagerSseConnectTgwAttachmentArnComponents <a name="NetworkManagerSseConnectTgwAttachmentArnComponents" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents"></a>
+
+Parsed components of a sse-connect-tgw-attachment ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents.Initializer"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+const networkManagerSseConnectTgwAttachmentArnComponents: networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents.property.resourceId">resourceId</a></code> | <code>string</code> | The ResourceId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `resourceId`<sup>Required</sup> <a name="resourceId" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnComponents.property.resourceId"></a>
+
+```typescript
+public readonly resourceId: string;
+```
+
+- *Type:* string
+
+The ResourceId component.
+
+---
+
+### NetworkManagerSseConnectTgwAttachmentArnProps <a name="NetworkManagerSseConnectTgwAttachmentArnProps" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps"></a>
+
+Properties for building a sse-connect-tgw-attachment ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps.Initializer"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+const networkManagerSseConnectTgwAttachmentArnProps: networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps.property.resourceId">resourceId</a></code> | <code>string</code> | The ResourceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+
+---
+
+##### `resourceId`<sup>Required</sup> <a name="resourceId" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps.property.resourceId"></a>
+
+```typescript
+public readonly resourceId: string;
+```
+
+- *Type:* string
+
+The ResourceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### NetworkManagerActions <a name="NetworkManagerActions" id="@cdk_utils/iam.networkmanager.NetworkManagerActions"></a>
@@ -1502,11 +1742,16 @@ new networkmanager.NetworkManagerActions()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetNetworkResourceRelationships">actionGetNetworkResourceRelationships</a></code> | <code>string</code> | [Read] networkmanager:GetNetworkResourceRelationships. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetNetworkResources">actionGetNetworkResources</a></code> | <code>string</code> | [Read] networkmanager:GetNetworkResources. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetNetworkRoutes">actionGetNetworkRoutes</a></code> | <code>string</code> | [Read] networkmanager:GetNetworkRoutes. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetNetworkScope">actionGetNetworkScope</a></code> | <code>string</code> | [Read] networkmanager:GetNetworkScope. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetNetworkTelemetry">actionGetNetworkTelemetry</a></code> | <code>string</code> | [Read] networkmanager:GetNetworkTelemetry. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetResourcePolicy">actionGetResourcePolicy</a></code> | <code>string</code> | [Read] networkmanager:GetResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetRouteAnalysis">actionGetRouteAnalysis</a></code> | <code>string</code> | [Read] networkmanager:GetRouteAnalysis. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSites">actionGetSites</a></code> | <code>string</code> | [List] networkmanager:GetSites. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSiteToSiteVpnAttachment">actionGetSiteToSiteVpnAttachment</a></code> | <code>string</code> | [Read] networkmanager:GetSiteToSiteVpnAttachment. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSseConnect">actionGetSseConnect</a></code> | <code>string</code> | [Read] networkmanager:GetSseConnect. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSseConnectAttachment">actionGetSseConnectAttachment</a></code> | <code>string</code> | [Read] networkmanager:GetSseConnectAttachment. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSseConnectRoutes">actionGetSseConnectRoutes</a></code> | <code>string</code> | [Read] networkmanager:GetSseConnectRoutes. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSseConnectTransitGatewayAttachment">actionGetSseConnectTransitGatewayAttachment</a></code> | <code>string</code> | [Read] networkmanager:GetSseConnectTransitGatewayAttachment. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetTransitGatewayConnectPeerAssociations">actionGetTransitGatewayConnectPeerAssociations</a></code> | <code>string</code> | [List] networkmanager:GetTransitGatewayConnectPeerAssociations. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetTransitGatewayPeering">actionGetTransitGatewayPeering</a></code> | <code>string</code> | [Read] networkmanager:GetTransitGatewayPeering. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetTransitGatewayRegistrations">actionGetTransitGatewayRegistrations</a></code> | <code>string</code> | [List] networkmanager:GetTransitGatewayRegistrations. |
@@ -1521,6 +1766,7 @@ new networkmanager.NetworkManagerActions()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.AssociateContextStore">AssociateContextStore</a></code> | <code>string</code> | [Write] networkmanager:AssociateContextStore. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.AssociateCustomerGateway">AssociateCustomerGateway</a></code> | <code>string</code> | [Write] networkmanager:AssociateCustomerGateway. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.AssociateLink">AssociateLink</a></code> | <code>string</code> | [Write] networkmanager:AssociateLink. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.AssociateNetworkScopePrincipal">AssociateNetworkScopePrincipal</a></code> | <code>string</code> | [Write] networkmanager:AssociateNetworkScopePrincipal. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.AssociateTransitGatewayConnectPeer">AssociateTransitGatewayConnectPeer</a></code> | <code>string</code> | [Write] networkmanager:AssociateTransitGatewayConnectPeer. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateConnectAttachment">CreateConnectAttachment</a></code> | <code>string</code> | [Write] networkmanager:CreateConnectAttachment. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateConnection">CreateConnection</a></code> | <code>string</code> | [Write] networkmanager:CreateConnection. |
@@ -1532,8 +1778,12 @@ new networkmanager.NetworkManagerActions()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateDirectConnectGatewayAttachment">CreateDirectConnectGatewayAttachment</a></code> | <code>string</code> | [Write] networkmanager:CreateDirectConnectGatewayAttachment. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateGlobalNetwork">CreateGlobalNetwork</a></code> | <code>string</code> | [Write] networkmanager:CreateGlobalNetwork. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateLink">CreateLink</a></code> | <code>string</code> | [Write] networkmanager:CreateLink. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateNetworkScope">CreateNetworkScope</a></code> | <code>string</code> | [Write] networkmanager:CreateNetworkScope. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSite">CreateSite</a></code> | <code>string</code> | [Write] networkmanager:CreateSite. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSiteToSiteVpnAttachment">CreateSiteToSiteVpnAttachment</a></code> | <code>string</code> | [Write] networkmanager:CreateSiteToSiteVpnAttachment. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSseConnect">CreateSseConnect</a></code> | <code>string</code> | [Write] networkmanager:CreateSseConnect. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSseConnectAttachment">CreateSseConnectAttachment</a></code> | <code>string</code> | [Write] networkmanager:CreateSseConnectAttachment. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSseConnectTransitGatewayAttachment">CreateSseConnectTransitGatewayAttachment</a></code> | <code>string</code> | [Write] networkmanager:CreateSseConnectTransitGatewayAttachment. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateTransitGatewayPeering">CreateTransitGatewayPeering</a></code> | <code>string</code> | [Write] networkmanager:CreateTransitGatewayPeering. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateTransitGatewayRouteTableAttachment">CreateTransitGatewayRouteTableAttachment</a></code> | <code>string</code> | [Write] networkmanager:CreateTransitGatewayRouteTableAttachment. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateVpcAttachment">CreateVpcAttachment</a></code> | <code>string</code> | [Write] networkmanager:CreateVpcAttachment. |
@@ -1547,15 +1797,19 @@ new networkmanager.NetworkManagerActions()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteDevice">DeleteDevice</a></code> | <code>string</code> | [Write] networkmanager:DeleteDevice. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteGlobalNetwork">DeleteGlobalNetwork</a></code> | <code>string</code> | [Write] networkmanager:DeleteGlobalNetwork. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteLink">DeleteLink</a></code> | <code>string</code> | [Write] networkmanager:DeleteLink. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteNetworkScope">DeleteNetworkScope</a></code> | <code>string</code> | [Write] networkmanager:DeleteNetworkScope. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeletePeering">DeletePeering</a></code> | <code>string</code> | [Write] networkmanager:DeletePeering. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteResourcePolicy">DeleteResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] networkmanager:DeleteResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteSite">DeleteSite</a></code> | <code>string</code> | [Write] networkmanager:DeleteSite. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteSseConnect">DeleteSseConnect</a></code> | <code>string</code> | [Write] networkmanager:DeleteSseConnect. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteSseConnectTransitGatewayAttachment">DeleteSseConnectTransitGatewayAttachment</a></code> | <code>string</code> | [Write] networkmanager:DeleteSseConnectTransitGatewayAttachment. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeregisterTransitGateway">DeregisterTransitGateway</a></code> | <code>string</code> | [Write] networkmanager:DeregisterTransitGateway. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DescribeGlobalNetworks">DescribeGlobalNetworks</a></code> | <code>string</code> | [List] networkmanager:DescribeGlobalNetworks. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DisassociateConnectPeer">DisassociateConnectPeer</a></code> | <code>string</code> | [Write] networkmanager:DisassociateConnectPeer. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DisassociateContextStore">DisassociateContextStore</a></code> | <code>string</code> | [Write] networkmanager:DisassociateContextStore. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DisassociateCustomerGateway">DisassociateCustomerGateway</a></code> | <code>string</code> | [Write] networkmanager:DisassociateCustomerGateway. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DisassociateLink">DisassociateLink</a></code> | <code>string</code> | [Write] networkmanager:DisassociateLink. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DisassociateNetworkScopePrincipal">DisassociateNetworkScopePrincipal</a></code> | <code>string</code> | [Write] networkmanager:DisassociateNetworkScopePrincipal. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DisassociateTransitGatewayConnectPeer">DisassociateTransitGatewayConnectPeer</a></code> | <code>string</code> | [Write] networkmanager:DisassociateTransitGatewayConnectPeer. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ExecuteCoreNetworkChangeSet">ExecuteCoreNetworkChangeSet</a></code> | <code>string</code> | [Write] networkmanager:ExecuteCoreNetworkChangeSet. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListAttachmentNatConfigurations">ListAttachmentNatConfigurations</a></code> | <code>string</code> | [List] networkmanager:ListAttachmentNatConfigurations. |
@@ -1566,21 +1820,30 @@ new networkmanager.NetworkManagerActions()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListContexts">ListContexts</a></code> | <code>string</code> | [Read] networkmanager:ListContexts. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListContextStoreAssociations">ListContextStoreAssociations</a></code> | <code>string</code> | [List] networkmanager:ListContextStoreAssociations. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListContextStores">ListContextStores</a></code> | <code>string</code> | [List] networkmanager:ListContextStores. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListCoreNetworkDryRunRoutes">ListCoreNetworkDryRunRoutes</a></code> | <code>string</code> | [List] networkmanager:ListCoreNetworkDryRunRoutes. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListCoreNetworkPolicyVersions">ListCoreNetworkPolicyVersions</a></code> | <code>string</code> | [List] networkmanager:ListCoreNetworkPolicyVersions. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListCoreNetworkPrefixListAssociations">ListCoreNetworkPrefixListAssociations</a></code> | <code>string</code> | [List] networkmanager:ListCoreNetworkPrefixListAssociations. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListCoreNetworkRoutingInformation">ListCoreNetworkRoutingInformation</a></code> | <code>string</code> | [List] networkmanager:ListCoreNetworkRoutingInformation. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListCoreNetworks">ListCoreNetworks</a></code> | <code>string</code> | [List] networkmanager:ListCoreNetworks. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListFindings">ListFindings</a></code> | <code>string</code> | [List] networkmanager:ListFindings. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListNetworkScopePrincipals">ListNetworkScopePrincipals</a></code> | <code>string</code> | [List] networkmanager:ListNetworkScopePrincipals. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListNetworkScopes">ListNetworkScopes</a></code> | <code>string</code> | [List] networkmanager:ListNetworkScopes. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListOrganizationServiceAccessStatus">ListOrganizationServiceAccessStatus</a></code> | <code>string</code> | [List] networkmanager:ListOrganizationServiceAccessStatus. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListPeerings">ListPeerings</a></code> | <code>string</code> | [List] networkmanager:ListPeerings. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListSseConnects">ListSseConnects</a></code> | <code>string</code> | [List] networkmanager:ListSseConnects. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListSseConnectTransitGatewayAttachments">ListSseConnectTransitGatewayAttachments</a></code> | <code>string</code> | [List] networkmanager:ListSseConnectTransitGatewayAttachments. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListSSERegions">ListSSERegions</a></code> | <code>string</code> | [List] networkmanager:ListSSERegions. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] networkmanager:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.PutAttachmentRoutingPolicyLabel">PutAttachmentRoutingPolicyLabel</a></code> | <code>string</code> | [Write] networkmanager:PutAttachmentRoutingPolicyLabel. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.PutCoreNetworkPolicy">PutCoreNetworkPolicy</a></code> | <code>string</code> | [Write] networkmanager:PutCoreNetworkPolicy. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] networkmanager:PutResourcePolicy. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.QueryTopology">QueryTopology</a></code> | <code>string</code> | [Read] networkmanager:QueryTopology. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.RegisterTransitGateway">RegisterTransitGateway</a></code> | <code>string</code> | [Write] networkmanager:RegisterTransitGateway. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.RejectAttachment">RejectAttachment</a></code> | <code>string</code> | [Write] networkmanager:RejectAttachment. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.RemoveAttachmentRoutingPolicyLabel">RemoveAttachmentRoutingPolicyLabel</a></code> | <code>string</code> | [Write] networkmanager:RemoveAttachmentRoutingPolicyLabel. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.RestoreCoreNetworkPolicyVersion">RestoreCoreNetworkPolicyVersion</a></code> | <code>string</code> | [Write] networkmanager:RestoreCoreNetworkPolicyVersion. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.StartCoreNetworkPolicyDryRun">StartCoreNetworkPolicyDryRun</a></code> | <code>string</code> | [Write] networkmanager:StartCoreNetworkPolicyDryRun. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.StartOrganizationServiceAccessUpdate">StartOrganizationServiceAccessUpdate</a></code> | <code>string</code> | [PermissionManagement] networkmanager:StartOrganizationServiceAccessUpdate. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.StartRouteAnalysis">StartRouteAnalysis</a></code> | <code>string</code> | [Write] networkmanager:StartRouteAnalysis. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] networkmanager:TagResource. |
@@ -1594,7 +1857,9 @@ new networkmanager.NetworkManagerActions()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateGlobalNetwork">UpdateGlobalNetwork</a></code> | <code>string</code> | [Write] networkmanager:UpdateGlobalNetwork. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateLink">UpdateLink</a></code> | <code>string</code> | [Write] networkmanager:UpdateLink. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateNetworkResourceMetadata">UpdateNetworkResourceMetadata</a></code> | <code>string</code> | [Write] networkmanager:UpdateNetworkResourceMetadata. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateNetworkScope">UpdateNetworkScope</a></code> | <code>string</code> | [Write] networkmanager:UpdateNetworkScope. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateSite">UpdateSite</a></code> | <code>string</code> | [Write] networkmanager:UpdateSite. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateSseConnect">UpdateSseConnect</a></code> | <code>string</code> | [Write] networkmanager:UpdateSseConnect. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateVpcAttachment">UpdateVpcAttachment</a></code> | <code>string</code> | [Write] networkmanager:UpdateVpcAttachment. |
 
 ---
@@ -1851,6 +2116,18 @@ public readonly actionGetNetworkRoutes: string;
 
 ---
 
+##### `actionGetNetworkScope`<sup>Required</sup> <a name="actionGetNetworkScope" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetNetworkScope"></a>
+
+```typescript
+public readonly actionGetNetworkScope: string;
+```
+
+- *Type:* string
+
+[Read] networkmanager:GetNetworkScope.
+
+---
+
 ##### `actionGetNetworkTelemetry`<sup>Required</sup> <a name="actionGetNetworkTelemetry" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetNetworkTelemetry"></a>
 
 ```typescript
@@ -1908,6 +2185,54 @@ public readonly actionGetSiteToSiteVpnAttachment: string;
 - *Type:* string
 
 [Read] networkmanager:GetSiteToSiteVpnAttachment.
+
+---
+
+##### `actionGetSseConnect`<sup>Required</sup> <a name="actionGetSseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSseConnect"></a>
+
+```typescript
+public readonly actionGetSseConnect: string;
+```
+
+- *Type:* string
+
+[Read] networkmanager:GetSseConnect.
+
+---
+
+##### `actionGetSseConnectAttachment`<sup>Required</sup> <a name="actionGetSseConnectAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSseConnectAttachment"></a>
+
+```typescript
+public readonly actionGetSseConnectAttachment: string;
+```
+
+- *Type:* string
+
+[Read] networkmanager:GetSseConnectAttachment.
+
+---
+
+##### `actionGetSseConnectRoutes`<sup>Required</sup> <a name="actionGetSseConnectRoutes" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSseConnectRoutes"></a>
+
+```typescript
+public readonly actionGetSseConnectRoutes: string;
+```
+
+- *Type:* string
+
+[Read] networkmanager:GetSseConnectRoutes.
+
+---
+
+##### `actionGetSseConnectTransitGatewayAttachment`<sup>Required</sup> <a name="actionGetSseConnectTransitGatewayAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.actionGetSseConnectTransitGatewayAttachment"></a>
+
+```typescript
+public readonly actionGetSseConnectTransitGatewayAttachment: string;
+```
+
+- *Type:* string
+
+[Read] networkmanager:GetSseConnectTransitGatewayAttachment.
 
 ---
 
@@ -2079,6 +2404,18 @@ public readonly AssociateLink: string;
 
 ---
 
+##### `AssociateNetworkScopePrincipal`<sup>Required</sup> <a name="AssociateNetworkScopePrincipal" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.AssociateNetworkScopePrincipal"></a>
+
+```typescript
+public readonly AssociateNetworkScopePrincipal: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:AssociateNetworkScopePrincipal.
+
+---
+
 ##### `AssociateTransitGatewayConnectPeer`<sup>Required</sup> <a name="AssociateTransitGatewayConnectPeer" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.AssociateTransitGatewayConnectPeer"></a>
 
 ```typescript
@@ -2211,6 +2548,18 @@ public readonly CreateLink: string;
 
 ---
 
+##### `CreateNetworkScope`<sup>Required</sup> <a name="CreateNetworkScope" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateNetworkScope"></a>
+
+```typescript
+public readonly CreateNetworkScope: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:CreateNetworkScope.
+
+---
+
 ##### `CreateSite`<sup>Required</sup> <a name="CreateSite" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSite"></a>
 
 ```typescript
@@ -2232,6 +2581,42 @@ public readonly CreateSiteToSiteVpnAttachment: string;
 - *Type:* string
 
 [Write] networkmanager:CreateSiteToSiteVpnAttachment.
+
+---
+
+##### `CreateSseConnect`<sup>Required</sup> <a name="CreateSseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSseConnect"></a>
+
+```typescript
+public readonly CreateSseConnect: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:CreateSseConnect.
+
+---
+
+##### `CreateSseConnectAttachment`<sup>Required</sup> <a name="CreateSseConnectAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSseConnectAttachment"></a>
+
+```typescript
+public readonly CreateSseConnectAttachment: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:CreateSseConnectAttachment.
+
+---
+
+##### `CreateSseConnectTransitGatewayAttachment`<sup>Required</sup> <a name="CreateSseConnectTransitGatewayAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.CreateSseConnectTransitGatewayAttachment"></a>
+
+```typescript
+public readonly CreateSseConnectTransitGatewayAttachment: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:CreateSseConnectTransitGatewayAttachment.
 
 ---
 
@@ -2391,6 +2776,18 @@ public readonly DeleteLink: string;
 
 ---
 
+##### `DeleteNetworkScope`<sup>Required</sup> <a name="DeleteNetworkScope" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteNetworkScope"></a>
+
+```typescript
+public readonly DeleteNetworkScope: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:DeleteNetworkScope.
+
+---
+
 ##### `DeletePeering`<sup>Required</sup> <a name="DeletePeering" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeletePeering"></a>
 
 ```typescript
@@ -2424,6 +2821,30 @@ public readonly DeleteSite: string;
 - *Type:* string
 
 [Write] networkmanager:DeleteSite.
+
+---
+
+##### `DeleteSseConnect`<sup>Required</sup> <a name="DeleteSseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteSseConnect"></a>
+
+```typescript
+public readonly DeleteSseConnect: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:DeleteSseConnect.
+
+---
+
+##### `DeleteSseConnectTransitGatewayAttachment`<sup>Required</sup> <a name="DeleteSseConnectTransitGatewayAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DeleteSseConnectTransitGatewayAttachment"></a>
+
+```typescript
+public readonly DeleteSseConnectTransitGatewayAttachment: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:DeleteSseConnectTransitGatewayAttachment.
 
 ---
 
@@ -2496,6 +2917,18 @@ public readonly DisassociateLink: string;
 - *Type:* string
 
 [Write] networkmanager:DisassociateLink.
+
+---
+
+##### `DisassociateNetworkScopePrincipal`<sup>Required</sup> <a name="DisassociateNetworkScopePrincipal" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.DisassociateNetworkScopePrincipal"></a>
+
+```typescript
+public readonly DisassociateNetworkScopePrincipal: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:DisassociateNetworkScopePrincipal.
 
 ---
 
@@ -2619,6 +3052,18 @@ public readonly ListContextStores: string;
 
 ---
 
+##### `ListCoreNetworkDryRunRoutes`<sup>Required</sup> <a name="ListCoreNetworkDryRunRoutes" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListCoreNetworkDryRunRoutes"></a>
+
+```typescript
+public readonly ListCoreNetworkDryRunRoutes: string;
+```
+
+- *Type:* string
+
+[List] networkmanager:ListCoreNetworkDryRunRoutes.
+
+---
+
 ##### `ListCoreNetworkPolicyVersions`<sup>Required</sup> <a name="ListCoreNetworkPolicyVersions" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListCoreNetworkPolicyVersions"></a>
 
 ```typescript
@@ -2667,6 +3112,42 @@ public readonly ListCoreNetworks: string;
 
 ---
 
+##### `ListFindings`<sup>Required</sup> <a name="ListFindings" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListFindings"></a>
+
+```typescript
+public readonly ListFindings: string;
+```
+
+- *Type:* string
+
+[List] networkmanager:ListFindings.
+
+---
+
+##### `ListNetworkScopePrincipals`<sup>Required</sup> <a name="ListNetworkScopePrincipals" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListNetworkScopePrincipals"></a>
+
+```typescript
+public readonly ListNetworkScopePrincipals: string;
+```
+
+- *Type:* string
+
+[List] networkmanager:ListNetworkScopePrincipals.
+
+---
+
+##### `ListNetworkScopes`<sup>Required</sup> <a name="ListNetworkScopes" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListNetworkScopes"></a>
+
+```typescript
+public readonly ListNetworkScopes: string;
+```
+
+- *Type:* string
+
+[List] networkmanager:ListNetworkScopes.
+
+---
+
 ##### `ListOrganizationServiceAccessStatus`<sup>Required</sup> <a name="ListOrganizationServiceAccessStatus" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListOrganizationServiceAccessStatus"></a>
 
 ```typescript
@@ -2688,6 +3169,42 @@ public readonly ListPeerings: string;
 - *Type:* string
 
 [List] networkmanager:ListPeerings.
+
+---
+
+##### `ListSseConnects`<sup>Required</sup> <a name="ListSseConnects" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListSseConnects"></a>
+
+```typescript
+public readonly ListSseConnects: string;
+```
+
+- *Type:* string
+
+[List] networkmanager:ListSseConnects.
+
+---
+
+##### `ListSseConnectTransitGatewayAttachments`<sup>Required</sup> <a name="ListSseConnectTransitGatewayAttachments" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListSseConnectTransitGatewayAttachments"></a>
+
+```typescript
+public readonly ListSseConnectTransitGatewayAttachments: string;
+```
+
+- *Type:* string
+
+[List] networkmanager:ListSseConnectTransitGatewayAttachments.
+
+---
+
+##### `ListSSERegions`<sup>Required</sup> <a name="ListSSERegions" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.ListSSERegions"></a>
+
+```typescript
+public readonly ListSSERegions: string;
+```
+
+- *Type:* string
+
+[List] networkmanager:ListSSERegions.
 
 ---
 
@@ -2736,6 +3253,18 @@ public readonly PutResourcePolicy: string;
 - *Type:* string
 
 [PermissionManagement] networkmanager:PutResourcePolicy.
+
+---
+
+##### `QueryTopology`<sup>Required</sup> <a name="QueryTopology" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.QueryTopology"></a>
+
+```typescript
+public readonly QueryTopology: string;
+```
+
+- *Type:* string
+
+[Read] networkmanager:QueryTopology.
 
 ---
 
@@ -2796,6 +3325,18 @@ public readonly SERVICE_PREFIX: string;
 - *Type:* string
 
 The IAM service prefix.
+
+---
+
+##### `StartCoreNetworkPolicyDryRun`<sup>Required</sup> <a name="StartCoreNetworkPolicyDryRun" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.StartCoreNetworkPolicyDryRun"></a>
+
+```typescript
+public readonly StartCoreNetworkPolicyDryRun: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:StartCoreNetworkPolicyDryRun.
 
 ---
 
@@ -2955,6 +3496,18 @@ public readonly UpdateNetworkResourceMetadata: string;
 
 ---
 
+##### `UpdateNetworkScope`<sup>Required</sup> <a name="UpdateNetworkScope" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateNetworkScope"></a>
+
+```typescript
+public readonly UpdateNetworkScope: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:UpdateNetworkScope.
+
+---
+
 ##### `UpdateSite`<sup>Required</sup> <a name="UpdateSite" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateSite"></a>
 
 ```typescript
@@ -2964,6 +3517,18 @@ public readonly UpdateSite: string;
 - *Type:* string
 
 [Write] networkmanager:UpdateSite.
+
+---
+
+##### `UpdateSseConnect`<sup>Required</sup> <a name="UpdateSseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerActions.property.UpdateSseConnect"></a>
+
+```typescript
+public readonly UpdateSseConnect: string;
+```
+
+- *Type:* string
+
+[Write] networkmanager:UpdateSseConnect.
 
 ---
 
@@ -3233,8 +3798,10 @@ Generates a condition block for `networkmanager:vpnConnectionArn`.
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.actionGetContextStoreAssociationConditionKeys">actionGetContextStoreAssociationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetContextStoreAssociation action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.actionGetContextStoreConditionKeys">actionGetContextStoreConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetContextStore action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.actionGetContextVersionConditionKeys">actionGetContextVersionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetContextVersion action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.actionGetNetworkScopeConditionKeys">actionGetNetworkScopeConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetNetworkScope action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.AssociateContextStoreConditionKeys">AssociateContextStoreConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateContextStore action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.AssociateCustomerGatewayConditionKeys">AssociateCustomerGatewayConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateCustomerGateway action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.AssociateNetworkScopePrincipalConditionKeys">AssociateNetworkScopePrincipalConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateNetworkScopePrincipal action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.AssociateTransitGatewayConnectPeerConditionKeys">AssociateTransitGatewayConnectPeerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateTransitGatewayConnectPeer action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
@@ -3249,21 +3816,28 @@ Generates a condition block for `networkmanager:vpnConnectionArn`.
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateDirectConnectGatewayAttachmentConditionKeys">CreateDirectConnectGatewayAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDirectConnectGatewayAttachment action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateGlobalNetworkConditionKeys">CreateGlobalNetworkConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateGlobalNetwork action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateLinkConditionKeys">CreateLinkConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLink action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateNetworkScopeConditionKeys">CreateNetworkScopeConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateNetworkScope action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSiteConditionKeys">CreateSiteConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSite action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSiteToSiteVpnAttachmentConditionKeys">CreateSiteToSiteVpnAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSiteToSiteVpnAttachment action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSseConnectAttachmentConditionKeys">CreateSseConnectAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSseConnectAttachment action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSseConnectConditionKeys">CreateSseConnectConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSseConnect action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSseConnectTransitGatewayAttachmentConditionKeys">CreateSseConnectTransitGatewayAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSseConnectTransitGatewayAttachment action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateTransitGatewayPeeringConditionKeys">CreateTransitGatewayPeeringConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayPeering action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateTransitGatewayRouteTableAttachmentConditionKeys">CreateTransitGatewayRouteTableAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayRouteTableAttachment action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateVpcAttachmentConditionKeys">CreateVpcAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateVpcAttachment action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DeleteContextStoreConditionKeys">DeleteContextStoreConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteContextStore action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DeleteNetworkScopeConditionKeys">DeleteNetworkScopeConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteNetworkScope action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DeregisterTransitGatewayConditionKeys">DeregisterTransitGatewayConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeregisterTransitGateway action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DIRECT_CONNECT_GATEWAY_ARN">DIRECT_CONNECT_GATEWAY_ARN</a></code> | <code>string</code> | Condition key: networkmanager:directConnectGatewayArn (ARN). |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DisassociateContextStoreConditionKeys">DisassociateContextStoreConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateContextStore action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DisassociateCustomerGatewayConditionKeys">DisassociateCustomerGatewayConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateCustomerGateway action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DisassociateNetworkScopePrincipalConditionKeys">DisassociateNetworkScopePrincipalConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateNetworkScopePrincipal action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DisassociateTransitGatewayConnectPeerConditionKeys">DisassociateTransitGatewayConnectPeerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateTransitGatewayConnectPeer action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.EDGE_LOCATIONS">EDGE_LOCATIONS</a></code> | <code>string</code> | Condition key: networkmanager:edgeLocations (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.ListContextChangesConditionKeys">ListContextChangesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListContextChanges action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.ListContextsConditionKeys">ListContextsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListContexts action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.ListContextStoreAssociationsConditionKeys">ListContextStoreAssociationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListContextStoreAssociations action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.ListNetworkScopePrincipalsConditionKeys">ListNetworkScopePrincipalsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListNetworkScopePrincipals action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.MANAGED_BY">MANAGED_BY</a></code> | <code>string</code> | Condition key: networkmanager:ManagedBy (String). |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.RegisterTransitGatewayConditionKeys">RegisterTransitGatewayConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RegisterTransitGateway action. |
@@ -3275,6 +3849,7 @@ Generates a condition block for `networkmanager:vpnConnectionArn`.
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.UpdateContextStoreConditionKeys">UpdateContextStoreConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateContextStore action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.UpdateDirectConnectGatewayAttachmentConditionKeys">UpdateDirectConnectGatewayAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateDirectConnectGatewayAttachment action. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.UpdateNetworkScopeConditionKeys">UpdateNetworkScopeConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateNetworkScope action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.UpdateVpcAttachmentConditionKeys">UpdateVpcAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateVpcAttachment action. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.VPC_ARN">VPC_ARN</a></code> | <code>string</code> | Condition key: networkmanager:vpcArn (ARN). |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.VPN_CONNECTION_ARN">VPN_CONNECTION_ARN</a></code> | <code>string</code> | Condition key: networkmanager:vpnConnectionArn (ARN). |
@@ -3317,6 +3892,18 @@ Condition keys applicable to the GetContextVersion action.
 
 ---
 
+##### `actionGetNetworkScopeConditionKeys`<sup>Required</sup> <a name="actionGetNetworkScopeConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.actionGetNetworkScopeConditionKeys"></a>
+
+```typescript
+public readonly actionGetNetworkScopeConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetNetworkScope action.
+
+---
+
 ##### `AssociateContextStoreConditionKeys`<sup>Required</sup> <a name="AssociateContextStoreConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.AssociateContextStoreConditionKeys"></a>
 
 ```typescript
@@ -3338,6 +3925,18 @@ public readonly AssociateCustomerGatewayConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the AssociateCustomerGateway action.
+
+---
+
+##### `AssociateNetworkScopePrincipalConditionKeys`<sup>Required</sup> <a name="AssociateNetworkScopePrincipalConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.AssociateNetworkScopePrincipalConditionKeys"></a>
+
+```typescript
+public readonly AssociateNetworkScopePrincipalConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the AssociateNetworkScopePrincipal action.
 
 ---
 
@@ -3509,6 +4108,18 @@ Condition keys applicable to the CreateLink action.
 
 ---
 
+##### `CreateNetworkScopeConditionKeys`<sup>Required</sup> <a name="CreateNetworkScopeConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateNetworkScopeConditionKeys"></a>
+
+```typescript
+public readonly CreateNetworkScopeConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateNetworkScope action.
+
+---
+
 ##### `CreateSiteConditionKeys`<sup>Required</sup> <a name="CreateSiteConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSiteConditionKeys"></a>
 
 ```typescript
@@ -3530,6 +4141,42 @@ public readonly CreateSiteToSiteVpnAttachmentConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateSiteToSiteVpnAttachment action.
+
+---
+
+##### `CreateSseConnectAttachmentConditionKeys`<sup>Required</sup> <a name="CreateSseConnectAttachmentConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSseConnectAttachmentConditionKeys"></a>
+
+```typescript
+public readonly CreateSseConnectAttachmentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateSseConnectAttachment action.
+
+---
+
+##### `CreateSseConnectConditionKeys`<sup>Required</sup> <a name="CreateSseConnectConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSseConnectConditionKeys"></a>
+
+```typescript
+public readonly CreateSseConnectConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateSseConnect action.
+
+---
+
+##### `CreateSseConnectTransitGatewayAttachmentConditionKeys`<sup>Required</sup> <a name="CreateSseConnectTransitGatewayAttachmentConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.CreateSseConnectTransitGatewayAttachmentConditionKeys"></a>
+
+```typescript
+public readonly CreateSseConnectTransitGatewayAttachmentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateSseConnectTransitGatewayAttachment action.
 
 ---
 
@@ -3581,6 +4228,18 @@ Condition keys applicable to the DeleteContextStore action.
 
 ---
 
+##### `DeleteNetworkScopeConditionKeys`<sup>Required</sup> <a name="DeleteNetworkScopeConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DeleteNetworkScopeConditionKeys"></a>
+
+```typescript
+public readonly DeleteNetworkScopeConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteNetworkScope action.
+
+---
+
 ##### `DeregisterTransitGatewayConditionKeys`<sup>Required</sup> <a name="DeregisterTransitGatewayConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DeregisterTransitGatewayConditionKeys"></a>
 
 ```typescript
@@ -3626,6 +4285,18 @@ public readonly DisassociateCustomerGatewayConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the DisassociateCustomerGateway action.
+
+---
+
+##### `DisassociateNetworkScopePrincipalConditionKeys`<sup>Required</sup> <a name="DisassociateNetworkScopePrincipalConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.DisassociateNetworkScopePrincipalConditionKeys"></a>
+
+```typescript
+public readonly DisassociateNetworkScopePrincipalConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DisassociateNetworkScopePrincipal action.
 
 ---
 
@@ -3686,6 +4357,18 @@ public readonly ListContextStoreAssociationsConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the ListContextStoreAssociations action.
+
+---
+
+##### `ListNetworkScopePrincipalsConditionKeys`<sup>Required</sup> <a name="ListNetworkScopePrincipalsConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.ListNetworkScopePrincipalsConditionKeys"></a>
+
+```typescript
+public readonly ListNetworkScopePrincipalsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListNetworkScopePrincipals action.
 
 ---
 
@@ -3821,6 +4504,18 @@ Condition keys applicable to the UpdateDirectConnectGatewayAttachment action.
 
 ---
 
+##### `UpdateNetworkScopeConditionKeys`<sup>Required</sup> <a name="UpdateNetworkScopeConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.UpdateNetworkScopeConditionKeys"></a>
+
+```typescript
+public readonly UpdateNetworkScopeConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateNetworkScope action.
+
+---
+
 ##### `UpdateVpcAttachmentConditionKeys`<sup>Required</sup> <a name="UpdateVpcAttachmentConditionKeys" id="@cdk_utils/iam.networkmanager.NetworkManagerConditions.property.UpdateVpcAttachmentConditionKeys"></a>
 
 ```typescript
@@ -3899,6 +4594,9 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateLink">CreateLink</a></code> | <code>string[]</code> | IAM actions required for the CreateLink API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSite">CreateSite</a></code> | <code>string[]</code> | IAM actions required for the CreateSite API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSiteToSiteVpnAttachment">CreateSiteToSiteVpnAttachment</a></code> | <code>string[]</code> | IAM actions required for the CreateSiteToSiteVpnAttachment API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSseConnect">CreateSseConnect</a></code> | <code>string[]</code> | IAM actions required for the CreateSseConnect API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSseConnectAttachment">CreateSseConnectAttachment</a></code> | <code>string[]</code> | IAM actions required for the CreateSseConnectAttachment API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSseConnectTransitGatewayAttachment">CreateSseConnectTransitGatewayAttachment</a></code> | <code>string[]</code> | IAM actions required for the CreateSseConnectTransitGatewayAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateTransitGatewayPeering">CreateTransitGatewayPeering</a></code> | <code>string[]</code> | IAM actions required for the CreateTransitGatewayPeering API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateTransitGatewayRouteTableAttachment">CreateTransitGatewayRouteTableAttachment</a></code> | <code>string[]</code> | IAM actions required for the CreateTransitGatewayRouteTableAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateVpcAttachment">CreateVpcAttachment</a></code> | <code>string[]</code> | IAM actions required for the CreateVpcAttachment API call. |
@@ -3915,6 +4613,8 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeletePeering">DeletePeering</a></code> | <code>string[]</code> | IAM actions required for the DeletePeering API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteResourcePolicy">DeleteResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteResourcePolicy API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteSite">DeleteSite</a></code> | <code>string[]</code> | IAM actions required for the DeleteSite API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteSseConnect">DeleteSseConnect</a></code> | <code>string[]</code> | IAM actions required for the DeleteSseConnect API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteSseConnectTransitGatewayAttachment">DeleteSseConnectTransitGatewayAttachment</a></code> | <code>string[]</code> | IAM actions required for the DeleteSseConnectTransitGatewayAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeregisterTransitGateway">DeregisterTransitGateway</a></code> | <code>string[]</code> | IAM actions required for the DeregisterTransitGateway API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DescribeGlobalNetworks">DescribeGlobalNetworks</a></code> | <code>string[]</code> | IAM actions required for the DescribeGlobalNetworks API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DisassociateConnectPeer">DisassociateConnectPeer</a></code> | <code>string[]</code> | IAM actions required for the DisassociateConnectPeer API call. |
@@ -3937,6 +4637,9 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListCoreNetworks">ListCoreNetworks</a></code> | <code>string[]</code> | IAM actions required for the ListCoreNetworks API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListOrganizationServiceAccessStatus">ListOrganizationServiceAccessStatus</a></code> | <code>string[]</code> | IAM actions required for the ListOrganizationServiceAccessStatus API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListPeerings">ListPeerings</a></code> | <code>string[]</code> | IAM actions required for the ListPeerings API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListSseConnects">ListSseConnects</a></code> | <code>string[]</code> | IAM actions required for the ListSseConnects API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListSseConnectTransitGatewayAttachments">ListSseConnectTransitGatewayAttachments</a></code> | <code>string[]</code> | IAM actions required for the ListSseConnectTransitGatewayAttachments API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListSSERegions">ListSSERegions</a></code> | <code>string[]</code> | IAM actions required for the ListSSERegions API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetConnectAttachment">opGetConnectAttachment</a></code> | <code>string[]</code> | IAM actions required for the GetConnectAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetConnections">opGetConnections</a></code> | <code>string[]</code> | IAM actions required for the GetConnections API call. |
@@ -3963,6 +4666,10 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetRouteAnalysis">opGetRouteAnalysis</a></code> | <code>string[]</code> | IAM actions required for the GetRouteAnalysis API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSites">opGetSites</a></code> | <code>string[]</code> | IAM actions required for the GetSites API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSiteToSiteVpnAttachment">opGetSiteToSiteVpnAttachment</a></code> | <code>string[]</code> | IAM actions required for the GetSiteToSiteVpnAttachment API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSseConnect">opGetSseConnect</a></code> | <code>string[]</code> | IAM actions required for the GetSseConnect API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSseConnectAttachment">opGetSseConnectAttachment</a></code> | <code>string[]</code> | IAM actions required for the GetSseConnectAttachment API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSseConnectRoutes">opGetSseConnectRoutes</a></code> | <code>string[]</code> | IAM actions required for the GetSseConnectRoutes API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSseConnectTransitGatewayAttachment">opGetSseConnectTransitGatewayAttachment</a></code> | <code>string[]</code> | IAM actions required for the GetSseConnectTransitGatewayAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetTransitGatewayConnectPeerAssociations">opGetTransitGatewayConnectPeerAssociations</a></code> | <code>string[]</code> | IAM actions required for the GetTransitGatewayConnectPeerAssociations API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetTransitGatewayPeering">opGetTransitGatewayPeering</a></code> | <code>string[]</code> | IAM actions required for the GetTransitGatewayPeering API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetTransitGatewayRegistrations">opGetTransitGatewayRegistrations</a></code> | <code>string[]</code> | IAM actions required for the GetTransitGatewayRegistrations API call. |
@@ -3989,6 +4696,7 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateLink">UpdateLink</a></code> | <code>string[]</code> | IAM actions required for the UpdateLink API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateNetworkResourceMetadata">UpdateNetworkResourceMetadata</a></code> | <code>string[]</code> | IAM actions required for the UpdateNetworkResourceMetadata API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateSite">UpdateSite</a></code> | <code>string[]</code> | IAM actions required for the UpdateSite API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateSseConnect">UpdateSseConnect</a></code> | <code>string[]</code> | IAM actions required for the UpdateSseConnect API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateVpcAttachment">UpdateVpcAttachment</a></code> | <code>string[]</code> | IAM actions required for the UpdateVpcAttachment API call. |
 
 ---
@@ -4209,6 +4917,42 @@ IAM actions required for the CreateSiteToSiteVpnAttachment API call.
 
 ---
 
+##### `CreateSseConnect`<sup>Required</sup> <a name="CreateSseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSseConnect"></a>
+
+```typescript
+public readonly CreateSseConnect: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSseConnect API call.
+
+---
+
+##### `CreateSseConnectAttachment`<sup>Required</sup> <a name="CreateSseConnectAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSseConnectAttachment"></a>
+
+```typescript
+public readonly CreateSseConnectAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSseConnectAttachment API call.
+
+---
+
+##### `CreateSseConnectTransitGatewayAttachment`<sup>Required</sup> <a name="CreateSseConnectTransitGatewayAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSseConnectTransitGatewayAttachment"></a>
+
+```typescript
+public readonly CreateSseConnectTransitGatewayAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSseConnectTransitGatewayAttachment API call.
+
+---
+
 ##### `CreateTransitGatewayPeering`<sup>Required</sup> <a name="CreateTransitGatewayPeering" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateTransitGatewayPeering"></a>
 
 ```typescript
@@ -4398,6 +5142,30 @@ public readonly DeleteSite: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteSite API call.
+
+---
+
+##### `DeleteSseConnect`<sup>Required</sup> <a name="DeleteSseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteSseConnect"></a>
+
+```typescript
+public readonly DeleteSseConnect: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteSseConnect API call.
+
+---
+
+##### `DeleteSseConnectTransitGatewayAttachment`<sup>Required</sup> <a name="DeleteSseConnectTransitGatewayAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteSseConnectTransitGatewayAttachment"></a>
+
+```typescript
+public readonly DeleteSseConnectTransitGatewayAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteSseConnectTransitGatewayAttachment API call.
 
 ---
 
@@ -4662,6 +5430,42 @@ public readonly ListPeerings: string[];
 - *Type:* string[]
 
 IAM actions required for the ListPeerings API call.
+
+---
+
+##### `ListSseConnects`<sup>Required</sup> <a name="ListSseConnects" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListSseConnects"></a>
+
+```typescript
+public readonly ListSseConnects: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListSseConnects API call.
+
+---
+
+##### `ListSseConnectTransitGatewayAttachments`<sup>Required</sup> <a name="ListSseConnectTransitGatewayAttachments" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListSseConnectTransitGatewayAttachments"></a>
+
+```typescript
+public readonly ListSseConnectTransitGatewayAttachments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListSseConnectTransitGatewayAttachments API call.
+
+---
+
+##### `ListSSERegions`<sup>Required</sup> <a name="ListSSERegions" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListSSERegions"></a>
+
+```typescript
+public readonly ListSSERegions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListSSERegions API call.
 
 ---
 
@@ -4977,6 +5781,54 @@ IAM actions required for the GetSiteToSiteVpnAttachment API call.
 
 ---
 
+##### `opGetSseConnect`<sup>Required</sup> <a name="opGetSseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSseConnect"></a>
+
+```typescript
+public readonly opGetSseConnect: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSseConnect API call.
+
+---
+
+##### `opGetSseConnectAttachment`<sup>Required</sup> <a name="opGetSseConnectAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSseConnectAttachment"></a>
+
+```typescript
+public readonly opGetSseConnectAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSseConnectAttachment API call.
+
+---
+
+##### `opGetSseConnectRoutes`<sup>Required</sup> <a name="opGetSseConnectRoutes" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSseConnectRoutes"></a>
+
+```typescript
+public readonly opGetSseConnectRoutes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSseConnectRoutes API call.
+
+---
+
+##### `opGetSseConnectTransitGatewayAttachment`<sup>Required</sup> <a name="opGetSseConnectTransitGatewayAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetSseConnectTransitGatewayAttachment"></a>
+
+```typescript
+public readonly opGetSseConnectTransitGatewayAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSseConnectTransitGatewayAttachment API call.
+
+---
+
 ##### `opGetTransitGatewayConnectPeerAssociations`<sup>Required</sup> <a name="opGetTransitGatewayConnectPeerAssociations" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetTransitGatewayConnectPeerAssociations"></a>
 
 ```typescript
@@ -5289,6 +6141,18 @@ IAM actions required for the UpdateSite API call.
 
 ---
 
+##### `UpdateSseConnect`<sup>Required</sup> <a name="UpdateSseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateSseConnect"></a>
+
+```typescript
+public readonly UpdateSseConnect: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateSseConnect API call.
+
+---
+
 ##### `UpdateVpcAttachment`<sup>Required</sup> <a name="UpdateVpcAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateVpcAttachment"></a>
 
 ```typescript
@@ -5341,6 +6205,8 @@ new networkmanager.NetworkManagerResources()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidNetworkScopeArn">isValidNetworkScopeArn</a></code> | Validates whether a string is a valid ARN for the network-scope resource. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidPeeringArn">isValidPeeringArn</a></code> | Validates whether a string is a valid ARN for the peering resource. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidSiteArn">isValidSiteArn</a></code> | Validates whether a string is a valid ARN for the site resource. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidSseConnectArn">isValidSseConnectArn</a></code> | Validates whether a string is a valid ARN for the sse-connect resource. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidSseConnectTgwAttachmentArn">isValidSseConnectTgwAttachmentArn</a></code> | Validates whether a string is a valid ARN for the sse-connect-tgw-attachment resource. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.link">link</a></code> | Builds an ARN for the link resource. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.networkScope">networkScope</a></code> | Builds an ARN for the network-scope resource. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.parseAttachmentArn">parseAttachmentArn</a></code> | Parses a attachment ARN into its components. |
@@ -5354,8 +6220,12 @@ new networkmanager.NetworkManagerResources()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.parseNetworkScopeArn">parseNetworkScopeArn</a></code> | Parses a network-scope ARN into its components. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.parsePeeringArn">parsePeeringArn</a></code> | Parses a peering ARN into its components. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.parseSiteArn">parseSiteArn</a></code> | Parses a site ARN into its components. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.parseSseConnectArn">parseSseConnectArn</a></code> | Parses a sse-connect ARN into its components. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.parseSseConnectTgwAttachmentArn">parseSseConnectTgwAttachmentArn</a></code> | Parses a sse-connect-tgw-attachment ARN into its components. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.peering">peering</a></code> | Builds an ARN for the peering resource. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.site">site</a></code> | Builds an ARN for the site resource. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.sseConnect">sseConnect</a></code> | Builds an ARN for the sse-connect resource. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerResources.sseConnectTgwAttachment">sseConnectTgwAttachment</a></code> | Builds an ARN for the sse-connect-tgw-attachment resource. |
 
 ---
 
@@ -5647,6 +6517,38 @@ Validates whether a string is a valid ARN for the site resource.
 
 ---
 
+##### `isValidSseConnectArn` <a name="isValidSseConnectArn" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidSseConnectArn"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+networkmanager.NetworkManagerResources.isValidSseConnectArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the sse-connect resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidSseConnectArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidSseConnectTgwAttachmentArn` <a name="isValidSseConnectTgwAttachmentArn" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidSseConnectTgwAttachmentArn"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+networkmanager.NetworkManagerResources.isValidSseConnectTgwAttachmentArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the sse-connect-tgw-attachment resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.isValidSseConnectTgwAttachmentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `link` <a name="link" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.link"></a>
 
 ```typescript
@@ -5855,6 +6757,38 @@ Parses a site ARN into its components.
 
 ---
 
+##### `parseSseConnectArn` <a name="parseSseConnectArn" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.parseSseConnectArn"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+networkmanager.NetworkManagerResources.parseSseConnectArn(arn: string)
+```
+
+Parses a sse-connect ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.parseSseConnectArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseSseConnectTgwAttachmentArn` <a name="parseSseConnectTgwAttachmentArn" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.parseSseConnectTgwAttachmentArn"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+networkmanager.NetworkManagerResources.parseSseConnectTgwAttachmentArn(arn: string)
+```
+
+Parses a sse-connect-tgw-attachment ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.parseSseConnectTgwAttachmentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `peering` <a name="peering" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.peering"></a>
 
 ```typescript
@@ -5884,6 +6818,38 @@ Builds an ARN for the site resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.site.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.networkmanager.NetworkManagerSiteArnProps">NetworkManagerSiteArnProps</a>
+
+---
+
+##### `sseConnect` <a name="sseConnect" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.sseConnect"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+networkmanager.NetworkManagerResources.sseConnect(props: NetworkManagerSseConnectArnProps)
+```
+
+Builds an ARN for the sse-connect resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.sseConnect.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectArnProps">NetworkManagerSseConnectArnProps</a>
+
+---
+
+##### `sseConnectTgwAttachment` <a name="sseConnectTgwAttachment" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.sseConnectTgwAttachment"></a>
+
+```typescript
+import { networkmanager } from '@cdk_utils/iam'
+
+networkmanager.NetworkManagerResources.sseConnectTgwAttachment(props: NetworkManagerSseConnectTgwAttachmentArnProps)
+```
+
+Builds an ARN for the sse-connect-tgw-attachment resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.networkmanager.NetworkManagerResources.sseConnectTgwAttachment.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.networkmanager.NetworkManagerSseConnectTgwAttachmentArnProps">NetworkManagerSseConnectTgwAttachmentArnProps</a>
 
 ---
 

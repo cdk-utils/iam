@@ -100,6 +100,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -232,6 +233,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -286,6 +288,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -397,6 +400,7 @@
       "Name": "CreateProvisioningRolesForOrganization",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -705,6 +709,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -728,6 +733,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -816,6 +822,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -928,6 +935,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1548,6 +1556,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1571,6 +1580,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1678,6 +1688,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1880,6 +1891,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2339,6 +2351,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2423,6 +2436,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2446,6 +2460,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2521,6 +2536,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2649,6 +2665,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2704,6 +2721,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2919,7 +2937,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3072,6 +3089,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3414,6 +3432,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3544,6 +3563,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3657,6 +3677,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3954,6 +3975,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4021,6 +4043,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4107,6 +4130,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4321,6 +4345,32 @@
       ]
     },
     {
+      "Name": "BatchGetOmniSloReport",
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "batch_get_omni_slo_report",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CompleteExperimentRun",
+      "AuthorizedActions": [
+        {
+          "Name": "CompleteExperimentRun",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "complete_experiment_run",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateAccessGrant",
       "AuthorizedActions": [
         {
@@ -4440,6 +4490,35 @@
       ]
     },
     {
+      "Name": "CreateExperiment",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateExperiment",
+          "Service": "cloudwatch"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "cloudwatch.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "create_experiment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateIntegration",
       "AuthorizedActions": [
         {
@@ -4469,6 +4548,30 @@
       ]
     },
     {
+      "Name": "CreateLookup",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateLookup",
+          "Service": "cloudwatch"
+        },
+        {
+          "Name": "GetTelemetryQueryResults",
+          "Service": "cloudwatch"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "create_lookup",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateOmniDashboard",
       "AuthorizedActions": [
         {
@@ -4489,6 +4592,16 @@
       ]
     },
     {
+      "Name": "CreateOmniSlo",
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "create_omni_slo",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateOneTimeDeepLinkCode",
       "AuthorizedActions": [
         {
@@ -4500,6 +4613,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "create_one_time_deep_link_code",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateProvisioningRolesForOrganization",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateProvisioningRolesForOrganization",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "create_provisioning_roles_for_organization",
           "Package": "Boto3"
         }
       ]
@@ -4730,6 +4859,38 @@
       ]
     },
     {
+      "Name": "DeleteExperiment",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteExperiment",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "delete_experiment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteExperimentRun",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteExperimentRun",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "delete_experiment_run",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteInsightRules",
       "AuthorizedActions": [
         {
@@ -4757,6 +4918,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "delete_integration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteLookup",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteLookup",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "delete_lookup",
           "Package": "Boto3"
         }
       ]
@@ -4805,6 +4982,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "delete_omni_dashboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteOmniSlo",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteOmniSlo",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "delete_omni_slo",
           "Package": "Boto3"
         }
       ]
@@ -5182,6 +5375,38 @@
       ]
     },
     {
+      "Name": "GetExperiment",
+      "AuthorizedActions": [
+        {
+          "Name": "GetExperiment",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "get_experiment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetExperimentRun",
+      "AuthorizedActions": [
+        {
+          "Name": "GetExperimentRun",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "get_experiment_run",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetInsightRuleReport",
       "AuthorizedActions": [
         {
@@ -5225,6 +5450,38 @@
         {
           "Name": "cloudwatchomni",
           "Method": "get_intelligence_configuration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetLookup",
+      "AuthorizedActions": [
+        {
+          "Name": "GetLookup",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "get_lookup",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetLookupData",
+      "AuthorizedActions": [
+        {
+          "Name": "GetLookup",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "get_lookup_data",
           "Package": "Boto3"
         }
       ]
@@ -5337,6 +5594,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "get_omni_dashboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetOmniSlo",
+      "AuthorizedActions": [
+        {
+          "Name": "GetOmniSlo",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "get_omni_slo",
           "Package": "Boto3"
         }
       ]
@@ -5502,6 +5775,22 @@
       ]
     },
     {
+      "Name": "ListAnomalies",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAnomalies",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "list_anomalies",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListDashboards",
       "AuthorizedActions": [
         {
@@ -5550,6 +5839,38 @@
       ]
     },
     {
+      "Name": "ListExperimentRuns",
+      "AuthorizedActions": [
+        {
+          "Name": "ListExperimentRuns",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "list_experiment_runs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListExperiments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListExperiments",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "list_experiments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListIntegrations",
       "AuthorizedActions": [
         {
@@ -5561,6 +5882,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "list_integrations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListLookups",
+      "AuthorizedActions": [
+        {
+          "Name": "ListLookups",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "list_lookups",
           "Package": "Boto3"
         }
       ]
@@ -5630,6 +5967,22 @@
       ]
     },
     {
+      "Name": "ListObservations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListObservations",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "list_observations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListOmniDashboards",
       "AuthorizedActions": [
         {
@@ -5641,6 +5994,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "list_omni_dashboards",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListOmniSlos",
+      "AuthorizedActions": [
+        {
+          "Name": "ListOmniSlos",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "list_omni_slos",
           "Package": "Boto3"
         }
       ]
@@ -5706,10 +6075,6 @@
         },
         {
           "Name": "ListMetrics",
-          "Service": "cloudwatch"
-        },
-        {
-          "Name": "ListTelemetryFields",
           "Service": "cloudwatch"
         }
       ],
@@ -5829,6 +6194,22 @@
         {
           "Name": "cloudwatch",
           "Method": "put_dashboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutExperimentRunResults",
+      "AuthorizedActions": [
+        {
+          "Name": "PutExperimentRunResults",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "put_experiment_run_results",
           "Package": "Boto3"
         }
       ]
@@ -6040,6 +6421,22 @@
       ]
     },
     {
+      "Name": "StartExperimentRun",
+      "AuthorizedActions": [
+        {
+          "Name": "StartExperimentRun",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "start_experiment_run",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "StartMetricStreams",
       "AuthorizedActions": [
         {
@@ -6112,6 +6509,22 @@
       ]
     },
     {
+      "Name": "StopExperimentRun",
+      "AuthorizedActions": [
+        {
+          "Name": "StopExperimentRun",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "stop_experiment_run",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "StopMetricStreams",
       "AuthorizedActions": [
         {
@@ -6171,6 +6584,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "stop_telemetry_query_session",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "SubmitFeedback",
+      "AuthorizedActions": [
+        {
+          "Name": "SubmitFeedback",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "submit_feedback",
           "Package": "Boto3"
         }
       ]
@@ -6280,6 +6709,31 @@
       ]
     },
     {
+      "Name": "UpdateExperiment",
+      "AuthorizedActions": [
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "cloudwatch.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "UpdateExperiment",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "update_experiment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "UpdateIntegration",
       "AuthorizedActions": [
         {
@@ -6300,6 +6754,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "update_integration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateLookup",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateLookup",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "update_lookup",
           "Package": "Boto3"
         }
       ]
@@ -6332,6 +6802,22 @@
         {
           "Name": "cloudwatchomni",
           "Method": "update_omni_dashboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateOmniSlo",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateOmniSlo",
+          "Service": "cloudwatch"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "cloudwatchomni",
+          "Method": "update_omni_slo",
           "Package": "Boto3"
         }
       ]

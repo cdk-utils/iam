@@ -478,6 +478,7 @@ export class SigninConditions {
 	];
 	/** Condition keys applicable to the CreateOAuth2Token action. */
 	static readonly CreateOAuth2TokenConditionKeys: string[] = [
+		"signin:MaxSigninSessionDuration",
 		"signin:PutSignInDurationBlock",
 	];
 	/** Condition keys applicable to the IntrospectOAuth2Token action. */
@@ -490,6 +491,9 @@ export class SigninConditions {
 		"signin:OAuthTokenType",
 	];
 
+	/** Condition key: signin:MaxSigninSessionDuration (Numeric) */
+	static readonly MAX_SIGNIN_SESSION_DURATION =
+		"signin:MaxSigninSessionDuration";
 	/** Condition key: signin:OAuthClientAuthentication (String) */
 	static readonly O_AUTH_CLIENT_AUTHENTICATION =
 		"signin:OAuthClientAuthentication";
@@ -505,6 +509,15 @@ export class SigninConditions {
 	static readonly PRINCIPAL_ARN = "signin:PrincipalArn";
 	/** Condition key: signin:PutSignInDurationBlock (Bool) */
 	static readonly PUT_SIGN_IN_DURATION_BLOCK = "signin:PutSignInDurationBlock";
+
+	/**
+	 * Generates a condition block for `signin:MaxSigninSessionDuration`.
+	 */
+	static maxSigninSessionDuration(
+		value: number,
+	): Record<string, Record<string, number>> {
+		return { NumericEquals: { "signin:MaxSigninSessionDuration": value } };
+	}
 
 	/**
 	 * Generates a condition block for `signin:OAuthClientAuthentication`.

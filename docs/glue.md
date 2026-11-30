@@ -3834,6 +3834,8 @@ new glue.GlueActions()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.AccessDataQualityRuntimeConfiguration">AccessDataQualityRuntimeConfiguration</a></code> | <code>string</code> | [Read] glue:AccessDataQualityRuntimeConfiguration. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetAsset">actionGetAsset</a></code> | <code>string</code> | [Read] glue:GetAsset. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetAssetType">actionGetAssetType</a></code> | <code>string</code> | [Read] glue:GetAssetType. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetBlueprint">actionGetBlueprint</a></code> | <code>string</code> | [Read] glue:GetBlueprint. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetBlueprintRun">actionGetBlueprintRun</a></code> | <code>string</code> | [Read] glue:GetBlueprintRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetBlueprintRuns">actionGetBlueprintRuns</a></code> | <code>string</code> | [Read] glue:GetBlueprintRuns. |
@@ -3858,6 +3860,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetDatabase">actionGetDatabase</a></code> | <code>string</code> | [Read] glue:GetDatabase. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetDatabases">actionGetDatabases</a></code> | <code>string</code> | [Read] glue:GetDatabases. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetDataCatalogEncryptionSettings">actionGetDataCatalogEncryptionSettings</a></code> | <code>string</code> | [Read] glue:GetDataCatalogEncryptionSettings. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetDataCatalogExportConfiguration">actionGetDataCatalogExportConfiguration</a></code> | <code>string</code> | [Read] glue:GetDataCatalogExportConfiguration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetDataflowGraph">actionGetDataflowGraph</a></code> | <code>string</code> | [Read] glue:GetDataflowGraph. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetDataPreviewStatement">actionGetDataPreviewStatement</a></code> | <code>string</code> | [PermissionManagement] glue:GetDataPreviewStatement. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetDataQualityEvaluationConfig">actionGetDataQualityEvaluationConfig</a></code> | <code>string</code> | [Read] glue:GetDataQualityEvaluationConfig. |
@@ -3873,7 +3876,10 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetEnvironment">actionGetEnvironment</a></code> | <code>string</code> | [PermissionManagement] glue:GetEnvironment. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetExecutors">actionGetExecutors</a></code> | <code>string</code> | [PermissionManagement] glue:GetExecutors. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetExecutorsThreads">actionGetExecutorsThreads</a></code> | <code>string</code> | [PermissionManagement] glue:GetExecutorsThreads. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetFormType">actionGetFormType</a></code> | <code>string</code> | [Read] glue:GetFormType. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetGeneratedCode">actionGetGeneratedCode</a></code> | <code>string</code> | [Read] glue:GetGeneratedCode. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetGlossary">actionGetGlossary</a></code> | <code>string</code> | [Read] glue:GetGlossary. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetGlossaryTerm">actionGetGlossaryTerm</a></code> | <code>string</code> | [Read] glue:GetGlossaryTerm. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetGlueIdentityCenterConfiguration">actionGetGlueIdentityCenterConfiguration</a></code> | <code>string</code> | [Read] glue:GetGlueIdentityCenterConfiguration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetIntegrationResourceProperty">actionGetIntegrationResourceProperty</a></code> | <code>string</code> | [Read] glue:GetIntegrationResourceProperty. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetIntegrationTableProperties">actionGetIntegrationTableProperties</a></code> | <code>string</code> | [Read] glue:GetIntegrationTableProperties. |
@@ -3883,8 +3889,10 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetJobRuns">actionGetJobRuns</a></code> | <code>string</code> | [Read] glue:GetJobRuns. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetJobs">actionGetJobs</a></code> | <code>string</code> | [Read] glue:GetJobs. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetJobUpgradeAnalysis">actionGetJobUpgradeAnalysis</a></code> | <code>string</code> | [Read] glue:GetJobUpgradeAnalysis. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetLineageNode">actionGetLineageNode</a></code> | <code>string</code> | [Read] glue:GetLineageNode. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetLogParsingStatus">actionGetLogParsingStatus</a></code> | <code>string</code> | [PermissionManagement] glue:GetLogParsingStatus. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetMapping">actionGetMapping</a></code> | <code>string</code> | [Read] glue:GetMapping. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetMaterializedViewRefreshTaskRun">actionGetMaterializedViewRefreshTaskRun</a></code> | <code>string</code> | [Read] glue:GetMaterializedViewRefreshTaskRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetMLTaskRun">actionGetMLTaskRun</a></code> | <code>string</code> | [Read] glue:GetMLTaskRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetMLTaskRuns">actionGetMLTaskRuns</a></code> | <code>string</code> | [List] glue:GetMLTaskRuns. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetMLTransform">actionGetMLTransform</a></code> | <code>string</code> | [Read] glue:GetMLTransform. |
@@ -3919,6 +3927,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetStorageUnit">actionGetStorageUnit</a></code> | <code>string</code> | [PermissionManagement] glue:GetStorageUnit. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetSystemLogsForJobRun">actionGetSystemLogsForJobRun</a></code> | <code>string</code> | [Read] glue:GetSystemLogsForJobRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetSystemLogsForSession">actionGetSystemLogsForSession</a></code> | <code>string</code> | [Read] glue:GetSystemLogsForSession. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetSystemTable">actionGetSystemTable</a></code> | <code>string</code> | [Read] glue:GetSystemTable. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetTable">actionGetTable</a></code> | <code>string</code> | [Read] glue:GetTable. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetTableOptimizer">actionGetTableOptimizer</a></code> | <code>string</code> | [Read] glue:GetTableOptimizer. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.actionGetTables">actionGetTables</a></code> | <code>string</code> | [Read] glue:GetTables. |
@@ -3939,6 +3948,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.AllReadActions">AllReadActions</a></code> | <code>string[]</code> | All read-level actions. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.AssociateGlossaryTerms">AssociateGlossaryTerms</a></code> | <code>string</code> | [Write] glue:AssociateGlossaryTerms. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.AuthorizeInboundIntegration">AuthorizeInboundIntegration</a></code> | <code>string</code> | [Write] glue:AuthorizeInboundIntegration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchCreatePartition">BatchCreatePartition</a></code> | <code>string</code> | [Write] glue:BatchCreatePartition. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchDeleteConnection">BatchDeleteConnection</a></code> | <code>string</code> | [Write] glue:BatchDeleteConnection. |
@@ -3949,6 +3959,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchGetCrawlers">BatchGetCrawlers</a></code> | <code>string</code> | [Read] glue:BatchGetCrawlers. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchGetCustomEntityTypes">BatchGetCustomEntityTypes</a></code> | <code>string</code> | [Read] glue:BatchGetCustomEntityTypes. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchGetDevEndpoints">BatchGetDevEndpoints</a></code> | <code>string</code> | [Read] glue:BatchGetDevEndpoints. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchGetIterableForms">BatchGetIterableForms</a></code> | <code>string</code> | [Read] glue:BatchGetIterableForms. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchGetJobs">BatchGetJobs</a></code> | <code>string</code> | [Read] glue:BatchGetJobs. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchGetPartition">BatchGetPartition</a></code> | <code>string</code> | [Read] glue:BatchGetPartition. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.BatchGetStageFiles">BatchGetStageFiles</a></code> | <code>string</code> | [PermissionManagement] glue:BatchGetStageFiles. |
@@ -3973,6 +3984,8 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateDataQualityEvaluationConfig">CreateDataQualityEvaluationConfig</a></code> | <code>string</code> | [Write] glue:CreateDataQualityEvaluationConfig. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateDataQualityRuleset">CreateDataQualityRuleset</a></code> | <code>string</code> | [Write] glue:CreateDataQualityRuleset. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateDevEndpoint">CreateDevEndpoint</a></code> | <code>string</code> | [Write] glue:CreateDevEndpoint. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateGlossary">CreateGlossary</a></code> | <code>string</code> | [Write] glue:CreateGlossary. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateGlossaryTerm">CreateGlossaryTerm</a></code> | <code>string</code> | [Write] glue:CreateGlossaryTerm. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateGlueIdentityCenterConfiguration">CreateGlueIdentityCenterConfiguration</a></code> | <code>string</code> | [Write] glue:CreateGlueIdentityCenterConfiguration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateInboundIntegration">CreateInboundIntegration</a></code> | <code>string</code> | [Write] glue:CreateInboundIntegration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateIntegration">CreateIntegration</a></code> | <code>string</code> | [Write] glue:CreateIntegration. |
@@ -3993,6 +4006,8 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateUsageProfile">CreateUsageProfile</a></code> | <code>string</code> | [Write] glue:CreateUsageProfile. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateUserDefinedFunction">CreateUserDefinedFunction</a></code> | <code>string</code> | [Write] glue:CreateUserDefinedFunction. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.CreateWorkflow">CreateWorkflow</a></code> | <code>string</code> | [Write] glue:CreateWorkflow. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteAsset">DeleteAsset</a></code> | <code>string</code> | [Write] glue:DeleteAsset. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteAttachment">DeleteAttachment</a></code> | <code>string</code> | [Write] glue:DeleteAttachment. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteBlueprint">DeleteBlueprint</a></code> | <code>string</code> | [Write] glue:DeleteBlueprint. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteCatalog">DeleteCatalog</a></code> | <code>string</code> | [Write] glue:DeleteCatalog. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteClassifier">DeleteClassifier</a></code> | <code>string</code> | [Write] glue:DeleteClassifier. |
@@ -4007,6 +4022,9 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteDataQualityEvaluationConfig">DeleteDataQualityEvaluationConfig</a></code> | <code>string</code> | [Write] glue:DeleteDataQualityEvaluationConfig. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteDataQualityRuleset">DeleteDataQualityRuleset</a></code> | <code>string</code> | [Write] glue:DeleteDataQualityRuleset. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteDevEndpoint">DeleteDevEndpoint</a></code> | <code>string</code> | [Write] glue:DeleteDevEndpoint. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteFormType">DeleteFormType</a></code> | <code>string</code> | [Write] glue:DeleteFormType. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteGlossary">DeleteGlossary</a></code> | <code>string</code> | [Write] glue:DeleteGlossary. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteGlossaryTerm">DeleteGlossaryTerm</a></code> | <code>string</code> | [Write] glue:DeleteGlossaryTerm. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteGlueIdentityCenterConfiguration">DeleteGlueIdentityCenterConfiguration</a></code> | <code>string</code> | [Write] glue:DeleteGlueIdentityCenterConfiguration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string</code> | [Write] glue:DeleteIntegration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DeleteIntegrationResourceProperty">DeleteIntegrationResourceProperty</a></code> | <code>string</code> | [Write] glue:DeleteIntegrationResourceProperty. |
@@ -4033,10 +4051,12 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DescribeEntity">DescribeEntity</a></code> | <code>string</code> | [PermissionManagement] glue:DescribeEntity. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DescribeInboundIntegrations">DescribeInboundIntegrations</a></code> | <code>string</code> | [List] glue:DescribeInboundIntegrations. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DescribeIntegrations">DescribeIntegrations</a></code> | <code>string</code> | [List] glue:DescribeIntegrations. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.DisassociateGlossaryTerms">DisassociateGlossaryTerms</a></code> | <code>string</code> | [Write] glue:DisassociateGlossaryTerms. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.FederateAuthorization">FederateAuthorization</a></code> | <code>string</code> | [Write] glue:FederateAuthorization. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.GlueNotebookAuthorize">GlueNotebookAuthorize</a></code> | <code>string</code> | [PermissionManagement] glue:GlueNotebookAuthorize. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.GlueNotebookRefreshCredentials">GlueNotebookRefreshCredentials</a></code> | <code>string</code> | [PermissionManagement] glue:GlueNotebookRefreshCredentials. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ImportCatalogToGlue">ImportCatalogToGlue</a></code> | <code>string</code> | [Write] glue:ImportCatalogToGlue. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListAssetTypes">ListAssetTypes</a></code> | <code>string</code> | [List] glue:ListAssetTypes. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListBlueprints">ListBlueprints</a></code> | <code>string</code> | [List] glue:ListBlueprints. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListColumnStatisticsTaskRuns">ListColumnStatisticsTaskRuns</a></code> | <code>string</code> | [Read] glue:ListColumnStatisticsTaskRuns. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListConnectionTypes">ListConnectionTypes</a></code> | <code>string</code> | [PermissionManagement] glue:ListConnectionTypes. |
@@ -4050,10 +4070,15 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListDataQualityRulesets">ListDataQualityRulesets</a></code> | <code>string</code> | [List] glue:ListDataQualityRulesets. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListDevEndpoints">ListDevEndpoints</a></code> | <code>string</code> | [List] glue:ListDevEndpoints. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListEntities">ListEntities</a></code> | <code>string</code> | [PermissionManagement] glue:ListEntities. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListFormTypes">ListFormTypes</a></code> | <code>string</code> | [List] glue:ListFormTypes. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListGlossaries">ListGlossaries</a></code> | <code>string</code> | [List] glue:ListGlossaries. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListGlossaryTerms">ListGlossaryTerms</a></code> | <code>string</code> | [List] glue:ListGlossaryTerms. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListIntegrationResourceProperties">ListIntegrationResourceProperties</a></code> | <code>string</code> | [List] glue:ListIntegrationResourceProperties. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListIntegrationTableProperties">ListIntegrationTableProperties</a></code> | <code>string</code> | [List] glue:ListIntegrationTableProperties. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListIterableForms">ListIterableForms</a></code> | <code>string</code> | [List] glue:ListIterableForms. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListJobs">ListJobs</a></code> | <code>string</code> | [List] glue:ListJobs. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListJobUpgradeAnalyses">ListJobUpgradeAnalyses</a></code> | <code>string</code> | [List] glue:ListJobUpgradeAnalyses. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListMaterializedViewRefreshTaskRuns">ListMaterializedViewRefreshTaskRuns</a></code> | <code>string</code> | [List] glue:ListMaterializedViewRefreshTaskRuns. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListMLTransforms">ListMLTransforms</a></code> | <code>string</code> | [List] glue:ListMLTransforms. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListRegistries">ListRegistries</a></code> | <code>string</code> | [List] glue:ListRegistries. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ListSchemas">ListSchemas</a></code> | <code>string</code> | [List] glue:ListSchemas. |
@@ -4068,10 +4093,15 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ModifyIntegration">ModifyIntegration</a></code> | <code>string</code> | [Write] glue:ModifyIntegration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.NotifyEvent">NotifyEvent</a></code> | <code>string</code> | [Write] glue:NotifyEvent. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PassConnection">PassConnection</a></code> | <code>string</code> | [Write] glue:PassConnection. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PostLineageEvent">PostLineageEvent</a></code> | <code>string</code> | [Write] glue:PostLineageEvent. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PublishDataQuality">PublishDataQuality</a></code> | <code>string</code> | [Write] glue:PublishDataQuality. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutAsset">PutAsset</a></code> | <code>string</code> | [Write] glue:PutAsset. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutAttachment">PutAttachment</a></code> | <code>string</code> | [Write] glue:PutAttachment. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutDataCatalogEncryptionSettings">PutDataCatalogEncryptionSettings</a></code> | <code>string</code> | [Write] glue:PutDataCatalogEncryptionSettings. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutDataCatalogExportConfiguration">PutDataCatalogExportConfiguration</a></code> | <code>string</code> | [Write] glue:PutDataCatalogExportConfiguration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutDataQualityProfileAnnotation">PutDataQualityProfileAnnotation</a></code> | <code>string</code> | [Write] glue:PutDataQualityProfileAnnotation. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutDataQualityStatisticAnnotation">PutDataQualityStatisticAnnotation</a></code> | <code>string</code> | [Write] glue:PutDataQualityStatisticAnnotation. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutFormType">PutFormType</a></code> | <code>string</code> | [Write] glue:PutFormType. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] glue:PutResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutSchemaVersionMetadata">PutSchemaVersionMetadata</a></code> | <code>string</code> | [Write] glue:PutSchemaVersionMetadata. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.PutWorkflowRunProperties">PutWorkflowRunProperties</a></code> | <code>string</code> | [Write] glue:PutWorkflowRunProperties. |
@@ -4086,6 +4116,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.ResumeWorkflowRun">ResumeWorkflowRun</a></code> | <code>string</code> | [Write] glue:ResumeWorkflowRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.RunDataPreviewStatement">RunDataPreviewStatement</a></code> | <code>string</code> | [PermissionManagement] glue:RunDataPreviewStatement. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.RunStatement">RunStatement</a></code> | <code>string</code> | [Write] glue:RunStatement. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SearchAssets">SearchAssets</a></code> | <code>string</code> | [Read] glue:SearchAssets. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SearchTables">SearchTables</a></code> | <code>string</code> | [Read] glue:SearchTables. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SendFeedback">SendFeedback</a></code> | <code>string</code> | [Write] glue:SendFeedback. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SendRecipeAction">SendRecipeAction</a></code> | <code>string</code> | [PermissionManagement] glue:SendRecipeAction. |
@@ -4102,6 +4133,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StartImportLabelsTaskRun">StartImportLabelsTaskRun</a></code> | <code>string</code> | [Write] glue:StartImportLabelsTaskRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StartJobRun">StartJobRun</a></code> | <code>string</code> | [Write] glue:StartJobRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StartJobUpgradeAnalysis">StartJobUpgradeAnalysis</a></code> | <code>string</code> | [Write] glue:StartJobUpgradeAnalysis. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StartMaterializedViewRefreshTaskRun">StartMaterializedViewRefreshTaskRun</a></code> | <code>string</code> | [Write] glue:StartMaterializedViewRefreshTaskRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StartMLEvaluationTaskRun">StartMLEvaluationTaskRun</a></code> | <code>string</code> | [Write] glue:StartMLEvaluationTaskRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StartMLLabelingSetGenerationTaskRun">StartMLLabelingSetGenerationTaskRun</a></code> | <code>string</code> | [Write] glue:StartMLLabelingSetGenerationTaskRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StartNotebook">StartNotebook</a></code> | <code>string</code> | [PermissionManagement] glue:StartNotebook. |
@@ -4112,6 +4144,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StopCrawler">StopCrawler</a></code> | <code>string</code> | [Write] glue:StopCrawler. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StopCrawlerSchedule">StopCrawlerSchedule</a></code> | <code>string</code> | [Write] glue:StopCrawlerSchedule. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StopJobUpgradeAnalysis">StopJobUpgradeAnalysis</a></code> | <code>string</code> | [Write] glue:StopJobUpgradeAnalysis. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StopMaterializedViewRefreshTaskRun">StopMaterializedViewRefreshTaskRun</a></code> | <code>string</code> | [Write] glue:StopMaterializedViewRefreshTaskRun. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StopSession">StopSession</a></code> | <code>string</code> | [Write] glue:StopSession. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StopTrigger">StopTrigger</a></code> | <code>string</code> | [Write] glue:StopTrigger. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StopWorkflowRun">StopWorkflowRun</a></code> | <code>string</code> | [Write] glue:StopWorkflowRun. |
@@ -4119,6 +4152,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.TerminateNotebook">TerminateNotebook</a></code> | <code>string</code> | [PermissionManagement] glue:TerminateNotebook. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.TestConnection">TestConnection</a></code> | <code>string</code> | [PermissionManagement] glue:TestConnection. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] glue:UntagResource. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateAsset">UpdateAsset</a></code> | <code>string</code> | [Write] glue:UpdateAsset. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateBlueprint">UpdateBlueprint</a></code> | <code>string</code> | [Write] glue:UpdateBlueprint. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateCatalog">UpdateCatalog</a></code> | <code>string</code> | [Write] glue:UpdateCatalog. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateClassifier">UpdateClassifier</a></code> | <code>string</code> | [Write] glue:UpdateClassifier. |
@@ -4132,6 +4166,8 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateDataQualityEvaluationConfig">UpdateDataQualityEvaluationConfig</a></code> | <code>string</code> | [Write] glue:UpdateDataQualityEvaluationConfig. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateDataQualityRuleset">UpdateDataQualityRuleset</a></code> | <code>string</code> | [Write] glue:UpdateDataQualityRuleset. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateDevEndpoint">UpdateDevEndpoint</a></code> | <code>string</code> | [Write] glue:UpdateDevEndpoint. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateGlossary">UpdateGlossary</a></code> | <code>string</code> | [Write] glue:UpdateGlossary. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateGlossaryTerm">UpdateGlossaryTerm</a></code> | <code>string</code> | [Write] glue:UpdateGlossaryTerm. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateGlueIdentityCenterConfiguration">UpdateGlueIdentityCenterConfiguration</a></code> | <code>string</code> | [Write] glue:UpdateGlueIdentityCenterConfiguration. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateIntegrationResourceProperty">UpdateIntegrationResourceProperty</a></code> | <code>string</code> | [Write] glue:UpdateIntegrationResourceProperty. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateIntegrationTableProperties">UpdateIntegrationTableProperties</a></code> | <code>string</code> | [Write] glue:UpdateIntegrationTableProperties. |
@@ -4142,6 +4178,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateRegistry">UpdateRegistry</a></code> | <code>string</code> | [Write] glue:UpdateRegistry. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateSchema">UpdateSchema</a></code> | <code>string</code> | [Write] glue:UpdateSchema. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateSourceControlFromJob">UpdateSourceControlFromJob</a></code> | <code>string</code> | [Write] glue:UpdateSourceControlFromJob. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateSystemTable">UpdateSystemTable</a></code> | <code>string</code> | [Write] glue:UpdateSystemTable. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateTable">UpdateTable</a></code> | <code>string</code> | [Write] glue:UpdateTable. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateTableOptimizer">UpdateTableOptimizer</a></code> | <code>string</code> | [Write] glue:UpdateTableOptimizer. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.UpdateTrigger">UpdateTrigger</a></code> | <code>string</code> | [Write] glue:UpdateTrigger. |
@@ -4163,6 +4200,30 @@ public readonly AccessDataQualityRuntimeConfiguration: string;
 - *Type:* string
 
 [Read] glue:AccessDataQualityRuntimeConfiguration.
+
+---
+
+##### `actionGetAsset`<sup>Required</sup> <a name="actionGetAsset" id="@cdk_utils/iam.glue.GlueActions.property.actionGetAsset"></a>
+
+```typescript
+public readonly actionGetAsset: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetAsset.
+
+---
+
+##### `actionGetAssetType`<sup>Required</sup> <a name="actionGetAssetType" id="@cdk_utils/iam.glue.GlueActions.property.actionGetAssetType"></a>
+
+```typescript
+public readonly actionGetAssetType: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetAssetType.
 
 ---
 
@@ -4454,6 +4515,18 @@ public readonly actionGetDataCatalogEncryptionSettings: string;
 
 ---
 
+##### `actionGetDataCatalogExportConfiguration`<sup>Required</sup> <a name="actionGetDataCatalogExportConfiguration" id="@cdk_utils/iam.glue.GlueActions.property.actionGetDataCatalogExportConfiguration"></a>
+
+```typescript
+public readonly actionGetDataCatalogExportConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetDataCatalogExportConfiguration.
+
+---
+
 ##### `actionGetDataflowGraph`<sup>Required</sup> <a name="actionGetDataflowGraph" id="@cdk_utils/iam.glue.GlueActions.property.actionGetDataflowGraph"></a>
 
 ```typescript
@@ -4634,6 +4707,18 @@ public readonly actionGetExecutorsThreads: string;
 
 ---
 
+##### `actionGetFormType`<sup>Required</sup> <a name="actionGetFormType" id="@cdk_utils/iam.glue.GlueActions.property.actionGetFormType"></a>
+
+```typescript
+public readonly actionGetFormType: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetFormType.
+
+---
+
 ##### `actionGetGeneratedCode`<sup>Required</sup> <a name="actionGetGeneratedCode" id="@cdk_utils/iam.glue.GlueActions.property.actionGetGeneratedCode"></a>
 
 ```typescript
@@ -4643,6 +4728,30 @@ public readonly actionGetGeneratedCode: string;
 - *Type:* string
 
 [Read] glue:GetGeneratedCode.
+
+---
+
+##### `actionGetGlossary`<sup>Required</sup> <a name="actionGetGlossary" id="@cdk_utils/iam.glue.GlueActions.property.actionGetGlossary"></a>
+
+```typescript
+public readonly actionGetGlossary: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetGlossary.
+
+---
+
+##### `actionGetGlossaryTerm`<sup>Required</sup> <a name="actionGetGlossaryTerm" id="@cdk_utils/iam.glue.GlueActions.property.actionGetGlossaryTerm"></a>
+
+```typescript
+public readonly actionGetGlossaryTerm: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetGlossaryTerm.
 
 ---
 
@@ -4754,6 +4863,18 @@ public readonly actionGetJobUpgradeAnalysis: string;
 
 ---
 
+##### `actionGetLineageNode`<sup>Required</sup> <a name="actionGetLineageNode" id="@cdk_utils/iam.glue.GlueActions.property.actionGetLineageNode"></a>
+
+```typescript
+public readonly actionGetLineageNode: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetLineageNode.
+
+---
+
 ##### `actionGetLogParsingStatus`<sup>Required</sup> <a name="actionGetLogParsingStatus" id="@cdk_utils/iam.glue.GlueActions.property.actionGetLogParsingStatus"></a>
 
 ```typescript
@@ -4775,6 +4896,18 @@ public readonly actionGetMapping: string;
 - *Type:* string
 
 [Read] glue:GetMapping.
+
+---
+
+##### `actionGetMaterializedViewRefreshTaskRun`<sup>Required</sup> <a name="actionGetMaterializedViewRefreshTaskRun" id="@cdk_utils/iam.glue.GlueActions.property.actionGetMaterializedViewRefreshTaskRun"></a>
+
+```typescript
+public readonly actionGetMaterializedViewRefreshTaskRun: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetMaterializedViewRefreshTaskRun.
 
 ---
 
@@ -5186,6 +5319,18 @@ public readonly actionGetSystemLogsForSession: string;
 
 ---
 
+##### `actionGetSystemTable`<sup>Required</sup> <a name="actionGetSystemTable" id="@cdk_utils/iam.glue.GlueActions.property.actionGetSystemTable"></a>
+
+```typescript
+public readonly actionGetSystemTable: string;
+```
+
+- *Type:* string
+
+[Read] glue:GetSystemTable.
+
+---
+
 ##### `actionGetTable`<sup>Required</sup> <a name="actionGetTable" id="@cdk_utils/iam.glue.GlueActions.property.actionGetTable"></a>
 
 ```typescript
@@ -5426,6 +5571,18 @@ All write-level actions.
 
 ---
 
+##### `AssociateGlossaryTerms`<sup>Required</sup> <a name="AssociateGlossaryTerms" id="@cdk_utils/iam.glue.GlueActions.property.AssociateGlossaryTerms"></a>
+
+```typescript
+public readonly AssociateGlossaryTerms: string;
+```
+
+- *Type:* string
+
+[Write] glue:AssociateGlossaryTerms.
+
+---
+
 ##### `AuthorizeInboundIntegration`<sup>Required</sup> <a name="AuthorizeInboundIntegration" id="@cdk_utils/iam.glue.GlueActions.property.AuthorizeInboundIntegration"></a>
 
 ```typescript
@@ -5543,6 +5700,18 @@ public readonly BatchGetDevEndpoints: string;
 - *Type:* string
 
 [Read] glue:BatchGetDevEndpoints.
+
+---
+
+##### `BatchGetIterableForms`<sup>Required</sup> <a name="BatchGetIterableForms" id="@cdk_utils/iam.glue.GlueActions.property.BatchGetIterableForms"></a>
+
+```typescript
+public readonly BatchGetIterableForms: string;
+```
+
+- *Type:* string
+
+[Read] glue:BatchGetIterableForms.
 
 ---
 
@@ -5834,6 +6003,30 @@ public readonly CreateDevEndpoint: string;
 
 ---
 
+##### `CreateGlossary`<sup>Required</sup> <a name="CreateGlossary" id="@cdk_utils/iam.glue.GlueActions.property.CreateGlossary"></a>
+
+```typescript
+public readonly CreateGlossary: string;
+```
+
+- *Type:* string
+
+[Write] glue:CreateGlossary.
+
+---
+
+##### `CreateGlossaryTerm`<sup>Required</sup> <a name="CreateGlossaryTerm" id="@cdk_utils/iam.glue.GlueActions.property.CreateGlossaryTerm"></a>
+
+```typescript
+public readonly CreateGlossaryTerm: string;
+```
+
+- *Type:* string
+
+[Write] glue:CreateGlossaryTerm.
+
+---
+
 ##### `CreateGlueIdentityCenterConfiguration`<sup>Required</sup> <a name="CreateGlueIdentityCenterConfiguration" id="@cdk_utils/iam.glue.GlueActions.property.CreateGlueIdentityCenterConfiguration"></a>
 
 ```typescript
@@ -6074,6 +6267,30 @@ public readonly CreateWorkflow: string;
 
 ---
 
+##### `DeleteAsset`<sup>Required</sup> <a name="DeleteAsset" id="@cdk_utils/iam.glue.GlueActions.property.DeleteAsset"></a>
+
+```typescript
+public readonly DeleteAsset: string;
+```
+
+- *Type:* string
+
+[Write] glue:DeleteAsset.
+
+---
+
+##### `DeleteAttachment`<sup>Required</sup> <a name="DeleteAttachment" id="@cdk_utils/iam.glue.GlueActions.property.DeleteAttachment"></a>
+
+```typescript
+public readonly DeleteAttachment: string;
+```
+
+- *Type:* string
+
+[Write] glue:DeleteAttachment.
+
+---
+
 ##### `DeleteBlueprint`<sup>Required</sup> <a name="DeleteBlueprint" id="@cdk_utils/iam.glue.GlueActions.property.DeleteBlueprint"></a>
 
 ```typescript
@@ -6239,6 +6456,42 @@ public readonly DeleteDevEndpoint: string;
 - *Type:* string
 
 [Write] glue:DeleteDevEndpoint.
+
+---
+
+##### `DeleteFormType`<sup>Required</sup> <a name="DeleteFormType" id="@cdk_utils/iam.glue.GlueActions.property.DeleteFormType"></a>
+
+```typescript
+public readonly DeleteFormType: string;
+```
+
+- *Type:* string
+
+[Write] glue:DeleteFormType.
+
+---
+
+##### `DeleteGlossary`<sup>Required</sup> <a name="DeleteGlossary" id="@cdk_utils/iam.glue.GlueActions.property.DeleteGlossary"></a>
+
+```typescript
+public readonly DeleteGlossary: string;
+```
+
+- *Type:* string
+
+[Write] glue:DeleteGlossary.
+
+---
+
+##### `DeleteGlossaryTerm`<sup>Required</sup> <a name="DeleteGlossaryTerm" id="@cdk_utils/iam.glue.GlueActions.property.DeleteGlossaryTerm"></a>
+
+```typescript
+public readonly DeleteGlossaryTerm: string;
+```
+
+- *Type:* string
+
+[Write] glue:DeleteGlossaryTerm.
 
 ---
 
@@ -6554,6 +6807,18 @@ public readonly DescribeIntegrations: string;
 
 ---
 
+##### `DisassociateGlossaryTerms`<sup>Required</sup> <a name="DisassociateGlossaryTerms" id="@cdk_utils/iam.glue.GlueActions.property.DisassociateGlossaryTerms"></a>
+
+```typescript
+public readonly DisassociateGlossaryTerms: string;
+```
+
+- *Type:* string
+
+[Write] glue:DisassociateGlossaryTerms.
+
+---
+
 ##### `FederateAuthorization`<sup>Required</sup> <a name="FederateAuthorization" id="@cdk_utils/iam.glue.GlueActions.property.FederateAuthorization"></a>
 
 ```typescript
@@ -6599,6 +6864,18 @@ public readonly ImportCatalogToGlue: string;
 - *Type:* string
 
 [Write] glue:ImportCatalogToGlue.
+
+---
+
+##### `ListAssetTypes`<sup>Required</sup> <a name="ListAssetTypes" id="@cdk_utils/iam.glue.GlueActions.property.ListAssetTypes"></a>
+
+```typescript
+public readonly ListAssetTypes: string;
+```
+
+- *Type:* string
+
+[List] glue:ListAssetTypes.
 
 ---
 
@@ -6758,6 +7035,42 @@ public readonly ListEntities: string;
 
 ---
 
+##### `ListFormTypes`<sup>Required</sup> <a name="ListFormTypes" id="@cdk_utils/iam.glue.GlueActions.property.ListFormTypes"></a>
+
+```typescript
+public readonly ListFormTypes: string;
+```
+
+- *Type:* string
+
+[List] glue:ListFormTypes.
+
+---
+
+##### `ListGlossaries`<sup>Required</sup> <a name="ListGlossaries" id="@cdk_utils/iam.glue.GlueActions.property.ListGlossaries"></a>
+
+```typescript
+public readonly ListGlossaries: string;
+```
+
+- *Type:* string
+
+[List] glue:ListGlossaries.
+
+---
+
+##### `ListGlossaryTerms`<sup>Required</sup> <a name="ListGlossaryTerms" id="@cdk_utils/iam.glue.GlueActions.property.ListGlossaryTerms"></a>
+
+```typescript
+public readonly ListGlossaryTerms: string;
+```
+
+- *Type:* string
+
+[List] glue:ListGlossaryTerms.
+
+---
+
 ##### `ListIntegrationResourceProperties`<sup>Required</sup> <a name="ListIntegrationResourceProperties" id="@cdk_utils/iam.glue.GlueActions.property.ListIntegrationResourceProperties"></a>
 
 ```typescript
@@ -6782,6 +7095,18 @@ public readonly ListIntegrationTableProperties: string;
 
 ---
 
+##### `ListIterableForms`<sup>Required</sup> <a name="ListIterableForms" id="@cdk_utils/iam.glue.GlueActions.property.ListIterableForms"></a>
+
+```typescript
+public readonly ListIterableForms: string;
+```
+
+- *Type:* string
+
+[List] glue:ListIterableForms.
+
+---
+
 ##### `ListJobs`<sup>Required</sup> <a name="ListJobs" id="@cdk_utils/iam.glue.GlueActions.property.ListJobs"></a>
 
 ```typescript
@@ -6803,6 +7128,18 @@ public readonly ListJobUpgradeAnalyses: string;
 - *Type:* string
 
 [List] glue:ListJobUpgradeAnalyses.
+
+---
+
+##### `ListMaterializedViewRefreshTaskRuns`<sup>Required</sup> <a name="ListMaterializedViewRefreshTaskRuns" id="@cdk_utils/iam.glue.GlueActions.property.ListMaterializedViewRefreshTaskRuns"></a>
+
+```typescript
+public readonly ListMaterializedViewRefreshTaskRuns: string;
+```
+
+- *Type:* string
+
+[List] glue:ListMaterializedViewRefreshTaskRuns.
 
 ---
 
@@ -6974,6 +7311,18 @@ public readonly PassConnection: string;
 
 ---
 
+##### `PostLineageEvent`<sup>Required</sup> <a name="PostLineageEvent" id="@cdk_utils/iam.glue.GlueActions.property.PostLineageEvent"></a>
+
+```typescript
+public readonly PostLineageEvent: string;
+```
+
+- *Type:* string
+
+[Write] glue:PostLineageEvent.
+
+---
+
 ##### `PublishDataQuality`<sup>Required</sup> <a name="PublishDataQuality" id="@cdk_utils/iam.glue.GlueActions.property.PublishDataQuality"></a>
 
 ```typescript
@@ -6986,6 +7335,30 @@ public readonly PublishDataQuality: string;
 
 ---
 
+##### `PutAsset`<sup>Required</sup> <a name="PutAsset" id="@cdk_utils/iam.glue.GlueActions.property.PutAsset"></a>
+
+```typescript
+public readonly PutAsset: string;
+```
+
+- *Type:* string
+
+[Write] glue:PutAsset.
+
+---
+
+##### `PutAttachment`<sup>Required</sup> <a name="PutAttachment" id="@cdk_utils/iam.glue.GlueActions.property.PutAttachment"></a>
+
+```typescript
+public readonly PutAttachment: string;
+```
+
+- *Type:* string
+
+[Write] glue:PutAttachment.
+
+---
+
 ##### `PutDataCatalogEncryptionSettings`<sup>Required</sup> <a name="PutDataCatalogEncryptionSettings" id="@cdk_utils/iam.glue.GlueActions.property.PutDataCatalogEncryptionSettings"></a>
 
 ```typescript
@@ -6995,6 +7368,18 @@ public readonly PutDataCatalogEncryptionSettings: string;
 - *Type:* string
 
 [Write] glue:PutDataCatalogEncryptionSettings.
+
+---
+
+##### `PutDataCatalogExportConfiguration`<sup>Required</sup> <a name="PutDataCatalogExportConfiguration" id="@cdk_utils/iam.glue.GlueActions.property.PutDataCatalogExportConfiguration"></a>
+
+```typescript
+public readonly PutDataCatalogExportConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] glue:PutDataCatalogExportConfiguration.
 
 ---
 
@@ -7019,6 +7404,18 @@ public readonly PutDataQualityStatisticAnnotation: string;
 - *Type:* string
 
 [Write] glue:PutDataQualityStatisticAnnotation.
+
+---
+
+##### `PutFormType`<sup>Required</sup> <a name="PutFormType" id="@cdk_utils/iam.glue.GlueActions.property.PutFormType"></a>
+
+```typescript
+public readonly PutFormType: string;
+```
+
+- *Type:* string
+
+[Write] glue:PutFormType.
 
 ---
 
@@ -7187,6 +7584,18 @@ public readonly RunStatement: string;
 - *Type:* string
 
 [Write] glue:RunStatement.
+
+---
+
+##### `SearchAssets`<sup>Required</sup> <a name="SearchAssets" id="@cdk_utils/iam.glue.GlueActions.property.SearchAssets"></a>
+
+```typescript
+public readonly SearchAssets: string;
+```
+
+- *Type:* string
+
+[Read] glue:SearchAssets.
 
 ---
 
@@ -7382,6 +7791,18 @@ public readonly StartJobUpgradeAnalysis: string;
 
 ---
 
+##### `StartMaterializedViewRefreshTaskRun`<sup>Required</sup> <a name="StartMaterializedViewRefreshTaskRun" id="@cdk_utils/iam.glue.GlueActions.property.StartMaterializedViewRefreshTaskRun"></a>
+
+```typescript
+public readonly StartMaterializedViewRefreshTaskRun: string;
+```
+
+- *Type:* string
+
+[Write] glue:StartMaterializedViewRefreshTaskRun.
+
+---
+
 ##### `StartMLEvaluationTaskRun`<sup>Required</sup> <a name="StartMLEvaluationTaskRun" id="@cdk_utils/iam.glue.GlueActions.property.StartMLEvaluationTaskRun"></a>
 
 ```typescript
@@ -7502,6 +7923,18 @@ public readonly StopJobUpgradeAnalysis: string;
 
 ---
 
+##### `StopMaterializedViewRefreshTaskRun`<sup>Required</sup> <a name="StopMaterializedViewRefreshTaskRun" id="@cdk_utils/iam.glue.GlueActions.property.StopMaterializedViewRefreshTaskRun"></a>
+
+```typescript
+public readonly StopMaterializedViewRefreshTaskRun: string;
+```
+
+- *Type:* string
+
+[Write] glue:StopMaterializedViewRefreshTaskRun.
+
+---
+
 ##### `StopSession`<sup>Required</sup> <a name="StopSession" id="@cdk_utils/iam.glue.GlueActions.property.StopSession"></a>
 
 ```typescript
@@ -7583,6 +8016,18 @@ public readonly UntagResource: string;
 - *Type:* string
 
 [Tagging] glue:UntagResource.
+
+---
+
+##### `UpdateAsset`<sup>Required</sup> <a name="UpdateAsset" id="@cdk_utils/iam.glue.GlueActions.property.UpdateAsset"></a>
+
+```typescript
+public readonly UpdateAsset: string;
+```
+
+- *Type:* string
+
+[Write] glue:UpdateAsset.
 
 ---
 
@@ -7742,6 +8187,30 @@ public readonly UpdateDevEndpoint: string;
 
 ---
 
+##### `UpdateGlossary`<sup>Required</sup> <a name="UpdateGlossary" id="@cdk_utils/iam.glue.GlueActions.property.UpdateGlossary"></a>
+
+```typescript
+public readonly UpdateGlossary: string;
+```
+
+- *Type:* string
+
+[Write] glue:UpdateGlossary.
+
+---
+
+##### `UpdateGlossaryTerm`<sup>Required</sup> <a name="UpdateGlossaryTerm" id="@cdk_utils/iam.glue.GlueActions.property.UpdateGlossaryTerm"></a>
+
+```typescript
+public readonly UpdateGlossaryTerm: string;
+```
+
+- *Type:* string
+
+[Write] glue:UpdateGlossaryTerm.
+
+---
+
 ##### `UpdateGlueIdentityCenterConfiguration`<sup>Required</sup> <a name="UpdateGlueIdentityCenterConfiguration" id="@cdk_utils/iam.glue.GlueActions.property.UpdateGlueIdentityCenterConfiguration"></a>
 
 ```typescript
@@ -7859,6 +8328,18 @@ public readonly UpdateSourceControlFromJob: string;
 - *Type:* string
 
 [Write] glue:UpdateSourceControlFromJob.
+
+---
+
+##### `UpdateSystemTable`<sup>Required</sup> <a name="UpdateSystemTable" id="@cdk_utils/iam.glue.GlueActions.property.UpdateSystemTable"></a>
+
+```typescript
+public readonly UpdateSystemTable: string;
+```
+
+- *Type:* string
+
+[Write] glue:UpdateSystemTable.
 
 ---
 
@@ -9595,6 +10076,7 @@ new glue.GlueOperations()
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetBlueprintRun">opGetBlueprintRun</a></code> | <code>string[]</code> | IAM actions required for the GetBlueprintRun API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetBlueprintRuns">opGetBlueprintRuns</a></code> | <code>string[]</code> | IAM actions required for the GetBlueprintRuns API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetCatalog">opGetCatalog</a></code> | <code>string[]</code> | IAM actions required for the GetCatalog API call. |
+| <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetCatalogDiscovery">opGetCatalogDiscovery</a></code> | <code>string[]</code> | IAM actions required for the GetCatalogDiscovery API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetCatalogImportStatus">opGetCatalogImportStatus</a></code> | <code>string[]</code> | IAM actions required for the GetCatalogImportStatus API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetCatalogs">opGetCatalogs</a></code> | <code>string[]</code> | IAM actions required for the GetCatalogs API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetClassifier">opGetClassifier</a></code> | <code>string[]</code> | IAM actions required for the GetClassifier API call. |
@@ -9639,6 +10121,7 @@ new glue.GlueOperations()
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetJobRuns">opGetJobRuns</a></code> | <code>string[]</code> | IAM actions required for the GetJobRuns API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetJobs">opGetJobs</a></code> | <code>string[]</code> | IAM actions required for the GetJobs API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetJobUpgradeAnalysis">opGetJobUpgradeAnalysis</a></code> | <code>string[]</code> | IAM actions required for the GetJobUpgradeAnalysis API call. |
+| <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetLineageNode">opGetLineageNode</a></code> | <code>string[]</code> | IAM actions required for the GetLineageNode API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetMapping">opGetMapping</a></code> | <code>string[]</code> | IAM actions required for the GetMapping API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetMaterializedViewRefreshTaskRun">opGetMaterializedViewRefreshTaskRun</a></code> | <code>string[]</code> | IAM actions required for the GetMaterializedViewRefreshTaskRun API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetMLTaskRun">opGetMLTaskRun</a></code> | <code>string[]</code> | IAM actions required for the GetMLTaskRun API call. |
@@ -9663,6 +10146,7 @@ new glue.GlueOperations()
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetStatement">opGetStatement</a></code> | <code>string[]</code> | IAM actions required for the GetStatement API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetSystemLogsForJobRun">opGetSystemLogsForJobRun</a></code> | <code>string[]</code> | IAM actions required for the GetSystemLogsForJobRun API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetSystemLogsForSession">opGetSystemLogsForSession</a></code> | <code>string[]</code> | IAM actions required for the GetSystemLogsForSession API call. |
+| <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetSystemTable">opGetSystemTable</a></code> | <code>string[]</code> | IAM actions required for the GetSystemTable API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetTable">opGetTable</a></code> | <code>string[]</code> | IAM actions required for the GetTable API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetTableOptimizer">opGetTableOptimizer</a></code> | <code>string[]</code> | IAM actions required for the GetTableOptimizer API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetTables">opGetTables</a></code> | <code>string[]</code> | IAM actions required for the GetTables API call. |
@@ -9681,9 +10165,11 @@ new glue.GlueOperations()
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetWorkflowRun">opGetWorkflowRun</a></code> | <code>string[]</code> | IAM actions required for the GetWorkflowRun API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetWorkflowRunProperties">opGetWorkflowRunProperties</a></code> | <code>string[]</code> | IAM actions required for the GetWorkflowRunProperties API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.opGetWorkflowRuns">opGetWorkflowRuns</a></code> | <code>string[]</code> | IAM actions required for the GetWorkflowRuns API call. |
+| <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.PostLineageEvent">PostLineageEvent</a></code> | <code>string[]</code> | IAM actions required for the PostLineageEvent API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.PublishDataQualityResultV2">PublishDataQualityResultV2</a></code> | <code>string[]</code> | IAM actions required for the PublishDataQualityResultV2 API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.PutAsset">PutAsset</a></code> | <code>string[]</code> | IAM actions required for the PutAsset API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.PutAttachment">PutAttachment</a></code> | <code>string[]</code> | IAM actions required for the PutAttachment API call. |
+| <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.PutCatalogDiscovery">PutCatalogDiscovery</a></code> | <code>string[]</code> | IAM actions required for the PutCatalogDiscovery API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.PutDataCatalogEncryptionSettings">PutDataCatalogEncryptionSettings</a></code> | <code>string[]</code> | IAM actions required for the PutDataCatalogEncryptionSettings API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.PutDataCatalogExportConfiguration">PutDataCatalogExportConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutDataCatalogExportConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.PutDataQualityProfileAnnotation">PutDataQualityProfileAnnotation</a></code> | <code>string[]</code> | IAM actions required for the PutDataQualityProfileAnnotation API call. |
@@ -9754,6 +10240,7 @@ new glue.GlueOperations()
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.UpdateRegistry">UpdateRegistry</a></code> | <code>string[]</code> | IAM actions required for the UpdateRegistry API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.UpdateSchema">UpdateSchema</a></code> | <code>string[]</code> | IAM actions required for the UpdateSchema API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.UpdateSourceControlFromJob">UpdateSourceControlFromJob</a></code> | <code>string[]</code> | IAM actions required for the UpdateSourceControlFromJob API call. |
+| <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.UpdateSystemTable">UpdateSystemTable</a></code> | <code>string[]</code> | IAM actions required for the UpdateSystemTable API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.UpdateTable">UpdateTable</a></code> | <code>string[]</code> | IAM actions required for the UpdateTable API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.UpdateTableOptimizer">UpdateTableOptimizer</a></code> | <code>string[]</code> | IAM actions required for the UpdateTableOptimizer API call. |
 | <code><a href="#@cdk_utils/iam.glue.GlueOperations.property.UpdateTrigger">UpdateTrigger</a></code> | <code>string[]</code> | IAM actions required for the UpdateTrigger API call. |
@@ -11527,6 +12014,18 @@ IAM actions required for the GetCatalog API call.
 
 ---
 
+##### `opGetCatalogDiscovery`<sup>Required</sup> <a name="opGetCatalogDiscovery" id="@cdk_utils/iam.glue.GlueOperations.property.opGetCatalogDiscovery"></a>
+
+```typescript
+public readonly opGetCatalogDiscovery: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetCatalogDiscovery API call.
+
+---
+
 ##### `opGetCatalogImportStatus`<sup>Required</sup> <a name="opGetCatalogImportStatus" id="@cdk_utils/iam.glue.GlueOperations.property.opGetCatalogImportStatus"></a>
 
 ```typescript
@@ -12055,6 +12554,18 @@ IAM actions required for the GetJobUpgradeAnalysis API call.
 
 ---
 
+##### `opGetLineageNode`<sup>Required</sup> <a name="opGetLineageNode" id="@cdk_utils/iam.glue.GlueOperations.property.opGetLineageNode"></a>
+
+```typescript
+public readonly opGetLineageNode: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetLineageNode API call.
+
+---
+
 ##### `opGetMapping`<sup>Required</sup> <a name="opGetMapping" id="@cdk_utils/iam.glue.GlueOperations.property.opGetMapping"></a>
 
 ```typescript
@@ -12343,6 +12854,18 @@ IAM actions required for the GetSystemLogsForSession API call.
 
 ---
 
+##### `opGetSystemTable`<sup>Required</sup> <a name="opGetSystemTable" id="@cdk_utils/iam.glue.GlueOperations.property.opGetSystemTable"></a>
+
+```typescript
+public readonly opGetSystemTable: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSystemTable API call.
+
+---
+
 ##### `opGetTable`<sup>Required</sup> <a name="opGetTable" id="@cdk_utils/iam.glue.GlueOperations.property.opGetTable"></a>
 
 ```typescript
@@ -12559,6 +13082,18 @@ IAM actions required for the GetWorkflowRuns API call.
 
 ---
 
+##### `PostLineageEvent`<sup>Required</sup> <a name="PostLineageEvent" id="@cdk_utils/iam.glue.GlueOperations.property.PostLineageEvent"></a>
+
+```typescript
+public readonly PostLineageEvent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PostLineageEvent API call.
+
+---
+
 ##### `PublishDataQualityResultV2`<sup>Required</sup> <a name="PublishDataQualityResultV2" id="@cdk_utils/iam.glue.GlueOperations.property.PublishDataQualityResultV2"></a>
 
 ```typescript
@@ -12592,6 +13127,18 @@ public readonly PutAttachment: string[];
 - *Type:* string[]
 
 IAM actions required for the PutAttachment API call.
+
+---
+
+##### `PutCatalogDiscovery`<sup>Required</sup> <a name="PutCatalogDiscovery" id="@cdk_utils/iam.glue.GlueOperations.property.PutCatalogDiscovery"></a>
+
+```typescript
+public readonly PutCatalogDiscovery: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutCatalogDiscovery API call.
 
 ---
 
@@ -13432,6 +13979,18 @@ public readonly UpdateSourceControlFromJob: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateSourceControlFromJob API call.
+
+---
+
+##### `UpdateSystemTable`<sup>Required</sup> <a name="UpdateSystemTable" id="@cdk_utils/iam.glue.GlueOperations.property.UpdateSystemTable"></a>
+
+```typescript
+public readonly UpdateSystemTable: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateSystemTable API call.
 
 ---
 

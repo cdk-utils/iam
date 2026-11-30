@@ -8256,15 +8256,21 @@ new cloudwatch.CloudWatchOperations()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.AssociateDatasetKmsKey">AssociateDatasetKmsKey</a></code> | <code>string[]</code> | IAM actions required for the AssociateDatasetKmsKey API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.BatchGetOmniSloReport">BatchGetOmniSloReport</a></code> | <code>string[]</code> | IAM actions required for the BatchGetOmniSloReport API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CompleteExperimentRun">CompleteExperimentRun</a></code> | <code>string[]</code> | IAM actions required for the CompleteExperimentRun API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateAccessGrant">CreateAccessGrant</a></code> | <code>string[]</code> | IAM actions required for the CreateAccessGrant API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateAccessProfile">CreateAccessProfile</a></code> | <code>string[]</code> | IAM actions required for the CreateAccessProfile API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateAlert">CreateAlert</a></code> | <code>string[]</code> | IAM actions required for the CreateAlert API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateDomain">CreateDomain</a></code> | <code>string[]</code> | IAM actions required for the CreateDomain API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateDomainAccessGrantForOrganization">CreateDomainAccessGrantForOrganization</a></code> | <code>string[]</code> | IAM actions required for the CreateDomainAccessGrantForOrganization API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateDomainForOrganization">CreateDomainForOrganization</a></code> | <code>string[]</code> | IAM actions required for the CreateDomainForOrganization API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateExperiment">CreateExperiment</a></code> | <code>string[]</code> | IAM actions required for the CreateExperiment API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateIntegration">CreateIntegration</a></code> | <code>string[]</code> | IAM actions required for the CreateIntegration API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateLookup">CreateLookup</a></code> | <code>string[]</code> | IAM actions required for the CreateLookup API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateOmniDashboard">CreateOmniDashboard</a></code> | <code>string[]</code> | IAM actions required for the CreateOmniDashboard API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateOmniSlo">CreateOmniSlo</a></code> | <code>string[]</code> | IAM actions required for the CreateOmniSlo API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateOneTimeDeepLinkCode">CreateOneTimeDeepLinkCode</a></code> | <code>string[]</code> | IAM actions required for the CreateOneTimeDeepLinkCode API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateProvisioningRolesForOrganization">CreateProvisioningRolesForOrganization</a></code> | <code>string[]</code> | IAM actions required for the CreateProvisioningRolesForOrganization API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateResourceMetricsConfiguration">CreateResourceMetricsConfiguration</a></code> | <code>string[]</code> | IAM actions required for the CreateResourceMetricsConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateSpace">CreateSpace</a></code> | <code>string[]</code> | IAM actions required for the CreateSpace API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateView">CreateView</a></code> | <code>string[]</code> | IAM actions required for the CreateView API call. |
@@ -8278,11 +8284,15 @@ new cloudwatch.CloudWatchOperations()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteDomain">DeleteDomain</a></code> | <code>string[]</code> | IAM actions required for the DeleteDomain API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteDomainAccessGrantForOrganization">DeleteDomainAccessGrantForOrganization</a></code> | <code>string[]</code> | IAM actions required for the DeleteDomainAccessGrantForOrganization API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteDomainForOrganization">DeleteDomainForOrganization</a></code> | <code>string[]</code> | IAM actions required for the DeleteDomainForOrganization API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteExperiment">DeleteExperiment</a></code> | <code>string[]</code> | IAM actions required for the DeleteExperiment API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteExperimentRun">DeleteExperimentRun</a></code> | <code>string[]</code> | IAM actions required for the DeleteExperimentRun API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteInsightRules">DeleteInsightRules</a></code> | <code>string[]</code> | IAM actions required for the DeleteInsightRules API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string[]</code> | IAM actions required for the DeleteIntegration API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteLookup">DeleteLookup</a></code> | <code>string[]</code> | IAM actions required for the DeleteLookup API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteMetricDataQueryDefinition">DeleteMetricDataQueryDefinition</a></code> | <code>string[]</code> | IAM actions required for the DeleteMetricDataQueryDefinition API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteMetricStream">DeleteMetricStream</a></code> | <code>string[]</code> | IAM actions required for the DeleteMetricStream API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteOmniDashboard">DeleteOmniDashboard</a></code> | <code>string[]</code> | IAM actions required for the DeleteOmniDashboard API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteOmniSlo">DeleteOmniSlo</a></code> | <code>string[]</code> | IAM actions required for the DeleteOmniSlo API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteResourceMetricsConfiguration">DeleteResourceMetricsConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DeleteResourceMetricsConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteSpace">DeleteSpace</a></code> | <code>string[]</code> | IAM actions required for the DeleteSpace API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteView">DeleteView</a></code> | <code>string[]</code> | IAM actions required for the DeleteView API call. |
@@ -8301,15 +8311,21 @@ new cloudwatch.CloudWatchOperations()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListAccessProfiles">ListAccessProfiles</a></code> | <code>string[]</code> | IAM actions required for the ListAccessProfiles API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListAlarmMuteRules">ListAlarmMuteRules</a></code> | <code>string[]</code> | IAM actions required for the ListAlarmMuteRules API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListAlerts">ListAlerts</a></code> | <code>string[]</code> | IAM actions required for the ListAlerts API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListAnomalies">ListAnomalies</a></code> | <code>string[]</code> | IAM actions required for the ListAnomalies API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListDashboards">ListDashboards</a></code> | <code>string[]</code> | IAM actions required for the ListDashboards API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListDomainAccessGrantsForOrganization">ListDomainAccessGrantsForOrganization</a></code> | <code>string[]</code> | IAM actions required for the ListDomainAccessGrantsForOrganization API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListDomains">ListDomains</a></code> | <code>string[]</code> | IAM actions required for the ListDomains API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListExperimentRuns">ListExperimentRuns</a></code> | <code>string[]</code> | IAM actions required for the ListExperimentRuns API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListExperiments">ListExperiments</a></code> | <code>string[]</code> | IAM actions required for the ListExperiments API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListIntegrations">ListIntegrations</a></code> | <code>string[]</code> | IAM actions required for the ListIntegrations API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListLookups">ListLookups</a></code> | <code>string[]</code> | IAM actions required for the ListLookups API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListManagedInsightRules">ListManagedInsightRules</a></code> | <code>string[]</code> | IAM actions required for the ListManagedInsightRules API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListMetricDataQueryDefinitions">ListMetricDataQueryDefinitions</a></code> | <code>string[]</code> | IAM actions required for the ListMetricDataQueryDefinitions API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListMetrics">ListMetrics</a></code> | <code>string[]</code> | IAM actions required for the ListMetrics API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListMetricStreams">ListMetricStreams</a></code> | <code>string[]</code> | IAM actions required for the ListMetricStreams API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListObservations">ListObservations</a></code> | <code>string[]</code> | IAM actions required for the ListObservations API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListOmniDashboards">ListOmniDashboards</a></code> | <code>string[]</code> | IAM actions required for the ListOmniDashboards API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListOmniSlos">ListOmniSlos</a></code> | <code>string[]</code> | IAM actions required for the ListOmniSlos API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListSpaces">ListSpaces</a></code> | <code>string[]</code> | IAM actions required for the ListSpaces API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListSpacesForOrganization">ListSpacesForOrganization</a></code> | <code>string[]</code> | IAM actions required for the ListSpacesForOrganization API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
@@ -8326,15 +8342,20 @@ new cloudwatch.CloudWatchOperations()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetDomain">opGetDomain</a></code> | <code>string[]</code> | IAM actions required for the GetDomain API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetDomainAccessGrantForOrganization">opGetDomainAccessGrantForOrganization</a></code> | <code>string[]</code> | IAM actions required for the GetDomainAccessGrantForOrganization API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetDomainForOrganization">opGetDomainForOrganization</a></code> | <code>string[]</code> | IAM actions required for the GetDomainForOrganization API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetExperiment">opGetExperiment</a></code> | <code>string[]</code> | IAM actions required for the GetExperiment API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetExperimentRun">opGetExperimentRun</a></code> | <code>string[]</code> | IAM actions required for the GetExperimentRun API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetInsightRuleReport">opGetInsightRuleReport</a></code> | <code>string[]</code> | IAM actions required for the GetInsightRuleReport API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetIntegration">opGetIntegration</a></code> | <code>string[]</code> | IAM actions required for the GetIntegration API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetIntelligenceConfiguration">opGetIntelligenceConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetIntelligenceConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetLookup">opGetLookup</a></code> | <code>string[]</code> | IAM actions required for the GetLookup API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetLookupData">opGetLookupData</a></code> | <code>string[]</code> | IAM actions required for the GetLookupData API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetMetricData">opGetMetricData</a></code> | <code>string[]</code> | IAM actions required for the GetMetricData API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetMetricDataQueryDefinition">opGetMetricDataQueryDefinition</a></code> | <code>string[]</code> | IAM actions required for the GetMetricDataQueryDefinition API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetMetricStatistics">opGetMetricStatistics</a></code> | <code>string[]</code> | IAM actions required for the GetMetricStatistics API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetMetricStream">opGetMetricStream</a></code> | <code>string[]</code> | IAM actions required for the GetMetricStream API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetMetricWidgetImage">opGetMetricWidgetImage</a></code> | <code>string[]</code> | IAM actions required for the GetMetricWidgetImage API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetOmniDashboard">opGetOmniDashboard</a></code> | <code>string[]</code> | IAM actions required for the GetOmniDashboard API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetOmniSlo">opGetOmniSlo</a></code> | <code>string[]</code> | IAM actions required for the GetOmniSlo API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetOTelEnrichment">opGetOTelEnrichment</a></code> | <code>string[]</code> | IAM actions required for the GetOTelEnrichment API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetResourceMetricsConfiguration">opGetResourceMetricsConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetResourceMetricsConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetSpace">opGetSpace</a></code> | <code>string[]</code> | IAM actions required for the GetSpace API call. |
@@ -8347,6 +8368,7 @@ new cloudwatch.CloudWatchOperations()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutAnomalyDetector">PutAnomalyDetector</a></code> | <code>string[]</code> | IAM actions required for the PutAnomalyDetector API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutCompositeAlarm">PutCompositeAlarm</a></code> | <code>string[]</code> | IAM actions required for the PutCompositeAlarm API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutDashboard">PutDashboard</a></code> | <code>string[]</code> | IAM actions required for the PutDashboard API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutExperimentRunResults">PutExperimentRunResults</a></code> | <code>string[]</code> | IAM actions required for the PutExperimentRunResults API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutInsightRule">PutInsightRule</a></code> | <code>string[]</code> | IAM actions required for the PutInsightRule API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutIntelligenceConfiguration">PutIntelligenceConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutIntelligenceConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutLogAlarm">PutLogAlarm</a></code> | <code>string[]</code> | IAM actions required for the PutLogAlarm API call. |
@@ -8356,22 +8378,28 @@ new cloudwatch.CloudWatchOperations()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutMetricDataQueryDefinition">PutMetricDataQueryDefinition</a></code> | <code>string[]</code> | IAM actions required for the PutMetricDataQueryDefinition API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutMetricStream">PutMetricStream</a></code> | <code>string[]</code> | IAM actions required for the PutMetricStream API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.SearchPrincipals">SearchPrincipals</a></code> | <code>string[]</code> | IAM actions required for the SearchPrincipals API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StartExperimentRun">StartExperimentRun</a></code> | <code>string[]</code> | IAM actions required for the StartExperimentRun API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StartMetricStreams">StartMetricStreams</a></code> | <code>string[]</code> | IAM actions required for the StartMetricStreams API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StartOTelEnrichment">StartOTelEnrichment</a></code> | <code>string[]</code> | IAM actions required for the StartOTelEnrichment API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StartTelemetryQuery">StartTelemetryQuery</a></code> | <code>string[]</code> | IAM actions required for the StartTelemetryQuery API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StartTelemetryQuerySession">StartTelemetryQuerySession</a></code> | <code>string[]</code> | IAM actions required for the StartTelemetryQuerySession API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StopExperimentRun">StopExperimentRun</a></code> | <code>string[]</code> | IAM actions required for the StopExperimentRun API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StopMetricStreams">StopMetricStreams</a></code> | <code>string[]</code> | IAM actions required for the StopMetricStreams API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StopOTelEnrichment">StopOTelEnrichment</a></code> | <code>string[]</code> | IAM actions required for the StopOTelEnrichment API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StopTelemetryQuery">StopTelemetryQuery</a></code> | <code>string[]</code> | IAM actions required for the StopTelemetryQuery API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StopTelemetryQuerySession">StopTelemetryQuerySession</a></code> | <code>string[]</code> | IAM actions required for the StopTelemetryQuerySession API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.SubmitFeedback">SubmitFeedback</a></code> | <code>string[]</code> | IAM actions required for the SubmitFeedback API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateAccessProfile">UpdateAccessProfile</a></code> | <code>string[]</code> | IAM actions required for the UpdateAccessProfile API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateAlert">UpdateAlert</a></code> | <code>string[]</code> | IAM actions required for the UpdateAlert API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateDomain">UpdateDomain</a></code> | <code>string[]</code> | IAM actions required for the UpdateDomain API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateDomainForOrganization">UpdateDomainForOrganization</a></code> | <code>string[]</code> | IAM actions required for the UpdateDomainForOrganization API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateExperiment">UpdateExperiment</a></code> | <code>string[]</code> | IAM actions required for the UpdateExperiment API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateIntegration">UpdateIntegration</a></code> | <code>string[]</code> | IAM actions required for the UpdateIntegration API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateLookup">UpdateLookup</a></code> | <code>string[]</code> | IAM actions required for the UpdateLookup API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateOmniDashboard">UpdateOmniDashboard</a></code> | <code>string[]</code> | IAM actions required for the UpdateOmniDashboard API call. |
+| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateOmniSlo">UpdateOmniSlo</a></code> | <code>string[]</code> | IAM actions required for the UpdateOmniSlo API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateOTelEnrichment">UpdateOTelEnrichment</a></code> | <code>string[]</code> | IAM actions required for the UpdateOTelEnrichment API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateResourceMetricsConfiguration">UpdateResourceMetricsConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateResourceMetricsConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateSpace">UpdateSpace</a></code> | <code>string[]</code> | IAM actions required for the UpdateSpace API call. |
@@ -8388,6 +8416,30 @@ public readonly AssociateDatasetKmsKey: string[];
 - *Type:* string[]
 
 IAM actions required for the AssociateDatasetKmsKey API call.
+
+---
+
+##### `BatchGetOmniSloReport`<sup>Required</sup> <a name="BatchGetOmniSloReport" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.BatchGetOmniSloReport"></a>
+
+```typescript
+public readonly BatchGetOmniSloReport: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetOmniSloReport API call.
+
+---
+
+##### `CompleteExperimentRun`<sup>Required</sup> <a name="CompleteExperimentRun" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CompleteExperimentRun"></a>
+
+```typescript
+public readonly CompleteExperimentRun: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CompleteExperimentRun API call.
 
 ---
 
@@ -8463,6 +8515,18 @@ IAM actions required for the CreateDomainForOrganization API call.
 
 ---
 
+##### `CreateExperiment`<sup>Required</sup> <a name="CreateExperiment" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateExperiment"></a>
+
+```typescript
+public readonly CreateExperiment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateExperiment API call.
+
+---
+
 ##### `CreateIntegration`<sup>Required</sup> <a name="CreateIntegration" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateIntegration"></a>
 
 ```typescript
@@ -8472,6 +8536,18 @@ public readonly CreateIntegration: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateIntegration API call.
+
+---
+
+##### `CreateLookup`<sup>Required</sup> <a name="CreateLookup" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateLookup"></a>
+
+```typescript
+public readonly CreateLookup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateLookup API call.
 
 ---
 
@@ -8487,6 +8563,18 @@ IAM actions required for the CreateOmniDashboard API call.
 
 ---
 
+##### `CreateOmniSlo`<sup>Required</sup> <a name="CreateOmniSlo" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateOmniSlo"></a>
+
+```typescript
+public readonly CreateOmniSlo: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateOmniSlo API call.
+
+---
+
 ##### `CreateOneTimeDeepLinkCode`<sup>Required</sup> <a name="CreateOneTimeDeepLinkCode" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateOneTimeDeepLinkCode"></a>
 
 ```typescript
@@ -8496,6 +8584,18 @@ public readonly CreateOneTimeDeepLinkCode: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateOneTimeDeepLinkCode API call.
+
+---
+
+##### `CreateProvisioningRolesForOrganization`<sup>Required</sup> <a name="CreateProvisioningRolesForOrganization" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.CreateProvisioningRolesForOrganization"></a>
+
+```typescript
+public readonly CreateProvisioningRolesForOrganization: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateProvisioningRolesForOrganization API call.
 
 ---
 
@@ -8655,6 +8755,30 @@ IAM actions required for the DeleteDomainForOrganization API call.
 
 ---
 
+##### `DeleteExperiment`<sup>Required</sup> <a name="DeleteExperiment" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteExperiment"></a>
+
+```typescript
+public readonly DeleteExperiment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteExperiment API call.
+
+---
+
+##### `DeleteExperimentRun`<sup>Required</sup> <a name="DeleteExperimentRun" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteExperimentRun"></a>
+
+```typescript
+public readonly DeleteExperimentRun: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteExperimentRun API call.
+
+---
+
 ##### `DeleteInsightRules`<sup>Required</sup> <a name="DeleteInsightRules" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteInsightRules"></a>
 
 ```typescript
@@ -8676,6 +8800,18 @@ public readonly DeleteIntegration: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteIntegration API call.
+
+---
+
+##### `DeleteLookup`<sup>Required</sup> <a name="DeleteLookup" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteLookup"></a>
+
+```typescript
+public readonly DeleteLookup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteLookup API call.
 
 ---
 
@@ -8712,6 +8848,18 @@ public readonly DeleteOmniDashboard: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteOmniDashboard API call.
+
+---
+
+##### `DeleteOmniSlo`<sup>Required</sup> <a name="DeleteOmniSlo" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.DeleteOmniSlo"></a>
+
+```typescript
+public readonly DeleteOmniSlo: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteOmniSlo API call.
 
 ---
 
@@ -8931,6 +9079,18 @@ IAM actions required for the ListAlerts API call.
 
 ---
 
+##### `ListAnomalies`<sup>Required</sup> <a name="ListAnomalies" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListAnomalies"></a>
+
+```typescript
+public readonly ListAnomalies: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAnomalies API call.
+
+---
+
 ##### `ListDashboards`<sup>Required</sup> <a name="ListDashboards" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListDashboards"></a>
 
 ```typescript
@@ -8967,6 +9127,30 @@ IAM actions required for the ListDomains API call.
 
 ---
 
+##### `ListExperimentRuns`<sup>Required</sup> <a name="ListExperimentRuns" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListExperimentRuns"></a>
+
+```typescript
+public readonly ListExperimentRuns: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListExperimentRuns API call.
+
+---
+
+##### `ListExperiments`<sup>Required</sup> <a name="ListExperiments" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListExperiments"></a>
+
+```typescript
+public readonly ListExperiments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListExperiments API call.
+
+---
+
 ##### `ListIntegrations`<sup>Required</sup> <a name="ListIntegrations" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListIntegrations"></a>
 
 ```typescript
@@ -8976,6 +9160,18 @@ public readonly ListIntegrations: string[];
 - *Type:* string[]
 
 IAM actions required for the ListIntegrations API call.
+
+---
+
+##### `ListLookups`<sup>Required</sup> <a name="ListLookups" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListLookups"></a>
+
+```typescript
+public readonly ListLookups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListLookups API call.
 
 ---
 
@@ -9027,6 +9223,18 @@ IAM actions required for the ListMetricStreams API call.
 
 ---
 
+##### `ListObservations`<sup>Required</sup> <a name="ListObservations" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListObservations"></a>
+
+```typescript
+public readonly ListObservations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListObservations API call.
+
+---
+
 ##### `ListOmniDashboards`<sup>Required</sup> <a name="ListOmniDashboards" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListOmniDashboards"></a>
 
 ```typescript
@@ -9036,6 +9244,18 @@ public readonly ListOmniDashboards: string[];
 - *Type:* string[]
 
 IAM actions required for the ListOmniDashboards API call.
+
+---
+
+##### `ListOmniSlos`<sup>Required</sup> <a name="ListOmniSlos" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.ListOmniSlos"></a>
+
+```typescript
+public readonly ListOmniSlos: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListOmniSlos API call.
 
 ---
 
@@ -9231,6 +9451,30 @@ IAM actions required for the GetDomainForOrganization API call.
 
 ---
 
+##### `opGetExperiment`<sup>Required</sup> <a name="opGetExperiment" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetExperiment"></a>
+
+```typescript
+public readonly opGetExperiment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetExperiment API call.
+
+---
+
+##### `opGetExperimentRun`<sup>Required</sup> <a name="opGetExperimentRun" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetExperimentRun"></a>
+
+```typescript
+public readonly opGetExperimentRun: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetExperimentRun API call.
+
+---
+
 ##### `opGetInsightRuleReport`<sup>Required</sup> <a name="opGetInsightRuleReport" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetInsightRuleReport"></a>
 
 ```typescript
@@ -9264,6 +9508,30 @@ public readonly opGetIntelligenceConfiguration: string[];
 - *Type:* string[]
 
 IAM actions required for the GetIntelligenceConfiguration API call.
+
+---
+
+##### `opGetLookup`<sup>Required</sup> <a name="opGetLookup" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetLookup"></a>
+
+```typescript
+public readonly opGetLookup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetLookup API call.
+
+---
+
+##### `opGetLookupData`<sup>Required</sup> <a name="opGetLookupData" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetLookupData"></a>
+
+```typescript
+public readonly opGetLookupData: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetLookupData API call.
 
 ---
 
@@ -9336,6 +9604,18 @@ public readonly opGetOmniDashboard: string[];
 - *Type:* string[]
 
 IAM actions required for the GetOmniDashboard API call.
+
+---
+
+##### `opGetOmniSlo`<sup>Required</sup> <a name="opGetOmniSlo" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.opGetOmniSlo"></a>
+
+```typescript
+public readonly opGetOmniSlo: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetOmniSlo API call.
 
 ---
 
@@ -9483,6 +9763,18 @@ IAM actions required for the PutDashboard API call.
 
 ---
 
+##### `PutExperimentRunResults`<sup>Required</sup> <a name="PutExperimentRunResults" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutExperimentRunResults"></a>
+
+```typescript
+public readonly PutExperimentRunResults: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutExperimentRunResults API call.
+
+---
+
 ##### `PutInsightRule`<sup>Required</sup> <a name="PutInsightRule" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.PutInsightRule"></a>
 
 ```typescript
@@ -9591,6 +9883,18 @@ IAM actions required for the SearchPrincipals API call.
 
 ---
 
+##### `StartExperimentRun`<sup>Required</sup> <a name="StartExperimentRun" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StartExperimentRun"></a>
+
+```typescript
+public readonly StartExperimentRun: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartExperimentRun API call.
+
+---
+
 ##### `StartMetricStreams`<sup>Required</sup> <a name="StartMetricStreams" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StartMetricStreams"></a>
 
 ```typescript
@@ -9639,6 +9943,18 @@ IAM actions required for the StartTelemetryQuerySession API call.
 
 ---
 
+##### `StopExperimentRun`<sup>Required</sup> <a name="StopExperimentRun" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StopExperimentRun"></a>
+
+```typescript
+public readonly StopExperimentRun: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StopExperimentRun API call.
+
+---
+
 ##### `StopMetricStreams`<sup>Required</sup> <a name="StopMetricStreams" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.StopMetricStreams"></a>
 
 ```typescript
@@ -9684,6 +10000,18 @@ public readonly StopTelemetryQuerySession: string[];
 - *Type:* string[]
 
 IAM actions required for the StopTelemetryQuerySession API call.
+
+---
+
+##### `SubmitFeedback`<sup>Required</sup> <a name="SubmitFeedback" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.SubmitFeedback"></a>
+
+```typescript
+public readonly SubmitFeedback: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the SubmitFeedback API call.
 
 ---
 
@@ -9759,6 +10087,18 @@ IAM actions required for the UpdateDomainForOrganization API call.
 
 ---
 
+##### `UpdateExperiment`<sup>Required</sup> <a name="UpdateExperiment" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateExperiment"></a>
+
+```typescript
+public readonly UpdateExperiment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateExperiment API call.
+
+---
+
 ##### `UpdateIntegration`<sup>Required</sup> <a name="UpdateIntegration" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateIntegration"></a>
 
 ```typescript
@@ -9771,6 +10111,18 @@ IAM actions required for the UpdateIntegration API call.
 
 ---
 
+##### `UpdateLookup`<sup>Required</sup> <a name="UpdateLookup" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateLookup"></a>
+
+```typescript
+public readonly UpdateLookup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateLookup API call.
+
+---
+
 ##### `UpdateOmniDashboard`<sup>Required</sup> <a name="UpdateOmniDashboard" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateOmniDashboard"></a>
 
 ```typescript
@@ -9780,6 +10132,18 @@ public readonly UpdateOmniDashboard: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateOmniDashboard API call.
+
+---
+
+##### `UpdateOmniSlo`<sup>Required</sup> <a name="UpdateOmniSlo" id="@cdk_utils/iam.cloudwatch.CloudWatchOperations.property.UpdateOmniSlo"></a>
+
+```typescript
+public readonly UpdateOmniSlo: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateOmniSlo API call.
 
 ---
 

@@ -134,6 +134,30 @@
       }
     },
     {
+      "Name": "DeleteStorageLensConfiguration",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "StorageLens"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteTable",
       "ActionConditionKeys": [
         "s3tables:namespace",
@@ -339,6 +363,30 @@
       }
     },
     {
+      "Name": "GetChannel",
+      "ActionConditionKeys": [
+        "s3tables:namespace",
+        "s3tables:tableName"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Table"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetNamespace",
       "ActionConditionKeys": [
         "s3tables:namespace"
@@ -355,6 +403,50 @@
       "Resources": [
         {
           "Name": "TableBucket"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetStorageLensConfiguration",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "StorageLens"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetStorageLensDashboard",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "StorageLens"
         }
       ],
       "SupportedBy": {
@@ -878,6 +970,22 @@
       }
     },
     {
+      "Name": "ListStorageLensConfigurations",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListTableBuckets",
       "Annotations": {
         "Properties": {
@@ -964,10 +1072,39 @@
       },
       "Resources": [
         {
+          "Name": "StorageLens"
+        },
+        {
           "Name": "Table"
         },
         {
           "Name": "TableBucket"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutStorageLensConfiguration",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:ResourceTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "StorageLens"
         }
       ],
       "SupportedBy": {
@@ -1404,6 +1541,9 @@
       },
       "Resources": [
         {
+          "Name": "StorageLens"
+        },
+        {
           "Name": "Table"
         },
         {
@@ -1432,6 +1572,9 @@
         }
       },
       "Resources": [
+        {
+          "Name": "StorageLens"
+        },
         {
           "Name": "Table"
         },
@@ -1663,6 +1806,22 @@
       ]
     },
     {
+      "Name": "DeleteStorageLensConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteStorageLensConfiguration",
+          "Service": "s3tables"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "s3tables",
+          "Method": "delete_storage_lens_configuration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteTable",
       "AuthorizedActions": [
         {
@@ -1807,6 +1966,16 @@
       ]
     },
     {
+      "Name": "GetChannel",
+      "SDK": [
+        {
+          "Name": "s3tables",
+          "Method": "get_channel",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetNamespace",
       "AuthorizedActions": [
         {
@@ -1818,6 +1987,22 @@
         {
           "Name": "s3tables",
           "Method": "get_namespace",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetStorageLensConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "GetStorageLensConfiguration",
+          "Service": "s3tables"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "s3tables",
+          "Method": "get_storage_lens_configuration",
           "Package": "Boto3"
         }
       ]
@@ -2159,6 +2344,22 @@
       ]
     },
     {
+      "Name": "ListStorageLensConfigurations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListStorageLensConfigurations",
+          "Service": "s3tables"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "s3tables",
+          "Method": "list_storage_lens_configurations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListTableBuckets",
       "AuthorizedActions": [
         {
@@ -2218,6 +2419,40 @@
         {
           "Name": "s3tables",
           "Method": "list_tags_for_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutRows",
+      "SDK": [
+        {
+          "Name": "s3tables",
+          "Method": "put_rows",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutStorageLensConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "PutStorageLensConfiguration",
+          "Service": "s3tables"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "s3tables"
+        },
+        {
+          "Name": "UntagResource",
+          "Service": "s3tables"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "s3tables",
+          "Method": "put_storage_lens_configuration",
           "Package": "Boto3"
         }
       ]
@@ -2548,6 +2783,15 @@
     }
   ],
   "Resources": [
+    {
+      "Name": "StorageLens",
+      "ARNFormats": [
+        "arn:${Partition}:s3tables:${Region}:${Account}:storage-lens/${StorageLensId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
     {
       "Name": "Table",
       "ARNFormats": [

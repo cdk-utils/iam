@@ -15,21 +15,68 @@ export class WorkSpacesActions {
 	/** [Write] workspaces:AcceptAccountLinkInvitation */
 	static readonly AcceptAccountLinkInvitation =
 		"workspaces:AcceptAccountLinkInvitation";
+	/** [PermissionManagement] workspaces:AllowVendedLogDeliveryForResource */
+	static readonly AllowVendedLogDeliveryForResource =
+		"workspaces:AllowVendedLogDeliveryForResource";
+	/** [Write] workspaces:AssociateAccountModels */
+	static readonly AssociateAccountModels = "workspaces:AssociateAccountModels";
+	/** [Write] workspaces:AssociateAgentEnforcedPolicy */
+	static readonly AssociateAgentEnforcedPolicy =
+		"workspaces:AssociateAgentEnforcedPolicy";
 	/** [Write] workspaces:AssociateConnectionAlias */
 	static readonly AssociateConnectionAlias =
 		"workspaces:AssociateConnectionAlias";
 	/** [Write] workspaces:AssociateIpGroups */
 	static readonly AssociateIpGroups = "workspaces:AssociateIpGroups";
+	/** [Write] workspaces:AssociateWorkspaceAgenticConnectors */
+	static readonly AssociateWorkspaceAgenticConnectors =
+		"workspaces:AssociateWorkspaceAgenticConnectors";
+	/** [Write] workspaces:AssociateWorkspaceAgenticContexts */
+	static readonly AssociateWorkspaceAgenticContexts =
+		"workspaces:AssociateWorkspaceAgenticContexts";
 	/** [Write] workspaces:AssociateWorkspaceApplication */
 	static readonly AssociateWorkspaceApplication =
 		"workspaces:AssociateWorkspaceApplication";
+	/** [Write] workspaces:AssociateWorkspaceEnforcedPolicy */
+	static readonly AssociateWorkspaceEnforcedPolicy =
+		"workspaces:AssociateWorkspaceEnforcedPolicy";
+	/** [Write] workspaces:AssociateWorkspaceModels */
+	static readonly AssociateWorkspaceModels =
+		"workspaces:AssociateWorkspaceModels";
 	/** [Write] workspaces:AuthorizeIpRules */
 	static readonly AuthorizeIpRules = "workspaces:AuthorizeIpRules";
+	/** [Read] workspaces:BatchGetAgentEnforcedPolicy */
+	static readonly BatchGetAgentEnforcedPolicy =
+		"workspaces:BatchGetAgentEnforcedPolicy";
+	/** [Read] workspaces:BatchGetAgentRuntime */
+	static readonly BatchGetAgentRuntime = "workspaces:BatchGetAgentRuntime";
+	/** [Read] workspaces:BatchGetAgenticConnector */
+	static readonly BatchGetAgenticConnector =
+		"workspaces:BatchGetAgenticConnector";
+	/** [Read] workspaces:BatchGetAgenticContextMetadata */
+	static readonly BatchGetAgenticContextMetadata =
+		"workspaces:BatchGetAgenticContextMetadata";
+	/** [Read] workspaces:BatchGetAgenticPersonaConfiguration */
+	static readonly BatchGetAgenticPersonaConfiguration =
+		"workspaces:BatchGetAgenticPersonaConfiguration";
+	/** [Read] workspaces:BatchGetModel */
+	static readonly BatchGetModel = "workspaces:BatchGetModel";
+	/** [Read] workspaces:BatchGetWorkspaceEnforcedPolicy */
+	static readonly BatchGetWorkspaceEnforcedPolicy =
+		"workspaces:BatchGetWorkspaceEnforcedPolicy";
 	/** [Write] workspaces:CopyWorkspaceImage */
 	static readonly CopyWorkspaceImage = "workspaces:CopyWorkspaceImage";
 	/** [Write] workspaces:CreateAccountLinkInvitation */
 	static readonly CreateAccountLinkInvitation =
 		"workspaces:CreateAccountLinkInvitation";
+	/** [Write] workspaces:CreateAgentEnforcedPolicy */
+	static readonly CreateAgentEnforcedPolicy =
+		"workspaces:CreateAgentEnforcedPolicy";
+	/** [Write] workspaces:CreateAgenticContext */
+	static readonly CreateAgenticContext = "workspaces:CreateAgenticContext";
+	/** [Write] workspaces:CreateAgenticPersonaConfiguration */
+	static readonly CreateAgenticPersonaConfiguration =
+		"workspaces:CreateAgenticPersonaConfiguration";
 	/** [Write] workspaces:CreateConnectClientAddIn */
 	static readonly CreateConnectClientAddIn =
 		"workspaces:CreateConnectClientAddIn";
@@ -50,6 +97,9 @@ export class WorkSpacesActions {
 		"workspaces:CreateUpdatedWorkspaceImage";
 	/** [Write] workspaces:CreateWorkspaceBundle */
 	static readonly CreateWorkspaceBundle = "workspaces:CreateWorkspaceBundle";
+	/** [Write] workspaces:CreateWorkspaceEnforcedPolicy */
+	static readonly CreateWorkspaceEnforcedPolicy =
+		"workspaces:CreateWorkspaceEnforcedPolicy";
 	/** [Write] workspaces:CreateWorkspaceImage */
 	static readonly CreateWorkspaceImage = "workspaces:CreateWorkspaceImage";
 	/** [Write] workspaces:CreateWorkspaces */
@@ -59,6 +109,14 @@ export class WorkSpacesActions {
 	/** [Write] workspaces:DeleteAccountLinkInvitation */
 	static readonly DeleteAccountLinkInvitation =
 		"workspaces:DeleteAccountLinkInvitation";
+	/** [Write] workspaces:DeleteAgentEnforcedPolicy */
+	static readonly DeleteAgentEnforcedPolicy =
+		"workspaces:DeleteAgentEnforcedPolicy";
+	/** [Write] workspaces:DeleteAgenticContext */
+	static readonly DeleteAgenticContext = "workspaces:DeleteAgenticContext";
+	/** [Write] workspaces:DeleteAgenticPersonaConfiguration */
+	static readonly DeleteAgenticPersonaConfiguration =
+		"workspaces:DeleteAgenticPersonaConfiguration";
 	/** [Write] workspaces:DeleteClientBranding */
 	static readonly DeleteClientBranding = "workspaces:DeleteClientBranding";
 	/** [Write] workspaces:DeleteConnectClientAddIn */
@@ -75,6 +133,9 @@ export class WorkSpacesActions {
 	static readonly DeleteTags = "workspaces:DeleteTags";
 	/** [Write] workspaces:DeleteWorkspaceBundle */
 	static readonly DeleteWorkspaceBundle = "workspaces:DeleteWorkspaceBundle";
+	/** [Write] workspaces:DeleteWorkspaceEnforcedPolicy */
+	static readonly DeleteWorkspaceEnforcedPolicy =
+		"workspaces:DeleteWorkspaceEnforcedPolicy";
 	/** [Write] workspaces:DeleteWorkspaceImage */
 	static readonly DeleteWorkspaceImage = "workspaces:DeleteWorkspaceImage";
 	/** [Write] workspaces:DeployWorkspaceApplications */
@@ -154,16 +215,36 @@ export class WorkSpacesActions {
 	/** [List] workspaces:DirectoryAccessManagement */
 	static readonly DirectoryAccessManagement =
 		"workspaces:DirectoryAccessManagement";
+	/** [Write] workspaces:DisassociateAccountModels */
+	static readonly DisassociateAccountModels =
+		"workspaces:DisassociateAccountModels";
 	/** [Write] workspaces:DisassociateConnectionAlias */
 	static readonly DisassociateConnectionAlias =
 		"workspaces:DisassociateConnectionAlias";
 	/** [Write] workspaces:DisassociateIpGroups */
 	static readonly DisassociateIpGroups = "workspaces:DisassociateIpGroups";
+	/** [Write] workspaces:DisassociateWorkspaceAgenticConnectors */
+	static readonly DisassociateWorkspaceAgenticConnectors =
+		"workspaces:DisassociateWorkspaceAgenticConnectors";
+	/** [Write] workspaces:DisassociateWorkspaceAgenticContexts */
+	static readonly DisassociateWorkspaceAgenticContexts =
+		"workspaces:DisassociateWorkspaceAgenticContexts";
 	/** [Write] workspaces:DisassociateWorkspaceApplication */
 	static readonly DisassociateWorkspaceApplication =
 		"workspaces:DisassociateWorkspaceApplication";
+	/** [Write] workspaces:DisassociateWorkspaceModels */
+	static readonly DisassociateWorkspaceModels =
+		"workspaces:DisassociateWorkspaceModels";
 	/** [Read] workspaces:GetAccountLink */
 	static readonly actionGetAccountLink = "workspaces:GetAccountLink";
+	/** [Read] workspaces:GetAgenticAccountSetup */
+	static readonly actionGetAgenticAccountSetup =
+		"workspaces:GetAgenticAccountSetup";
+	/** [Read] workspaces:GetAgenticContext */
+	static readonly actionGetAgenticContext = "workspaces:GetAgenticContext";
+	/** [Read] workspaces:GetAgenticWorkspaceConfiguration */
+	static readonly actionGetAgenticWorkspaceConfiguration =
+		"workspaces:GetAgenticWorkspaceConfiguration";
 	/** [Read] workspaces:GetTroubleshootingRecommendation */
 	static readonly actionGetTroubleshootingRecommendation =
 		"workspaces:GetTroubleshootingRecommendation";
@@ -184,12 +265,29 @@ export class WorkSpacesActions {
 		"workspaces:InvokeTroubleshootingInvestigation";
 	/** [List] workspaces:ListAccountLinks */
 	static readonly ListAccountLinks = "workspaces:ListAccountLinks";
+	/** [List] workspaces:ListAccountModels */
+	static readonly ListAccountModels = "workspaces:ListAccountModels";
+	/** [List] workspaces:ListAgentEnforcedPolicies */
+	static readonly ListAgentEnforcedPolicies =
+		"workspaces:ListAgentEnforcedPolicies";
+	/** [List] workspaces:ListAgenticConnectors */
+	static readonly ListAgenticConnectors = "workspaces:ListAgenticConnectors";
+	/** [List] workspaces:ListAgenticContexts */
+	static readonly ListAgenticContexts = "workspaces:ListAgenticContexts";
+	/** [List] workspaces:ListAgenticPersonaConfigurations */
+	static readonly ListAgenticPersonaConfigurations =
+		"workspaces:ListAgenticPersonaConfigurations";
 	/** [List] workspaces:ListAvailableManagementCidrRanges */
 	static readonly ListAvailableManagementCidrRanges =
 		"workspaces:ListAvailableManagementCidrRanges";
+	/** [List] workspaces:ListSupportedModels */
+	static readonly ListSupportedModels = "workspaces:ListSupportedModels";
 	/** [Read] workspaces:ListTroubleshootingRecommendations */
 	static readonly ListTroubleshootingRecommendations =
 		"workspaces:ListTroubleshootingRecommendations";
+	/** [List] workspaces:ListWorkspaceEnforcedPolicies */
+	static readonly ListWorkspaceEnforcedPolicies =
+		"workspaces:ListWorkspaceEnforcedPolicies";
 	/** [Read] workspaces:ListWorkspaceProactiveRecommendationResources */
 	static readonly ListWorkspaceProactiveRecommendationResources =
 		"workspaces:ListWorkspaceProactiveRecommendationResources";
@@ -243,6 +341,9 @@ export class WorkSpacesActions {
 	static readonly RestoreWorkspace = "workspaces:RestoreWorkspace";
 	/** [Write] workspaces:RevokeIpRules */
 	static readonly RevokeIpRules = "workspaces:RevokeIpRules";
+	/** [Write] workspaces:StartAgenticAccountSetup */
+	static readonly StartAgenticAccountSetup =
+		"workspaces:StartAgenticAccountSetup";
 	/** [Write] workspaces:StartWorkspaces */
 	static readonly StartWorkspaces = "workspaces:StartWorkspaces";
 	/** [Write] workspaces:StartWorkspacesPool */
@@ -261,6 +362,9 @@ export class WorkSpacesActions {
 	/** [Write] workspaces:TerminateWorkspacesPoolSession */
 	static readonly TerminateWorkspacesPoolSession =
 		"workspaces:TerminateWorkspacesPoolSession";
+	/** [Write] workspaces:UpdateAgenticConnectorActivationStatus */
+	static readonly UpdateAgenticConnectorActivationStatus =
+		"workspaces:UpdateAgenticConnectorActivationStatus";
 	/** [Write] workspaces:UpdateConnectClientAddIn */
 	static readonly UpdateConnectClientAddIn =
 		"workspaces:UpdateConnectClientAddIn";
@@ -284,6 +388,13 @@ export class WorkSpacesActions {
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
+		WorkSpacesActions.BatchGetAgentEnforcedPolicy,
+		WorkSpacesActions.BatchGetAgentRuntime,
+		WorkSpacesActions.BatchGetAgenticConnector,
+		WorkSpacesActions.BatchGetAgenticContextMetadata,
+		WorkSpacesActions.BatchGetAgenticPersonaConfiguration,
+		WorkSpacesActions.BatchGetModel,
+		WorkSpacesActions.BatchGetWorkspaceEnforcedPolicy,
 		WorkSpacesActions.DescribeAccount,
 		WorkSpacesActions.DescribeAccountModifications,
 		WorkSpacesActions.DescribeClientBranding,
@@ -297,6 +408,9 @@ export class WorkSpacesActions {
 		WorkSpacesActions.DescribeWorkspaceImagePermissions,
 		WorkSpacesActions.DescribeWorkspacesConnectionStatus,
 		WorkSpacesActions.actionGetAccountLink,
+		WorkSpacesActions.actionGetAgenticAccountSetup,
+		WorkSpacesActions.actionGetAgenticContext,
+		WorkSpacesActions.actionGetAgenticWorkspaceConfiguration,
 		WorkSpacesActions.actionGetTroubleshootingRecommendation,
 		WorkSpacesActions.actionGetWorkspaceProactiveRecommendation,
 		WorkSpacesActions.InvokeTroubleshootingInvestigation,
@@ -307,12 +421,21 @@ export class WorkSpacesActions {
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
 		WorkSpacesActions.AcceptAccountLinkInvitation,
+		WorkSpacesActions.AssociateAccountModels,
+		WorkSpacesActions.AssociateAgentEnforcedPolicy,
 		WorkSpacesActions.AssociateConnectionAlias,
 		WorkSpacesActions.AssociateIpGroups,
+		WorkSpacesActions.AssociateWorkspaceAgenticConnectors,
+		WorkSpacesActions.AssociateWorkspaceAgenticContexts,
 		WorkSpacesActions.AssociateWorkspaceApplication,
+		WorkSpacesActions.AssociateWorkspaceEnforcedPolicy,
+		WorkSpacesActions.AssociateWorkspaceModels,
 		WorkSpacesActions.AuthorizeIpRules,
 		WorkSpacesActions.CopyWorkspaceImage,
 		WorkSpacesActions.CreateAccountLinkInvitation,
+		WorkSpacesActions.CreateAgentEnforcedPolicy,
+		WorkSpacesActions.CreateAgenticContext,
+		WorkSpacesActions.CreateAgenticPersonaConfiguration,
 		WorkSpacesActions.CreateConnectClientAddIn,
 		WorkSpacesActions.CreateConnectionAlias,
 		WorkSpacesActions.CreateIpGroup,
@@ -320,22 +443,31 @@ export class WorkSpacesActions {
 		WorkSpacesActions.CreateStandbyWorkspaces,
 		WorkSpacesActions.CreateUpdatedWorkspaceImage,
 		WorkSpacesActions.CreateWorkspaceBundle,
+		WorkSpacesActions.CreateWorkspaceEnforcedPolicy,
 		WorkSpacesActions.CreateWorkspaceImage,
 		WorkSpacesActions.CreateWorkspaces,
 		WorkSpacesActions.CreateWorkspacesPool,
 		WorkSpacesActions.DeleteAccountLinkInvitation,
+		WorkSpacesActions.DeleteAgentEnforcedPolicy,
+		WorkSpacesActions.DeleteAgenticContext,
+		WorkSpacesActions.DeleteAgenticPersonaConfiguration,
 		WorkSpacesActions.DeleteClientBranding,
 		WorkSpacesActions.DeleteConnectClientAddIn,
 		WorkSpacesActions.DeleteConnectionAlias,
 		WorkSpacesActions.DeleteIpGroup,
 		WorkSpacesActions.DeleteRootClientCertificate,
 		WorkSpacesActions.DeleteWorkspaceBundle,
+		WorkSpacesActions.DeleteWorkspaceEnforcedPolicy,
 		WorkSpacesActions.DeleteWorkspaceImage,
 		WorkSpacesActions.DeployWorkspaceApplications,
 		WorkSpacesActions.DeregisterWorkspaceDirectory,
+		WorkSpacesActions.DisassociateAccountModels,
 		WorkSpacesActions.DisassociateConnectionAlias,
 		WorkSpacesActions.DisassociateIpGroups,
+		WorkSpacesActions.DisassociateWorkspaceAgenticConnectors,
+		WorkSpacesActions.DisassociateWorkspaceAgenticContexts,
 		WorkSpacesActions.DisassociateWorkspaceApplication,
+		WorkSpacesActions.DisassociateWorkspaceModels,
 		WorkSpacesActions.ImportClientBranding,
 		WorkSpacesActions.ImportCustomWorkspaceImage,
 		WorkSpacesActions.ImportWorkspaceImage,
@@ -358,6 +490,7 @@ export class WorkSpacesActions {
 		WorkSpacesActions.RejectAccountLinkInvitation,
 		WorkSpacesActions.RestoreWorkspace,
 		WorkSpacesActions.RevokeIpRules,
+		WorkSpacesActions.StartAgenticAccountSetup,
 		WorkSpacesActions.StartWorkspaces,
 		WorkSpacesActions.StartWorkspacesPool,
 		WorkSpacesActions.StopWorkspaces,
@@ -366,6 +499,7 @@ export class WorkSpacesActions {
 		WorkSpacesActions.TerminateWorkspaces,
 		WorkSpacesActions.TerminateWorkspacesPool,
 		WorkSpacesActions.TerminateWorkspacesPoolSession,
+		WorkSpacesActions.UpdateAgenticConnectorActivationStatus,
 		WorkSpacesActions.UpdateConnectClientAddIn,
 		WorkSpacesActions.UpdateConsent,
 		WorkSpacesActions.UpdateRootClientCertificate,
@@ -390,10 +524,18 @@ export class WorkSpacesActions {
 		WorkSpacesActions.DescribeWorkspacesPools,
 		WorkSpacesActions.DirectoryAccessManagement,
 		WorkSpacesActions.ListAccountLinks,
+		WorkSpacesActions.ListAccountModels,
+		WorkSpacesActions.ListAgentEnforcedPolicies,
+		WorkSpacesActions.ListAgenticConnectors,
+		WorkSpacesActions.ListAgenticContexts,
+		WorkSpacesActions.ListAgenticPersonaConfigurations,
 		WorkSpacesActions.ListAvailableManagementCidrRanges,
+		WorkSpacesActions.ListSupportedModels,
+		WorkSpacesActions.ListWorkspaceEnforcedPolicies,
 	];
 	/** All permission-management-level actions. */
 	static readonly AllPermissionManagementActions: string[] = [
+		WorkSpacesActions.AllowVendedLogDeliveryForResource,
 		WorkSpacesActions.ModifySelfservicePermissions,
 		WorkSpacesActions.UpdateConnectionAliasPermission,
 		WorkSpacesActions.UpdateWorkspaceImagePermission,
@@ -403,6 +545,118 @@ export class WorkSpacesActions {
 		WorkSpacesActions.CreateTags,
 		WorkSpacesActions.DeleteTags,
 	];
+}
+
+/**
+ * Properties for building a account ARN.
+ */
+export interface WorkSpacesAccountArnProps {
+	/** The AccountId component of the ARN. */
+	readonly accountId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a account ARN.
+ */
+export interface WorkSpacesAccountArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The AccountId component. */
+	readonly accountId: string;
+}
+
+/**
+ * Properties for building a agentenforcedpolicy ARN.
+ */
+export interface WorkSpacesAgentenforcedpolicyArnProps {
+	/** The AgentEnforcedPolicyId component of the ARN. */
+	readonly agentEnforcedPolicyId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a agentenforcedpolicy ARN.
+ */
+export interface WorkSpacesAgentenforcedpolicyArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The AgentEnforcedPolicyId component. */
+	readonly agentEnforcedPolicyId: string;
+}
+
+/**
+ * Properties for building a agenticcontext ARN.
+ */
+export interface WorkSpacesAgenticcontextArnProps {
+	/** The AgenticContextId component of the ARN. */
+	readonly agenticContextId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a agenticcontext ARN.
+ */
+export interface WorkSpacesAgenticcontextArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The AgenticContextId component. */
+	readonly agenticContextId: string;
+}
+
+/**
+ * Properties for building a agenticpersonaconfiguration ARN.
+ */
+export interface WorkSpacesAgenticpersonaconfigurationArnProps {
+	/** The AgenticPersonaConfigurationId component of the ARN. */
+	readonly agenticPersonaConfigurationId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a agenticpersonaconfiguration ARN.
+ */
+export interface WorkSpacesAgenticpersonaconfigurationArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The AgenticPersonaConfigurationId component. */
+	readonly agenticPersonaConfigurationId: string;
 }
 
 /**
@@ -546,6 +800,34 @@ export interface WorkSpacesWorkspacebundleArnComponents {
 }
 
 /**
+ * Properties for building a workspaceenforcedpolicy ARN.
+ */
+export interface WorkSpacesWorkspaceenforcedpolicyArnProps {
+	/** The WorkspaceEnforcedPolicyId component of the ARN. */
+	readonly workspaceEnforcedPolicyId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a workspaceenforcedpolicy ARN.
+ */
+export interface WorkSpacesWorkspaceenforcedpolicyArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The WorkspaceEnforcedPolicyId component. */
+	readonly workspaceEnforcedPolicyId: string;
+}
+
+/**
  * Properties for building a workspaceid ARN.
  */
 export interface WorkSpacesWorkspaceidArnProps {
@@ -657,6 +939,14 @@ export interface WorkSpacesWorkspacespoolArnComponents {
 	readonly poolId: string;
 }
 
+const AccountArnRegex =
+	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):account\/(?<accountId>[^:/?]+)$/;
+const AgentenforcedpolicyArnRegex =
+	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):agent-enforced-policy\/(?<agentEnforcedPolicyId>[^:/?]+)$/;
+const AgenticcontextArnRegex =
+	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):agenticcontext\/(?<agenticContextId>[^:/?]+)$/;
+const AgenticpersonaconfigurationArnRegex =
+	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):agenticpersonaconfiguration\/(?<agenticPersonaConfigurationId>[^:/?]+)$/;
 const CertificateidArnRegex =
 	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):workspacecertificate\/(?<certificateId>[^:/?]+)$/;
 const ConnectionaliasArnRegex =
@@ -667,6 +957,8 @@ const WorkspaceapplicationArnRegex =
 	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):workspaceapplication\/(?<workSpaceApplicationId>[^:/?]+)$/;
 const WorkspacebundleArnRegex =
 	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):workspacebundle\/(?<bundleId>[^:/?]+)$/;
+const WorkspaceenforcedpolicyArnRegex =
+	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):workspace-enforced-policy\/(?<workspaceEnforcedPolicyId>[^:/?]+)$/;
 const WorkspaceidArnRegex =
 	/^arn:(?<partition>[^:]+):workspaces:(?<region>[^:]*):(?<account>[^:]*):workspace\/(?<workspaceId>[^:/?]+)$/;
 const WorkspaceimageArnRegex =
@@ -680,6 +972,141 @@ const WorkspacespoolArnRegex =
  * ARN builders, validators, and parsers for workspaces resources.
  */
 export class WorkSpacesResources {
+	/**
+	 * Builds an ARN for the account resource.
+	 */
+	static account(props: WorkSpacesAccountArnProps): string {
+		return `arn:${props.partition ?? "aws"}:workspaces:${props.region ?? "*"}:${props.account ?? "*"}:account/${props.accountId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the account resource.
+	 */
+	static isValidAccountArn(arn: string): boolean {
+		return AccountArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a account ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAccountArn(arn: string): WorkSpacesAccountArnComponents {
+		const match = AccountArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid account ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			accountId: match.groups!.accountId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the agentenforcedpolicy resource.
+	 */
+	static agentenforcedpolicy(
+		props: WorkSpacesAgentenforcedpolicyArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:workspaces:${props.region ?? "*"}:${props.account ?? "*"}:agent-enforced-policy/${props.agentEnforcedPolicyId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the agentenforcedpolicy resource.
+	 */
+	static isValidAgentenforcedpolicyArn(arn: string): boolean {
+		return AgentenforcedpolicyArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a agentenforcedpolicy ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAgentenforcedpolicyArn(
+		arn: string,
+	): WorkSpacesAgentenforcedpolicyArnComponents {
+		const match = AgentenforcedpolicyArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid agentenforcedpolicy ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			agentEnforcedPolicyId: match.groups!.agentEnforcedPolicyId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the agenticcontext resource.
+	 */
+	static agenticcontext(props: WorkSpacesAgenticcontextArnProps): string {
+		return `arn:${props.partition ?? "aws"}:workspaces:${props.region ?? "*"}:${props.account ?? "*"}:agenticcontext/${props.agenticContextId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the agenticcontext resource.
+	 */
+	static isValidAgenticcontextArn(arn: string): boolean {
+		return AgenticcontextArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a agenticcontext ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAgenticcontextArn(
+		arn: string,
+	): WorkSpacesAgenticcontextArnComponents {
+		const match = AgenticcontextArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid agenticcontext ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			agenticContextId: match.groups!.agenticContextId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the agenticpersonaconfiguration resource.
+	 */
+	static agenticpersonaconfiguration(
+		props: WorkSpacesAgenticpersonaconfigurationArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:workspaces:${props.region ?? "*"}:${props.account ?? "*"}:agenticpersonaconfiguration/${props.agenticPersonaConfigurationId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the agenticpersonaconfiguration resource.
+	 */
+	static isValidAgenticpersonaconfigurationArn(arn: string): boolean {
+		return AgenticpersonaconfigurationArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a agenticpersonaconfiguration ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAgenticpersonaconfigurationArn(
+		arn: string,
+	): WorkSpacesAgenticpersonaconfigurationArnComponents {
+		const match = AgenticpersonaconfigurationArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid agenticpersonaconfiguration ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			agenticPersonaConfigurationId:
+				match.groups!.agenticPersonaConfigurationId,
+		};
+	}
+
 	/**
 	 * Builds an ARN for the certificateid resource.
 	 */
@@ -846,6 +1273,41 @@ export class WorkSpacesResources {
 	}
 
 	/**
+	 * Builds an ARN for the workspaceenforcedpolicy resource.
+	 */
+	static workspaceenforcedpolicy(
+		props: WorkSpacesWorkspaceenforcedpolicyArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:workspaces:${props.region ?? "*"}:${props.account ?? "*"}:workspace-enforced-policy/${props.workspaceEnforcedPolicyId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the workspaceenforcedpolicy resource.
+	 */
+	static isValidWorkspaceenforcedpolicyArn(arn: string): boolean {
+		return WorkspaceenforcedpolicyArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a workspaceenforcedpolicy ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseWorkspaceenforcedpolicyArn(
+		arn: string,
+	): WorkSpacesWorkspaceenforcedpolicyArnComponents {
+		const match = WorkspaceenforcedpolicyArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid workspaceenforcedpolicy ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			workspaceEnforcedPolicyId: match.groups!.workspaceEnforcedPolicyId,
+		};
+	}
+
+	/**
 	 * Builds an ARN for the workspaceid resource.
 	 */
 	static workspaceid(props: WorkSpacesWorkspaceidArnProps): string {
@@ -984,6 +1446,14 @@ export class WorkSpacesOperations {
 	static readonly AcceptAccountLinkInvitation: string[] = [
 		"workspaces:AcceptAccountLinkInvitation",
 	];
+	/** IAM actions required for the AssociateAccountModels API call. */
+	static readonly AssociateAccountModels: string[] = [
+		"workspaces:AssociateAccountModels",
+	];
+	/** IAM actions required for the AssociateAgentEnforcedPolicy API call. */
+	static readonly AssociateAgentEnforcedPolicy: string[] = [
+		"workspaces:AssociateAgentEnforcedPolicy",
+	];
 	/** IAM actions required for the AssociateConnectionAlias API call. */
 	static readonly AssociateConnectionAlias: string[] = [
 		"workspaces:AssociateConnectionAlias",
@@ -992,14 +1462,56 @@ export class WorkSpacesOperations {
 	static readonly AssociateIpGroups: string[] = [
 		"workspaces:AssociateIpGroups",
 	];
+	/** IAM actions required for the AssociateWorkspaceAgenticConnectors API call. */
+	static readonly AssociateWorkspaceAgenticConnectors: string[] = [
+		"workspaces:AssociateWorkspaceAgenticConnectors",
+	];
+	/** IAM actions required for the AssociateWorkspaceAgenticContexts API call. */
+	static readonly AssociateWorkspaceAgenticContexts: string[] = [
+		"workspaces:AssociateWorkspaceAgenticContexts",
+	];
 	/** IAM actions required for the AssociateWorkspaceApplication API call. */
 	static readonly AssociateWorkspaceApplication: string[] = [
 		"workspaces:AssociateWorkspaceApplication",
+	];
+	/** IAM actions required for the AssociateWorkspaceEnforcedPolicy API call. */
+	static readonly AssociateWorkspaceEnforcedPolicy: string[] = [
+		"workspaces:AssociateWorkspaceEnforcedPolicy",
+	];
+	/** IAM actions required for the AssociateWorkspaceModels API call. */
+	static readonly AssociateWorkspaceModels: string[] = [
+		"workspaces:AssociateWorkspaceModels",
 	];
 	/** IAM actions required for the AuthorizeIpRules API call. */
 	static readonly AuthorizeIpRules: string[] = [
 		"workspaces:AuthorizeIpRules",
 		"workspaces:UpdateRulesOfIpGroup",
+	];
+	/** IAM actions required for the BatchGetAgentEnforcedPolicy API call. */
+	static readonly BatchGetAgentEnforcedPolicy: string[] = [
+		"workspaces:BatchGetAgentEnforcedPolicy",
+	];
+	/** IAM actions required for the BatchGetAgentRuntime API call. */
+	static readonly BatchGetAgentRuntime: string[] = [
+		"workspaces:BatchGetAgentRuntime",
+	];
+	/** IAM actions required for the BatchGetAgenticConnector API call. */
+	static readonly BatchGetAgenticConnector: string[] = [
+		"workspaces:BatchGetAgenticConnector",
+	];
+	/** IAM actions required for the BatchGetAgenticContextMetadata API call. */
+	static readonly BatchGetAgenticContextMetadata: string[] = [
+		"workspaces:BatchGetAgenticContextMetadata",
+	];
+	/** IAM actions required for the BatchGetAgenticPersonaConfiguration API call. */
+	static readonly BatchGetAgenticPersonaConfiguration: string[] = [
+		"workspaces:BatchGetAgenticPersonaConfiguration",
+	];
+	/** IAM actions required for the BatchGetModel API call. */
+	static readonly BatchGetModel: string[] = ["workspaces:BatchGetModel"];
+	/** IAM actions required for the BatchGetWorkspaceEnforcedPolicy API call. */
+	static readonly BatchGetWorkspaceEnforcedPolicy: string[] = [
+		"workspaces:BatchGetWorkspaceEnforcedPolicy",
 	];
 	/** IAM actions required for the CopyWorkspaceImage API call. */
 	static readonly CopyWorkspaceImage: string[] = [
@@ -1010,6 +1522,18 @@ export class WorkSpacesOperations {
 	/** IAM actions required for the CreateAccountLinkInvitation API call. */
 	static readonly CreateAccountLinkInvitation: string[] = [
 		"workspaces:CreateAccountLinkInvitation",
+	];
+	/** IAM actions required for the CreateAgentEnforcedPolicy API call. */
+	static readonly CreateAgentEnforcedPolicy: string[] = [
+		"workspaces:CreateAgentEnforcedPolicy",
+	];
+	/** IAM actions required for the CreateAgenticContext API call. */
+	static readonly CreateAgenticContext: string[] = [
+		"workspaces:CreateAgenticContext",
+	];
+	/** IAM actions required for the CreateAgenticPersonaConfiguration API call. */
+	static readonly CreateAgenticPersonaConfiguration: string[] = [
+		"workspaces:CreateAgenticPersonaConfiguration",
 	];
 	/** IAM actions required for the CreateConnectClientAddIn API call. */
 	static readonly CreateConnectClientAddIn: string[] = [
@@ -1043,6 +1567,10 @@ export class WorkSpacesOperations {
 		"workspaces:CreateTags",
 		"workspaces:CreateWorkspaceBundle",
 	];
+	/** IAM actions required for the CreateWorkspaceEnforcedPolicy API call. */
+	static readonly CreateWorkspaceEnforcedPolicy: string[] = [
+		"workspaces:CreateWorkspaceEnforcedPolicy",
+	];
 	/** IAM actions required for the CreateWorkspaceImage API call. */
 	static readonly CreateWorkspaceImage: string[] = [
 		"workspaces:CreateTags",
@@ -1061,6 +1589,18 @@ export class WorkSpacesOperations {
 	/** IAM actions required for the DeleteAccountLinkInvitation API call. */
 	static readonly DeleteAccountLinkInvitation: string[] = [
 		"workspaces:DeleteAccountLinkInvitation",
+	];
+	/** IAM actions required for the DeleteAgentEnforcedPolicy API call. */
+	static readonly DeleteAgentEnforcedPolicy: string[] = [
+		"workspaces:DeleteAgentEnforcedPolicy",
+	];
+	/** IAM actions required for the DeleteAgenticContext API call. */
+	static readonly DeleteAgenticContext: string[] = [
+		"workspaces:DeleteAgenticContext",
+	];
+	/** IAM actions required for the DeleteAgenticPersonaConfiguration API call. */
+	static readonly DeleteAgenticPersonaConfiguration: string[] = [
+		"workspaces:DeleteAgenticPersonaConfiguration",
 	];
 	/** IAM actions required for the DeleteClientBranding API call. */
 	static readonly DeleteClientBranding: string[] = [
@@ -1081,6 +1621,10 @@ export class WorkSpacesOperations {
 	/** IAM actions required for the DeleteWorkspaceBundle API call. */
 	static readonly DeleteWorkspaceBundle: string[] = [
 		"workspaces:DeleteWorkspaceBundle",
+	];
+	/** IAM actions required for the DeleteWorkspaceEnforcedPolicy API call. */
+	static readonly DeleteWorkspaceEnforcedPolicy: string[] = [
+		"workspaces:DeleteWorkspaceEnforcedPolicy",
 	];
 	/** IAM actions required for the DeleteWorkspaceImage API call. */
 	static readonly DeleteWorkspaceImage: string[] = [
@@ -1184,6 +1728,10 @@ export class WorkSpacesOperations {
 	static readonly DescribeWorkspacesPools: string[] = [
 		"workspaces:DescribeWorkspacesPools",
 	];
+	/** IAM actions required for the DisassociateAccountModels API call. */
+	static readonly DisassociateAccountModels: string[] = [
+		"workspaces:DisassociateAccountModels",
+	];
 	/** IAM actions required for the DisassociateConnectionAlias API call. */
 	static readonly DisassociateConnectionAlias: string[] = [
 		"workspaces:DisassociateConnectionAlias",
@@ -1192,12 +1740,36 @@ export class WorkSpacesOperations {
 	static readonly DisassociateIpGroups: string[] = [
 		"workspaces:DisassociateIpGroups",
 	];
+	/** IAM actions required for the DisassociateWorkspaceAgenticConnectors API call. */
+	static readonly DisassociateWorkspaceAgenticConnectors: string[] = [
+		"workspaces:DisassociateWorkspaceAgenticConnectors",
+	];
+	/** IAM actions required for the DisassociateWorkspaceAgenticContexts API call. */
+	static readonly DisassociateWorkspaceAgenticContexts: string[] = [
+		"workspaces:DisassociateWorkspaceAgenticContexts",
+	];
 	/** IAM actions required for the DisassociateWorkspaceApplication API call. */
 	static readonly DisassociateWorkspaceApplication: string[] = [
 		"workspaces:DisassociateWorkspaceApplication",
 	];
+	/** IAM actions required for the DisassociateWorkspaceModels API call. */
+	static readonly DisassociateWorkspaceModels: string[] = [
+		"workspaces:DisassociateWorkspaceModels",
+	];
 	/** IAM actions required for the GetAccountLink API call. */
 	static readonly opGetAccountLink: string[] = ["workspaces:GetAccountLink"];
+	/** IAM actions required for the GetAgenticAccountSetup API call. */
+	static readonly opGetAgenticAccountSetup: string[] = [
+		"workspaces:GetAgenticAccountSetup",
+	];
+	/** IAM actions required for the GetAgenticContext API call. */
+	static readonly opGetAgenticContext: string[] = [
+		"workspaces:GetAgenticContext",
+	];
+	/** IAM actions required for the GetAgenticWorkspaceConfiguration API call. */
+	static readonly opGetAgenticWorkspaceConfiguration: string[] = [
+		"workspaces:GetAgenticWorkspaceConfiguration",
+	];
 	/** IAM actions required for the ImportClientBranding API call. */
 	static readonly ImportClientBranding: string[] = [
 		"workspaces:ImportClientBranding",
@@ -1214,9 +1786,37 @@ export class WorkSpacesOperations {
 	];
 	/** IAM actions required for the ListAccountLinks API call. */
 	static readonly ListAccountLinks: string[] = ["workspaces:ListAccountLinks"];
+	/** IAM actions required for the ListAccountModels API call. */
+	static readonly ListAccountModels: string[] = [
+		"workspaces:ListAccountModels",
+	];
+	/** IAM actions required for the ListAgentEnforcedPolicies API call. */
+	static readonly ListAgentEnforcedPolicies: string[] = [
+		"workspaces:ListAgentEnforcedPolicies",
+	];
+	/** IAM actions required for the ListAgenticConnectors API call. */
+	static readonly ListAgenticConnectors: string[] = [
+		"workspaces:ListAgenticConnectors",
+	];
+	/** IAM actions required for the ListAgenticContexts API call. */
+	static readonly ListAgenticContexts: string[] = [
+		"workspaces:ListAgenticContexts",
+	];
+	/** IAM actions required for the ListAgenticPersonaConfigurations API call. */
+	static readonly ListAgenticPersonaConfigurations: string[] = [
+		"workspaces:ListAgenticPersonaConfigurations",
+	];
 	/** IAM actions required for the ListAvailableManagementCidrRanges API call. */
 	static readonly ListAvailableManagementCidrRanges: string[] = [
 		"workspaces:ListAvailableManagementCidrRanges",
+	];
+	/** IAM actions required for the ListSupportedModels API call. */
+	static readonly ListSupportedModels: string[] = [
+		"workspaces:ListSupportedModels",
+	];
+	/** IAM actions required for the ListWorkspaceEnforcedPolicies API call. */
+	static readonly ListWorkspaceEnforcedPolicies: string[] = [
+		"workspaces:ListWorkspaceEnforcedPolicies",
 	];
 	/** IAM actions required for the MigrateWorkspace API call. */
 	static readonly MigrateWorkspace: string[] = ["workspaces:MigrateWorkspace"];
@@ -1285,6 +1885,10 @@ export class WorkSpacesOperations {
 		"workspaces:RevokeIpRules",
 		"workspaces:UpdateRulesOfIpGroup",
 	];
+	/** IAM actions required for the StartAgenticAccountSetup API call. */
+	static readonly StartAgenticAccountSetup: string[] = [
+		"workspaces:StartAgenticAccountSetup",
+	];
 	/** IAM actions required for the StartWorkspaces API call. */
 	static readonly StartWorkspaces: string[] = ["workspaces:StartWorkspaces"];
 	/** IAM actions required for the StartWorkspacesPool API call. */
@@ -1308,6 +1912,10 @@ export class WorkSpacesOperations {
 	/** IAM actions required for the TerminateWorkspacesPoolSession API call. */
 	static readonly TerminateWorkspacesPoolSession: string[] = [
 		"workspaces:TerminateWorkspacesPoolSession",
+	];
+	/** IAM actions required for the UpdateAgenticConnectorActivationStatus API call. */
+	static readonly UpdateAgenticConnectorActivationStatus: string[] = [
+		"workspaces:UpdateAgenticConnectorActivationStatus",
 	];
 	/** IAM actions required for the UpdateConnectClientAddIn API call. */
 	static readonly UpdateConnectClientAddIn: string[] = [
@@ -1345,6 +1953,21 @@ export class WorkSpacesConditions {
 	static readonly AssociateWorkspaceApplicationConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 	];
+	/** Condition keys applicable to the CreateAgentEnforcedPolicy action. */
+	static readonly CreateAgentEnforcedPolicyConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateAgenticContext action. */
+	static readonly CreateAgenticContextConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateAgenticPersonaConfiguration action. */
+	static readonly CreateAgenticPersonaConfigurationConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the CreateConnectionAlias action. */
 	static readonly CreateConnectionAliasConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -1357,6 +1980,11 @@ export class WorkSpacesConditions {
 	];
 	/** Condition keys applicable to the CreateTags action. */
 	static readonly CreateTagsConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateWorkspaceEnforcedPolicy action. */
+	static readonly CreateWorkspaceEnforcedPolicyConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];

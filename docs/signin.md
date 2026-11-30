@@ -1054,6 +1054,7 @@ new signin.SigninConditions()
 
 | **Name** | **Description** |
 | --- | --- |
+| <code><a href="#@cdk_utils/iam.signin.SigninConditions.maxSigninSessionDuration">maxSigninSessionDuration</a></code> | Generates a condition block for `signin:MaxSigninSessionDuration`. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.oAuthClientAuthentication">oAuthClientAuthentication</a></code> | Generates a condition block for `signin:OAuthClientAuthentication`. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.oAuthClientId">oAuthClientId</a></code> | Generates a condition block for `signin:OAuthClientId`. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.oAuthGrantType">oAuthGrantType</a></code> | Generates a condition block for `signin:OAuthGrantType`. |
@@ -1061,6 +1062,22 @@ new signin.SigninConditions()
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.oAuthTokenType">oAuthTokenType</a></code> | Generates a condition block for `signin:OAuthTokenType`. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.principalARN">principalARN</a></code> | Generates a condition block for `signin:PrincipalArn`. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.putSignInDurationBlock">putSignInDurationBlock</a></code> | Generates a condition block for `signin:PutSignInDurationBlock`. |
+
+---
+
+##### `maxSigninSessionDuration` <a name="maxSigninSessionDuration" id="@cdk_utils/iam.signin.SigninConditions.maxSigninSessionDuration"></a>
+
+```typescript
+import { signin } from '@cdk_utils/iam'
+
+signin.SigninConditions.maxSigninSessionDuration(value: number)
+```
+
+Generates a condition block for `signin:MaxSigninSessionDuration`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.signin.SigninConditions.maxSigninSessionDuration.parameter.value"></a>
+
+- *Type:* number
 
 ---
 
@@ -1185,6 +1202,7 @@ Generates a condition block for `signin:PutSignInDurationBlock`.
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.CreateOAuth2PublicClientConditionKeys">CreateOAuth2PublicClientConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateOAuth2PublicClient action. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.CreateOAuth2TokenConditionKeys">CreateOAuth2TokenConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateOAuth2Token action. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.IntrospectOAuth2TokenConditionKeys">IntrospectOAuth2TokenConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the IntrospectOAuth2Token action. |
+| <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.MAX_SIGNIN_SESSION_DURATION">MAX_SIGNIN_SESSION_DURATION</a></code> | <code>string</code> | Condition key: signin:MaxSigninSessionDuration (Numeric). |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.O_AUTH_CLIENT_AUTHENTICATION">O_AUTH_CLIENT_AUTHENTICATION</a></code> | <code>string</code> | Condition key: signin:OAuthClientAuthentication (String). |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.O_AUTH_CLIENT_ID">O_AUTH_CLIENT_ID</a></code> | <code>string</code> | Condition key: signin:OAuthClientId (String). |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.O_AUTH_GRANT_TYPE">O_AUTH_GRANT_TYPE</a></code> | <code>string</code> | Condition key: signin:OAuthGrantType (String). |
@@ -1241,6 +1259,18 @@ public readonly IntrospectOAuth2TokenConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the IntrospectOAuth2Token action.
+
+---
+
+##### `MAX_SIGNIN_SESSION_DURATION`<sup>Required</sup> <a name="MAX_SIGNIN_SESSION_DURATION" id="@cdk_utils/iam.signin.SigninConditions.property.MAX_SIGNIN_SESSION_DURATION"></a>
+
+```typescript
+public readonly MAX_SIGNIN_SESSION_DURATION: string;
+```
+
+- *Type:* string
+
+Condition key: signin:MaxSigninSessionDuration (Numeric).
 
 ---
 

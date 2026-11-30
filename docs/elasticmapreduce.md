@@ -805,6 +805,7 @@ new elasticmapreduce.ElasticmapreduceActions()
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.actionGetSession">actionGetSession</a></code> | <code>string</code> | [Read] elasticmapreduce:GetSession. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.actionGetSessionEndpoint">actionGetSessionEndpoint</a></code> | <code>string</code> | [Write] elasticmapreduce:GetSessionEndpoint. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.actionGetStudioSessionMapping">actionGetStudioSessionMapping</a></code> | <code>string</code> | [Read] elasticmapreduce:GetStudioSessionMapping. |
+| <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.actionGetSystemTablesConfiguration">actionGetSystemTablesConfiguration</a></code> | <code>string</code> | [Read] elasticmapreduce:GetSystemTablesConfiguration. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.actionSetKeepJobFlowAliveWhenNoSteps">actionSetKeepJobFlowAliveWhenNoSteps</a></code> | <code>string</code> | [Write] elasticmapreduce:SetKeepJobFlowAliveWhenNoSteps. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.actionSetTerminationProtection">actionSetTerminationProtection</a></code> | <code>string</code> | [Write] elasticmapreduce:SetTerminationProtection. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.actionSetUnhealthyNodeReplacement">actionSetUnhealthyNodeReplacement</a></code> | <code>string</code> | [Write] elasticmapreduce:SetUnhealthyNodeReplacement. |
@@ -869,6 +870,7 @@ new elasticmapreduce.ElasticmapreduceActions()
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.PutAutoTerminationPolicy">PutAutoTerminationPolicy</a></code> | <code>string</code> | [Write] elasticmapreduce:PutAutoTerminationPolicy. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.PutBlockPublicAccessConfiguration">PutBlockPublicAccessConfiguration</a></code> | <code>string</code> | [PermissionManagement] elasticmapreduce:PutBlockPublicAccessConfiguration. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.PutManagedScalingPolicy">PutManagedScalingPolicy</a></code> | <code>string</code> | [Write] elasticmapreduce:PutManagedScalingPolicy. |
+| <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.PutSystemTablesConfiguration">PutSystemTablesConfiguration</a></code> | <code>string</code> | [Write] elasticmapreduce:PutSystemTablesConfiguration. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.PutWorkspaceAccess">PutWorkspaceAccess</a></code> | <code>string</code> | [PermissionManagement] elasticmapreduce:PutWorkspaceAccess. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.RemoveAutoScalingPolicy">RemoveAutoScalingPolicy</a></code> | <code>string</code> | [Write] elasticmapreduce:RemoveAutoScalingPolicy. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.RemoveAutoTerminationPolicy">RemoveAutoTerminationPolicy</a></code> | <code>string</code> | [Write] elasticmapreduce:RemoveAutoTerminationPolicy. |
@@ -1009,6 +1011,18 @@ public readonly actionGetStudioSessionMapping: string;
 - *Type:* string
 
 [Read] elasticmapreduce:GetStudioSessionMapping.
+
+---
+
+##### `actionGetSystemTablesConfiguration`<sup>Required</sup> <a name="actionGetSystemTablesConfiguration" id="@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.actionGetSystemTablesConfiguration"></a>
+
+```typescript
+public readonly actionGetSystemTablesConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] elasticmapreduce:GetSystemTablesConfiguration.
 
 ---
 
@@ -1780,6 +1794,18 @@ public readonly PutManagedScalingPolicy: string;
 
 ---
 
+##### `PutSystemTablesConfiguration`<sup>Required</sup> <a name="PutSystemTablesConfiguration" id="@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.PutSystemTablesConfiguration"></a>
+
+```typescript
+public readonly PutSystemTablesConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] elasticmapreduce:PutSystemTablesConfiguration.
+
+---
+
 ##### `PutWorkspaceAccess`<sup>Required</sup> <a name="PutWorkspaceAccess" id="@cdk_utils/iam.elasticmapreduce.ElasticmapreduceActions.property.PutWorkspaceAccess"></a>
 
 ```typescript
@@ -2398,6 +2424,7 @@ new elasticmapreduce.ElasticmapreduceOperations()
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opGetSession">opGetSession</a></code> | <code>string[]</code> | IAM actions required for the GetSession API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opGetSessionEndpoint">opGetSessionEndpoint</a></code> | <code>string[]</code> | IAM actions required for the GetSessionEndpoint API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opGetStudioSessionMapping">opGetStudioSessionMapping</a></code> | <code>string[]</code> | IAM actions required for the GetStudioSessionMapping API call. |
+| <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opGetSystemTablesConfiguration">opGetSystemTablesConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetSystemTablesConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opSetKeepJobFlowAliveWhenNoSteps">opSetKeepJobFlowAliveWhenNoSteps</a></code> | <code>string[]</code> | IAM actions required for the SetKeepJobFlowAliveWhenNoSteps API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opSetTerminationProtection">opSetTerminationProtection</a></code> | <code>string[]</code> | IAM actions required for the SetTerminationProtection API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opSetUnhealthyNodeReplacement">opSetUnhealthyNodeReplacement</a></code> | <code>string[]</code> | IAM actions required for the SetUnhealthyNodeReplacement API call. |
@@ -2406,6 +2433,7 @@ new elasticmapreduce.ElasticmapreduceOperations()
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.PutAutoTerminationPolicy">PutAutoTerminationPolicy</a></code> | <code>string[]</code> | IAM actions required for the PutAutoTerminationPolicy API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.PutBlockPublicAccessConfiguration">PutBlockPublicAccessConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutBlockPublicAccessConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.PutManagedScalingPolicy">PutManagedScalingPolicy</a></code> | <code>string[]</code> | IAM actions required for the PutManagedScalingPolicy API call. |
+| <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.PutSystemTablesConfiguration">PutSystemTablesConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutSystemTablesConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.RemoveAutoScalingPolicy">RemoveAutoScalingPolicy</a></code> | <code>string[]</code> | IAM actions required for the RemoveAutoScalingPolicy API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.RemoveAutoTerminationPolicy">RemoveAutoTerminationPolicy</a></code> | <code>string[]</code> | IAM actions required for the RemoveAutoTerminationPolicy API call. |
 | <code><a href="#@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.RemoveManagedScalingPolicy">RemoveManagedScalingPolicy</a></code> | <code>string[]</code> | IAM actions required for the RemoveManagedScalingPolicy API call. |
@@ -2961,6 +2989,18 @@ IAM actions required for the GetStudioSessionMapping API call.
 
 ---
 
+##### `opGetSystemTablesConfiguration`<sup>Required</sup> <a name="opGetSystemTablesConfiguration" id="@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opGetSystemTablesConfiguration"></a>
+
+```typescript
+public readonly opGetSystemTablesConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSystemTablesConfiguration API call.
+
+---
+
 ##### `opSetKeepJobFlowAliveWhenNoSteps`<sup>Required</sup> <a name="opSetKeepJobFlowAliveWhenNoSteps" id="@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.opSetKeepJobFlowAliveWhenNoSteps"></a>
 
 ```typescript
@@ -3054,6 +3094,18 @@ public readonly PutManagedScalingPolicy: string[];
 - *Type:* string[]
 
 IAM actions required for the PutManagedScalingPolicy API call.
+
+---
+
+##### `PutSystemTablesConfiguration`<sup>Required</sup> <a name="PutSystemTablesConfiguration" id="@cdk_utils/iam.elasticmapreduce.ElasticmapreduceOperations.property.PutSystemTablesConfiguration"></a>
+
+```typescript
+public readonly PutSystemTablesConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutSystemTablesConfiguration API call.
 
 ---
 

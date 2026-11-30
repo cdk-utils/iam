@@ -14,6 +14,10 @@ export class BackupStorageActions {
 
 	/** [Write] backup-storage:CommitBackupJob */
 	static readonly CommitBackupJob = "backup-storage:CommitBackupJob";
+	/** [Write] backup-storage:DeleteChunk */
+	static readonly DeleteChunk = "backup-storage:DeleteChunk";
+	/** [Write] backup-storage:DeleteObject */
+	static readonly DeleteObject = "backup-storage:DeleteObject";
 	/** [Write] backup-storage:DeleteObjects */
 	static readonly DeleteObjects = "backup-storage:DeleteObjects";
 	/** [Write] backup-storage:DescribeBackupJob */
@@ -22,6 +26,8 @@ export class BackupStorageActions {
 	static readonly actionGetBaseBackup = "backup-storage:GetBaseBackup";
 	/** [Write] backup-storage:GetChunk */
 	static readonly actionGetChunk = "backup-storage:GetChunk";
+	/** [Write] backup-storage:GetChunks */
+	static readonly actionGetChunks = "backup-storage:GetChunks";
 	/** [Write] backup-storage:GetIncrementalBaseBackup */
 	static readonly actionGetIncrementalBaseBackup =
 		"backup-storage:GetIncrementalBaseBackup";
@@ -29,6 +35,10 @@ export class BackupStorageActions {
 	static readonly actionGetObjectMetadata = "backup-storage:GetObjectMetadata";
 	/** [Write] backup-storage:ListChunks */
 	static readonly ListChunks = "backup-storage:ListChunks";
+	/** [Write] backup-storage:ListInProcessChunks */
+	static readonly ListInProcessChunks = "backup-storage:ListInProcessChunks";
+	/** [Write] backup-storage:ListInProcessObjects */
+	static readonly ListInProcessObjects = "backup-storage:ListInProcessObjects";
 	/** [Write] backup-storage:ListObjects */
 	static readonly ListObjects = "backup-storage:ListObjects";
 	/** [Write] backup-storage:MountCapsule */
@@ -37,6 +47,8 @@ export class BackupStorageActions {
 	static readonly NotifyObjectComplete = "backup-storage:NotifyObjectComplete";
 	/** [Write] backup-storage:PutChunk */
 	static readonly PutChunk = "backup-storage:PutChunk";
+	/** [Write] backup-storage:PutChunks */
+	static readonly PutChunks = "backup-storage:PutChunks";
 	/** [Write] backup-storage:PutObject */
 	static readonly PutObject = "backup-storage:PutObject";
 	/** [Write] backup-storage:StartObject */
@@ -49,17 +61,23 @@ export class BackupStorageActions {
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
 		BackupStorageActions.CommitBackupJob,
+		BackupStorageActions.DeleteChunk,
+		BackupStorageActions.DeleteObject,
 		BackupStorageActions.DeleteObjects,
 		BackupStorageActions.DescribeBackupJob,
 		BackupStorageActions.actionGetBaseBackup,
 		BackupStorageActions.actionGetChunk,
+		BackupStorageActions.actionGetChunks,
 		BackupStorageActions.actionGetIncrementalBaseBackup,
 		BackupStorageActions.actionGetObjectMetadata,
 		BackupStorageActions.ListChunks,
+		BackupStorageActions.ListInProcessChunks,
+		BackupStorageActions.ListInProcessObjects,
 		BackupStorageActions.ListObjects,
 		BackupStorageActions.MountCapsule,
 		BackupStorageActions.NotifyObjectComplete,
 		BackupStorageActions.PutChunk,
+		BackupStorageActions.PutChunks,
 		BackupStorageActions.PutObject,
 		BackupStorageActions.StartObject,
 		BackupStorageActions.UpdateObjectComplete,

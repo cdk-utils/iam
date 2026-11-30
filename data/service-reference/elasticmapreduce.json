@@ -824,6 +824,22 @@
       }
     },
     {
+      "Name": "GetSystemTablesConfiguration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "LinkRepository",
       "Annotations": {
         "Properties": {
@@ -1286,6 +1302,22 @@
           "Name": "cluster"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutSystemTablesConfiguration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -2305,6 +2337,22 @@
       ]
     },
     {
+      "Name": "GetSystemTablesConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSystemTablesConfiguration",
+          "Service": "elasticmapreduce"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "emr",
+          "Method": "get_system_tables_configuration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListBootstrapActions",
       "AuthorizedActions": [
         {
@@ -2620,6 +2668,22 @@
         {
           "Name": "emr",
           "Method": "put_managed_scaling_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutSystemTablesConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "PutSystemTablesConfiguration",
+          "Service": "elasticmapreduce"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "emr",
+          "Method": "put_system_tables_configuration",
           "Package": "Boto3"
         }
       ]

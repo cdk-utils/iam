@@ -3,6 +3,598 @@
 
 ## Structs <a name="Structs" id="Structs"></a>
 
+### WorkSpacesAccountArnComponents <a name="WorkSpacesAccountArnComponents" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents"></a>
+
+Parsed components of a account ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesAccountArnComponents: workspaces.WorkSpacesAccountArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.property.accountId">accountId</a></code> | <code>string</code> | The AccountId component. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `accountId`<sup>Required</sup> <a name="accountId" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.property.accountId"></a>
+
+```typescript
+public readonly accountId: string;
+```
+
+- *Type:* string
+
+The AccountId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### WorkSpacesAccountArnProps <a name="WorkSpacesAccountArnProps" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps"></a>
+
+Properties for building a account ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesAccountArnProps: workspaces.WorkSpacesAccountArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.property.accountId">accountId</a></code> | <code>string</code> | The AccountId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `accountId`<sup>Required</sup> <a name="accountId" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.property.accountId"></a>
+
+```typescript
+public readonly accountId: string;
+```
+
+- *Type:* string
+
+The AccountId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### WorkSpacesAgentenforcedpolicyArnComponents <a name="WorkSpacesAgentenforcedpolicyArnComponents" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents"></a>
+
+Parsed components of a agentenforcedpolicy ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesAgentenforcedpolicyArnComponents: workspaces.WorkSpacesAgentenforcedpolicyArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.property.agentEnforcedPolicyId">agentEnforcedPolicyId</a></code> | <code>string</code> | The AgentEnforcedPolicyId component. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `agentEnforcedPolicyId`<sup>Required</sup> <a name="agentEnforcedPolicyId" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.property.agentEnforcedPolicyId"></a>
+
+```typescript
+public readonly agentEnforcedPolicyId: string;
+```
+
+- *Type:* string
+
+The AgentEnforcedPolicyId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### WorkSpacesAgentenforcedpolicyArnProps <a name="WorkSpacesAgentenforcedpolicyArnProps" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps"></a>
+
+Properties for building a agentenforcedpolicy ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesAgentenforcedpolicyArnProps: workspaces.WorkSpacesAgentenforcedpolicyArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.property.agentEnforcedPolicyId">agentEnforcedPolicyId</a></code> | <code>string</code> | The AgentEnforcedPolicyId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `agentEnforcedPolicyId`<sup>Required</sup> <a name="agentEnforcedPolicyId" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.property.agentEnforcedPolicyId"></a>
+
+```typescript
+public readonly agentEnforcedPolicyId: string;
+```
+
+- *Type:* string
+
+The AgentEnforcedPolicyId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### WorkSpacesAgenticcontextArnComponents <a name="WorkSpacesAgenticcontextArnComponents" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents"></a>
+
+Parsed components of a agenticcontext ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesAgenticcontextArnComponents: workspaces.WorkSpacesAgenticcontextArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.property.agenticContextId">agenticContextId</a></code> | <code>string</code> | The AgenticContextId component. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `agenticContextId`<sup>Required</sup> <a name="agenticContextId" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.property.agenticContextId"></a>
+
+```typescript
+public readonly agenticContextId: string;
+```
+
+- *Type:* string
+
+The AgenticContextId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### WorkSpacesAgenticcontextArnProps <a name="WorkSpacesAgenticcontextArnProps" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps"></a>
+
+Properties for building a agenticcontext ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesAgenticcontextArnProps: workspaces.WorkSpacesAgenticcontextArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.property.agenticContextId">agenticContextId</a></code> | <code>string</code> | The AgenticContextId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `agenticContextId`<sup>Required</sup> <a name="agenticContextId" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.property.agenticContextId"></a>
+
+```typescript
+public readonly agenticContextId: string;
+```
+
+- *Type:* string
+
+The AgenticContextId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### WorkSpacesAgenticpersonaconfigurationArnComponents <a name="WorkSpacesAgenticpersonaconfigurationArnComponents" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents"></a>
+
+Parsed components of a agenticpersonaconfiguration ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesAgenticpersonaconfigurationArnComponents: workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.property.agenticPersonaConfigurationId">agenticPersonaConfigurationId</a></code> | <code>string</code> | The AgenticPersonaConfigurationId component. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `agenticPersonaConfigurationId`<sup>Required</sup> <a name="agenticPersonaConfigurationId" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.property.agenticPersonaConfigurationId"></a>
+
+```typescript
+public readonly agenticPersonaConfigurationId: string;
+```
+
+- *Type:* string
+
+The AgenticPersonaConfigurationId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### WorkSpacesAgenticpersonaconfigurationArnProps <a name="WorkSpacesAgenticpersonaconfigurationArnProps" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps"></a>
+
+Properties for building a agenticpersonaconfiguration ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesAgenticpersonaconfigurationArnProps: workspaces.WorkSpacesAgenticpersonaconfigurationArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.property.agenticPersonaConfigurationId">agenticPersonaConfigurationId</a></code> | <code>string</code> | The AgenticPersonaConfigurationId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `agenticPersonaConfigurationId`<sup>Required</sup> <a name="agenticPersonaConfigurationId" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.property.agenticPersonaConfigurationId"></a>
+
+```typescript
+public readonly agenticPersonaConfigurationId: string;
+```
+
+- *Type:* string
+
+The AgenticPersonaConfigurationId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### WorkSpacesCertificateidArnComponents <a name="WorkSpacesCertificateidArnComponents" id="@cdk_utils/iam.workspaces.WorkSpacesCertificateidArnComponents"></a>
 
 Parsed components of a certificateid ARN.
@@ -743,6 +1335,154 @@ Defaults to "*".
 
 ---
 
+### WorkSpacesWorkspaceenforcedpolicyArnComponents <a name="WorkSpacesWorkspaceenforcedpolicyArnComponents" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents"></a>
+
+Parsed components of a workspaceenforcedpolicy ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesWorkspaceenforcedpolicyArnComponents: workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.property.workspaceEnforcedPolicyId">workspaceEnforcedPolicyId</a></code> | <code>string</code> | The WorkspaceEnforcedPolicyId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `workspaceEnforcedPolicyId`<sup>Required</sup> <a name="workspaceEnforcedPolicyId" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnComponents.property.workspaceEnforcedPolicyId"></a>
+
+```typescript
+public readonly workspaceEnforcedPolicyId: string;
+```
+
+- *Type:* string
+
+The WorkspaceEnforcedPolicyId component.
+
+---
+
+### WorkSpacesWorkspaceenforcedpolicyArnProps <a name="WorkSpacesWorkspaceenforcedpolicyArnProps" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps"></a>
+
+Properties for building a workspaceenforcedpolicy ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.Initializer"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+const workSpacesWorkspaceenforcedpolicyArnProps: workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.property.workspaceEnforcedPolicyId">workspaceEnforcedPolicyId</a></code> | <code>string</code> | The WorkspaceEnforcedPolicyId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `workspaceEnforcedPolicyId`<sup>Required</sup> <a name="workspaceEnforcedPolicyId" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.property.workspaceEnforcedPolicyId"></a>
+
+```typescript
+public readonly workspaceEnforcedPolicyId: string;
+```
+
+- *Type:* string
+
+The WorkspaceEnforcedPolicyId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### WorkSpacesWorkspaceidArnComponents <a name="WorkSpacesWorkspaceidArnComponents" id="@cdk_utils/iam.workspaces.WorkSpacesWorkspaceidArnComponents"></a>
 
 Parsed components of a workspaceid ARN.
@@ -1363,19 +2103,39 @@ new workspaces.WorkSpacesActions()
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AcceptAccountLinkInvitation">AcceptAccountLinkInvitation</a></code> | <code>string</code> | [Write] workspaces:AcceptAccountLinkInvitation. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetAccountLink">actionGetAccountLink</a></code> | <code>string</code> | [Read] workspaces:GetAccountLink. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetAgenticAccountSetup">actionGetAgenticAccountSetup</a></code> | <code>string</code> | [Read] workspaces:GetAgenticAccountSetup. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetAgenticContext">actionGetAgenticContext</a></code> | <code>string</code> | [Read] workspaces:GetAgenticContext. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetAgenticWorkspaceConfiguration">actionGetAgenticWorkspaceConfiguration</a></code> | <code>string</code> | [Read] workspaces:GetAgenticWorkspaceConfiguration. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetTroubleshootingRecommendation">actionGetTroubleshootingRecommendation</a></code> | <code>string</code> | [Read] workspaces:GetTroubleshootingRecommendation. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetWorkspaceProactiveRecommendation">actionGetWorkspaceProactiveRecommendation</a></code> | <code>string</code> | [Read] workspaces:GetWorkspaceProactiveRecommendation. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AllowVendedLogDeliveryForResource">AllowVendedLogDeliveryForResource</a></code> | <code>string</code> | [PermissionManagement] workspaces:AllowVendedLogDeliveryForResource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AllReadActions">AllReadActions</a></code> | <code>string[]</code> | All read-level actions. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateAccountModels">AssociateAccountModels</a></code> | <code>string</code> | [Write] workspaces:AssociateAccountModels. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateAgentEnforcedPolicy">AssociateAgentEnforcedPolicy</a></code> | <code>string</code> | [Write] workspaces:AssociateAgentEnforcedPolicy. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateConnectionAlias">AssociateConnectionAlias</a></code> | <code>string</code> | [Write] workspaces:AssociateConnectionAlias. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateIpGroups">AssociateIpGroups</a></code> | <code>string</code> | [Write] workspaces:AssociateIpGroups. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceAgenticConnectors">AssociateWorkspaceAgenticConnectors</a></code> | <code>string</code> | [Write] workspaces:AssociateWorkspaceAgenticConnectors. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceAgenticContexts">AssociateWorkspaceAgenticContexts</a></code> | <code>string</code> | [Write] workspaces:AssociateWorkspaceAgenticContexts. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceApplication">AssociateWorkspaceApplication</a></code> | <code>string</code> | [Write] workspaces:AssociateWorkspaceApplication. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceEnforcedPolicy">AssociateWorkspaceEnforcedPolicy</a></code> | <code>string</code> | [Write] workspaces:AssociateWorkspaceEnforcedPolicy. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceModels">AssociateWorkspaceModels</a></code> | <code>string</code> | [Write] workspaces:AssociateWorkspaceModels. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.AuthorizeIpRules">AuthorizeIpRules</a></code> | <code>string</code> | [Write] workspaces:AuthorizeIpRules. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgentEnforcedPolicy">BatchGetAgentEnforcedPolicy</a></code> | <code>string</code> | [Read] workspaces:BatchGetAgentEnforcedPolicy. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgenticConnector">BatchGetAgenticConnector</a></code> | <code>string</code> | [Read] workspaces:BatchGetAgenticConnector. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgenticContextMetadata">BatchGetAgenticContextMetadata</a></code> | <code>string</code> | [Read] workspaces:BatchGetAgenticContextMetadata. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgenticPersonaConfiguration">BatchGetAgenticPersonaConfiguration</a></code> | <code>string</code> | [Read] workspaces:BatchGetAgenticPersonaConfiguration. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgentRuntime">BatchGetAgentRuntime</a></code> | <code>string</code> | [Read] workspaces:BatchGetAgentRuntime. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetModel">BatchGetModel</a></code> | <code>string</code> | [Read] workspaces:BatchGetModel. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetWorkspaceEnforcedPolicy">BatchGetWorkspaceEnforcedPolicy</a></code> | <code>string</code> | [Read] workspaces:BatchGetWorkspaceEnforcedPolicy. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CopyWorkspaceImage">CopyWorkspaceImage</a></code> | <code>string</code> | [Write] workspaces:CopyWorkspaceImage. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateAccountLinkInvitation">CreateAccountLinkInvitation</a></code> | <code>string</code> | [Write] workspaces:CreateAccountLinkInvitation. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateAgentEnforcedPolicy">CreateAgentEnforcedPolicy</a></code> | <code>string</code> | [Write] workspaces:CreateAgentEnforcedPolicy. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateAgenticContext">CreateAgenticContext</a></code> | <code>string</code> | [Write] workspaces:CreateAgenticContext. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateAgenticPersonaConfiguration">CreateAgenticPersonaConfiguration</a></code> | <code>string</code> | [Write] workspaces:CreateAgenticPersonaConfiguration. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateConnectClientAddIn">CreateConnectClientAddIn</a></code> | <code>string</code> | [Write] workspaces:CreateConnectClientAddIn. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateConnectionAlias">CreateConnectionAlias</a></code> | <code>string</code> | [Write] workspaces:CreateConnectionAlias. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateIpGroup">CreateIpGroup</a></code> | <code>string</code> | [Write] workspaces:CreateIpGroup. |
@@ -1384,10 +2144,14 @@ new workspaces.WorkSpacesActions()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateTags">CreateTags</a></code> | <code>string</code> | [Tagging] workspaces:CreateTags. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateUpdatedWorkspaceImage">CreateUpdatedWorkspaceImage</a></code> | <code>string</code> | [Write] workspaces:CreateUpdatedWorkspaceImage. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateWorkspaceBundle">CreateWorkspaceBundle</a></code> | <code>string</code> | [Write] workspaces:CreateWorkspaceBundle. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateWorkspaceEnforcedPolicy">CreateWorkspaceEnforcedPolicy</a></code> | <code>string</code> | [Write] workspaces:CreateWorkspaceEnforcedPolicy. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateWorkspaceImage">CreateWorkspaceImage</a></code> | <code>string</code> | [Write] workspaces:CreateWorkspaceImage. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateWorkspaces">CreateWorkspaces</a></code> | <code>string</code> | [Write] workspaces:CreateWorkspaces. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateWorkspacesPool">CreateWorkspacesPool</a></code> | <code>string</code> | [Write] workspaces:CreateWorkspacesPool. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteAccountLinkInvitation">DeleteAccountLinkInvitation</a></code> | <code>string</code> | [Write] workspaces:DeleteAccountLinkInvitation. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteAgentEnforcedPolicy">DeleteAgentEnforcedPolicy</a></code> | <code>string</code> | [Write] workspaces:DeleteAgentEnforcedPolicy. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteAgenticContext">DeleteAgenticContext</a></code> | <code>string</code> | [Write] workspaces:DeleteAgenticContext. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteAgenticPersonaConfiguration">DeleteAgenticPersonaConfiguration</a></code> | <code>string</code> | [Write] workspaces:DeleteAgenticPersonaConfiguration. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteClientBranding">DeleteClientBranding</a></code> | <code>string</code> | [Write] workspaces:DeleteClientBranding. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteConnectClientAddIn">DeleteConnectClientAddIn</a></code> | <code>string</code> | [Write] workspaces:DeleteConnectClientAddIn. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteConnectionAlias">DeleteConnectionAlias</a></code> | <code>string</code> | [Write] workspaces:DeleteConnectionAlias. |
@@ -1395,6 +2159,7 @@ new workspaces.WorkSpacesActions()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteRootClientCertificate">DeleteRootClientCertificate</a></code> | <code>string</code> | [Write] workspaces:DeleteRootClientCertificate. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteTags">DeleteTags</a></code> | <code>string</code> | [Tagging] workspaces:DeleteTags. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteWorkspaceBundle">DeleteWorkspaceBundle</a></code> | <code>string</code> | [Write] workspaces:DeleteWorkspaceBundle. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteWorkspaceEnforcedPolicy">DeleteWorkspaceEnforcedPolicy</a></code> | <code>string</code> | [Write] workspaces:DeleteWorkspaceEnforcedPolicy. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteWorkspaceImage">DeleteWorkspaceImage</a></code> | <code>string</code> | [Write] workspaces:DeleteWorkspaceImage. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeployWorkspaceApplications">DeployWorkspaceApplications</a></code> | <code>string</code> | [Write] workspaces:DeployWorkspaceApplications. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeregisterWorkspaceDirectory">DeregisterWorkspaceDirectory</a></code> | <code>string</code> | [Write] workspaces:DeregisterWorkspaceDirectory. |
@@ -1424,17 +2189,28 @@ new workspaces.WorkSpacesActions()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DescribeWorkspacesPools">DescribeWorkspacesPools</a></code> | <code>string</code> | [List] workspaces:DescribeWorkspacesPools. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DescribeWorkspacesPoolSessions">DescribeWorkspacesPoolSessions</a></code> | <code>string</code> | [List] workspaces:DescribeWorkspacesPoolSessions. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DirectoryAccessManagement">DirectoryAccessManagement</a></code> | <code>string</code> | [List] workspaces:DirectoryAccessManagement. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateAccountModels">DisassociateAccountModels</a></code> | <code>string</code> | [Write] workspaces:DisassociateAccountModels. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateConnectionAlias">DisassociateConnectionAlias</a></code> | <code>string</code> | [Write] workspaces:DisassociateConnectionAlias. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateIpGroups">DisassociateIpGroups</a></code> | <code>string</code> | [Write] workspaces:DisassociateIpGroups. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateWorkspaceAgenticConnectors">DisassociateWorkspaceAgenticConnectors</a></code> | <code>string</code> | [Write] workspaces:DisassociateWorkspaceAgenticConnectors. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateWorkspaceAgenticContexts">DisassociateWorkspaceAgenticContexts</a></code> | <code>string</code> | [Write] workspaces:DisassociateWorkspaceAgenticContexts. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateWorkspaceApplication">DisassociateWorkspaceApplication</a></code> | <code>string</code> | [Write] workspaces:DisassociateWorkspaceApplication. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateWorkspaceModels">DisassociateWorkspaceModels</a></code> | <code>string</code> | [Write] workspaces:DisassociateWorkspaceModels. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ImportClientBranding">ImportClientBranding</a></code> | <code>string</code> | [Write] workspaces:ImportClientBranding. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ImportCustomWorkspaceImage">ImportCustomWorkspaceImage</a></code> | <code>string</code> | [Write] workspaces:ImportCustomWorkspaceImage. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ImportWorkspaceImage">ImportWorkspaceImage</a></code> | <code>string</code> | [Write] workspaces:ImportWorkspaceImage. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.InvokeOnboardingAgent">InvokeOnboardingAgent</a></code> | <code>string</code> | [Write] workspaces:InvokeOnboardingAgent. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.InvokeTroubleshootingInvestigation">InvokeTroubleshootingInvestigation</a></code> | <code>string</code> | [Read] workspaces:InvokeTroubleshootingInvestigation. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAccountLinks">ListAccountLinks</a></code> | <code>string</code> | [List] workspaces:ListAccountLinks. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAccountModels">ListAccountModels</a></code> | <code>string</code> | [List] workspaces:ListAccountModels. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAgentEnforcedPolicies">ListAgentEnforcedPolicies</a></code> | <code>string</code> | [List] workspaces:ListAgentEnforcedPolicies. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAgenticConnectors">ListAgenticConnectors</a></code> | <code>string</code> | [List] workspaces:ListAgenticConnectors. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAgenticContexts">ListAgenticContexts</a></code> | <code>string</code> | [List] workspaces:ListAgenticContexts. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAgenticPersonaConfigurations">ListAgenticPersonaConfigurations</a></code> | <code>string</code> | [List] workspaces:ListAgenticPersonaConfigurations. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAvailableManagementCidrRanges">ListAvailableManagementCidrRanges</a></code> | <code>string</code> | [List] workspaces:ListAvailableManagementCidrRanges. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListSupportedModels">ListSupportedModels</a></code> | <code>string</code> | [List] workspaces:ListSupportedModels. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListTroubleshootingRecommendations">ListTroubleshootingRecommendations</a></code> | <code>string</code> | [Read] workspaces:ListTroubleshootingRecommendations. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListWorkspaceEnforcedPolicies">ListWorkspaceEnforcedPolicies</a></code> | <code>string</code> | [List] workspaces:ListWorkspaceEnforcedPolicies. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListWorkspaceProactiveRecommendationResources">ListWorkspaceProactiveRecommendationResources</a></code> | <code>string</code> | [Read] workspaces:ListWorkspaceProactiveRecommendationResources. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListWorkspaceProactiveRecommendations">ListWorkspaceProactiveRecommendations</a></code> | <code>string</code> | [Read] workspaces:ListWorkspaceProactiveRecommendations. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.MigrateWorkspace">MigrateWorkspace</a></code> | <code>string</code> | [Write] workspaces:MigrateWorkspace. |
@@ -1457,6 +2233,7 @@ new workspaces.WorkSpacesActions()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.RestoreWorkspace">RestoreWorkspace</a></code> | <code>string</code> | [Write] workspaces:RestoreWorkspace. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.RevokeIpRules">RevokeIpRules</a></code> | <code>string</code> | [Write] workspaces:RevokeIpRules. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.StartAgenticAccountSetup">StartAgenticAccountSetup</a></code> | <code>string</code> | [Write] workspaces:StartAgenticAccountSetup. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.StartWorkspaces">StartWorkspaces</a></code> | <code>string</code> | [Write] workspaces:StartWorkspaces. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.StartWorkspacesPool">StartWorkspacesPool</a></code> | <code>string</code> | [Write] workspaces:StartWorkspacesPool. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.StopWorkspaces">StopWorkspaces</a></code> | <code>string</code> | [Write] workspaces:StopWorkspaces. |
@@ -1465,6 +2242,7 @@ new workspaces.WorkSpacesActions()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.TerminateWorkspaces">TerminateWorkspaces</a></code> | <code>string</code> | [Write] workspaces:TerminateWorkspaces. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.TerminateWorkspacesPool">TerminateWorkspacesPool</a></code> | <code>string</code> | [Write] workspaces:TerminateWorkspacesPool. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.TerminateWorkspacesPoolSession">TerminateWorkspacesPoolSession</a></code> | <code>string</code> | [Write] workspaces:TerminateWorkspacesPoolSession. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.UpdateAgenticConnectorActivationStatus">UpdateAgenticConnectorActivationStatus</a></code> | <code>string</code> | [Write] workspaces:UpdateAgenticConnectorActivationStatus. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.UpdateConnectClientAddIn">UpdateConnectClientAddIn</a></code> | <code>string</code> | [Write] workspaces:UpdateConnectClientAddIn. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.UpdateConnectionAliasPermission">UpdateConnectionAliasPermission</a></code> | <code>string</code> | [PermissionManagement] workspaces:UpdateConnectionAliasPermission. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.UpdateConsent">UpdateConsent</a></code> | <code>string</code> | [Write] workspaces:UpdateConsent. |
@@ -1497,6 +2275,42 @@ public readonly actionGetAccountLink: string;
 - *Type:* string
 
 [Read] workspaces:GetAccountLink.
+
+---
+
+##### `actionGetAgenticAccountSetup`<sup>Required</sup> <a name="actionGetAgenticAccountSetup" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetAgenticAccountSetup"></a>
+
+```typescript
+public readonly actionGetAgenticAccountSetup: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:GetAgenticAccountSetup.
+
+---
+
+##### `actionGetAgenticContext`<sup>Required</sup> <a name="actionGetAgenticContext" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetAgenticContext"></a>
+
+```typescript
+public readonly actionGetAgenticContext: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:GetAgenticContext.
+
+---
+
+##### `actionGetAgenticWorkspaceConfiguration`<sup>Required</sup> <a name="actionGetAgenticWorkspaceConfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.actionGetAgenticWorkspaceConfiguration"></a>
+
+```typescript
+public readonly actionGetAgenticWorkspaceConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:GetAgenticWorkspaceConfiguration.
 
 ---
 
@@ -1533,6 +2347,18 @@ public readonly AllListActions: string[];
 - *Type:* string[]
 
 All list-level actions.
+
+---
+
+##### `AllowVendedLogDeliveryForResource`<sup>Required</sup> <a name="AllowVendedLogDeliveryForResource" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AllowVendedLogDeliveryForResource"></a>
+
+```typescript
+public readonly AllowVendedLogDeliveryForResource: string;
+```
+
+- *Type:* string
+
+[PermissionManagement] workspaces:AllowVendedLogDeliveryForResource.
 
 ---
 
@@ -1584,6 +2410,30 @@ All write-level actions.
 
 ---
 
+##### `AssociateAccountModels`<sup>Required</sup> <a name="AssociateAccountModels" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateAccountModels"></a>
+
+```typescript
+public readonly AssociateAccountModels: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:AssociateAccountModels.
+
+---
+
+##### `AssociateAgentEnforcedPolicy`<sup>Required</sup> <a name="AssociateAgentEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateAgentEnforcedPolicy"></a>
+
+```typescript
+public readonly AssociateAgentEnforcedPolicy: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:AssociateAgentEnforcedPolicy.
+
+---
+
 ##### `AssociateConnectionAlias`<sup>Required</sup> <a name="AssociateConnectionAlias" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateConnectionAlias"></a>
 
 ```typescript
@@ -1608,6 +2458,30 @@ public readonly AssociateIpGroups: string;
 
 ---
 
+##### `AssociateWorkspaceAgenticConnectors`<sup>Required</sup> <a name="AssociateWorkspaceAgenticConnectors" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceAgenticConnectors"></a>
+
+```typescript
+public readonly AssociateWorkspaceAgenticConnectors: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:AssociateWorkspaceAgenticConnectors.
+
+---
+
+##### `AssociateWorkspaceAgenticContexts`<sup>Required</sup> <a name="AssociateWorkspaceAgenticContexts" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceAgenticContexts"></a>
+
+```typescript
+public readonly AssociateWorkspaceAgenticContexts: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:AssociateWorkspaceAgenticContexts.
+
+---
+
 ##### `AssociateWorkspaceApplication`<sup>Required</sup> <a name="AssociateWorkspaceApplication" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceApplication"></a>
 
 ```typescript
@@ -1620,6 +2494,30 @@ public readonly AssociateWorkspaceApplication: string;
 
 ---
 
+##### `AssociateWorkspaceEnforcedPolicy`<sup>Required</sup> <a name="AssociateWorkspaceEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceEnforcedPolicy"></a>
+
+```typescript
+public readonly AssociateWorkspaceEnforcedPolicy: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:AssociateWorkspaceEnforcedPolicy.
+
+---
+
+##### `AssociateWorkspaceModels`<sup>Required</sup> <a name="AssociateWorkspaceModels" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AssociateWorkspaceModels"></a>
+
+```typescript
+public readonly AssociateWorkspaceModels: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:AssociateWorkspaceModels.
+
+---
+
 ##### `AuthorizeIpRules`<sup>Required</sup> <a name="AuthorizeIpRules" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.AuthorizeIpRules"></a>
 
 ```typescript
@@ -1629,6 +2527,90 @@ public readonly AuthorizeIpRules: string;
 - *Type:* string
 
 [Write] workspaces:AuthorizeIpRules.
+
+---
+
+##### `BatchGetAgentEnforcedPolicy`<sup>Required</sup> <a name="BatchGetAgentEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgentEnforcedPolicy"></a>
+
+```typescript
+public readonly BatchGetAgentEnforcedPolicy: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:BatchGetAgentEnforcedPolicy.
+
+---
+
+##### `BatchGetAgenticConnector`<sup>Required</sup> <a name="BatchGetAgenticConnector" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgenticConnector"></a>
+
+```typescript
+public readonly BatchGetAgenticConnector: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:BatchGetAgenticConnector.
+
+---
+
+##### `BatchGetAgenticContextMetadata`<sup>Required</sup> <a name="BatchGetAgenticContextMetadata" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgenticContextMetadata"></a>
+
+```typescript
+public readonly BatchGetAgenticContextMetadata: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:BatchGetAgenticContextMetadata.
+
+---
+
+##### `BatchGetAgenticPersonaConfiguration`<sup>Required</sup> <a name="BatchGetAgenticPersonaConfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgenticPersonaConfiguration"></a>
+
+```typescript
+public readonly BatchGetAgenticPersonaConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:BatchGetAgenticPersonaConfiguration.
+
+---
+
+##### `BatchGetAgentRuntime`<sup>Required</sup> <a name="BatchGetAgentRuntime" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetAgentRuntime"></a>
+
+```typescript
+public readonly BatchGetAgentRuntime: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:BatchGetAgentRuntime.
+
+---
+
+##### `BatchGetModel`<sup>Required</sup> <a name="BatchGetModel" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetModel"></a>
+
+```typescript
+public readonly BatchGetModel: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:BatchGetModel.
+
+---
+
+##### `BatchGetWorkspaceEnforcedPolicy`<sup>Required</sup> <a name="BatchGetWorkspaceEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.BatchGetWorkspaceEnforcedPolicy"></a>
+
+```typescript
+public readonly BatchGetWorkspaceEnforcedPolicy: string;
+```
+
+- *Type:* string
+
+[Read] workspaces:BatchGetWorkspaceEnforcedPolicy.
 
 ---
 
@@ -1653,6 +2635,42 @@ public readonly CreateAccountLinkInvitation: string;
 - *Type:* string
 
 [Write] workspaces:CreateAccountLinkInvitation.
+
+---
+
+##### `CreateAgentEnforcedPolicy`<sup>Required</sup> <a name="CreateAgentEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateAgentEnforcedPolicy"></a>
+
+```typescript
+public readonly CreateAgentEnforcedPolicy: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:CreateAgentEnforcedPolicy.
+
+---
+
+##### `CreateAgenticContext`<sup>Required</sup> <a name="CreateAgenticContext" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateAgenticContext"></a>
+
+```typescript
+public readonly CreateAgenticContext: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:CreateAgenticContext.
+
+---
+
+##### `CreateAgenticPersonaConfiguration`<sup>Required</sup> <a name="CreateAgenticPersonaConfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateAgenticPersonaConfiguration"></a>
+
+```typescript
+public readonly CreateAgenticPersonaConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:CreateAgenticPersonaConfiguration.
 
 ---
 
@@ -1752,6 +2770,18 @@ public readonly CreateWorkspaceBundle: string;
 
 ---
 
+##### `CreateWorkspaceEnforcedPolicy`<sup>Required</sup> <a name="CreateWorkspaceEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateWorkspaceEnforcedPolicy"></a>
+
+```typescript
+public readonly CreateWorkspaceEnforcedPolicy: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:CreateWorkspaceEnforcedPolicy.
+
+---
+
 ##### `CreateWorkspaceImage`<sup>Required</sup> <a name="CreateWorkspaceImage" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.CreateWorkspaceImage"></a>
 
 ```typescript
@@ -1797,6 +2827,42 @@ public readonly DeleteAccountLinkInvitation: string;
 - *Type:* string
 
 [Write] workspaces:DeleteAccountLinkInvitation.
+
+---
+
+##### `DeleteAgentEnforcedPolicy`<sup>Required</sup> <a name="DeleteAgentEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteAgentEnforcedPolicy"></a>
+
+```typescript
+public readonly DeleteAgentEnforcedPolicy: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:DeleteAgentEnforcedPolicy.
+
+---
+
+##### `DeleteAgenticContext`<sup>Required</sup> <a name="DeleteAgenticContext" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteAgenticContext"></a>
+
+```typescript
+public readonly DeleteAgenticContext: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:DeleteAgenticContext.
+
+---
+
+##### `DeleteAgenticPersonaConfiguration`<sup>Required</sup> <a name="DeleteAgenticPersonaConfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteAgenticPersonaConfiguration"></a>
+
+```typescript
+public readonly DeleteAgenticPersonaConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:DeleteAgenticPersonaConfiguration.
 
 ---
 
@@ -1881,6 +2947,18 @@ public readonly DeleteWorkspaceBundle: string;
 - *Type:* string
 
 [Write] workspaces:DeleteWorkspaceBundle.
+
+---
+
+##### `DeleteWorkspaceEnforcedPolicy`<sup>Required</sup> <a name="DeleteWorkspaceEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DeleteWorkspaceEnforcedPolicy"></a>
+
+```typescript
+public readonly DeleteWorkspaceEnforcedPolicy: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:DeleteWorkspaceEnforcedPolicy.
 
 ---
 
@@ -2232,6 +3310,18 @@ public readonly DirectoryAccessManagement: string;
 
 ---
 
+##### `DisassociateAccountModels`<sup>Required</sup> <a name="DisassociateAccountModels" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateAccountModels"></a>
+
+```typescript
+public readonly DisassociateAccountModels: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:DisassociateAccountModels.
+
+---
+
 ##### `DisassociateConnectionAlias`<sup>Required</sup> <a name="DisassociateConnectionAlias" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateConnectionAlias"></a>
 
 ```typescript
@@ -2256,6 +3346,30 @@ public readonly DisassociateIpGroups: string;
 
 ---
 
+##### `DisassociateWorkspaceAgenticConnectors`<sup>Required</sup> <a name="DisassociateWorkspaceAgenticConnectors" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateWorkspaceAgenticConnectors"></a>
+
+```typescript
+public readonly DisassociateWorkspaceAgenticConnectors: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:DisassociateWorkspaceAgenticConnectors.
+
+---
+
+##### `DisassociateWorkspaceAgenticContexts`<sup>Required</sup> <a name="DisassociateWorkspaceAgenticContexts" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateWorkspaceAgenticContexts"></a>
+
+```typescript
+public readonly DisassociateWorkspaceAgenticContexts: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:DisassociateWorkspaceAgenticContexts.
+
+---
+
 ##### `DisassociateWorkspaceApplication`<sup>Required</sup> <a name="DisassociateWorkspaceApplication" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateWorkspaceApplication"></a>
 
 ```typescript
@@ -2265,6 +3379,18 @@ public readonly DisassociateWorkspaceApplication: string;
 - *Type:* string
 
 [Write] workspaces:DisassociateWorkspaceApplication.
+
+---
+
+##### `DisassociateWorkspaceModels`<sup>Required</sup> <a name="DisassociateWorkspaceModels" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.DisassociateWorkspaceModels"></a>
+
+```typescript
+public readonly DisassociateWorkspaceModels: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:DisassociateWorkspaceModels.
 
 ---
 
@@ -2340,6 +3466,66 @@ public readonly ListAccountLinks: string;
 
 ---
 
+##### `ListAccountModels`<sup>Required</sup> <a name="ListAccountModels" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAccountModels"></a>
+
+```typescript
+public readonly ListAccountModels: string;
+```
+
+- *Type:* string
+
+[List] workspaces:ListAccountModels.
+
+---
+
+##### `ListAgentEnforcedPolicies`<sup>Required</sup> <a name="ListAgentEnforcedPolicies" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAgentEnforcedPolicies"></a>
+
+```typescript
+public readonly ListAgentEnforcedPolicies: string;
+```
+
+- *Type:* string
+
+[List] workspaces:ListAgentEnforcedPolicies.
+
+---
+
+##### `ListAgenticConnectors`<sup>Required</sup> <a name="ListAgenticConnectors" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAgenticConnectors"></a>
+
+```typescript
+public readonly ListAgenticConnectors: string;
+```
+
+- *Type:* string
+
+[List] workspaces:ListAgenticConnectors.
+
+---
+
+##### `ListAgenticContexts`<sup>Required</sup> <a name="ListAgenticContexts" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAgenticContexts"></a>
+
+```typescript
+public readonly ListAgenticContexts: string;
+```
+
+- *Type:* string
+
+[List] workspaces:ListAgenticContexts.
+
+---
+
+##### `ListAgenticPersonaConfigurations`<sup>Required</sup> <a name="ListAgenticPersonaConfigurations" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAgenticPersonaConfigurations"></a>
+
+```typescript
+public readonly ListAgenticPersonaConfigurations: string;
+```
+
+- *Type:* string
+
+[List] workspaces:ListAgenticPersonaConfigurations.
+
+---
+
 ##### `ListAvailableManagementCidrRanges`<sup>Required</sup> <a name="ListAvailableManagementCidrRanges" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListAvailableManagementCidrRanges"></a>
 
 ```typescript
@@ -2352,6 +3538,18 @@ public readonly ListAvailableManagementCidrRanges: string;
 
 ---
 
+##### `ListSupportedModels`<sup>Required</sup> <a name="ListSupportedModels" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListSupportedModels"></a>
+
+```typescript
+public readonly ListSupportedModels: string;
+```
+
+- *Type:* string
+
+[List] workspaces:ListSupportedModels.
+
+---
+
 ##### `ListTroubleshootingRecommendations`<sup>Required</sup> <a name="ListTroubleshootingRecommendations" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListTroubleshootingRecommendations"></a>
 
 ```typescript
@@ -2361,6 +3559,18 @@ public readonly ListTroubleshootingRecommendations: string;
 - *Type:* string
 
 [Read] workspaces:ListTroubleshootingRecommendations.
+
+---
+
+##### `ListWorkspaceEnforcedPolicies`<sup>Required</sup> <a name="ListWorkspaceEnforcedPolicies" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ListWorkspaceEnforcedPolicies"></a>
+
+```typescript
+public readonly ListWorkspaceEnforcedPolicies: string;
+```
+
+- *Type:* string
+
+[List] workspaces:ListWorkspaceEnforcedPolicies.
 
 ---
 
@@ -2628,6 +3838,18 @@ The IAM service prefix.
 
 ---
 
+##### `StartAgenticAccountSetup`<sup>Required</sup> <a name="StartAgenticAccountSetup" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.StartAgenticAccountSetup"></a>
+
+```typescript
+public readonly StartAgenticAccountSetup: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:StartAgenticAccountSetup.
+
+---
+
 ##### `StartWorkspaces`<sup>Required</sup> <a name="StartWorkspaces" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.StartWorkspaces"></a>
 
 ```typescript
@@ -2721,6 +3943,18 @@ public readonly TerminateWorkspacesPoolSession: string;
 - *Type:* string
 
 [Write] workspaces:TerminateWorkspacesPoolSession.
+
+---
+
+##### `UpdateAgenticConnectorActivationStatus`<sup>Required</sup> <a name="UpdateAgenticConnectorActivationStatus" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.UpdateAgenticConnectorActivationStatus"></a>
+
+```typescript
+public readonly UpdateAgenticConnectorActivationStatus: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:UpdateAgenticConnectorActivationStatus.
 
 ---
 
@@ -2922,9 +4156,13 @@ Generates a condition block for `workspaces:userId`.
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateAgentEnforcedPolicyConditionKeys">CreateAgentEnforcedPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgentEnforcedPolicy action. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateAgenticContextConditionKeys">CreateAgenticContextConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgenticContext action. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateAgenticPersonaConfigurationConditionKeys">CreateAgenticPersonaConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgenticPersonaConfiguration action. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateConnectionAliasConditionKeys">CreateConnectionAliasConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateConnectionAlias action. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateIpGroupConditionKeys">CreateIpGroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateIpGroup action. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateTagsConditionKeys">CreateTagsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTags action. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateWorkspaceEnforcedPolicyConditionKeys">CreateWorkspaceEnforcedPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWorkspaceEnforcedPolicy action. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.DeleteTagsConditionKeys">DeleteTagsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTags action. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.DeployWorkspaceApplicationsConditionKeys">DeployWorkspaceApplicationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeployWorkspaceApplications action. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesConditions.property.DescribeApplicationAssociationsConditionKeys">DescribeApplicationAssociationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeApplicationAssociations action. |
@@ -2988,6 +4226,42 @@ Condition key: aws:TagKeys (ArrayOfString).
 
 ---
 
+##### `CreateAgentEnforcedPolicyConditionKeys`<sup>Required</sup> <a name="CreateAgentEnforcedPolicyConditionKeys" id="@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateAgentEnforcedPolicyConditionKeys"></a>
+
+```typescript
+public readonly CreateAgentEnforcedPolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAgentEnforcedPolicy action.
+
+---
+
+##### `CreateAgenticContextConditionKeys`<sup>Required</sup> <a name="CreateAgenticContextConditionKeys" id="@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateAgenticContextConditionKeys"></a>
+
+```typescript
+public readonly CreateAgenticContextConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAgenticContext action.
+
+---
+
+##### `CreateAgenticPersonaConfigurationConditionKeys`<sup>Required</sup> <a name="CreateAgenticPersonaConfigurationConditionKeys" id="@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateAgenticPersonaConfigurationConditionKeys"></a>
+
+```typescript
+public readonly CreateAgenticPersonaConfigurationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAgenticPersonaConfiguration action.
+
+---
+
 ##### `CreateConnectionAliasConditionKeys`<sup>Required</sup> <a name="CreateConnectionAliasConditionKeys" id="@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateConnectionAliasConditionKeys"></a>
 
 ```typescript
@@ -3021,6 +4295,18 @@ public readonly CreateTagsConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateTags action.
+
+---
+
+##### `CreateWorkspaceEnforcedPolicyConditionKeys`<sup>Required</sup> <a name="CreateWorkspaceEnforcedPolicyConditionKeys" id="@cdk_utils/iam.workspaces.WorkSpacesConditions.property.CreateWorkspaceEnforcedPolicyConditionKeys"></a>
+
+```typescript
+public readonly CreateWorkspaceEnforcedPolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateWorkspaceEnforcedPolicy action.
 
 ---
 
@@ -3193,12 +4479,28 @@ new workspaces.WorkSpacesOperations()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AcceptAccountLinkInvitation">AcceptAccountLinkInvitation</a></code> | <code>string[]</code> | IAM actions required for the AcceptAccountLinkInvitation API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateAccountModels">AssociateAccountModels</a></code> | <code>string[]</code> | IAM actions required for the AssociateAccountModels API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateAgentEnforcedPolicy">AssociateAgentEnforcedPolicy</a></code> | <code>string[]</code> | IAM actions required for the AssociateAgentEnforcedPolicy API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateConnectionAlias">AssociateConnectionAlias</a></code> | <code>string[]</code> | IAM actions required for the AssociateConnectionAlias API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateIpGroups">AssociateIpGroups</a></code> | <code>string[]</code> | IAM actions required for the AssociateIpGroups API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceAgenticConnectors">AssociateWorkspaceAgenticConnectors</a></code> | <code>string[]</code> | IAM actions required for the AssociateWorkspaceAgenticConnectors API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceAgenticContexts">AssociateWorkspaceAgenticContexts</a></code> | <code>string[]</code> | IAM actions required for the AssociateWorkspaceAgenticContexts API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceApplication">AssociateWorkspaceApplication</a></code> | <code>string[]</code> | IAM actions required for the AssociateWorkspaceApplication API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceEnforcedPolicy">AssociateWorkspaceEnforcedPolicy</a></code> | <code>string[]</code> | IAM actions required for the AssociateWorkspaceEnforcedPolicy API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceModels">AssociateWorkspaceModels</a></code> | <code>string[]</code> | IAM actions required for the AssociateWorkspaceModels API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AuthorizeIpRules">AuthorizeIpRules</a></code> | <code>string[]</code> | IAM actions required for the AuthorizeIpRules API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgentEnforcedPolicy">BatchGetAgentEnforcedPolicy</a></code> | <code>string[]</code> | IAM actions required for the BatchGetAgentEnforcedPolicy API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgenticConnector">BatchGetAgenticConnector</a></code> | <code>string[]</code> | IAM actions required for the BatchGetAgenticConnector API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgenticContextMetadata">BatchGetAgenticContextMetadata</a></code> | <code>string[]</code> | IAM actions required for the BatchGetAgenticContextMetadata API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgenticPersonaConfiguration">BatchGetAgenticPersonaConfiguration</a></code> | <code>string[]</code> | IAM actions required for the BatchGetAgenticPersonaConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgentRuntime">BatchGetAgentRuntime</a></code> | <code>string[]</code> | IAM actions required for the BatchGetAgentRuntime API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetModel">BatchGetModel</a></code> | <code>string[]</code> | IAM actions required for the BatchGetModel API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetWorkspaceEnforcedPolicy">BatchGetWorkspaceEnforcedPolicy</a></code> | <code>string[]</code> | IAM actions required for the BatchGetWorkspaceEnforcedPolicy API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CopyWorkspaceImage">CopyWorkspaceImage</a></code> | <code>string[]</code> | IAM actions required for the CopyWorkspaceImage API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateAccountLinkInvitation">CreateAccountLinkInvitation</a></code> | <code>string[]</code> | IAM actions required for the CreateAccountLinkInvitation API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateAgentEnforcedPolicy">CreateAgentEnforcedPolicy</a></code> | <code>string[]</code> | IAM actions required for the CreateAgentEnforcedPolicy API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateAgenticContext">CreateAgenticContext</a></code> | <code>string[]</code> | IAM actions required for the CreateAgenticContext API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateAgenticPersonaConfiguration">CreateAgenticPersonaConfiguration</a></code> | <code>string[]</code> | IAM actions required for the CreateAgenticPersonaConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateConnectClientAddIn">CreateConnectClientAddIn</a></code> | <code>string[]</code> | IAM actions required for the CreateConnectClientAddIn API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateConnectionAlias">CreateConnectionAlias</a></code> | <code>string[]</code> | IAM actions required for the CreateConnectionAlias API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateIpGroup">CreateIpGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateIpGroup API call. |
@@ -3206,16 +4508,21 @@ new workspaces.WorkSpacesOperations()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateTags">CreateTags</a></code> | <code>string[]</code> | IAM actions required for the CreateTags API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateUpdatedWorkspaceImage">CreateUpdatedWorkspaceImage</a></code> | <code>string[]</code> | IAM actions required for the CreateUpdatedWorkspaceImage API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateWorkspaceBundle">CreateWorkspaceBundle</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkspaceBundle API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateWorkspaceEnforcedPolicy">CreateWorkspaceEnforcedPolicy</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkspaceEnforcedPolicy API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateWorkspaceImage">CreateWorkspaceImage</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkspaceImage API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateWorkspaces">CreateWorkspaces</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkspaces API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateWorkspacesPool">CreateWorkspacesPool</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkspacesPool API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteAccountLinkInvitation">DeleteAccountLinkInvitation</a></code> | <code>string[]</code> | IAM actions required for the DeleteAccountLinkInvitation API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteAgentEnforcedPolicy">DeleteAgentEnforcedPolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteAgentEnforcedPolicy API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteAgenticContext">DeleteAgenticContext</a></code> | <code>string[]</code> | IAM actions required for the DeleteAgenticContext API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteAgenticPersonaConfiguration">DeleteAgenticPersonaConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DeleteAgenticPersonaConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteClientBranding">DeleteClientBranding</a></code> | <code>string[]</code> | IAM actions required for the DeleteClientBranding API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteConnectClientAddIn">DeleteConnectClientAddIn</a></code> | <code>string[]</code> | IAM actions required for the DeleteConnectClientAddIn API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteConnectionAlias">DeleteConnectionAlias</a></code> | <code>string[]</code> | IAM actions required for the DeleteConnectionAlias API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteIpGroup">DeleteIpGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteIpGroup API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteTags">DeleteTags</a></code> | <code>string[]</code> | IAM actions required for the DeleteTags API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteWorkspaceBundle">DeleteWorkspaceBundle</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkspaceBundle API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteWorkspaceEnforcedPolicy">DeleteWorkspaceEnforcedPolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkspaceEnforcedPolicy API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteWorkspaceImage">DeleteWorkspaceImage</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkspaceImage API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeployWorkspaceApplications">DeployWorkspaceApplications</a></code> | <code>string[]</code> | IAM actions required for the DeployWorkspaceApplications API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeregisterWorkspaceDirectory">DeregisterWorkspaceDirectory</a></code> | <code>string[]</code> | IAM actions required for the DeregisterWorkspaceDirectory API call. |
@@ -3243,14 +4550,25 @@ new workspaces.WorkSpacesOperations()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DescribeWorkspaceSnapshots">DescribeWorkspaceSnapshots</a></code> | <code>string[]</code> | IAM actions required for the DescribeWorkspaceSnapshots API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DescribeWorkspacesPools">DescribeWorkspacesPools</a></code> | <code>string[]</code> | IAM actions required for the DescribeWorkspacesPools API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DescribeWorkspacesPoolSessions">DescribeWorkspacesPoolSessions</a></code> | <code>string[]</code> | IAM actions required for the DescribeWorkspacesPoolSessions API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateAccountModels">DisassociateAccountModels</a></code> | <code>string[]</code> | IAM actions required for the DisassociateAccountModels API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateConnectionAlias">DisassociateConnectionAlias</a></code> | <code>string[]</code> | IAM actions required for the DisassociateConnectionAlias API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateIpGroups">DisassociateIpGroups</a></code> | <code>string[]</code> | IAM actions required for the DisassociateIpGroups API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateWorkspaceAgenticConnectors">DisassociateWorkspaceAgenticConnectors</a></code> | <code>string[]</code> | IAM actions required for the DisassociateWorkspaceAgenticConnectors API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateWorkspaceAgenticContexts">DisassociateWorkspaceAgenticContexts</a></code> | <code>string[]</code> | IAM actions required for the DisassociateWorkspaceAgenticContexts API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateWorkspaceApplication">DisassociateWorkspaceApplication</a></code> | <code>string[]</code> | IAM actions required for the DisassociateWorkspaceApplication API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateWorkspaceModels">DisassociateWorkspaceModels</a></code> | <code>string[]</code> | IAM actions required for the DisassociateWorkspaceModels API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ImportClientBranding">ImportClientBranding</a></code> | <code>string[]</code> | IAM actions required for the ImportClientBranding API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ImportCustomWorkspaceImage">ImportCustomWorkspaceImage</a></code> | <code>string[]</code> | IAM actions required for the ImportCustomWorkspaceImage API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ImportWorkspaceImage">ImportWorkspaceImage</a></code> | <code>string[]</code> | IAM actions required for the ImportWorkspaceImage API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAccountLinks">ListAccountLinks</a></code> | <code>string[]</code> | IAM actions required for the ListAccountLinks API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAccountModels">ListAccountModels</a></code> | <code>string[]</code> | IAM actions required for the ListAccountModels API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAgentEnforcedPolicies">ListAgentEnforcedPolicies</a></code> | <code>string[]</code> | IAM actions required for the ListAgentEnforcedPolicies API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAgenticConnectors">ListAgenticConnectors</a></code> | <code>string[]</code> | IAM actions required for the ListAgenticConnectors API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAgenticContexts">ListAgenticContexts</a></code> | <code>string[]</code> | IAM actions required for the ListAgenticContexts API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAgenticPersonaConfigurations">ListAgenticPersonaConfigurations</a></code> | <code>string[]</code> | IAM actions required for the ListAgenticPersonaConfigurations API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAvailableManagementCidrRanges">ListAvailableManagementCidrRanges</a></code> | <code>string[]</code> | IAM actions required for the ListAvailableManagementCidrRanges API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListSupportedModels">ListSupportedModels</a></code> | <code>string[]</code> | IAM actions required for the ListSupportedModels API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListWorkspaceEnforcedPolicies">ListWorkspaceEnforcedPolicies</a></code> | <code>string[]</code> | IAM actions required for the ListWorkspaceEnforcedPolicies API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.MigrateWorkspace">MigrateWorkspace</a></code> | <code>string[]</code> | IAM actions required for the MigrateWorkspace API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyAccount">ModifyAccount</a></code> | <code>string[]</code> | IAM actions required for the ModifyAccount API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyCertificateBasedAuthProperties">ModifyCertificateBasedAuthProperties</a></code> | <code>string[]</code> | IAM actions required for the ModifyCertificateBasedAuthProperties API call. |
@@ -3264,12 +4582,16 @@ new workspaces.WorkSpacesOperations()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyWorkspaceProperties">ModifyWorkspaceProperties</a></code> | <code>string[]</code> | IAM actions required for the ModifyWorkspaceProperties API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyWorkspaceState">ModifyWorkspaceState</a></code> | <code>string[]</code> | IAM actions required for the ModifyWorkspaceState API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.opGetAccountLink">opGetAccountLink</a></code> | <code>string[]</code> | IAM actions required for the GetAccountLink API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.opGetAgenticAccountSetup">opGetAgenticAccountSetup</a></code> | <code>string[]</code> | IAM actions required for the GetAgenticAccountSetup API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.opGetAgenticContext">opGetAgenticContext</a></code> | <code>string[]</code> | IAM actions required for the GetAgenticContext API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.opGetAgenticWorkspaceConfiguration">opGetAgenticWorkspaceConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetAgenticWorkspaceConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.RebootWorkspaces">RebootWorkspaces</a></code> | <code>string[]</code> | IAM actions required for the RebootWorkspaces API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.RebuildWorkspaces">RebuildWorkspaces</a></code> | <code>string[]</code> | IAM actions required for the RebuildWorkspaces API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.RegisterWorkspaceDirectory">RegisterWorkspaceDirectory</a></code> | <code>string[]</code> | IAM actions required for the RegisterWorkspaceDirectory API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.RejectAccountLinkInvitation">RejectAccountLinkInvitation</a></code> | <code>string[]</code> | IAM actions required for the RejectAccountLinkInvitation API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.RestoreWorkspace">RestoreWorkspace</a></code> | <code>string[]</code> | IAM actions required for the RestoreWorkspace API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.RevokeIpRules">RevokeIpRules</a></code> | <code>string[]</code> | IAM actions required for the RevokeIpRules API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.StartAgenticAccountSetup">StartAgenticAccountSetup</a></code> | <code>string[]</code> | IAM actions required for the StartAgenticAccountSetup API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.StartWorkspaces">StartWorkspaces</a></code> | <code>string[]</code> | IAM actions required for the StartWorkspaces API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.StartWorkspacesPool">StartWorkspacesPool</a></code> | <code>string[]</code> | IAM actions required for the StartWorkspacesPool API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.StopWorkspaces">StopWorkspaces</a></code> | <code>string[]</code> | IAM actions required for the StopWorkspaces API call. |
@@ -3277,6 +4599,7 @@ new workspaces.WorkSpacesOperations()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.TerminateWorkspaces">TerminateWorkspaces</a></code> | <code>string[]</code> | IAM actions required for the TerminateWorkspaces API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.TerminateWorkspacesPool">TerminateWorkspacesPool</a></code> | <code>string[]</code> | IAM actions required for the TerminateWorkspacesPool API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.TerminateWorkspacesPoolSession">TerminateWorkspacesPoolSession</a></code> | <code>string[]</code> | IAM actions required for the TerminateWorkspacesPoolSession API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.UpdateAgenticConnectorActivationStatus">UpdateAgenticConnectorActivationStatus</a></code> | <code>string[]</code> | IAM actions required for the UpdateAgenticConnectorActivationStatus API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.UpdateConnectClientAddIn">UpdateConnectClientAddIn</a></code> | <code>string[]</code> | IAM actions required for the UpdateConnectClientAddIn API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.UpdateConnectionAliasPermission">UpdateConnectionAliasPermission</a></code> | <code>string[]</code> | IAM actions required for the UpdateConnectionAliasPermission API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.UpdateRulesOfIpGroup">UpdateRulesOfIpGroup</a></code> | <code>string[]</code> | IAM actions required for the UpdateRulesOfIpGroup API call. |
@@ -3295,6 +4618,30 @@ public readonly AcceptAccountLinkInvitation: string[];
 - *Type:* string[]
 
 IAM actions required for the AcceptAccountLinkInvitation API call.
+
+---
+
+##### `AssociateAccountModels`<sup>Required</sup> <a name="AssociateAccountModels" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateAccountModels"></a>
+
+```typescript
+public readonly AssociateAccountModels: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateAccountModels API call.
+
+---
+
+##### `AssociateAgentEnforcedPolicy`<sup>Required</sup> <a name="AssociateAgentEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateAgentEnforcedPolicy"></a>
+
+```typescript
+public readonly AssociateAgentEnforcedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateAgentEnforcedPolicy API call.
 
 ---
 
@@ -3322,6 +4669,30 @@ IAM actions required for the AssociateIpGroups API call.
 
 ---
 
+##### `AssociateWorkspaceAgenticConnectors`<sup>Required</sup> <a name="AssociateWorkspaceAgenticConnectors" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceAgenticConnectors"></a>
+
+```typescript
+public readonly AssociateWorkspaceAgenticConnectors: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateWorkspaceAgenticConnectors API call.
+
+---
+
+##### `AssociateWorkspaceAgenticContexts`<sup>Required</sup> <a name="AssociateWorkspaceAgenticContexts" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceAgenticContexts"></a>
+
+```typescript
+public readonly AssociateWorkspaceAgenticContexts: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateWorkspaceAgenticContexts API call.
+
+---
+
 ##### `AssociateWorkspaceApplication`<sup>Required</sup> <a name="AssociateWorkspaceApplication" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceApplication"></a>
 
 ```typescript
@@ -3334,6 +4705,30 @@ IAM actions required for the AssociateWorkspaceApplication API call.
 
 ---
 
+##### `AssociateWorkspaceEnforcedPolicy`<sup>Required</sup> <a name="AssociateWorkspaceEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceEnforcedPolicy"></a>
+
+```typescript
+public readonly AssociateWorkspaceEnforcedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateWorkspaceEnforcedPolicy API call.
+
+---
+
+##### `AssociateWorkspaceModels`<sup>Required</sup> <a name="AssociateWorkspaceModels" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AssociateWorkspaceModels"></a>
+
+```typescript
+public readonly AssociateWorkspaceModels: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateWorkspaceModels API call.
+
+---
+
 ##### `AuthorizeIpRules`<sup>Required</sup> <a name="AuthorizeIpRules" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.AuthorizeIpRules"></a>
 
 ```typescript
@@ -3343,6 +4738,90 @@ public readonly AuthorizeIpRules: string[];
 - *Type:* string[]
 
 IAM actions required for the AuthorizeIpRules API call.
+
+---
+
+##### `BatchGetAgentEnforcedPolicy`<sup>Required</sup> <a name="BatchGetAgentEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgentEnforcedPolicy"></a>
+
+```typescript
+public readonly BatchGetAgentEnforcedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetAgentEnforcedPolicy API call.
+
+---
+
+##### `BatchGetAgenticConnector`<sup>Required</sup> <a name="BatchGetAgenticConnector" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgenticConnector"></a>
+
+```typescript
+public readonly BatchGetAgenticConnector: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetAgenticConnector API call.
+
+---
+
+##### `BatchGetAgenticContextMetadata`<sup>Required</sup> <a name="BatchGetAgenticContextMetadata" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgenticContextMetadata"></a>
+
+```typescript
+public readonly BatchGetAgenticContextMetadata: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetAgenticContextMetadata API call.
+
+---
+
+##### `BatchGetAgenticPersonaConfiguration`<sup>Required</sup> <a name="BatchGetAgenticPersonaConfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgenticPersonaConfiguration"></a>
+
+```typescript
+public readonly BatchGetAgenticPersonaConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetAgenticPersonaConfiguration API call.
+
+---
+
+##### `BatchGetAgentRuntime`<sup>Required</sup> <a name="BatchGetAgentRuntime" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetAgentRuntime"></a>
+
+```typescript
+public readonly BatchGetAgentRuntime: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetAgentRuntime API call.
+
+---
+
+##### `BatchGetModel`<sup>Required</sup> <a name="BatchGetModel" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetModel"></a>
+
+```typescript
+public readonly BatchGetModel: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetModel API call.
+
+---
+
+##### `BatchGetWorkspaceEnforcedPolicy`<sup>Required</sup> <a name="BatchGetWorkspaceEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.BatchGetWorkspaceEnforcedPolicy"></a>
+
+```typescript
+public readonly BatchGetWorkspaceEnforcedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetWorkspaceEnforcedPolicy API call.
 
 ---
 
@@ -3367,6 +4846,42 @@ public readonly CreateAccountLinkInvitation: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateAccountLinkInvitation API call.
+
+---
+
+##### `CreateAgentEnforcedPolicy`<sup>Required</sup> <a name="CreateAgentEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateAgentEnforcedPolicy"></a>
+
+```typescript
+public readonly CreateAgentEnforcedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateAgentEnforcedPolicy API call.
+
+---
+
+##### `CreateAgenticContext`<sup>Required</sup> <a name="CreateAgenticContext" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateAgenticContext"></a>
+
+```typescript
+public readonly CreateAgenticContext: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateAgenticContext API call.
+
+---
+
+##### `CreateAgenticPersonaConfiguration`<sup>Required</sup> <a name="CreateAgenticPersonaConfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateAgenticPersonaConfiguration"></a>
+
+```typescript
+public readonly CreateAgenticPersonaConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateAgenticPersonaConfiguration API call.
 
 ---
 
@@ -3454,6 +4969,18 @@ IAM actions required for the CreateWorkspaceBundle API call.
 
 ---
 
+##### `CreateWorkspaceEnforcedPolicy`<sup>Required</sup> <a name="CreateWorkspaceEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateWorkspaceEnforcedPolicy"></a>
+
+```typescript
+public readonly CreateWorkspaceEnforcedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateWorkspaceEnforcedPolicy API call.
+
+---
+
 ##### `CreateWorkspaceImage`<sup>Required</sup> <a name="CreateWorkspaceImage" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.CreateWorkspaceImage"></a>
 
 ```typescript
@@ -3499,6 +5026,42 @@ public readonly DeleteAccountLinkInvitation: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteAccountLinkInvitation API call.
+
+---
+
+##### `DeleteAgentEnforcedPolicy`<sup>Required</sup> <a name="DeleteAgentEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteAgentEnforcedPolicy"></a>
+
+```typescript
+public readonly DeleteAgentEnforcedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAgentEnforcedPolicy API call.
+
+---
+
+##### `DeleteAgenticContext`<sup>Required</sup> <a name="DeleteAgenticContext" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteAgenticContext"></a>
+
+```typescript
+public readonly DeleteAgenticContext: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAgenticContext API call.
+
+---
+
+##### `DeleteAgenticPersonaConfiguration`<sup>Required</sup> <a name="DeleteAgenticPersonaConfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteAgenticPersonaConfiguration"></a>
+
+```typescript
+public readonly DeleteAgenticPersonaConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAgenticPersonaConfiguration API call.
 
 ---
 
@@ -3571,6 +5134,18 @@ public readonly DeleteWorkspaceBundle: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteWorkspaceBundle API call.
+
+---
+
+##### `DeleteWorkspaceEnforcedPolicy`<sup>Required</sup> <a name="DeleteWorkspaceEnforcedPolicy" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DeleteWorkspaceEnforcedPolicy"></a>
+
+```typescript
+public readonly DeleteWorkspaceEnforcedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteWorkspaceEnforcedPolicy API call.
 
 ---
 
@@ -3898,6 +5473,18 @@ IAM actions required for the DescribeWorkspacesPoolSessions API call.
 
 ---
 
+##### `DisassociateAccountModels`<sup>Required</sup> <a name="DisassociateAccountModels" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateAccountModels"></a>
+
+```typescript
+public readonly DisassociateAccountModels: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateAccountModels API call.
+
+---
+
 ##### `DisassociateConnectionAlias`<sup>Required</sup> <a name="DisassociateConnectionAlias" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateConnectionAlias"></a>
 
 ```typescript
@@ -3922,6 +5509,30 @@ IAM actions required for the DisassociateIpGroups API call.
 
 ---
 
+##### `DisassociateWorkspaceAgenticConnectors`<sup>Required</sup> <a name="DisassociateWorkspaceAgenticConnectors" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateWorkspaceAgenticConnectors"></a>
+
+```typescript
+public readonly DisassociateWorkspaceAgenticConnectors: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateWorkspaceAgenticConnectors API call.
+
+---
+
+##### `DisassociateWorkspaceAgenticContexts`<sup>Required</sup> <a name="DisassociateWorkspaceAgenticContexts" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateWorkspaceAgenticContexts"></a>
+
+```typescript
+public readonly DisassociateWorkspaceAgenticContexts: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateWorkspaceAgenticContexts API call.
+
+---
+
 ##### `DisassociateWorkspaceApplication`<sup>Required</sup> <a name="DisassociateWorkspaceApplication" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateWorkspaceApplication"></a>
 
 ```typescript
@@ -3931,6 +5542,18 @@ public readonly DisassociateWorkspaceApplication: string[];
 - *Type:* string[]
 
 IAM actions required for the DisassociateWorkspaceApplication API call.
+
+---
+
+##### `DisassociateWorkspaceModels`<sup>Required</sup> <a name="DisassociateWorkspaceModels" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.DisassociateWorkspaceModels"></a>
+
+```typescript
+public readonly DisassociateWorkspaceModels: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateWorkspaceModels API call.
 
 ---
 
@@ -3982,6 +5605,66 @@ IAM actions required for the ListAccountLinks API call.
 
 ---
 
+##### `ListAccountModels`<sup>Required</sup> <a name="ListAccountModels" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAccountModels"></a>
+
+```typescript
+public readonly ListAccountModels: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAccountModels API call.
+
+---
+
+##### `ListAgentEnforcedPolicies`<sup>Required</sup> <a name="ListAgentEnforcedPolicies" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAgentEnforcedPolicies"></a>
+
+```typescript
+public readonly ListAgentEnforcedPolicies: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAgentEnforcedPolicies API call.
+
+---
+
+##### `ListAgenticConnectors`<sup>Required</sup> <a name="ListAgenticConnectors" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAgenticConnectors"></a>
+
+```typescript
+public readonly ListAgenticConnectors: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAgenticConnectors API call.
+
+---
+
+##### `ListAgenticContexts`<sup>Required</sup> <a name="ListAgenticContexts" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAgenticContexts"></a>
+
+```typescript
+public readonly ListAgenticContexts: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAgenticContexts API call.
+
+---
+
+##### `ListAgenticPersonaConfigurations`<sup>Required</sup> <a name="ListAgenticPersonaConfigurations" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAgenticPersonaConfigurations"></a>
+
+```typescript
+public readonly ListAgenticPersonaConfigurations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAgenticPersonaConfigurations API call.
+
+---
+
 ##### `ListAvailableManagementCidrRanges`<sup>Required</sup> <a name="ListAvailableManagementCidrRanges" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListAvailableManagementCidrRanges"></a>
 
 ```typescript
@@ -3991,6 +5674,30 @@ public readonly ListAvailableManagementCidrRanges: string[];
 - *Type:* string[]
 
 IAM actions required for the ListAvailableManagementCidrRanges API call.
+
+---
+
+##### `ListSupportedModels`<sup>Required</sup> <a name="ListSupportedModels" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListSupportedModels"></a>
+
+```typescript
+public readonly ListSupportedModels: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListSupportedModels API call.
+
+---
+
+##### `ListWorkspaceEnforcedPolicies`<sup>Required</sup> <a name="ListWorkspaceEnforcedPolicies" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ListWorkspaceEnforcedPolicies"></a>
+
+```typescript
+public readonly ListWorkspaceEnforcedPolicies: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListWorkspaceEnforcedPolicies API call.
 
 ---
 
@@ -4150,6 +5857,42 @@ IAM actions required for the GetAccountLink API call.
 
 ---
 
+##### `opGetAgenticAccountSetup`<sup>Required</sup> <a name="opGetAgenticAccountSetup" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.opGetAgenticAccountSetup"></a>
+
+```typescript
+public readonly opGetAgenticAccountSetup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAgenticAccountSetup API call.
+
+---
+
+##### `opGetAgenticContext`<sup>Required</sup> <a name="opGetAgenticContext" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.opGetAgenticContext"></a>
+
+```typescript
+public readonly opGetAgenticContext: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAgenticContext API call.
+
+---
+
+##### `opGetAgenticWorkspaceConfiguration`<sup>Required</sup> <a name="opGetAgenticWorkspaceConfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.opGetAgenticWorkspaceConfiguration"></a>
+
+```typescript
+public readonly opGetAgenticWorkspaceConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAgenticWorkspaceConfiguration API call.
+
+---
+
 ##### `RebootWorkspaces`<sup>Required</sup> <a name="RebootWorkspaces" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.RebootWorkspaces"></a>
 
 ```typescript
@@ -4219,6 +5962,18 @@ public readonly RevokeIpRules: string[];
 - *Type:* string[]
 
 IAM actions required for the RevokeIpRules API call.
+
+---
+
+##### `StartAgenticAccountSetup`<sup>Required</sup> <a name="StartAgenticAccountSetup" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.StartAgenticAccountSetup"></a>
+
+```typescript
+public readonly StartAgenticAccountSetup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartAgenticAccountSetup API call.
 
 ---
 
@@ -4303,6 +6058,18 @@ public readonly TerminateWorkspacesPoolSession: string[];
 - *Type:* string[]
 
 IAM actions required for the TerminateWorkspacesPoolSession API call.
+
+---
+
+##### `UpdateAgenticConnectorActivationStatus`<sup>Required</sup> <a name="UpdateAgenticConnectorActivationStatus" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.UpdateAgenticConnectorActivationStatus"></a>
+
+```typescript
+public readonly UpdateAgenticConnectorActivationStatus: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAgenticConnectorActivationStatus API call.
 
 ---
 
@@ -4400,33 +6167,112 @@ new workspaces.WorkSpacesResources()
 
 | **Name** | **Description** |
 | --- | --- |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.account">account</a></code> | Builds an ARN for the account resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.agentenforcedpolicy">agentenforcedpolicy</a></code> | Builds an ARN for the agentenforcedpolicy resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.agenticcontext">agenticcontext</a></code> | Builds an ARN for the agenticcontext resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.agenticpersonaconfiguration">agenticpersonaconfiguration</a></code> | Builds an ARN for the agenticpersonaconfiguration resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.certificateid">certificateid</a></code> | Builds an ARN for the certificateid resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.connectionalias">connectionalias</a></code> | Builds an ARN for the connectionalias resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.directoryid">directoryid</a></code> | Builds an ARN for the directoryid resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAccountArn">isValidAccountArn</a></code> | Validates whether a string is a valid ARN for the account resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgentenforcedpolicyArn">isValidAgentenforcedpolicyArn</a></code> | Validates whether a string is a valid ARN for the agentenforcedpolicy resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgenticcontextArn">isValidAgenticcontextArn</a></code> | Validates whether a string is a valid ARN for the agenticcontext resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgenticpersonaconfigurationArn">isValidAgenticpersonaconfigurationArn</a></code> | Validates whether a string is a valid ARN for the agenticpersonaconfiguration resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidCertificateidArn">isValidCertificateidArn</a></code> | Validates whether a string is a valid ARN for the certificateid resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidConnectionaliasArn">isValidConnectionaliasArn</a></code> | Validates whether a string is a valid ARN for the connectionalias resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidDirectoryidArn">isValidDirectoryidArn</a></code> | Validates whether a string is a valid ARN for the directoryid resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspaceapplicationArn">isValidWorkspaceapplicationArn</a></code> | Validates whether a string is a valid ARN for the workspaceapplication resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspacebundleArn">isValidWorkspacebundleArn</a></code> | Validates whether a string is a valid ARN for the workspacebundle resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspaceenforcedpolicyArn">isValidWorkspaceenforcedpolicyArn</a></code> | Validates whether a string is a valid ARN for the workspaceenforcedpolicy resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspaceidArn">isValidWorkspaceidArn</a></code> | Validates whether a string is a valid ARN for the workspaceid resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspaceimageArn">isValidWorkspaceimageArn</a></code> | Validates whether a string is a valid ARN for the workspaceimage resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspaceipgroupArn">isValidWorkspaceipgroupArn</a></code> | Validates whether a string is a valid ARN for the workspaceipgroup resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspacespoolArn">isValidWorkspacespoolArn</a></code> | Validates whether a string is a valid ARN for the workspacespool resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseAccountArn">parseAccountArn</a></code> | Parses a account ARN into its components. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgentenforcedpolicyArn">parseAgentenforcedpolicyArn</a></code> | Parses a agentenforcedpolicy ARN into its components. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgenticcontextArn">parseAgenticcontextArn</a></code> | Parses a agenticcontext ARN into its components. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgenticpersonaconfigurationArn">parseAgenticpersonaconfigurationArn</a></code> | Parses a agenticpersonaconfiguration ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseCertificateidArn">parseCertificateidArn</a></code> | Parses a certificateid ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseConnectionaliasArn">parseConnectionaliasArn</a></code> | Parses a connectionalias ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseDirectoryidArn">parseDirectoryidArn</a></code> | Parses a directoryid ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspaceapplicationArn">parseWorkspaceapplicationArn</a></code> | Parses a workspaceapplication ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspacebundleArn">parseWorkspacebundleArn</a></code> | Parses a workspacebundle ARN into its components. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspaceenforcedpolicyArn">parseWorkspaceenforcedpolicyArn</a></code> | Parses a workspaceenforcedpolicy ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspaceidArn">parseWorkspaceidArn</a></code> | Parses a workspaceid ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspaceimageArn">parseWorkspaceimageArn</a></code> | Parses a workspaceimage ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspaceipgroupArn">parseWorkspaceipgroupArn</a></code> | Parses a workspaceipgroup ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspacespoolArn">parseWorkspacespoolArn</a></code> | Parses a workspacespool ARN into its components. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.workspaceapplication">workspaceapplication</a></code> | Builds an ARN for the workspaceapplication resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.workspacebundle">workspacebundle</a></code> | Builds an ARN for the workspacebundle resource. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.workspaceenforcedpolicy">workspaceenforcedpolicy</a></code> | Builds an ARN for the workspaceenforcedpolicy resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.workspaceid">workspaceid</a></code> | Builds an ARN for the workspaceid resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.workspaceimage">workspaceimage</a></code> | Builds an ARN for the workspaceimage resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.workspaceipgroup">workspaceipgroup</a></code> | Builds an ARN for the workspaceipgroup resource. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesResources.workspacespool">workspacespool</a></code> | Builds an ARN for the workspacespool resource. |
+
+---
+
+##### `account` <a name="account" id="@cdk_utils/iam.workspaces.WorkSpacesResources.account"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.account(props: WorkSpacesAccountArnProps)
+```
+
+Builds an ARN for the account resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.workspaces.WorkSpacesResources.account.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.workspaces.WorkSpacesAccountArnProps">WorkSpacesAccountArnProps</a>
+
+---
+
+##### `agentenforcedpolicy` <a name="agentenforcedpolicy" id="@cdk_utils/iam.workspaces.WorkSpacesResources.agentenforcedpolicy"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.agentenforcedpolicy(props: WorkSpacesAgentenforcedpolicyArnProps)
+```
+
+Builds an ARN for the agentenforcedpolicy resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.workspaces.WorkSpacesResources.agentenforcedpolicy.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.workspaces.WorkSpacesAgentenforcedpolicyArnProps">WorkSpacesAgentenforcedpolicyArnProps</a>
+
+---
+
+##### `agenticcontext` <a name="agenticcontext" id="@cdk_utils/iam.workspaces.WorkSpacesResources.agenticcontext"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.agenticcontext(props: WorkSpacesAgenticcontextArnProps)
+```
+
+Builds an ARN for the agenticcontext resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.workspaces.WorkSpacesResources.agenticcontext.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticcontextArnProps">WorkSpacesAgenticcontextArnProps</a>
+
+---
+
+##### `agenticpersonaconfiguration` <a name="agenticpersonaconfiguration" id="@cdk_utils/iam.workspaces.WorkSpacesResources.agenticpersonaconfiguration"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.agenticpersonaconfiguration(props: WorkSpacesAgenticpersonaconfigurationArnProps)
+```
+
+Builds an ARN for the agenticpersonaconfiguration resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.workspaces.WorkSpacesResources.agenticpersonaconfiguration.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.workspaces.WorkSpacesAgenticpersonaconfigurationArnProps">WorkSpacesAgenticpersonaconfigurationArnProps</a>
 
 ---
 
@@ -4475,6 +6321,70 @@ Builds an ARN for the directoryid resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.workspaces.WorkSpacesResources.directoryid.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.workspaces.WorkSpacesDirectoryidArnProps">WorkSpacesDirectoryidArnProps</a>
+
+---
+
+##### `isValidAccountArn` <a name="isValidAccountArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAccountArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.isValidAccountArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the account resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAccountArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAgentenforcedpolicyArn` <a name="isValidAgentenforcedpolicyArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgentenforcedpolicyArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.isValidAgentenforcedpolicyArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the agentenforcedpolicy resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgentenforcedpolicyArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAgenticcontextArn` <a name="isValidAgenticcontextArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgenticcontextArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.isValidAgenticcontextArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the agenticcontext resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgenticcontextArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAgenticpersonaconfigurationArn` <a name="isValidAgenticpersonaconfigurationArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgenticpersonaconfigurationArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.isValidAgenticpersonaconfigurationArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the agenticpersonaconfiguration resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidAgenticpersonaconfigurationArn.parameter.arn"></a>
+
+- *Type:* string
 
 ---
 
@@ -4558,6 +6468,22 @@ Validates whether a string is a valid ARN for the workspacebundle resource.
 
 ---
 
+##### `isValidWorkspaceenforcedpolicyArn` <a name="isValidWorkspaceenforcedpolicyArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspaceenforcedpolicyArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.isValidWorkspaceenforcedpolicyArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the workspaceenforcedpolicy resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspaceenforcedpolicyArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `isValidWorkspaceidArn` <a name="isValidWorkspaceidArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspaceidArn"></a>
 
 ```typescript
@@ -4617,6 +6543,70 @@ workspaces.WorkSpacesResources.isValidWorkspacespoolArn(arn: string)
 Validates whether a string is a valid ARN for the workspacespool resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.isValidWorkspacespoolArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAccountArn` <a name="parseAccountArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseAccountArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.parseAccountArn(arn: string)
+```
+
+Parses a account ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseAccountArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAgentenforcedpolicyArn` <a name="parseAgentenforcedpolicyArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgentenforcedpolicyArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.parseAgentenforcedpolicyArn(arn: string)
+```
+
+Parses a agentenforcedpolicy ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgentenforcedpolicyArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAgenticcontextArn` <a name="parseAgenticcontextArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgenticcontextArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.parseAgenticcontextArn(arn: string)
+```
+
+Parses a agenticcontext ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgenticcontextArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAgenticpersonaconfigurationArn` <a name="parseAgenticpersonaconfigurationArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgenticpersonaconfigurationArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.parseAgenticpersonaconfigurationArn(arn: string)
+```
+
+Parses a agenticpersonaconfiguration ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseAgenticpersonaconfigurationArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -4697,6 +6687,22 @@ workspaces.WorkSpacesResources.parseWorkspacebundleArn(arn: string)
 Parses a workspacebundle ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspacebundleArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseWorkspaceenforcedpolicyArn` <a name="parseWorkspaceenforcedpolicyArn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspaceenforcedpolicyArn"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.parseWorkspaceenforcedpolicyArn(arn: string)
+```
+
+Parses a workspaceenforcedpolicy ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.workspaces.WorkSpacesResources.parseWorkspaceenforcedpolicyArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -4795,6 +6801,22 @@ Builds an ARN for the workspacebundle resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.workspaces.WorkSpacesResources.workspacebundle.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspacebundleArnProps">WorkSpacesWorkspacebundleArnProps</a>
+
+---
+
+##### `workspaceenforcedpolicy` <a name="workspaceenforcedpolicy" id="@cdk_utils/iam.workspaces.WorkSpacesResources.workspaceenforcedpolicy"></a>
+
+```typescript
+import { workspaces } from '@cdk_utils/iam'
+
+workspaces.WorkSpacesResources.workspaceenforcedpolicy(props: WorkSpacesWorkspaceenforcedpolicyArnProps)
+```
+
+Builds an ARN for the workspaceenforcedpolicy resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.workspaces.WorkSpacesResources.workspaceenforcedpolicy.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.workspaces.WorkSpacesWorkspaceenforcedpolicyArnProps">WorkSpacesWorkspaceenforcedpolicyArnProps</a>
 
 ---
 

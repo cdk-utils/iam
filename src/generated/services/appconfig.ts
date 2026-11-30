@@ -1089,6 +1089,8 @@ export class AppconfigOperations {
 	static readonly opGetExtensionAssociation: string[] = [
 		"appconfig:GetExtensionAssociation",
 	];
+	/** IAM actions required for the GetFlag API call. */
+	static readonly opGetFlag: string[] = [];
 	/** IAM actions required for the GetHostedConfigurationVersion API call. */
 	static readonly opGetHostedConfigurationVersion: string[] = [
 		"appconfig:GetHostedConfigurationVersion",

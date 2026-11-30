@@ -366,6 +366,7 @@ new s3files.S3filesActions()
 | <code><a href="#@cdk_utils/iam.s3files.S3filesActions.property.ClientWrite">ClientWrite</a></code> | <code>string</code> | [Write] s3files:ClientWrite. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesActions.property.CreateAccessPoint">CreateAccessPoint</a></code> | <code>string</code> | [Write] s3files:CreateAccessPoint. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesActions.property.CreateFileSystem">CreateFileSystem</a></code> | <code>string</code> | [Write] s3files:CreateFileSystem. |
+| <code><a href="#@cdk_utils/iam.s3files.S3filesActions.property.CreateMountSession">CreateMountSession</a></code> | <code>string</code> | [Read] s3files:CreateMountSession. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesActions.property.CreateMountTarget">CreateMountTarget</a></code> | <code>string</code> | [Write] s3files:CreateMountTarget. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesActions.property.DeleteAccessPoint">DeleteAccessPoint</a></code> | <code>string</code> | [Write] s3files:DeleteAccessPoint. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesActions.property.DeleteFileSystem">DeleteFileSystem</a></code> | <code>string</code> | [Write] s3files:DeleteFileSystem. |
@@ -561,6 +562,18 @@ public readonly CreateFileSystem: string;
 - *Type:* string
 
 [Write] s3files:CreateFileSystem.
+
+---
+
+##### `CreateMountSession`<sup>Required</sup> <a name="CreateMountSession" id="@cdk_utils/iam.s3files.S3filesActions.property.CreateMountSession"></a>
+
+```typescript
+public readonly CreateMountSession: string;
+```
+
+- *Type:* string
+
+[Read] s3files:CreateMountSession.
 
 ---
 
@@ -766,11 +779,45 @@ new s3files.S3filesConditions()
 
 | **Name** | **Description** |
 | --- | --- |
+| <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.accessedViaMountTarget">accessedViaMountTarget</a></code> | Generates a condition block for `s3files:AccessedViaMountTarget`. |
+| <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.accessedViaRegionalEndpoint">accessedViaRegionalEndpoint</a></code> | Generates a condition block for `s3files:AccessedViaRegionalEndpoint`. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.accessPointARN">accessPointARN</a></code> | Generates a condition block for `s3files:AccessPointArn`. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.createAction">createAction</a></code> | Generates a condition block for `s3files:CreateAction`. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.resourceTag">resourceTag</a></code> | Generates a condition block for `aws:ResourceTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
+
+---
+
+##### `accessedViaMountTarget` <a name="accessedViaMountTarget" id="@cdk_utils/iam.s3files.S3filesConditions.accessedViaMountTarget"></a>
+
+```typescript
+import { s3files } from '@cdk_utils/iam'
+
+s3files.S3filesConditions.accessedViaMountTarget(value: boolean)
+```
+
+Generates a condition block for `s3files:AccessedViaMountTarget`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.s3files.S3filesConditions.accessedViaMountTarget.parameter.value"></a>
+
+- *Type:* boolean
+
+---
+
+##### `accessedViaRegionalEndpoint` <a name="accessedViaRegionalEndpoint" id="@cdk_utils/iam.s3files.S3filesConditions.accessedViaRegionalEndpoint"></a>
+
+```typescript
+import { s3files } from '@cdk_utils/iam'
+
+s3files.S3filesConditions.accessedViaRegionalEndpoint(value: boolean)
+```
+
+Generates a condition block for `s3files:AccessedViaRegionalEndpoint`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.s3files.S3filesConditions.accessedViaRegionalEndpoint.parameter.value"></a>
+
+- *Type:* boolean
 
 ---
 
@@ -860,6 +907,8 @@ Generates a condition block for `aws:TagKeys`.
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.property.ACCESS_POINT_ARN">ACCESS_POINT_ARN</a></code> | <code>string</code> | Condition key: s3files:AccessPointArn (ARN). |
+| <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.property.ACCESSED_VIA_MOUNT_TARGET">ACCESSED_VIA_MOUNT_TARGET</a></code> | <code>string</code> | Condition key: s3files:AccessedViaMountTarget (Bool). |
+| <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.property.ACCESSED_VIA_REGIONAL_ENDPOINT">ACCESSED_VIA_REGIONAL_ENDPOINT</a></code> | <code>string</code> | Condition key: s3files:AccessedViaRegionalEndpoint (Bool). |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
@@ -883,6 +932,30 @@ public readonly ACCESS_POINT_ARN: string;
 - *Type:* string
 
 Condition key: s3files:AccessPointArn (ARN).
+
+---
+
+##### `ACCESSED_VIA_MOUNT_TARGET`<sup>Required</sup> <a name="ACCESSED_VIA_MOUNT_TARGET" id="@cdk_utils/iam.s3files.S3filesConditions.property.ACCESSED_VIA_MOUNT_TARGET"></a>
+
+```typescript
+public readonly ACCESSED_VIA_MOUNT_TARGET: string;
+```
+
+- *Type:* string
+
+Condition key: s3files:AccessedViaMountTarget (Bool).
+
+---
+
+##### `ACCESSED_VIA_REGIONAL_ENDPOINT`<sup>Required</sup> <a name="ACCESSED_VIA_REGIONAL_ENDPOINT" id="@cdk_utils/iam.s3files.S3filesConditions.property.ACCESSED_VIA_REGIONAL_ENDPOINT"></a>
+
+```typescript
+public readonly ACCESSED_VIA_REGIONAL_ENDPOINT: string;
+```
+
+- *Type:* string
+
+Condition key: s3files:AccessedViaRegionalEndpoint (Bool).
 
 ---
 
@@ -1044,6 +1117,7 @@ new s3files.S3filesOperations()
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesOperations.property.CreateAccessPoint">CreateAccessPoint</a></code> | <code>string[]</code> | IAM actions required for the CreateAccessPoint API call. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesOperations.property.CreateFileSystem">CreateFileSystem</a></code> | <code>string[]</code> | IAM actions required for the CreateFileSystem API call. |
+| <code><a href="#@cdk_utils/iam.s3files.S3filesOperations.property.CreateMountSession">CreateMountSession</a></code> | <code>string[]</code> | IAM actions required for the CreateMountSession API call. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesOperations.property.CreateMountTarget">CreateMountTarget</a></code> | <code>string[]</code> | IAM actions required for the CreateMountTarget API call. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesOperations.property.DeleteAccessPoint">DeleteAccessPoint</a></code> | <code>string[]</code> | IAM actions required for the DeleteAccessPoint API call. |
 | <code><a href="#@cdk_utils/iam.s3files.S3filesOperations.property.DeleteFileSystem">DeleteFileSystem</a></code> | <code>string[]</code> | IAM actions required for the DeleteFileSystem API call. |
@@ -1087,6 +1161,18 @@ public readonly CreateFileSystem: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateFileSystem API call.
+
+---
+
+##### `CreateMountSession`<sup>Required</sup> <a name="CreateMountSession" id="@cdk_utils/iam.s3files.S3filesOperations.property.CreateMountSession"></a>
+
+```typescript
+public readonly CreateMountSession: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateMountSession API call.
 
 ---
 

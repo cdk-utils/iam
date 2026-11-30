@@ -2413,6 +2413,8 @@ export class RedshiftOperations {
 		"redshift:ListRecommendations",
 		"redshift:ViewQueriesInConsole",
 	];
+	/** IAM actions required for the ModifyAccountAttributes API call. */
+	static readonly ModifyAccountAttributes: string[] = [];
 	/** IAM actions required for the ModifyAquaConfiguration API call. */
 	static readonly ModifyAquaConfiguration: string[] = [
 		"redshift:ModifyAquaConfiguration",

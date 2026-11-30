@@ -111,6 +111,9 @@ export class ElasticmapreduceActions {
 	/** [Read] elasticmapreduce:GetStudioSessionMapping */
 	static readonly actionGetStudioSessionMapping =
 		"elasticmapreduce:GetStudioSessionMapping";
+	/** [Read] elasticmapreduce:GetSystemTablesConfiguration */
+	static readonly actionGetSystemTablesConfiguration =
+		"elasticmapreduce:GetSystemTablesConfiguration";
 	/** [Write] elasticmapreduce:LinkRepository */
 	static readonly LinkRepository = "elasticmapreduce:LinkRepository";
 	/** [Read] elasticmapreduce:ListBootstrapActions */
@@ -172,6 +175,9 @@ export class ElasticmapreduceActions {
 	/** [Write] elasticmapreduce:PutManagedScalingPolicy */
 	static readonly PutManagedScalingPolicy =
 		"elasticmapreduce:PutManagedScalingPolicy";
+	/** [Write] elasticmapreduce:PutSystemTablesConfiguration */
+	static readonly PutSystemTablesConfiguration =
+		"elasticmapreduce:PutSystemTablesConfiguration";
 	/** [PermissionManagement] elasticmapreduce:PutWorkspaceAccess */
 	static readonly PutWorkspaceAccess = "elasticmapreduce:PutWorkspaceAccess";
 	/** [Write] elasticmapreduce:RemoveAutoScalingPolicy */
@@ -247,6 +253,7 @@ export class ElasticmapreduceActions {
 		ElasticmapreduceActions.actionGetManagedScalingPolicy,
 		ElasticmapreduceActions.actionGetSession,
 		ElasticmapreduceActions.actionGetStudioSessionMapping,
+		ElasticmapreduceActions.actionGetSystemTablesConfiguration,
 		ElasticmapreduceActions.ListBootstrapActions,
 		ElasticmapreduceActions.ListInstanceFleets,
 		ElasticmapreduceActions.ListInstanceGroups,
@@ -286,6 +293,7 @@ export class ElasticmapreduceActions {
 		ElasticmapreduceActions.PutAutoScalingPolicy,
 		ElasticmapreduceActions.PutAutoTerminationPolicy,
 		ElasticmapreduceActions.PutManagedScalingPolicy,
+		ElasticmapreduceActions.PutSystemTablesConfiguration,
 		ElasticmapreduceActions.RemoveAutoScalingPolicy,
 		ElasticmapreduceActions.RemoveAutoTerminationPolicy,
 		ElasticmapreduceActions.RemoveManagedScalingPolicy,
@@ -769,6 +777,10 @@ export class ElasticmapreduceOperations {
 	static readonly opGetStudioSessionMapping: string[] = [
 		"elasticmapreduce:GetStudioSessionMapping",
 	];
+	/** IAM actions required for the GetSystemTablesConfiguration API call. */
+	static readonly opGetSystemTablesConfiguration: string[] = [
+		"elasticmapreduce:GetSystemTablesConfiguration",
+	];
 	/** IAM actions required for the ListBootstrapActions API call. */
 	static readonly ListBootstrapActions: string[] = [
 		"elasticmapreduce:ListBootstrapActions",
@@ -836,6 +848,10 @@ export class ElasticmapreduceOperations {
 	/** IAM actions required for the PutManagedScalingPolicy API call. */
 	static readonly PutManagedScalingPolicy: string[] = [
 		"elasticmapreduce:PutManagedScalingPolicy",
+	];
+	/** IAM actions required for the PutSystemTablesConfiguration API call. */
+	static readonly PutSystemTablesConfiguration: string[] = [
+		"elasticmapreduce:PutSystemTablesConfiguration",
 	];
 	/** IAM actions required for the RemoveAutoScalingPolicy API call. */
 	static readonly RemoveAutoScalingPolicy: string[] = [

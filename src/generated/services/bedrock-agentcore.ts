@@ -19,6 +19,9 @@ export class BedrockAgentcoreActions {
 		"bedrock-agentcore:AllowVendedLogDeliveryForResource";
 	/** [PermissionManagement] bedrock-agentcore:AuthorizeAction */
 	static readonly AuthorizeAction = "bedrock-agentcore:AuthorizeAction";
+	/** [Write] bedrock-agentcore:AuthorizePaymentIntent */
+	static readonly AuthorizePaymentIntent =
+		"bedrock-agentcore:AuthorizePaymentIntent";
 	/** [Write] bedrock-agentcore:BatchCreateMemoryRecords */
 	static readonly BatchCreateMemoryRecords =
 		"bedrock-agentcore:BatchCreateMemoryRecords";
@@ -31,6 +34,11 @@ export class BedrockAgentcoreActions {
 	/** [Write] bedrock-agentcore:BatchUpdateMemoryRecords */
 	static readonly BatchUpdateMemoryRecords =
 		"bedrock-agentcore:BatchUpdateMemoryRecords";
+	/** [Write] bedrock-agentcore:CancelPaymentIntent */
+	static readonly CancelPaymentIntent = "bedrock-agentcore:CancelPaymentIntent";
+	/** [Write] bedrock-agentcore:CapturePaymentIntent */
+	static readonly CapturePaymentIntent =
+		"bedrock-agentcore:CapturePaymentIntent";
 	/** [Read] bedrock-agentcore:CompleteResourceTokenAuth */
 	static readonly CompleteResourceTokenAuth =
 		"bedrock-agentcore:CompleteResourceTokenAuth";
@@ -55,6 +63,9 @@ export class BedrockAgentcoreActions {
 	/** [Write] bedrock-agentcore:CreateBrowserProfile */
 	static readonly CreateBrowserProfile =
 		"bedrock-agentcore:CreateBrowserProfile";
+	/** [Write] bedrock-agentcore:CreateBuyerApprovalUrl */
+	static readonly CreateBuyerApprovalUrl =
+		"bedrock-agentcore:CreateBuyerApprovalUrl";
 	/** [Write] bedrock-agentcore:CreateCapacityProvider */
 	static readonly CreateCapacityProvider =
 		"bedrock-agentcore:CreateCapacityProvider";
@@ -106,6 +117,8 @@ export class BedrockAgentcoreActions {
 	/** [Write] bedrock-agentcore:CreatePaymentInstrument */
 	static readonly CreatePaymentInstrument =
 		"bedrock-agentcore:CreatePaymentInstrument";
+	/** [Write] bedrock-agentcore:CreatePaymentIntent */
+	static readonly CreatePaymentIntent = "bedrock-agentcore:CreatePaymentIntent";
 	/** [Write] bedrock-agentcore:CreatePaymentManager */
 	static readonly CreatePaymentManager =
 		"bedrock-agentcore:CreatePaymentManager";
@@ -329,6 +342,8 @@ export class BedrockAgentcoreActions {
 	/** [Read] bedrock-agentcore:GetPaymentInstrumentBalance */
 	static readonly actionGetPaymentInstrumentBalance =
 		"bedrock-agentcore:GetPaymentInstrumentBalance";
+	/** [Read] bedrock-agentcore:GetPaymentIntent */
+	static readonly actionGetPaymentIntent = "bedrock-agentcore:GetPaymentIntent";
 	/** [Read] bedrock-agentcore:GetPaymentManager */
 	static readonly actionGetPaymentManager =
 		"bedrock-agentcore:GetPaymentManager";
@@ -386,6 +401,9 @@ export class BedrockAgentcoreActions {
 		"bedrock-agentcore:GetWorkloadIdentity";
 	/** [Write] bedrock-agentcore:IngestData */
 	static readonly IngestData = "bedrock-agentcore:IngestData";
+	/** [Write] bedrock-agentcore:InitiatePaymentIntent */
+	static readonly InitiatePaymentIntent =
+		"bedrock-agentcore:InitiatePaymentIntent";
 	/** [Write] bedrock-agentcore:InvokeAgentRuntime */
 	static readonly InvokeAgentRuntime = "bedrock-agentcore:InvokeAgentRuntime";
 	/** [Write] bedrock-agentcore:InvokeAgentRuntimeCommand */
@@ -574,6 +592,9 @@ export class BedrockAgentcoreActions {
 	/** [List] bedrock-agentcore:RetrieveMemoryRecords */
 	static readonly RetrieveMemoryRecords =
 		"bedrock-agentcore:RetrieveMemoryRecords";
+	/** [Write] bedrock-agentcore:RotatePaymentConnectorCredentials */
+	static readonly RotatePaymentConnectorCredentials =
+		"bedrock-agentcore:RotatePaymentConnectorCredentials";
 	/** [Write] bedrock-agentcore:SaveBrowserSessionProfile */
 	static readonly SaveBrowserSessionProfile =
 		"bedrock-agentcore:SaveBrowserSessionProfile";
@@ -743,6 +764,7 @@ export class BedrockAgentcoreActions {
 		BedrockAgentcoreActions.actionGetPaymentCredentialProvider,
 		BedrockAgentcoreActions.actionGetPaymentInstrument,
 		BedrockAgentcoreActions.actionGetPaymentInstrumentBalance,
+		BedrockAgentcoreActions.actionGetPaymentIntent,
 		BedrockAgentcoreActions.actionGetPaymentManager,
 		BedrockAgentcoreActions.actionGetPaymentSession,
 		BedrockAgentcoreActions.actionGetPolicy,
@@ -769,16 +791,20 @@ export class BedrockAgentcoreActions {
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
 		BedrockAgentcoreActions.AddDatasetExamples,
+		BedrockAgentcoreActions.AuthorizePaymentIntent,
 		BedrockAgentcoreActions.BatchCreateMemoryRecords,
 		BedrockAgentcoreActions.BatchDeleteMemoryRecords,
 		BedrockAgentcoreActions.BatchPutGatewayRateLimits,
 		BedrockAgentcoreActions.BatchUpdateMemoryRecords,
+		BedrockAgentcoreActions.CancelPaymentIntent,
+		BedrockAgentcoreActions.CapturePaymentIntent,
 		BedrockAgentcoreActions.CreateABTest,
 		BedrockAgentcoreActions.CreateAgentRuntime,
 		BedrockAgentcoreActions.CreateAgentRuntimeEndpoint,
 		BedrockAgentcoreActions.CreateApiKeyCredentialProvider,
 		BedrockAgentcoreActions.CreateBrowser,
 		BedrockAgentcoreActions.CreateBrowserProfile,
+		BedrockAgentcoreActions.CreateBuyerApprovalUrl,
 		BedrockAgentcoreActions.CreateCapacityProvider,
 		BedrockAgentcoreActions.CreateCodeInterpreter,
 		BedrockAgentcoreActions.CreateConfigurationBundle,
@@ -799,6 +825,7 @@ export class BedrockAgentcoreActions {
 		BedrockAgentcoreActions.CreatePaymentConnector,
 		BedrockAgentcoreActions.CreatePaymentCredentialProvider,
 		BedrockAgentcoreActions.CreatePaymentInstrument,
+		BedrockAgentcoreActions.CreatePaymentIntent,
 		BedrockAgentcoreActions.CreatePaymentManager,
 		BedrockAgentcoreActions.CreatePaymentSession,
 		BedrockAgentcoreActions.CreatePolicy,
@@ -852,6 +879,7 @@ export class BedrockAgentcoreActions {
 		BedrockAgentcoreActions.actionGetWorkloadAccessTokenForJWT,
 		BedrockAgentcoreActions.actionGetWorkloadAccessTokenForUserId,
 		BedrockAgentcoreActions.IngestData,
+		BedrockAgentcoreActions.InitiatePaymentIntent,
 		BedrockAgentcoreActions.InvokeAgentRuntime,
 		BedrockAgentcoreActions.InvokeAgentRuntimeCommand,
 		BedrockAgentcoreActions.InvokeAgentRuntimeCommandShell,
@@ -866,6 +894,7 @@ export class BedrockAgentcoreActions {
 		BedrockAgentcoreActions.PutResourcePolicy,
 		BedrockAgentcoreActions.PutSystemLogEvents,
 		BedrockAgentcoreActions.ResetTokenVaultKeyMaterial,
+		BedrockAgentcoreActions.RotatePaymentConnectorCredentials,
 		BedrockAgentcoreActions.SaveBrowserSessionProfile,
 		BedrockAgentcoreActions.actionSetTokenVaultCMK,
 		BedrockAgentcoreActions.StartBatchEvaluation,
@@ -3252,6 +3281,10 @@ export class BedrockAgentcoreOperations {
 	static readonly AddDatasetExamples: string[] = [
 		"bedrock-agentcore:AddDatasetExamples",
 	];
+	/** IAM actions required for the AuthorizePaymentIntent API call. */
+	static readonly AuthorizePaymentIntent: string[] = [
+		"bedrock-agentcore:AuthorizePaymentIntent",
+	];
 	/** IAM actions required for the BatchCreateMemoryRecords API call. */
 	static readonly BatchCreateMemoryRecords: string[] = [
 		"bedrock-agentcore:BatchCreateMemoryRecords",
@@ -3269,6 +3302,14 @@ export class BedrockAgentcoreOperations {
 	static readonly BatchUpdateMemoryRecords: string[] = [
 		"bedrock-agentcore:BatchUpdateMemoryRecords",
 		"bedrock-agentcore:UpdateMemoryRecordExpirySpecification",
+	];
+	/** IAM actions required for the CancelPaymentIntent API call. */
+	static readonly CancelPaymentIntent: string[] = [
+		"bedrock-agentcore:CancelPaymentIntent",
+	];
+	/** IAM actions required for the CapturePaymentIntent API call. */
+	static readonly CapturePaymentIntent: string[] = [
+		"bedrock-agentcore:CapturePaymentIntent",
 	];
 	/** IAM actions required for the CompleteResourceTokenAuth API call. */
 	static readonly CompleteResourceTokenAuth: string[] = [
@@ -3307,6 +3348,10 @@ export class BedrockAgentcoreOperations {
 	static readonly CreateBrowserProfile: string[] = [
 		"bedrock-agentcore:CreateBrowserProfile",
 		"bedrock-agentcore:TagResource",
+	];
+	/** IAM actions required for the CreateBuyerApprovalUrl API call. */
+	static readonly CreateBuyerApprovalUrl: string[] = [
+		"bedrock-agentcore:CreateBuyerApprovalUrl",
 	];
 	/** IAM actions required for the CreateCapacityProvider API call. */
 	static readonly CreateCapacityProvider: string[] = [
@@ -3412,6 +3457,10 @@ export class BedrockAgentcoreOperations {
 	/** IAM actions required for the CreatePaymentInstrument API call. */
 	static readonly CreatePaymentInstrument: string[] = [
 		"bedrock-agentcore:CreatePaymentInstrument",
+	];
+	/** IAM actions required for the CreatePaymentIntent API call. */
+	static readonly CreatePaymentIntent: string[] = [
+		"bedrock-agentcore:CreatePaymentIntent",
 	];
 	/** IAM actions required for the CreatePaymentManager API call. */
 	static readonly CreatePaymentManager: string[] = [
@@ -3714,6 +3763,10 @@ export class BedrockAgentcoreOperations {
 	static readonly opGetPaymentInstrumentBalance: string[] = [
 		"bedrock-agentcore:GetPaymentInstrumentBalance",
 	];
+	/** IAM actions required for the GetPaymentIntent API call. */
+	static readonly opGetPaymentIntent: string[] = [
+		"bedrock-agentcore:GetPaymentIntent",
+	];
 	/** IAM actions required for the GetPaymentManager API call. */
 	static readonly opGetPaymentManager: string[] = [
 		"bedrock-agentcore:GetPaymentManager",
@@ -3792,6 +3845,10 @@ export class BedrockAgentcoreOperations {
 	];
 	/** IAM actions required for the IngestData API call. */
 	static readonly IngestData: string[] = ["bedrock-agentcore:IngestData"];
+	/** IAM actions required for the InitiatePaymentIntent API call. */
+	static readonly InitiatePaymentIntent: string[] = [
+		"bedrock-agentcore:InitiatePaymentIntent",
+	];
 	/** IAM actions required for the InvokeAgentRuntime API call. */
 	static readonly InvokeAgentRuntime: string[] = [
 		"bedrock-agentcore:InvokeAgentRuntime",
@@ -4032,7 +4089,9 @@ export class BedrockAgentcoreOperations {
 		"bedrock-agentcore:RetrieveMemoryRecords",
 	];
 	/** IAM actions required for the RotatePaymentConnectorCredentials API call. */
-	static readonly RotatePaymentConnectorCredentials: string[] = [];
+	static readonly RotatePaymentConnectorCredentials: string[] = [
+		"bedrock-agentcore:RotatePaymentConnectorCredentials",
+	];
 	/** IAM actions required for the SaveBrowserSessionProfile API call. */
 	static readonly SaveBrowserSessionProfile: string[] = [
 		"bedrock-agentcore:SaveBrowserSessionProfile",

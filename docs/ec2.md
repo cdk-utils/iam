@@ -43022,6 +43022,7 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.AcceptTransitGatewayClientVpnAttachment">AcceptTransitGatewayClientVpnAttachment</a></code> | <code>string[]</code> | IAM actions required for the AcceptTransitGatewayClientVpnAttachment API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.AcceptTransitGatewayMulticastDomainAssociations">AcceptTransitGatewayMulticastDomainAssociations</a></code> | <code>string[]</code> | IAM actions required for the AcceptTransitGatewayMulticastDomainAssociations API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.AcceptTransitGatewayPeeringAttachment">AcceptTransitGatewayPeeringAttachment</a></code> | <code>string[]</code> | IAM actions required for the AcceptTransitGatewayPeeringAttachment API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.AcceptTransitGatewaySseConnectAttachment">AcceptTransitGatewaySseConnectAttachment</a></code> | <code>string[]</code> | IAM actions required for the AcceptTransitGatewaySseConnectAttachment API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.AcceptTransitGatewayVpcAttachment">AcceptTransitGatewayVpcAttachment</a></code> | <code>string[]</code> | IAM actions required for the AcceptTransitGatewayVpcAttachment API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.AcceptVpcEndpointConnections">AcceptVpcEndpointConnections</a></code> | <code>string[]</code> | IAM actions required for the AcceptVpcEndpointConnections API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.AcceptVpcPeeringConnection">AcceptVpcPeeringConnection</a></code> | <code>string[]</code> | IAM actions required for the AcceptVpcPeeringConnection API call. |
@@ -43152,6 +43153,9 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateRouteServerPeer">CreateRouteServerPeer</a></code> | <code>string[]</code> | IAM actions required for the CreateRouteServerPeer API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateRouteTable">CreateRouteTable</a></code> | <code>string[]</code> | IAM actions required for the CreateRouteTable API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondaryNetwork">CreateSecondaryNetwork</a></code> | <code>string[]</code> | IAM actions required for the CreateSecondaryNetwork API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondaryNetworkAcl">CreateSecondaryNetworkAcl</a></code> | <code>string[]</code> | IAM actions required for the CreateSecondaryNetworkAcl API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondaryNetworkAclAssociation">CreateSecondaryNetworkAclAssociation</a></code> | <code>string[]</code> | IAM actions required for the CreateSecondaryNetworkAclAssociation API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondaryNetworkAclEntries">CreateSecondaryNetworkAclEntries</a></code> | <code>string[]</code> | IAM actions required for the CreateSecondaryNetworkAclEntries API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondarySubnet">CreateSecondarySubnet</a></code> | <code>string[]</code> | IAM actions required for the CreateSecondarySubnet API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateSecurityGroup">CreateSecurityGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateSecurityGroup API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateSnapshot">CreateSnapshot</a></code> | <code>string[]</code> | IAM actions required for the CreateSnapshot API call. |
@@ -43184,6 +43188,12 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVerifiedAccessGroup">CreateVerifiedAccessGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateVerifiedAccessGroup API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVerifiedAccessInstance">CreateVerifiedAccessInstance</a></code> | <code>string[]</code> | IAM actions required for the CreateVerifiedAccessInstance API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVerifiedAccessTrustProvider">CreateVerifiedAccessTrustProvider</a></code> | <code>string[]</code> | IAM actions required for the CreateVerifiedAccessTrustProvider API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGateway">CreateVirtualEdgeNetworkGateway</a></code> | <code>string[]</code> | IAM actions required for the CreateVirtualEdgeNetworkGateway API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGatewayAllowedAdvertisement">CreateVirtualEdgeNetworkGatewayAllowedAdvertisement</a></code> | <code>string[]</code> | IAM actions required for the CreateVirtualEdgeNetworkGatewayAllowedAdvertisement API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGatewayRoutes">CreateVirtualEdgeNetworkGatewayRoutes</a></code> | <code>string[]</code> | IAM actions required for the CreateVirtualEdgeNetworkGatewayRoutes API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGatewayRouteTable">CreateVirtualEdgeNetworkGatewayRouteTable</a></code> | <code>string[]</code> | IAM actions required for the CreateVirtualEdgeNetworkGatewayRouteTable API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGatewayRouteTableAssociation">CreateVirtualEdgeNetworkGatewayRouteTableAssociation</a></code> | <code>string[]</code> | IAM actions required for the CreateVirtualEdgeNetworkGatewayRouteTableAssociation API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkRouteServerPeer">CreateVirtualEdgeNetworkRouteServerPeer</a></code> | <code>string[]</code> | IAM actions required for the CreateVirtualEdgeNetworkRouteServerPeer API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVolume">CreateVolume</a></code> | <code>string[]</code> | IAM actions required for the CreateVolume API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVpc">CreateVpc</a></code> | <code>string[]</code> | IAM actions required for the CreateVpc API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.CreateVpcBlockPublicAccessExclusion">CreateVpcBlockPublicAccessExclusion</a></code> | <code>string[]</code> | IAM actions required for the CreateVpcBlockPublicAccessExclusion API call. |
@@ -43254,6 +43264,9 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteRouteServerPeer">DeleteRouteServerPeer</a></code> | <code>string[]</code> | IAM actions required for the DeleteRouteServerPeer API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteRouteTable">DeleteRouteTable</a></code> | <code>string[]</code> | IAM actions required for the DeleteRouteTable API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondaryNetwork">DeleteSecondaryNetwork</a></code> | <code>string[]</code> | IAM actions required for the DeleteSecondaryNetwork API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondaryNetworkAcl">DeleteSecondaryNetworkAcl</a></code> | <code>string[]</code> | IAM actions required for the DeleteSecondaryNetworkAcl API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondaryNetworkAclAssociation">DeleteSecondaryNetworkAclAssociation</a></code> | <code>string[]</code> | IAM actions required for the DeleteSecondaryNetworkAclAssociation API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondaryNetworkAclEntries">DeleteSecondaryNetworkAclEntries</a></code> | <code>string[]</code> | IAM actions required for the DeleteSecondaryNetworkAclEntries API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondarySubnet">DeleteSecondarySubnet</a></code> | <code>string[]</code> | IAM actions required for the DeleteSecondarySubnet API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecurityGroup">DeleteSecurityGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteSecurityGroup API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteSnapshot">DeleteSnapshot</a></code> | <code>string[]</code> | IAM actions required for the DeleteSnapshot API call. |
@@ -43285,6 +43298,12 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVerifiedAccessGroup">DeleteVerifiedAccessGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteVerifiedAccessGroup API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVerifiedAccessInstance">DeleteVerifiedAccessInstance</a></code> | <code>string[]</code> | IAM actions required for the DeleteVerifiedAccessInstance API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVerifiedAccessTrustProvider">DeleteVerifiedAccessTrustProvider</a></code> | <code>string[]</code> | IAM actions required for the DeleteVerifiedAccessTrustProvider API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGateway">DeleteVirtualEdgeNetworkGateway</a></code> | <code>string[]</code> | IAM actions required for the DeleteVirtualEdgeNetworkGateway API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement">DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement</a></code> | <code>string[]</code> | IAM actions required for the DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGatewayRoutes">DeleteVirtualEdgeNetworkGatewayRoutes</a></code> | <code>string[]</code> | IAM actions required for the DeleteVirtualEdgeNetworkGatewayRoutes API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGatewayRouteTable">DeleteVirtualEdgeNetworkGatewayRouteTable</a></code> | <code>string[]</code> | IAM actions required for the DeleteVirtualEdgeNetworkGatewayRouteTable API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGatewayRouteTableAssociation">DeleteVirtualEdgeNetworkGatewayRouteTableAssociation</a></code> | <code>string[]</code> | IAM actions required for the DeleteVirtualEdgeNetworkGatewayRouteTableAssociation API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkRouteServerPeer">DeleteVirtualEdgeNetworkRouteServerPeer</a></code> | <code>string[]</code> | IAM actions required for the DeleteVirtualEdgeNetworkRouteServerPeer API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVolume">DeleteVolume</a></code> | <code>string[]</code> | IAM actions required for the DeleteVolume API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVpc">DeleteVpc</a></code> | <code>string[]</code> | IAM actions required for the DeleteVpc API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DeleteVpcBlockPublicAccessExclusion">DeleteVpcBlockPublicAccessExclusion</a></code> | <code>string[]</code> | IAM actions required for the DeleteVpcBlockPublicAccessExclusion API call. |
@@ -43438,6 +43457,9 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeScheduledInstanceAvailability">DescribeScheduledInstanceAvailability</a></code> | <code>string[]</code> | IAM actions required for the DescribeScheduledInstanceAvailability API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeScheduledInstances">DescribeScheduledInstances</a></code> | <code>string[]</code> | IAM actions required for the DescribeScheduledInstances API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryInterfaces">DescribeSecondaryInterfaces</a></code> | <code>string[]</code> | IAM actions required for the DescribeSecondaryInterfaces API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryNetworkAclAssociations">DescribeSecondaryNetworkAclAssociations</a></code> | <code>string[]</code> | IAM actions required for the DescribeSecondaryNetworkAclAssociations API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryNetworkAclEntries">DescribeSecondaryNetworkAclEntries</a></code> | <code>string[]</code> | IAM actions required for the DescribeSecondaryNetworkAclEntries API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryNetworkAcls">DescribeSecondaryNetworkAcls</a></code> | <code>string[]</code> | IAM actions required for the DescribeSecondaryNetworkAcls API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryNetworks">DescribeSecondaryNetworks</a></code> | <code>string[]</code> | IAM actions required for the DescribeSecondaryNetworks API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondarySubnets">DescribeSecondarySubnets</a></code> | <code>string[]</code> | IAM actions required for the DescribeSecondarySubnets API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecurityGroupReferences">DescribeSecurityGroupReferences</a></code> | <code>string[]</code> | IAM actions required for the DescribeSecurityGroupReferences API call. |
@@ -43480,6 +43502,14 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVerifiedAccessInstanceLoggingConfigurations">DescribeVerifiedAccessInstanceLoggingConfigurations</a></code> | <code>string[]</code> | IAM actions required for the DescribeVerifiedAccessInstanceLoggingConfigurations API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVerifiedAccessInstances">DescribeVerifiedAccessInstances</a></code> | <code>string[]</code> | IAM actions required for the DescribeVerifiedAccessInstances API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVerifiedAccessTrustProviders">DescribeVerifiedAccessTrustProviders</a></code> | <code>string[]</code> | IAM actions required for the DescribeVerifiedAccessTrustProviders API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements">DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements</a></code> | <code>string[]</code> | IAM actions required for the DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRoutes">DescribeVirtualEdgeNetworkGatewayRoutes</a></code> | <code>string[]</code> | IAM actions required for the DescribeVirtualEdgeNetworkGatewayRoutes API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRouteTableAssociations">DescribeVirtualEdgeNetworkGatewayRouteTableAssociations</a></code> | <code>string[]</code> | IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableAssociations API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRouteTableFib">DescribeVirtualEdgeNetworkGatewayRouteTableFib</a></code> | <code>string[]</code> | IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableFib API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRouteTableRib">DescribeVirtualEdgeNetworkGatewayRouteTableRib</a></code> | <code>string[]</code> | IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableRib API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRouteTables">DescribeVirtualEdgeNetworkGatewayRouteTables</a></code> | <code>string[]</code> | IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTables API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGateways">DescribeVirtualEdgeNetworkGateways</a></code> | <code>string[]</code> | IAM actions required for the DescribeVirtualEdgeNetworkGateways API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkRouteServerPeers">DescribeVirtualEdgeNetworkRouteServerPeers</a></code> | <code>string[]</code> | IAM actions required for the DescribeVirtualEdgeNetworkRouteServerPeers API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVolumeAttribute">DescribeVolumeAttribute</a></code> | <code>string[]</code> | IAM actions required for the DescribeVolumeAttribute API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVolumes">DescribeVolumes</a></code> | <code>string[]</code> | IAM actions required for the DescribeVolumes API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DescribeVolumesModifications">DescribeVolumesModifications</a></code> | <code>string[]</code> | IAM actions required for the DescribeVolumesModifications API call. |
@@ -43786,6 +43816,7 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RejectTransitGatewayClientVpnAttachment">RejectTransitGatewayClientVpnAttachment</a></code> | <code>string[]</code> | IAM actions required for the RejectTransitGatewayClientVpnAttachment API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RejectTransitGatewayMulticastDomainAssociations">RejectTransitGatewayMulticastDomainAssociations</a></code> | <code>string[]</code> | IAM actions required for the RejectTransitGatewayMulticastDomainAssociations API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RejectTransitGatewayPeeringAttachment">RejectTransitGatewayPeeringAttachment</a></code> | <code>string[]</code> | IAM actions required for the RejectTransitGatewayPeeringAttachment API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RejectTransitGatewaySseConnectAttachment">RejectTransitGatewaySseConnectAttachment</a></code> | <code>string[]</code> | IAM actions required for the RejectTransitGatewaySseConnectAttachment API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RejectTransitGatewayVpcAttachment">RejectTransitGatewayVpcAttachment</a></code> | <code>string[]</code> | IAM actions required for the RejectTransitGatewayVpcAttachment API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RejectVpcEndpointConnections">RejectVpcEndpointConnections</a></code> | <code>string[]</code> | IAM actions required for the RejectVpcEndpointConnections API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RejectVpcPeeringConnection">RejectVpcPeeringConnection</a></code> | <code>string[]</code> | IAM actions required for the RejectVpcPeeringConnection API call. |
@@ -43918,6 +43949,18 @@ public readonly AcceptTransitGatewayPeeringAttachment: string[];
 - *Type:* string[]
 
 IAM actions required for the AcceptTransitGatewayPeeringAttachment API call.
+
+---
+
+##### `AcceptTransitGatewaySseConnectAttachment`<sup>Required</sup> <a name="AcceptTransitGatewaySseConnectAttachment" id="@cdk_utils/iam.ec2.EC2Operations.property.AcceptTransitGatewaySseConnectAttachment"></a>
+
+```typescript
+public readonly AcceptTransitGatewaySseConnectAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AcceptTransitGatewaySseConnectAttachment API call.
 
 ---
 
@@ -45481,6 +45524,42 @@ IAM actions required for the CreateSecondaryNetwork API call.
 
 ---
 
+##### `CreateSecondaryNetworkAcl`<sup>Required</sup> <a name="CreateSecondaryNetworkAcl" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondaryNetworkAcl"></a>
+
+```typescript
+public readonly CreateSecondaryNetworkAcl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSecondaryNetworkAcl API call.
+
+---
+
+##### `CreateSecondaryNetworkAclAssociation`<sup>Required</sup> <a name="CreateSecondaryNetworkAclAssociation" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondaryNetworkAclAssociation"></a>
+
+```typescript
+public readonly CreateSecondaryNetworkAclAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSecondaryNetworkAclAssociation API call.
+
+---
+
+##### `CreateSecondaryNetworkAclEntries`<sup>Required</sup> <a name="CreateSecondaryNetworkAclEntries" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondaryNetworkAclEntries"></a>
+
+```typescript
+public readonly CreateSecondaryNetworkAclEntries: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSecondaryNetworkAclEntries API call.
+
+---
+
 ##### `CreateSecondarySubnet`<sup>Required</sup> <a name="CreateSecondarySubnet" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateSecondarySubnet"></a>
 
 ```typescript
@@ -45862,6 +45941,78 @@ public readonly CreateVerifiedAccessTrustProvider: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateVerifiedAccessTrustProvider API call.
+
+---
+
+##### `CreateVirtualEdgeNetworkGateway`<sup>Required</sup> <a name="CreateVirtualEdgeNetworkGateway" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGateway"></a>
+
+```typescript
+public readonly CreateVirtualEdgeNetworkGateway: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateVirtualEdgeNetworkGateway API call.
+
+---
+
+##### `CreateVirtualEdgeNetworkGatewayAllowedAdvertisement`<sup>Required</sup> <a name="CreateVirtualEdgeNetworkGatewayAllowedAdvertisement" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGatewayAllowedAdvertisement"></a>
+
+```typescript
+public readonly CreateVirtualEdgeNetworkGatewayAllowedAdvertisement: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateVirtualEdgeNetworkGatewayAllowedAdvertisement API call.
+
+---
+
+##### `CreateVirtualEdgeNetworkGatewayRoutes`<sup>Required</sup> <a name="CreateVirtualEdgeNetworkGatewayRoutes" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGatewayRoutes"></a>
+
+```typescript
+public readonly CreateVirtualEdgeNetworkGatewayRoutes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateVirtualEdgeNetworkGatewayRoutes API call.
+
+---
+
+##### `CreateVirtualEdgeNetworkGatewayRouteTable`<sup>Required</sup> <a name="CreateVirtualEdgeNetworkGatewayRouteTable" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGatewayRouteTable"></a>
+
+```typescript
+public readonly CreateVirtualEdgeNetworkGatewayRouteTable: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateVirtualEdgeNetworkGatewayRouteTable API call.
+
+---
+
+##### `CreateVirtualEdgeNetworkGatewayRouteTableAssociation`<sup>Required</sup> <a name="CreateVirtualEdgeNetworkGatewayRouteTableAssociation" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkGatewayRouteTableAssociation"></a>
+
+```typescript
+public readonly CreateVirtualEdgeNetworkGatewayRouteTableAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateVirtualEdgeNetworkGatewayRouteTableAssociation API call.
+
+---
+
+##### `CreateVirtualEdgeNetworkRouteServerPeer`<sup>Required</sup> <a name="CreateVirtualEdgeNetworkRouteServerPeer" id="@cdk_utils/iam.ec2.EC2Operations.property.CreateVirtualEdgeNetworkRouteServerPeer"></a>
+
+```typescript
+public readonly CreateVirtualEdgeNetworkRouteServerPeer: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateVirtualEdgeNetworkRouteServerPeer API call.
 
 ---
 
@@ -46705,6 +46856,42 @@ IAM actions required for the DeleteSecondaryNetwork API call.
 
 ---
 
+##### `DeleteSecondaryNetworkAcl`<sup>Required</sup> <a name="DeleteSecondaryNetworkAcl" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondaryNetworkAcl"></a>
+
+```typescript
+public readonly DeleteSecondaryNetworkAcl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteSecondaryNetworkAcl API call.
+
+---
+
+##### `DeleteSecondaryNetworkAclAssociation`<sup>Required</sup> <a name="DeleteSecondaryNetworkAclAssociation" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondaryNetworkAclAssociation"></a>
+
+```typescript
+public readonly DeleteSecondaryNetworkAclAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteSecondaryNetworkAclAssociation API call.
+
+---
+
+##### `DeleteSecondaryNetworkAclEntries`<sup>Required</sup> <a name="DeleteSecondaryNetworkAclEntries" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondaryNetworkAclEntries"></a>
+
+```typescript
+public readonly DeleteSecondaryNetworkAclEntries: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteSecondaryNetworkAclEntries API call.
+
+---
+
 ##### `DeleteSecondarySubnet`<sup>Required</sup> <a name="DeleteSecondarySubnet" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteSecondarySubnet"></a>
 
 ```typescript
@@ -47074,6 +47261,78 @@ public readonly DeleteVerifiedAccessTrustProvider: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteVerifiedAccessTrustProvider API call.
+
+---
+
+##### `DeleteVirtualEdgeNetworkGateway`<sup>Required</sup> <a name="DeleteVirtualEdgeNetworkGateway" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGateway"></a>
+
+```typescript
+public readonly DeleteVirtualEdgeNetworkGateway: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteVirtualEdgeNetworkGateway API call.
+
+---
+
+##### `DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement`<sup>Required</sup> <a name="DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement"></a>
+
+```typescript
+public readonly DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement API call.
+
+---
+
+##### `DeleteVirtualEdgeNetworkGatewayRoutes`<sup>Required</sup> <a name="DeleteVirtualEdgeNetworkGatewayRoutes" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGatewayRoutes"></a>
+
+```typescript
+public readonly DeleteVirtualEdgeNetworkGatewayRoutes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteVirtualEdgeNetworkGatewayRoutes API call.
+
+---
+
+##### `DeleteVirtualEdgeNetworkGatewayRouteTable`<sup>Required</sup> <a name="DeleteVirtualEdgeNetworkGatewayRouteTable" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGatewayRouteTable"></a>
+
+```typescript
+public readonly DeleteVirtualEdgeNetworkGatewayRouteTable: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteVirtualEdgeNetworkGatewayRouteTable API call.
+
+---
+
+##### `DeleteVirtualEdgeNetworkGatewayRouteTableAssociation`<sup>Required</sup> <a name="DeleteVirtualEdgeNetworkGatewayRouteTableAssociation" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkGatewayRouteTableAssociation"></a>
+
+```typescript
+public readonly DeleteVirtualEdgeNetworkGatewayRouteTableAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteVirtualEdgeNetworkGatewayRouteTableAssociation API call.
+
+---
+
+##### `DeleteVirtualEdgeNetworkRouteServerPeer`<sup>Required</sup> <a name="DeleteVirtualEdgeNetworkRouteServerPeer" id="@cdk_utils/iam.ec2.EC2Operations.property.DeleteVirtualEdgeNetworkRouteServerPeer"></a>
+
+```typescript
+public readonly DeleteVirtualEdgeNetworkRouteServerPeer: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteVirtualEdgeNetworkRouteServerPeer API call.
 
 ---
 
@@ -48913,6 +49172,42 @@ IAM actions required for the DescribeSecondaryInterfaces API call.
 
 ---
 
+##### `DescribeSecondaryNetworkAclAssociations`<sup>Required</sup> <a name="DescribeSecondaryNetworkAclAssociations" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryNetworkAclAssociations"></a>
+
+```typescript
+public readonly DescribeSecondaryNetworkAclAssociations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeSecondaryNetworkAclAssociations API call.
+
+---
+
+##### `DescribeSecondaryNetworkAclEntries`<sup>Required</sup> <a name="DescribeSecondaryNetworkAclEntries" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryNetworkAclEntries"></a>
+
+```typescript
+public readonly DescribeSecondaryNetworkAclEntries: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeSecondaryNetworkAclEntries API call.
+
+---
+
+##### `DescribeSecondaryNetworkAcls`<sup>Required</sup> <a name="DescribeSecondaryNetworkAcls" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryNetworkAcls"></a>
+
+```typescript
+public readonly DescribeSecondaryNetworkAcls: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeSecondaryNetworkAcls API call.
+
+---
+
 ##### `DescribeSecondaryNetworks`<sup>Required</sup> <a name="DescribeSecondaryNetworks" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeSecondaryNetworks"></a>
 
 ```typescript
@@ -49414,6 +49709,102 @@ public readonly DescribeVerifiedAccessTrustProviders: string[];
 - *Type:* string[]
 
 IAM actions required for the DescribeVerifiedAccessTrustProviders API call.
+
+---
+
+##### `DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements`<sup>Required</sup> <a name="DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements"></a>
+
+```typescript
+public readonly DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements API call.
+
+---
+
+##### `DescribeVirtualEdgeNetworkGatewayRoutes`<sup>Required</sup> <a name="DescribeVirtualEdgeNetworkGatewayRoutes" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRoutes"></a>
+
+```typescript
+public readonly DescribeVirtualEdgeNetworkGatewayRoutes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeVirtualEdgeNetworkGatewayRoutes API call.
+
+---
+
+##### `DescribeVirtualEdgeNetworkGatewayRouteTableAssociations`<sup>Required</sup> <a name="DescribeVirtualEdgeNetworkGatewayRouteTableAssociations" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRouteTableAssociations"></a>
+
+```typescript
+public readonly DescribeVirtualEdgeNetworkGatewayRouteTableAssociations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableAssociations API call.
+
+---
+
+##### `DescribeVirtualEdgeNetworkGatewayRouteTableFib`<sup>Required</sup> <a name="DescribeVirtualEdgeNetworkGatewayRouteTableFib" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRouteTableFib"></a>
+
+```typescript
+public readonly DescribeVirtualEdgeNetworkGatewayRouteTableFib: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableFib API call.
+
+---
+
+##### `DescribeVirtualEdgeNetworkGatewayRouteTableRib`<sup>Required</sup> <a name="DescribeVirtualEdgeNetworkGatewayRouteTableRib" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRouteTableRib"></a>
+
+```typescript
+public readonly DescribeVirtualEdgeNetworkGatewayRouteTableRib: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableRib API call.
+
+---
+
+##### `DescribeVirtualEdgeNetworkGatewayRouteTables`<sup>Required</sup> <a name="DescribeVirtualEdgeNetworkGatewayRouteTables" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGatewayRouteTables"></a>
+
+```typescript
+public readonly DescribeVirtualEdgeNetworkGatewayRouteTables: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTables API call.
+
+---
+
+##### `DescribeVirtualEdgeNetworkGateways`<sup>Required</sup> <a name="DescribeVirtualEdgeNetworkGateways" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkGateways"></a>
+
+```typescript
+public readonly DescribeVirtualEdgeNetworkGateways: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeVirtualEdgeNetworkGateways API call.
+
+---
+
+##### `DescribeVirtualEdgeNetworkRouteServerPeers`<sup>Required</sup> <a name="DescribeVirtualEdgeNetworkRouteServerPeers" id="@cdk_utils/iam.ec2.EC2Operations.property.DescribeVirtualEdgeNetworkRouteServerPeers"></a>
+
+```typescript
+public readonly DescribeVirtualEdgeNetworkRouteServerPeers: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeVirtualEdgeNetworkRouteServerPeers API call.
 
 ---
 
@@ -53086,6 +53477,18 @@ public readonly RejectTransitGatewayPeeringAttachment: string[];
 - *Type:* string[]
 
 IAM actions required for the RejectTransitGatewayPeeringAttachment API call.
+
+---
+
+##### `RejectTransitGatewaySseConnectAttachment`<sup>Required</sup> <a name="RejectTransitGatewaySseConnectAttachment" id="@cdk_utils/iam.ec2.EC2Operations.property.RejectTransitGatewaySseConnectAttachment"></a>
+
+```typescript
+public readonly RejectTransitGatewaySseConnectAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RejectTransitGatewaySseConnectAttachment API call.
 
 ---
 

@@ -70,6 +70,27 @@
       }
     },
     {
+      "Name": "AuthorizePaymentIntent",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "payment-manager"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "BatchCreateMemoryRecords",
       "ActionConditionKeys": [
         "bedrock-agentcore:namespace"
@@ -156,6 +177,48 @@
       "Resources": [
         {
           "Name": "memory"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CancelPaymentIntent",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "payment-manager"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CapturePaymentIntent",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "payment-manager"
         }
       ],
       "SupportedBy": {
@@ -360,6 +423,27 @@
           "IsWrite": true
         }
       },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateBuyerApprovalUrl",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "payment-manager"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -787,6 +871,27 @@
     },
     {
       "Name": "CreatePaymentInstrument",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "payment-manager"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreatePaymentIntent",
       "Annotations": {
         "Properties": {
           "IsDataPlane": true,
@@ -2665,6 +2770,27 @@
       }
     },
     {
+      "Name": "GetPaymentIntent",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "payment-manager"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetPaymentManager",
       "Annotations": {
         "Properties": {
@@ -3178,6 +3304,27 @@
       }
     },
     {
+      "Name": "InitiatePaymentIntent",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "payment-manager"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "InvokeAgentRuntime",
       "Annotations": {
         "Properties": {
@@ -3189,6 +3336,12 @@
         }
       },
       "Resources": [
+        {
+          "Name": "harness"
+        },
+        {
+          "Name": "harness-endpoint"
+        },
         {
           "Name": "runtime"
         },
@@ -3214,6 +3367,12 @@
       },
       "Resources": [
         {
+          "Name": "harness"
+        },
+        {
+          "Name": "harness-endpoint"
+        },
+        {
           "Name": "runtime"
         },
         {
@@ -3236,6 +3395,12 @@
         }
       },
       "Resources": [
+        {
+          "Name": "harness"
+        },
+        {
+          "Name": "harness-endpoint"
+        },
         {
           "Name": "runtime"
         },
@@ -4750,6 +4915,27 @@
       }
     },
     {
+      "Name": "RotatePaymentConnectorCredentials",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "payment-manager"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "SaveBrowserSessionProfile",
       "Annotations": {
         "Properties": {
@@ -6196,6 +6382,22 @@
       ]
     },
     {
+      "Name": "AuthorizePaymentIntent",
+      "AuthorizedActions": [
+        {
+          "Name": "AuthorizePaymentIntent",
+          "Service": "bedrock-agentcore"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "bedrock-agentcore",
+          "Method": "authorize_payment_intent",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "BatchCreateMemoryRecords",
       "AuthorizedActions": [
         {
@@ -6263,6 +6465,38 @@
         {
           "Name": "bedrock-agentcore",
           "Method": "batch_update_memory_records",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CancelPaymentIntent",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelPaymentIntent",
+          "Service": "bedrock-agentcore"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "bedrock-agentcore",
+          "Method": "cancel_payment_intent",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CapturePaymentIntent",
+      "AuthorizedActions": [
+        {
+          "Name": "CapturePaymentIntent",
+          "Service": "bedrock-agentcore"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "bedrock-agentcore",
+          "Method": "capture_payment_intent",
           "Package": "Boto3"
         }
       ]
@@ -6430,6 +6664,22 @@
         {
           "Name": "bedrock-agentcore-control",
           "Method": "create_browser_profile",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateBuyerApprovalUrl",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateBuyerApprovalUrl",
+          "Service": "bedrock-agentcore"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "bedrock-agentcore",
+          "Method": "create_buyer_approval_url",
           "Package": "Boto3"
         }
       ]
@@ -6894,6 +7144,22 @@
         {
           "Name": "bedrock-agentcore",
           "Method": "create_payment_instrument",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreatePaymentIntent",
+      "AuthorizedActions": [
+        {
+          "Name": "CreatePaymentIntent",
+          "Service": "bedrock-agentcore"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "bedrock-agentcore",
+          "Method": "create_payment_intent",
           "Package": "Boto3"
         }
       ]
@@ -8257,6 +8523,22 @@
       ]
     },
     {
+      "Name": "GetPaymentIntent",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPaymentIntent",
+          "Service": "bedrock-agentcore"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "bedrock-agentcore",
+          "Method": "get_payment_intent",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetPaymentManager",
       "AuthorizedActions": [
         {
@@ -8588,6 +8870,22 @@
         {
           "Name": "bedrock-agentcore",
           "Method": "ingest_data",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "InitiatePaymentIntent",
+      "AuthorizedActions": [
+        {
+          "Name": "InitiatePaymentIntent",
+          "Service": "bedrock-agentcore"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "bedrock-agentcore",
+          "Method": "initiate_payment_intent",
           "Package": "Boto3"
         }
       ]
@@ -9634,6 +9932,12 @@
     },
     {
       "Name": "RotatePaymentConnectorCredentials",
+      "AuthorizedActions": [
+        {
+          "Name": "RotatePaymentConnectorCredentials",
+          "Service": "bedrock-agentcore"
+        }
+      ],
       "SDK": [
         {
           "Name": "bedrock-agentcore-control",

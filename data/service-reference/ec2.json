@@ -28842,6 +28842,16 @@
       ]
     },
     {
+      "Name": "AcceptTransitGatewaySseConnectAttachment",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "accept_transit_gateway_sse_connect_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "AcceptTransitGatewayVpcAttachment",
       "AuthorizedActions": [
         {
@@ -31206,6 +31216,42 @@
       ]
     },
     {
+      "Name": "CreateSecondaryNetworkAcl",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateTags",
+          "Service": "ec2"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_secondary_network_acl",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateSecondaryNetworkAclAssociation",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_secondary_network_acl_association",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateSecondaryNetworkAclEntries",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_secondary_network_acl_entries",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateSecondarySubnet",
       "AuthorizedActions": [
         {
@@ -31809,6 +31855,90 @@
         {
           "Name": "ec2",
           "Method": "create_verified_access_trust_provider",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateVirtualEdgeNetworkGateway",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateTags",
+          "Service": "ec2"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_virtual_edge_network_gateway",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateVirtualEdgeNetworkGatewayAllowedAdvertisement",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_virtual_edge_network_gateway_allowed_advertisement",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateVirtualEdgeNetworkGatewayRouteTable",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateTags",
+          "Service": "ec2"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_virtual_edge_network_gateway_route_table",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateVirtualEdgeNetworkGatewayRouteTableAssociation",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateTags",
+          "Service": "ec2"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_virtual_edge_network_gateway_route_table_association",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateVirtualEdgeNetworkGatewayRoutes",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_virtual_edge_network_gateway_routes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateVirtualEdgeNetworkRouteServerPeer",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateTags",
+          "Service": "ec2"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "create_virtual_edge_network_route_server_peer",
           "Package": "Boto3"
         }
       ]
@@ -32962,6 +33092,36 @@
       ]
     },
     {
+      "Name": "DeleteSecondaryNetworkAcl",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_secondary_network_acl",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteSecondaryNetworkAclAssociation",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_secondary_network_acl_association",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteSecondaryNetworkAclEntries",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_secondary_network_acl_entries",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteSecondarySubnet",
       "AuthorizedActions": [
         {
@@ -33447,6 +33607,66 @@
         {
           "Name": "ec2",
           "Method": "delete_verified_access_trust_provider",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteVirtualEdgeNetworkGateway",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_virtual_edge_network_gateway",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_virtual_edge_network_gateway_allowed_advertisement",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteVirtualEdgeNetworkGatewayRouteTable",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_virtual_edge_network_gateway_route_table",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteVirtualEdgeNetworkGatewayRouteTableAssociation",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_virtual_edge_network_gateway_route_table_association",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteVirtualEdgeNetworkGatewayRoutes",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_virtual_edge_network_gateway_routes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteVirtualEdgeNetworkRouteServerPeer",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "delete_virtual_edge_network_route_server_peer",
           "Package": "Boto3"
         }
       ]
@@ -35876,6 +36096,36 @@
       ]
     },
     {
+      "Name": "DescribeSecondaryNetworkAclAssociations",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_secondary_network_acl_associations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeSecondaryNetworkAclEntries",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_secondary_network_acl_entries",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeSecondaryNetworkAcls",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_secondary_network_acls",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DescribeSecondaryNetworks",
       "AuthorizedActions": [
         {
@@ -36537,6 +36787,86 @@
         {
           "Name": "ec2",
           "Method": "describe_verified_access_trust_providers",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_virtual_edge_network_gateway_allowed_advertisements",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeVirtualEdgeNetworkGatewayRouteTableAssociations",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_virtual_edge_network_gateway_route_table_associations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeVirtualEdgeNetworkGatewayRouteTableFib",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_virtual_edge_network_gateway_route_table_fib",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeVirtualEdgeNetworkGatewayRouteTableRib",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_virtual_edge_network_gateway_route_table_rib",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeVirtualEdgeNetworkGatewayRouteTables",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_virtual_edge_network_gateway_route_tables",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeVirtualEdgeNetworkGatewayRoutes",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_virtual_edge_network_gateway_routes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeVirtualEdgeNetworkGateways",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_virtual_edge_network_gateways",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeVirtualEdgeNetworkRouteServerPeers",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "describe_virtual_edge_network_route_server_peers",
           "Package": "Boto3"
         }
       ]
@@ -41407,6 +41737,16 @@
         {
           "Name": "ec2",
           "Method": "reject_transit_gateway_peering_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RejectTransitGatewaySseConnectAttachment",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "reject_transit_gateway_sse_connect_attachment",
           "Package": "Boto3"
         }
       ]

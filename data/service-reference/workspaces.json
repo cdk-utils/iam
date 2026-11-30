@@ -19,6 +19,72 @@
       }
     },
     {
+      "Name": "AllowVendedLogDeliveryForResource",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": true,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "account"
+        },
+        {
+          "Name": "workspaceimage"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AssociateAccountModels",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AssociateAgentEnforcedPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agentenforcedpolicy",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        },
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AssociateConnectionAlias",
       "Annotations": {
         "Properties": {
@@ -67,6 +133,54 @@
       }
     },
     {
+      "Name": "AssociateWorkspaceAgenticConnectors",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AssociateWorkspaceAgenticContexts",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agenticcontext",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        },
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AssociateWorkspaceApplication",
       "ActionConditionKeys": [
         "aws:ResourceTag/${TagKey}"
@@ -94,6 +208,54 @@
       }
     },
     {
+      "Name": "AssociateWorkspaceEnforcedPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceenforcedpolicy",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        },
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AssociateWorkspaceModels",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AuthorizeIpRules",
       "Annotations": {
         "Properties": {
@@ -111,6 +273,138 @@
       ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "BatchGetAgentEnforcedPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agentenforcedpolicy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "BatchGetAgentRuntime",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "BatchGetAgenticConnector",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "BatchGetAgenticContextMetadata",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agenticcontext"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "BatchGetAgenticPersonaConfiguration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agenticpersonaconfiguration"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "BatchGetModel",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "BatchGetWorkspaceEnforcedPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceenforcedpolicy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
       }
     },
@@ -154,6 +448,99 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "CreateAgentEnforcedPolicy",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agentenforcedpolicy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateAgenticContext",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agenticcontext"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateAgenticPersonaConfiguration",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agentenforcedpolicy",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        },
+        {
+          "Name": "agenticcontext",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        },
+        {
+          "Name": "agenticpersonaconfiguration"
+        },
+        {
+          "Name": "workspaceenforcedpolicy",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -283,6 +670,41 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "agentenforcedpolicy"
+        },
+        {
+          "Name": "agenticcontext"
+        },
+        {
+          "Name": "agenticpersonaconfiguration"
+        },
+        {
+          "Name": "connectionalias"
+        },
+        {
+          "Name": "directoryid"
+        },
+        {
+          "Name": "workspacebundle"
+        },
+        {
+          "Name": "workspaceenforcedpolicy"
+        },
+        {
+          "Name": "workspaceid"
+        },
+        {
+          "Name": "workspaceimage"
+        },
+        {
+          "Name": "workspaceipgroup"
+        },
+        {
+          "Name": "workspacespool"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": false
@@ -346,6 +768,31 @@
       }
     },
     {
+      "Name": "CreateWorkspaceEnforcedPolicy",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceenforcedpolicy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateWorkspaceImage",
       "Annotations": {
         "Properties": {
@@ -388,6 +835,12 @@
         }
       },
       "Resources": [
+        {
+          "Name": "agenticpersonaconfiguration",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        },
         {
           "Name": "directoryid",
           "ConditionKeys": [
@@ -464,6 +917,69 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DeleteAgentEnforcedPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agentenforcedpolicy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteAgenticContext",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agenticcontext"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteAgenticPersonaConfiguration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agenticpersonaconfiguration"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -585,6 +1101,41 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "agentenforcedpolicy"
+        },
+        {
+          "Name": "agenticcontext"
+        },
+        {
+          "Name": "agenticpersonaconfiguration"
+        },
+        {
+          "Name": "connectionalias"
+        },
+        {
+          "Name": "directoryid"
+        },
+        {
+          "Name": "workspacebundle"
+        },
+        {
+          "Name": "workspaceenforcedpolicy"
+        },
+        {
+          "Name": "workspaceid"
+        },
+        {
+          "Name": "workspaceimage"
+        },
+        {
+          "Name": "workspaceipgroup"
+        },
+        {
+          "Name": "workspacespool"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": false
@@ -609,6 +1160,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DeleteWorkspaceEnforcedPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceenforcedpolicy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -960,6 +1532,41 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "agentenforcedpolicy"
+        },
+        {
+          "Name": "agenticcontext"
+        },
+        {
+          "Name": "agenticpersonaconfiguration"
+        },
+        {
+          "Name": "connectionalias"
+        },
+        {
+          "Name": "directoryid"
+        },
+        {
+          "Name": "workspacebundle"
+        },
+        {
+          "Name": "workspaceenforcedpolicy"
+        },
+        {
+          "Name": "workspaceid"
+        },
+        {
+          "Name": "workspaceimage"
+        },
+        {
+          "Name": "workspaceipgroup"
+        },
+        {
+          "Name": "workspacespool"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": false
@@ -1169,6 +1776,22 @@
       }
     },
     {
+      "Name": "DisassociateAccountModels",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DisassociateConnectionAlias",
       "Annotations": {
         "Properties": {
@@ -1214,6 +1837,54 @@
       }
     },
     {
+      "Name": "DisassociateWorkspaceAgenticConnectors",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DisassociateWorkspaceAgenticContexts",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agenticcontext",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        },
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DisassociateWorkspaceApplication",
       "ActionConditionKeys": [
         "aws:ResourceTag/${TagKey}"
@@ -1241,6 +1912,27 @@
       }
     },
     {
+      "Name": "DisassociateWorkspaceModels",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetAccountLink",
       "Annotations": {
         "Properties": {
@@ -1254,6 +1946,64 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "GetAgenticAccountSetup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgenticContext",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agenticcontext"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgenticWorkspaceConfiguration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workspaceid"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -1404,6 +2154,86 @@
       }
     },
     {
+      "Name": "ListAccountModels",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListAgentEnforcedPolicies",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListAgenticConnectors",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListAgenticContexts",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListAgenticPersonaConfigurations",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListAvailableManagementCidrRanges",
       "Annotations": {
         "Properties": {
@@ -1417,6 +2247,22 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "ListSupportedModels",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -1434,6 +2280,22 @@
           "Name": "workspaceid"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListWorkspaceEnforcedPolicies",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -1860,6 +2722,22 @@
       }
     },
     {
+      "Name": "StartAgenticAccountSetup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "StartWorkspaces",
       "Annotations": {
         "Properties": {
@@ -2022,6 +2900,22 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "UpdateAgenticConnectorActivationStatus",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2233,6 +3127,38 @@
       ]
     },
     {
+      "Name": "AssociateAccountModels",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateAccountModels",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "associate_account_models",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AssociateAgentEnforcedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateAgentEnforcedPolicy",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "associate_agent_enforced_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "AssociateConnectionAlias",
       "AuthorizedActions": [
         {
@@ -2265,6 +3191,38 @@
       ]
     },
     {
+      "Name": "AssociateWorkspaceAgenticConnectors",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateWorkspaceAgenticConnectors",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "associate_workspace_agentic_connectors",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AssociateWorkspaceAgenticContexts",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateWorkspaceAgenticContexts",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "associate_workspace_agentic_contexts",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "AssociateWorkspaceApplication",
       "AuthorizedActions": [
         {
@@ -2276,6 +3234,38 @@
         {
           "Name": "workspaces",
           "Method": "associate_workspace_application",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AssociateWorkspaceEnforcedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateWorkspaceEnforcedPolicy",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "associate_workspace_enforced_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AssociateWorkspaceModels",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateWorkspaceModels",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "associate_workspace_models",
           "Package": "Boto3"
         }
       ]
@@ -2296,6 +3286,118 @@
         {
           "Name": "workspaces",
           "Method": "authorize_ip_rules",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetAgentEnforcedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetAgentEnforcedPolicy",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "batch_get_agent_enforced_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetAgentRuntime",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetAgentRuntime",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "batch_get_agent_runtime",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetAgenticConnector",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetAgenticConnector",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "batch_get_agentic_connector",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetAgenticContextMetadata",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetAgenticContextMetadata",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "batch_get_agentic_context_metadata",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetAgenticPersonaConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetAgenticPersonaConfiguration",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "batch_get_agentic_persona_configuration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetModel",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetModel",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "batch_get_model",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetWorkspaceEnforcedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetWorkspaceEnforcedPolicy",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "batch_get_workspace_enforced_policy",
           "Package": "Boto3"
         }
       ]
@@ -2336,6 +3438,54 @@
         {
           "Name": "workspaces",
           "Method": "create_account_link_invitation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateAgentEnforcedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAgentEnforcedPolicy",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "create_agent_enforced_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateAgenticContext",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAgenticContext",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "create_agentic_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateAgenticPersonaConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAgenticPersonaConfiguration",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "create_agentic_persona_configuration",
           "Package": "Boto3"
         }
       ]
@@ -2477,6 +3627,22 @@
       ]
     },
     {
+      "Name": "CreateWorkspaceEnforcedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateWorkspaceEnforcedPolicy",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "create_workspace_enforced_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateWorkspaceImage",
       "AuthorizedActions": [
         {
@@ -2548,6 +3714,54 @@
         {
           "Name": "workspaces",
           "Method": "delete_account_link_invitation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteAgentEnforcedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAgentEnforcedPolicy",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "delete_agent_enforced_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteAgenticContext",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAgenticContext",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "delete_agentic_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteAgenticPersonaConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAgenticPersonaConfiguration",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "delete_agentic_persona_configuration",
           "Package": "Boto3"
         }
       ]
@@ -2644,6 +3858,22 @@
         {
           "Name": "workspaces",
           "Method": "delete_workspace_bundle",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteWorkspaceEnforcedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteWorkspaceEnforcedPolicy",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "delete_workspace_enforced_policy",
           "Package": "Boto3"
         }
       ]
@@ -3081,6 +4311,22 @@
       ]
     },
     {
+      "Name": "DisassociateAccountModels",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateAccountModels",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "disassociate_account_models",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DisassociateConnectionAlias",
       "AuthorizedActions": [
         {
@@ -3113,6 +4359,38 @@
       ]
     },
     {
+      "Name": "DisassociateWorkspaceAgenticConnectors",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateWorkspaceAgenticConnectors",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "disassociate_workspace_agentic_connectors",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DisassociateWorkspaceAgenticContexts",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateWorkspaceAgenticContexts",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "disassociate_workspace_agentic_contexts",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DisassociateWorkspaceApplication",
       "AuthorizedActions": [
         {
@@ -3129,6 +4407,22 @@
       ]
     },
     {
+      "Name": "DisassociateWorkspaceModels",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateWorkspaceModels",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "disassociate_workspace_models",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetAccountLink",
       "AuthorizedActions": [
         {
@@ -3140,6 +4434,54 @@
         {
           "Name": "workspaces",
           "Method": "get_account_link",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAgenticAccountSetup",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAgenticAccountSetup",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "get_agentic_account_setup",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAgenticContext",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAgenticContext",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "get_agentic_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAgenticWorkspaceConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAgenticWorkspaceConfiguration",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "get_agentic_workspace_configuration",
           "Package": "Boto3"
         }
       ]
@@ -3217,6 +4559,86 @@
       ]
     },
     {
+      "Name": "ListAccountModels",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAccountModels",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "list_account_models",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAgentEnforcedPolicies",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAgentEnforcedPolicies",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "list_agent_enforced_policies",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAgenticConnectors",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAgenticConnectors",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "list_agentic_connectors",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAgenticContexts",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAgenticContexts",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "list_agentic_contexts",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAgenticPersonaConfigurations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAgenticPersonaConfigurations",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "list_agentic_persona_configurations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListAvailableManagementCidrRanges",
       "AuthorizedActions": [
         {
@@ -3228,6 +4650,38 @@
         {
           "Name": "workspaces",
           "Method": "list_available_management_cidr_ranges",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListSupportedModels",
+      "AuthorizedActions": [
+        {
+          "Name": "ListSupportedModels",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "list_supported_models",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListWorkspaceEnforcedPolicies",
+      "AuthorizedActions": [
+        {
+          "Name": "ListWorkspaceEnforcedPolicies",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "list_workspace_enforced_policies",
           "Package": "Boto3"
         }
       ]
@@ -3538,6 +4992,22 @@
       ]
     },
     {
+      "Name": "StartAgenticAccountSetup",
+      "AuthorizedActions": [
+        {
+          "Name": "StartAgenticAccountSetup",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "start_agentic_account_setup",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "StartWorkspaces",
       "AuthorizedActions": [
         {
@@ -3650,6 +5120,22 @@
       ]
     },
     {
+      "Name": "UpdateAgenticConnectorActivationStatus",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAgenticConnectorActivationStatus",
+          "Service": "workspaces"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "workspaces",
+          "Method": "update_agentic_connector_activation_status",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "UpdateConnectClientAddIn",
       "AuthorizedActions": [
         {
@@ -3756,6 +5242,39 @@
   ],
   "Resources": [
     {
+      "Name": "account",
+      "ARNFormats": [
+        "arn:${Partition}:workspaces:${Region}:${Account}:account/${AccountId}"
+      ]
+    },
+    {
+      "Name": "agentenforcedpolicy",
+      "ARNFormats": [
+        "arn:${Partition}:workspaces:${Region}:${Account}:agent-enforced-policy/${AgentEnforcedPolicyId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "agenticcontext",
+      "ARNFormats": [
+        "arn:${Partition}:workspaces:${Region}:${Account}:agenticcontext/${AgenticContextId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "agenticpersonaconfiguration",
+      "ARNFormats": [
+        "arn:${Partition}:workspaces:${Region}:${Account}:agenticpersonaconfiguration/${AgenticPersonaConfigurationId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
       "Name": "certificateid",
       "ARNFormats": [
         "arn:${Partition}:workspaces:${Region}:${Account}:workspacecertificate/${CertificateId}"
@@ -3795,6 +5314,15 @@
       "Name": "workspacebundle",
       "ARNFormats": [
         "arn:${Partition}:workspaces:${Region}:${Account}:workspacebundle/${BundleId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "workspaceenforcedpolicy",
+      "ARNFormats": [
+        "arn:${Partition}:workspaces:${Region}:${Account}:workspace-enforced-policy/${WorkspaceEnforcedPolicyId}"
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}"

@@ -16,6 +16,8 @@ export class SageMakerActions {
 	static readonly AccessModelPackage = "sagemaker:AccessModelPackage";
 	/** [Write] sagemaker:AddAssociation */
 	static readonly AddAssociation = "sagemaker:AddAssociation";
+	/** [Write] sagemaker:AddCandidate */
+	static readonly AddCandidate = "sagemaker:AddCandidate";
 	/** [Write] sagemaker:AddInferenceGateway */
 	static readonly AddInferenceGateway = "sagemaker:AddInferenceGateway";
 	/** [Tagging] sagemaker:AddTags */
@@ -91,6 +93,8 @@ export class SageMakerActions {
 	static readonly CreateComputeQuota = "sagemaker:CreateComputeQuota";
 	/** [Write] sagemaker:CreateContext */
 	static readonly CreateContext = "sagemaker:CreateContext";
+	/** [Write] sagemaker:CreateConversation */
+	static readonly CreateConversation = "sagemaker:CreateConversation";
 	/** [Write] sagemaker:CreateDataQualityJobDefinition */
 	static readonly CreateDataQualityJobDefinition =
 		"sagemaker:CreateDataQualityJobDefinition";
@@ -151,6 +155,8 @@ export class SageMakerActions {
 	static readonly CreateJob = "sagemaker:CreateJob";
 	/** [Write] sagemaker:CreateLabelingJob */
 	static readonly CreateLabelingJob = "sagemaker:CreateLabelingJob";
+	/** [Write] sagemaker:CreateLeaderboard */
+	static readonly CreateLeaderboard = "sagemaker:CreateLeaderboard";
 	/** [Write] sagemaker:CreateLineageGroupPolicy */
 	static readonly CreateLineageGroupPolicy =
 		"sagemaker:CreateLineageGroupPolicy";
@@ -172,6 +178,9 @@ export class SageMakerActions {
 	/** [Write] sagemaker:CreateModelExplainabilityJobDefinition */
 	static readonly CreateModelExplainabilityJobDefinition =
 		"sagemaker:CreateModelExplainabilityJobDefinition";
+	/** [Write] sagemaker:CreateModelMonitorConfig */
+	static readonly CreateModelMonitorConfig =
+		"sagemaker:CreateModelMonitorConfig";
 	/** [Write] sagemaker:CreateModelPackage */
 	static readonly CreateModelPackage = "sagemaker:CreateModelPackage";
 	/** [Write] sagemaker:CreateModelPackageGroup */
@@ -258,6 +267,8 @@ export class SageMakerActions {
 	static readonly DeleteArtifact = "sagemaker:DeleteArtifact";
 	/** [Write] sagemaker:DeleteAssociation */
 	static readonly DeleteAssociation = "sagemaker:DeleteAssociation";
+	/** [Write] sagemaker:DeleteCandidate */
+	static readonly DeleteCandidate = "sagemaker:DeleteCandidate";
 	/** [Write] sagemaker:DeleteCluster */
 	static readonly DeleteCluster = "sagemaker:DeleteCluster";
 	/** [Write] sagemaker:DeleteClusterExtension */
@@ -273,6 +284,8 @@ export class SageMakerActions {
 	static readonly DeleteComputeQuota = "sagemaker:DeleteComputeQuota";
 	/** [Write] sagemaker:DeleteContext */
 	static readonly DeleteContext = "sagemaker:DeleteContext";
+	/** [Write] sagemaker:DeleteConversation */
+	static readonly DeleteConversation = "sagemaker:DeleteConversation";
 	/** [Write] sagemaker:DeleteDataQualityJobDefinition */
 	static readonly DeleteDataQualityJobDefinition =
 		"sagemaker:DeleteDataQualityJobDefinition";
@@ -329,6 +342,8 @@ export class SageMakerActions {
 	static readonly DeleteInferenceRouter = "sagemaker:DeleteInferenceRouter";
 	/** [Write] sagemaker:DeleteJob */
 	static readonly DeleteJob = "sagemaker:DeleteJob";
+	/** [Write] sagemaker:DeleteLeaderboard */
+	static readonly DeleteLeaderboard = "sagemaker:DeleteLeaderboard";
 	/** [Write] sagemaker:DeleteLineageGroupPolicy */
 	static readonly DeleteLineageGroupPolicy =
 		"sagemaker:DeleteLineageGroupPolicy";
@@ -347,6 +362,9 @@ export class SageMakerActions {
 	/** [Write] sagemaker:DeleteModelExplainabilityJobDefinition */
 	static readonly DeleteModelExplainabilityJobDefinition =
 		"sagemaker:DeleteModelExplainabilityJobDefinition";
+	/** [Write] sagemaker:DeleteModelMonitorConfig */
+	static readonly DeleteModelMonitorConfig =
+		"sagemaker:DeleteModelMonitorConfig";
 	/** [Write] sagemaker:DeleteModelPackage */
 	static readonly DeleteModelPackage = "sagemaker:DeleteModelPackage";
 	/** [Write] sagemaker:DeleteModelPackageGroup */
@@ -624,9 +642,15 @@ export class SageMakerActions {
 		"sagemaker:ExecuteTrainingOperation";
 	/** [Write] sagemaker:ExtendTrainingPlan */
 	static readonly ExtendTrainingPlan = "sagemaker:ExtendTrainingPlan";
+	/** [Read] sagemaker:GetAgentSession */
+	static readonly actionGetAgentSession = "sagemaker:GetAgentSession";
+	/** [Read] sagemaker:GetCandidate */
+	static readonly actionGetCandidate = "sagemaker:GetCandidate";
 	/** [Read] sagemaker:GetCapacityReservationUsage */
 	static readonly actionGetCapacityReservationUsage =
 		"sagemaker:GetCapacityReservationUsage";
+	/** [Read] sagemaker:GetConversation */
+	static readonly actionGetConversation = "sagemaker:GetConversation";
 	/** [Read] sagemaker:GetDeployments */
 	static readonly actionGetDeployments = "sagemaker:GetDeployments";
 	/** [Read] sagemaker:GetDeviceFleetReport */
@@ -636,9 +660,17 @@ export class SageMakerActions {
 		"sagemaker:GetDeviceRegistration";
 	/** [Read] sagemaker:GetEndpointPolicy */
 	static readonly actionGetEndpointPolicy = "sagemaker:GetEndpointPolicy";
+	/** [Read] sagemaker:GetLeaderboard */
+	static readonly actionGetLeaderboard = "sagemaker:GetLeaderboard";
 	/** [Read] sagemaker:GetLineageGroupPolicy */
 	static readonly actionGetLineageGroupPolicy =
 		"sagemaker:GetLineageGroupPolicy";
+	/** [Read] sagemaker:GetModelMonitorConfig */
+	static readonly actionGetModelMonitorConfig =
+		"sagemaker:GetModelMonitorConfig";
+	/** [Read] sagemaker:GetModelMonitorExecution */
+	static readonly actionGetModelMonitorExecution =
+		"sagemaker:GetModelMonitorExecution";
 	/** [Read] sagemaker:GetModelPackageGroupPolicy */
 	static readonly actionGetModelPackageGroupPolicy =
 		"sagemaker:GetModelPackageGroupPolicy";
@@ -662,6 +694,8 @@ export class SageMakerActions {
 		"sagemaker:GetTrainingOperationResult";
 	/** [Write] sagemaker:ImportHubContent */
 	static readonly ImportHubContent = "sagemaker:ImportHubContent";
+	/** [Write] sagemaker:InvokeAgent */
+	static readonly InvokeAgent = "sagemaker:InvokeAgent";
 	/** [Read] sagemaker:InvokeEndpoint */
 	static readonly InvokeEndpoint = "sagemaker:InvokeEndpoint";
 	/** [Read] sagemaker:InvokeEndpointAsync */
@@ -703,6 +737,8 @@ export class SageMakerActions {
 	static readonly ListAssociations = "sagemaker:ListAssociations";
 	/** [List] sagemaker:ListAutoMLJobs */
 	static readonly ListAutoMLJobs = "sagemaker:ListAutoMLJobs";
+	/** [List] sagemaker:ListCandidates */
+	static readonly ListCandidates = "sagemaker:ListCandidates";
 	/** [List] sagemaker:ListCandidatesForAutoMLJob */
 	static readonly ListCandidatesForAutoMLJob =
 		"sagemaker:ListCandidatesForAutoMLJob";
@@ -731,6 +767,8 @@ export class SageMakerActions {
 	static readonly ListComputeQuotas = "sagemaker:ListComputeQuotas";
 	/** [List] sagemaker:ListContexts */
 	static readonly ListContexts = "sagemaker:ListContexts";
+	/** [List] sagemaker:ListConversations */
+	static readonly ListConversations = "sagemaker:ListConversations";
 	/** [List] sagemaker:ListDataQualityJobDefinitions */
 	static readonly ListDataQualityJobDefinitions =
 		"sagemaker:ListDataQualityJobDefinitions";
@@ -798,6 +836,8 @@ export class SageMakerActions {
 	/** [List] sagemaker:ListLabelingJobsForWorkteam */
 	static readonly ListLabelingJobsForWorkteam =
 		"sagemaker:ListLabelingJobsForWorkteam";
+	/** [List] sagemaker:ListLeaderboards */
+	static readonly ListLeaderboards = "sagemaker:ListLeaderboards";
 	/** [List] sagemaker:ListLineageGroups */
 	static readonly ListLineageGroups = "sagemaker:ListLineageGroups";
 	/** [List] sagemaker:ListMlflowApps */
@@ -819,6 +859,11 @@ export class SageMakerActions {
 		"sagemaker:ListModelExplainabilityJobDefinitions";
 	/** [List] sagemaker:ListModelMetadata */
 	static readonly ListModelMetadata = "sagemaker:ListModelMetadata";
+	/** [List] sagemaker:ListModelMonitorConfigs */
+	static readonly ListModelMonitorConfigs = "sagemaker:ListModelMonitorConfigs";
+	/** [List] sagemaker:ListModelMonitorExecutions */
+	static readonly ListModelMonitorExecutions =
+		"sagemaker:ListModelMonitorExecutions";
 	/** [List] sagemaker:ListModelPackageGroups */
 	static readonly ListModelPackageGroups = "sagemaker:ListModelPackageGroups";
 	/** [List] sagemaker:ListModelPackages */
@@ -908,6 +953,10 @@ export class SageMakerActions {
 	static readonly ListWorkforces = "sagemaker:ListWorkforces";
 	/** [List] sagemaker:ListWorkteams */
 	static readonly ListWorkteams = "sagemaker:ListWorkteams";
+	/** [Write] sagemaker:MoveClusterNodesFrom */
+	static readonly MoveClusterNodesFrom = "sagemaker:MoveClusterNodesFrom";
+	/** [Write] sagemaker:MoveClusterNodesTo */
+	static readonly MoveClusterNodesTo = "sagemaker:MoveClusterNodesTo";
 	/** [PermissionManagement] sagemaker:PutEndpointPolicy */
 	static readonly PutEndpointPolicy = "sagemaker:PutEndpointPolicy";
 	/** [Write] sagemaker:PutLineageGroupPolicy */
@@ -954,6 +1003,10 @@ export class SageMakerActions {
 		"sagemaker:SendPipelineExecutionStepSuccess";
 	/** [Write] sagemaker:SendSharedModelEvent */
 	static readonly SendSharedModelEvent = "sagemaker:SendSharedModelEvent";
+	/** [Write] sagemaker:SendTurnAction */
+	static readonly SendTurnAction = "sagemaker:SendTurnAction";
+	/** [Write] sagemaker:StartAgentSession */
+	static readonly StartAgentSession = "sagemaker:StartAgentSession";
 	/** [Write] sagemaker:StartClusterHealthCheck */
 	static readonly StartClusterHealthCheck = "sagemaker:StartClusterHealthCheck";
 	/** [Write] sagemaker:StartEdgeDeploymentStage */
@@ -1024,6 +1077,8 @@ export class SageMakerActions {
 	static readonly TrainHubModel = "sagemaker:TrainHubModel";
 	/** [Write] sagemaker:UpdateAction */
 	static readonly UpdateAction = "sagemaker:UpdateAction";
+	/** [Write] sagemaker:UpdateAgentSession */
+	static readonly UpdateAgentSession = "sagemaker:UpdateAgentSession";
 	/** [Write] sagemaker:UpdateAppImageConfig */
 	static readonly UpdateAppImageConfig = "sagemaker:UpdateAppImageConfig";
 	/** [Write] sagemaker:UpdateArtifact */
@@ -1045,6 +1100,8 @@ export class SageMakerActions {
 	static readonly UpdateComputeQuota = "sagemaker:UpdateComputeQuota";
 	/** [Write] sagemaker:UpdateContext */
 	static readonly UpdateContext = "sagemaker:UpdateContext";
+	/** [Write] sagemaker:UpdateConversation */
+	static readonly UpdateConversation = "sagemaker:UpdateConversation";
 	/** [Write] sagemaker:UpdateDeviceFleet */
 	static readonly UpdateDeviceFleet = "sagemaker:UpdateDeviceFleet";
 	/** [Write] sagemaker:UpdateDevices */
@@ -1094,6 +1151,9 @@ export class SageMakerActions {
 		"sagemaker:UpdateMlflowTrackingServer";
 	/** [Write] sagemaker:UpdateModelCard */
 	static readonly UpdateModelCard = "sagemaker:UpdateModelCard";
+	/** [Write] sagemaker:UpdateModelMonitorConfig */
+	static readonly UpdateModelMonitorConfig =
+		"sagemaker:UpdateModelMonitorConfig";
 	/** [Write] sagemaker:UpdateModelPackage */
 	static readonly UpdateModelPackage = "sagemaker:UpdateModelPackage";
 	/** [Write] sagemaker:UpdateMonitoringAlert */
@@ -1228,12 +1288,18 @@ export class SageMakerActions {
 		SageMakerActions.DescribeUserProfile,
 		SageMakerActions.DescribeWorkforce,
 		SageMakerActions.DescribeWorkteam,
+		SageMakerActions.actionGetAgentSession,
+		SageMakerActions.actionGetCandidate,
 		SageMakerActions.actionGetCapacityReservationUsage,
+		SageMakerActions.actionGetConversation,
 		SageMakerActions.actionGetDeployments,
 		SageMakerActions.actionGetDeviceFleetReport,
 		SageMakerActions.actionGetDeviceRegistration,
 		SageMakerActions.actionGetEndpointPolicy,
+		SageMakerActions.actionGetLeaderboard,
 		SageMakerActions.actionGetLineageGroupPolicy,
+		SageMakerActions.actionGetModelMonitorConfig,
+		SageMakerActions.actionGetModelMonitorExecution,
 		SageMakerActions.actionGetModelPackageGroupPolicy,
 		SageMakerActions.actionGetRecord,
 		SageMakerActions.actionGetResourcePolicy,
@@ -1256,6 +1322,7 @@ export class SageMakerActions {
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
 		SageMakerActions.AddAssociation,
+		SageMakerActions.AddCandidate,
 		SageMakerActions.AddInferenceGateway,
 		SageMakerActions.AssociateTrialComponent,
 		SageMakerActions.AttachClusterNodeNetworkInterface,
@@ -1286,6 +1353,7 @@ export class SageMakerActions {
 		SageMakerActions.CreateCompilationJob,
 		SageMakerActions.CreateComputeQuota,
 		SageMakerActions.CreateContext,
+		SageMakerActions.CreateConversation,
 		SageMakerActions.CreateDataQualityJobDefinition,
 		SageMakerActions.CreateDeviceFleet,
 		SageMakerActions.CreateDomain,
@@ -1310,6 +1378,7 @@ export class SageMakerActions {
 		SageMakerActions.CreateInferenceRouter,
 		SageMakerActions.CreateJob,
 		SageMakerActions.CreateLabelingJob,
+		SageMakerActions.CreateLeaderboard,
 		SageMakerActions.CreateLineageGroupPolicy,
 		SageMakerActions.CreateMlflowApp,
 		SageMakerActions.CreateMlflowTrackingServer,
@@ -1318,6 +1387,7 @@ export class SageMakerActions {
 		SageMakerActions.CreateModelCard,
 		SageMakerActions.CreateModelCardExportJob,
 		SageMakerActions.CreateModelExplainabilityJobDefinition,
+		SageMakerActions.CreateModelMonitorConfig,
 		SageMakerActions.CreateModelPackage,
 		SageMakerActions.CreateModelPackageGroup,
 		SageMakerActions.CreateModelQualityJobDefinition,
@@ -1356,6 +1426,7 @@ export class SageMakerActions {
 		SageMakerActions.DeleteAppImageConfig,
 		SageMakerActions.DeleteArtifact,
 		SageMakerActions.DeleteAssociation,
+		SageMakerActions.DeleteCandidate,
 		SageMakerActions.DeleteCluster,
 		SageMakerActions.DeleteClusterExtension,
 		SageMakerActions.DeleteClusterSchedulerConfig,
@@ -1363,6 +1434,7 @@ export class SageMakerActions {
 		SageMakerActions.DeleteCompilationJob,
 		SageMakerActions.DeleteComputeQuota,
 		SageMakerActions.DeleteContext,
+		SageMakerActions.DeleteConversation,
 		SageMakerActions.DeleteDataQualityJobDefinition,
 		SageMakerActions.DeleteDeviceFleet,
 		SageMakerActions.DeleteDomain,
@@ -1386,6 +1458,7 @@ export class SageMakerActions {
 		SageMakerActions.DeleteInferenceExperiment,
 		SageMakerActions.DeleteInferenceRouter,
 		SageMakerActions.DeleteJob,
+		SageMakerActions.DeleteLeaderboard,
 		SageMakerActions.DeleteLineageGroupPolicy,
 		SageMakerActions.DeleteMlflowApp,
 		SageMakerActions.DeleteMlflowTrackingServer,
@@ -1393,6 +1466,7 @@ export class SageMakerActions {
 		SageMakerActions.DeleteModelBiasJobDefinition,
 		SageMakerActions.DeleteModelCard,
 		SageMakerActions.DeleteModelExplainabilityJobDefinition,
+		SageMakerActions.DeleteModelMonitorConfig,
 		SageMakerActions.DeleteModelPackage,
 		SageMakerActions.DeleteModelPackageGroup,
 		SageMakerActions.DeleteModelPackageGroupPolicy,
@@ -1426,6 +1500,9 @@ export class SageMakerActions {
 		SageMakerActions.ExecuteTrainingOperation,
 		SageMakerActions.ExtendTrainingPlan,
 		SageMakerActions.ImportHubContent,
+		SageMakerActions.InvokeAgent,
+		SageMakerActions.MoveClusterNodesFrom,
+		SageMakerActions.MoveClusterNodesTo,
 		SageMakerActions.PutLineageGroupPolicy,
 		SageMakerActions.PutModelPackageGroupPolicy,
 		SageMakerActions.PutRecord,
@@ -1441,6 +1518,8 @@ export class SageMakerActions {
 		SageMakerActions.SendPipelineExecutionStepFailure,
 		SageMakerActions.SendPipelineExecutionStepSuccess,
 		SageMakerActions.SendSharedModelEvent,
+		SageMakerActions.SendTurnAction,
+		SageMakerActions.StartAgentSession,
 		SageMakerActions.StartClusterHealthCheck,
 		SageMakerActions.StartEdgeDeploymentStage,
 		SageMakerActions.StartHumanLoop,
@@ -1473,6 +1552,7 @@ export class SageMakerActions {
 		SageMakerActions.StopTransformJob,
 		SageMakerActions.TrainHubModel,
 		SageMakerActions.UpdateAction,
+		SageMakerActions.UpdateAgentSession,
 		SageMakerActions.UpdateAppImageConfig,
 		SageMakerActions.UpdateArtifact,
 		SageMakerActions.UpdateCluster,
@@ -1483,6 +1563,7 @@ export class SageMakerActions {
 		SageMakerActions.UpdateCodeRepository,
 		SageMakerActions.UpdateComputeQuota,
 		SageMakerActions.UpdateContext,
+		SageMakerActions.UpdateConversation,
 		SageMakerActions.UpdateDeviceFleet,
 		SageMakerActions.UpdateDevices,
 		SageMakerActions.UpdateDomain,
@@ -1504,6 +1585,7 @@ export class SageMakerActions {
 		SageMakerActions.UpdateMlflowApp,
 		SageMakerActions.UpdateMlflowTrackingServer,
 		SageMakerActions.UpdateModelCard,
+		SageMakerActions.UpdateModelMonitorConfig,
 		SageMakerActions.UpdateModelPackage,
 		SageMakerActions.UpdateMonitoringAlert,
 		SageMakerActions.UpdateMonitoringSchedule,
@@ -1537,6 +1619,7 @@ export class SageMakerActions {
 		SageMakerActions.ListArtifacts,
 		SageMakerActions.ListAssociations,
 		SageMakerActions.ListAutoMLJobs,
+		SageMakerActions.ListCandidates,
 		SageMakerActions.ListCandidatesForAutoMLJob,
 		SageMakerActions.ListCapacityReservations,
 		SageMakerActions.ListClusterEvents,
@@ -1549,6 +1632,7 @@ export class SageMakerActions {
 		SageMakerActions.ListCompilationJobs,
 		SageMakerActions.ListComputeQuotas,
 		SageMakerActions.ListContexts,
+		SageMakerActions.ListConversations,
 		SageMakerActions.ListDataQualityJobDefinitions,
 		SageMakerActions.ListDeviceFleets,
 		SageMakerActions.ListDevices,
@@ -1579,6 +1663,7 @@ export class SageMakerActions {
 		SageMakerActions.ListJobs,
 		SageMakerActions.ListLabelingJobs,
 		SageMakerActions.ListLabelingJobsForWorkteam,
+		SageMakerActions.ListLeaderboards,
 		SageMakerActions.ListLineageGroups,
 		SageMakerActions.ListMlflowApps,
 		SageMakerActions.ListMlflowTrackingServers,
@@ -1588,6 +1673,8 @@ export class SageMakerActions {
 		SageMakerActions.ListModelCards,
 		SageMakerActions.ListModelExplainabilityJobDefinitions,
 		SageMakerActions.ListModelMetadata,
+		SageMakerActions.ListModelMonitorConfigs,
+		SageMakerActions.ListModelMonitorExecutions,
 		SageMakerActions.ListModelPackageGroups,
 		SageMakerActions.ListModelPackages,
 		SageMakerActions.ListModelQualityJobDefinitions,
@@ -2887,6 +2974,34 @@ export interface SageMakerLabelingJobArnComponents {
 }
 
 /**
+ * Properties for building a leaderboard ARN.
+ */
+export interface SageMakerLeaderboardArnProps {
+	/** The LeaderboardName component of the ARN. */
+	readonly leaderboardName: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a leaderboard ARN.
+ */
+export interface SageMakerLeaderboardArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The LeaderboardName component. */
+	readonly leaderboardName: string;
+}
+
+/**
  * Properties for building a lineage-group ARN.
  */
 export interface SageMakerLineageGroupArnProps {
@@ -3112,6 +3227,34 @@ export interface SageMakerModelExplainabilityJobDefinitionArnComponents {
 	readonly account: string;
 	/** The ModelExplainabilityJobDefinitionName component. */
 	readonly modelExplainabilityJobDefinitionName: string;
+}
+
+/**
+ * Properties for building a model-monitor-config ARN.
+ */
+export interface SageMakerModelMonitorConfigArnProps {
+	/** The ModelMonitorConfigName component of the ARN. */
+	readonly modelMonitorConfigName: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a model-monitor-config ARN.
+ */
+export interface SageMakerModelMonitorConfigArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ModelMonitorConfigName component. */
+	readonly modelMonitorConfigName: string;
 }
 
 /**
@@ -3972,6 +4115,8 @@ const JobArnRegex =
 	/^arn:(?<partition>[^:]+):sagemaker:(?<region>[^:]*):(?<account>[^:]*):job\/(?<jobCategory>[^:/?]+)\/(?<jobName>[^:/?]+)$/;
 const LabelingJobArnRegex =
 	/^arn:(?<partition>[^:]+):sagemaker:(?<region>[^:]*):(?<account>[^:]*):labeling-job\/(?<labelingJobName>[^:/?]+)$/;
+const LeaderboardArnRegex =
+	/^arn:(?<partition>[^:]+):sagemaker:(?<region>[^:]*):(?<account>[^:]*):leaderboard\/(?<leaderboardName>[^:/?]+)$/;
 const LineageGroupArnRegex =
 	/^arn:(?<partition>[^:]+):sagemaker:(?<region>[^:]*):(?<account>[^:]*):lineage-group\/(?<lineageGroupName>[^:/?]+)$/;
 const MlflowAppArnRegex =
@@ -3988,6 +4133,8 @@ const ModelCardExportJobArnRegex =
 	/^arn:(?<partition>[^:]+):sagemaker:(?<region>[^:]*):(?<account>[^:]*):model-card\/(?<modelCardName>[^:/?]+)\/export-job\/(?<exportJobName>[^:/?]+)$/;
 const ModelExplainabilityJobDefinitionArnRegex =
 	/^arn:(?<partition>[^:]+):sagemaker:(?<region>[^:]*):(?<account>[^:]*):model-explainability-job-definition\/(?<modelExplainabilityJobDefinitionName>[^:/?]+)$/;
+const ModelMonitorConfigArnRegex =
+	/^arn:(?<partition>[^:]+):sagemaker:(?<region>[^:]*):(?<account>[^:]*):model-monitor-config\/(?<modelMonitorConfigName>[^:/?]+)$/;
 const ModelPackageArnRegex =
 	/^arn:(?<partition>[^:]+):sagemaker:(?<region>[^:]*):(?<account>[^:]*):model-package\/(?<modelPackageName>[^:/?]+)$/;
 const ModelPackageGroupArnRegex =
@@ -5452,6 +5599,37 @@ export class SageMakerResources {
 	}
 
 	/**
+	 * Builds an ARN for the leaderboard resource.
+	 */
+	static leaderboard(props: SageMakerLeaderboardArnProps): string {
+		return `arn:${props.partition ?? "aws"}:sagemaker:${props.region ?? "*"}:${props.account ?? "*"}:leaderboard/${props.leaderboardName}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the leaderboard resource.
+	 */
+	static isValidLeaderboardArn(arn: string): boolean {
+		return LeaderboardArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a leaderboard ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseLeaderboardArn(arn: string): SageMakerLeaderboardArnComponents {
+		const match = LeaderboardArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid leaderboard ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			leaderboardName: match.groups!.leaderboardName,
+		};
+	}
+
+	/**
 	 * Builds an ARN for the lineage-group resource.
 	 */
 	static lineageGroup(props: SageMakerLineageGroupArnProps): string {
@@ -5716,6 +5894,41 @@ export class SageMakerResources {
 			account: match.groups.account,
 			modelExplainabilityJobDefinitionName:
 				match.groups!.modelExplainabilityJobDefinitionName,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the model-monitor-config resource.
+	 */
+	static modelMonitorConfig(
+		props: SageMakerModelMonitorConfigArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:sagemaker:${props.region ?? "*"}:${props.account ?? "*"}:model-monitor-config/${props.modelMonitorConfigName}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the model-monitor-config resource.
+	 */
+	static isValidModelMonitorConfigArn(arn: string): boolean {
+		return ModelMonitorConfigArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a model-monitor-config ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseModelMonitorConfigArn(
+		arn: string,
+	): SageMakerModelMonitorConfigArnComponents {
+		const match = ModelMonitorConfigArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid model-monitor-config ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			modelMonitorConfigName: match.groups!.modelMonitorConfigName,
 		};
 	}
 
@@ -6611,6 +6824,8 @@ export class SageMakerResources {
 export class SageMakerOperations {
 	/** IAM actions required for the AddAssociation API call. */
 	static readonly AddAssociation: string[] = ["sagemaker:AddAssociation"];
+	/** IAM actions required for the AddCandidate API call. */
+	static readonly AddCandidate: string[] = ["sagemaker:AddCandidate"];
 	/** IAM actions required for the AddInferenceGateway API call. */
 	static readonly AddInferenceGateway: string[] = [
 		"sagemaker:AddInferenceGateway",
@@ -6883,6 +7098,8 @@ export class SageMakerOperations {
 		"sagemaker:CreateLabelingJob",
 		"iam:PassRole",
 	];
+	/** IAM actions required for the CreateLeaderboard API call. */
+	static readonly CreateLeaderboard: string[] = [];
 	/** IAM actions required for the CreateMlflowApp API call. */
 	static readonly CreateMlflowApp: string[] = [
 		"sagemaker:AddTags",
@@ -6899,7 +7116,6 @@ export class SageMakerOperations {
 	static readonly CreateModel: string[] = [
 		"sagemaker:AddTags",
 		"sagemaker:CreateModel",
-		"sagemaker:DeployHubModel",
 		"iam:PassRole",
 	];
 	/** IAM actions required for the CreateModelBiasJobDefinition API call. */
@@ -6921,6 +7137,12 @@ export class SageMakerOperations {
 	static readonly CreateModelExplainabilityJobDefinition: string[] = [
 		"sagemaker:AddTags",
 		"sagemaker:CreateModelExplainabilityJobDefinition",
+		"iam:PassRole",
+	];
+	/** IAM actions required for the CreateModelMonitorConfig API call. */
+	static readonly CreateModelMonitorConfig: string[] = [
+		"sagemaker:AddTags",
+		"sagemaker:CreateModelMonitorConfig",
 		"iam:PassRole",
 	];
 	/** IAM actions required for the CreateModelPackage API call. */
@@ -7093,6 +7315,8 @@ export class SageMakerOperations {
 	static readonly DeleteArtifact: string[] = ["sagemaker:DeleteArtifact"];
 	/** IAM actions required for the DeleteAssociation API call. */
 	static readonly DeleteAssociation: string[] = ["sagemaker:DeleteAssociation"];
+	/** IAM actions required for the DeleteCandidate API call. */
+	static readonly DeleteCandidate: string[] = ["sagemaker:DeleteCandidate"];
 	/** IAM actions required for the DeleteCluster API call. */
 	static readonly DeleteCluster: string[] = ["sagemaker:DeleteCluster"];
 	/** IAM actions required for the DeleteClusterExtension API call. */
@@ -7189,6 +7413,8 @@ export class SageMakerOperations {
 	];
 	/** IAM actions required for the DeleteJob API call. */
 	static readonly DeleteJob: string[] = ["sagemaker:DeleteJob"];
+	/** IAM actions required for the DeleteLeaderboard API call. */
+	static readonly DeleteLeaderboard: string[] = ["sagemaker:DeleteLeaderboard"];
 	/** IAM actions required for the DeleteMlflowApp API call. */
 	static readonly DeleteMlflowApp: string[] = ["sagemaker:DeleteMlflowApp"];
 	/** IAM actions required for the DeleteMlflowTrackingServer API call. */
@@ -7206,6 +7432,10 @@ export class SageMakerOperations {
 	/** IAM actions required for the DeleteModelExplainabilityJobDefinition API call. */
 	static readonly DeleteModelExplainabilityJobDefinition: string[] = [
 		"sagemaker:DeleteModelExplainabilityJobDefinition",
+	];
+	/** IAM actions required for the DeleteModelMonitorConfig API call. */
+	static readonly DeleteModelMonitorConfig: string[] = [
+		"sagemaker:DeleteModelMonitorConfig",
 	];
 	/** IAM actions required for the DeleteModelPackage API call. */
 	static readonly DeleteModelPackage: string[] = [
@@ -7589,6 +7819,8 @@ export class SageMakerOperations {
 	static readonly ExtendTrainingPlan: string[] = [
 		"sagemaker:ExtendTrainingPlan",
 	];
+	/** IAM actions required for the GetCandidate API call. */
+	static readonly opGetCandidate: string[] = ["sagemaker:GetCandidate"];
 	/** IAM actions required for the GetCapacityReservationUsage API call. */
 	static readonly opGetCapacityReservationUsage: string[] = [
 		"sagemaker:GetCapacityReservationUsage",
@@ -7603,9 +7835,19 @@ export class SageMakerOperations {
 	static readonly opGetEndpointPolicy: string[] = [
 		"sagemaker:GetEndpointPolicy",
 	];
+	/** IAM actions required for the GetLeaderboard API call. */
+	static readonly opGetLeaderboard: string[] = ["sagemaker:GetLeaderboard"];
 	/** IAM actions required for the GetLineageGroupPolicy API call. */
 	static readonly opGetLineageGroupPolicy: string[] = [
 		"sagemaker:GetLineageGroupPolicy",
+	];
+	/** IAM actions required for the GetModelMonitorConfig API call. */
+	static readonly opGetModelMonitorConfig: string[] = [
+		"sagemaker:GetModelMonitorConfig",
+	];
+	/** IAM actions required for the GetModelMonitorExecution API call. */
+	static readonly opGetModelMonitorExecution: string[] = [
+		"sagemaker:GetModelMonitorExecution",
 	];
 	/** IAM actions required for the GetModelPackageGroupPolicy API call. */
 	static readonly opGetModelPackageGroupPolicy: string[] = [
@@ -7691,6 +7933,8 @@ export class SageMakerOperations {
 	static readonly ListAssociations: string[] = ["sagemaker:ListAssociations"];
 	/** IAM actions required for the ListAutoMLJobs API call. */
 	static readonly ListAutoMLJobs: string[] = ["sagemaker:ListAutoMLJobs"];
+	/** IAM actions required for the ListCandidates API call. */
+	static readonly ListCandidates: string[] = ["sagemaker:ListCandidates"];
 	/** IAM actions required for the ListCandidatesForAutoMLJob API call. */
 	static readonly ListCandidatesForAutoMLJob: string[] = [
 		"sagemaker:ListCandidatesForAutoMLJob",
@@ -7819,6 +8063,8 @@ export class SageMakerOperations {
 	static readonly ListLabelingJobsForWorkteam: string[] = [
 		"sagemaker:ListLabelingJobsForWorkteam",
 	];
+	/** IAM actions required for the ListLeaderboards API call. */
+	static readonly ListLeaderboards: string[] = ["sagemaker:ListLeaderboards"];
 	/** IAM actions required for the ListLineageGroups API call. */
 	static readonly ListLineageGroups: string[] = ["sagemaker:ListLineageGroups"];
 	/** IAM actions required for the ListMlflowApps API call. */
@@ -7847,6 +8093,14 @@ export class SageMakerOperations {
 	];
 	/** IAM actions required for the ListModelMetadata API call. */
 	static readonly ListModelMetadata: string[] = ["sagemaker:ListModelMetadata"];
+	/** IAM actions required for the ListModelMonitorConfigs API call. */
+	static readonly ListModelMonitorConfigs: string[] = [
+		"sagemaker:ListModelMonitorConfigs",
+	];
+	/** IAM actions required for the ListModelMonitorExecutions API call. */
+	static readonly ListModelMonitorExecutions: string[] = [
+		"sagemaker:ListModelMonitorExecutions",
+	];
 	/** IAM actions required for the ListModelPackageGroups API call. */
 	static readonly ListModelPackageGroups: string[] = [
 		"sagemaker:ListModelPackageGroups",
@@ -7967,6 +8221,8 @@ export class SageMakerOperations {
 	static readonly MoveClusterNodes: string[] = [
 		"sagemaker:BatchAddClusterNodes",
 		"sagemaker:BatchDeleteClusterNodes",
+		"sagemaker:MoveClusterNodesFrom",
+		"sagemaker:MoveClusterNodesTo",
 	];
 	/** IAM actions required for the PutEndpointPolicy API call. */
 	static readonly PutEndpointPolicy: string[] = ["sagemaker:PutEndpointPolicy"];
@@ -8233,6 +8489,11 @@ export class SageMakerOperations {
 	];
 	/** IAM actions required for the UpdateModelCard API call. */
 	static readonly UpdateModelCard: string[] = ["sagemaker:UpdateModelCard"];
+	/** IAM actions required for the UpdateModelMonitorConfig API call. */
+	static readonly UpdateModelMonitorConfig: string[] = [
+		"iam:PassRole",
+		"sagemaker:UpdateModelMonitorConfig",
+	];
 	/** IAM actions required for the UpdateModelPackage API call. */
 	static readonly UpdateModelPackage: string[] = [
 		"sagemaker:UpdateModelPackage",
@@ -8424,6 +8685,10 @@ export class SageMakerConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the CreateConversation action. */
+	static readonly CreateConversationConditionKeys: string[] = [
+		"sagemaker:AgentType",
+	];
 	/** Condition keys applicable to the CreateDataQualityJobDefinition action. */
 	static readonly CreateDataQualityJobDefinitionConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -8594,6 +8859,11 @@ export class SageMakerConditions {
 		"sagemaker:WorkteamArn",
 		"sagemaker:WorkteamType",
 	];
+	/** Condition keys applicable to the CreateLeaderboard action. */
+	static readonly CreateLeaderboardConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the CreateMlflowApp action. */
 	static readonly CreateMlflowAppConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -8645,6 +8915,11 @@ export class SageMakerConditions {
 			"sagemaker:VpcSecurityGroupIds",
 			"sagemaker:VpcSubnets",
 		];
+	/** Condition keys applicable to the CreateModelMonitorConfig action. */
+	static readonly CreateModelMonitorConfigConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the CreateModelPackage action. */
 	static readonly CreateModelPackageConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -8835,6 +9110,10 @@ export class SageMakerConditions {
 		"sagemaker:OwnerUserProfileArn",
 		"sagemaker:SpaceSharingType",
 	];
+	/** Condition keys applicable to the DeleteConversation action. */
+	static readonly DeleteConversationConditionKeys: string[] = [
+		"sagemaker:AgentType",
+	];
 	/** Condition keys applicable to the DeleteSpace action. */
 	static readonly DeleteSpaceConditionKeys: string[] = [
 		"sagemaker:OwnerUserProfileArn",
@@ -8850,11 +9129,21 @@ export class SageMakerConditions {
 	/** Condition keys applicable to the DescribePipelineDefinitionForExecution action. */
 	static readonly DescribePipelineDefinitionForExecutionConditionKeys: string[] =
 		["sagemaker:PipelineVersionAlias", "sagemaker:PipelineVersionId"];
+	/** Condition keys applicable to the GetAgentSession action. */
+	static readonly actionGetAgentSessionConditionKeys: string[] = [
+		"sagemaker:AgentType",
+	];
+	/** Condition keys applicable to the GetConversation action. */
+	static readonly actionGetConversationConditionKeys: string[] = [
+		"sagemaker:AgentType",
+	];
 	/** Condition keys applicable to the ImportHubContent action. */
 	static readonly ImportHubContentConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the InvokeAgent action. */
+	static readonly InvokeAgentConditionKeys: string[] = ["sagemaker:AgentType"];
 	/** Condition keys applicable to the InvokeEndpoint action. */
 	static readonly InvokeEndpointConditionKeys: string[] = [
 		"sagemaker:SourceInferenceRouterArn",
@@ -8883,6 +9172,14 @@ export class SageMakerConditions {
 	static readonly SearchConditionKeys: string[] = [
 		"sagemaker:SearchVisibilityCondition/${FilterKey}",
 	];
+	/** Condition keys applicable to the SendTurnAction action. */
+	static readonly SendTurnActionConditionKeys: string[] = [
+		"sagemaker:AgentType",
+	];
+	/** Condition keys applicable to the StartAgentSession action. */
+	static readonly StartAgentSessionConditionKeys: string[] = [
+		"sagemaker:AgentType",
+	];
 	/** Condition keys applicable to the StartPipelineExecution action. */
 	static readonly StartPipelineExecutionConditionKeys: string[] = [
 		"sagemaker:PipelineVersionAlias",
@@ -8893,11 +9190,19 @@ export class SageMakerConditions {
 		"sagemaker:PipelineVersionAlias",
 		"sagemaker:PipelineVersionId",
 	];
+	/** Condition keys applicable to the UpdateAgentSession action. */
+	static readonly UpdateAgentSessionConditionKeys: string[] = [
+		"sagemaker:AgentType",
+	];
 	/** Condition keys applicable to the UpdateCluster action. */
 	static readonly UpdateClusterConditionKeys: string[] = [
 		"sagemaker:InstanceTypes",
 		"sagemaker:VpcSecurityGroupIds",
 		"sagemaker:VpcSubnets",
+	];
+	/** Condition keys applicable to the UpdateConversation action. */
+	static readonly UpdateConversationConditionKeys: string[] = [
+		"sagemaker:AgentType",
 	];
 	/** Condition keys applicable to the UpdateDomain action. */
 	static readonly UpdateDomainConditionKeys: string[] = [
@@ -8984,6 +9289,8 @@ export class SageMakerConditions {
 	static readonly AWS_TAG_KEYS = "aws:TagKeys";
 	/** Condition key: sagemaker:AcceleratorTypes (ArrayOfString) */
 	static readonly ACCELERATOR_TYPES = "sagemaker:AcceleratorTypes";
+	/** Condition key: sagemaker:AgentType (String) */
+	static readonly AGENT_TYPE = "sagemaker:AgentType";
 	/** Condition key: sagemaker:AppNetworkAccessType (String) */
 	static readonly APP_NETWORK_ACCESS_TYPE = "sagemaker:AppNetworkAccessType";
 	/** Condition key: sagemaker:AuthMode (String) */
@@ -9171,6 +9478,13 @@ export class SageMakerConditions {
 		return {
 			"ForAllValues:StringEquals": { "sagemaker:AcceleratorTypes": values },
 		};
+	}
+
+	/**
+	 * Generates a condition block for `sagemaker:AgentType`.
+	 */
+	static agentType(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "sagemaker:AgentType": value } };
 	}
 
 	/**

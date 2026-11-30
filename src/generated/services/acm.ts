@@ -32,6 +32,11 @@ export class ACMActions {
 		"acm:DeleteAcmeExternalAccountBinding";
 	/** [Write] acm:DeleteCertificate */
 	static readonly DeleteCertificate = "acm:DeleteCertificate";
+	/** [Write] acm:DeleteMemberCertificate */
+	static readonly DeleteMemberCertificate = "acm:DeleteMemberCertificate";
+	/** [Write] acm:DeleteMemberCertificateAuthority */
+	static readonly DeleteMemberCertificateAuthority =
+		"acm:DeleteMemberCertificateAuthority";
 	/** [Read] acm:DescribeAcmeAccount */
 	static readonly DescribeAcmeAccount = "acm:DescribeAcmeAccount";
 	/** [Read] acm:DescribeAcmeDomainValidation */
@@ -53,6 +58,11 @@ export class ACMActions {
 		"acm:GetAcmeExternalAccountBindingCredentials";
 	/** [Read] acm:GetCertificate */
 	static readonly actionGetCertificate = "acm:GetCertificate";
+	/** [Read] acm:GetInventoryConfiguration */
+	static readonly actionGetInventoryConfiguration =
+		"acm:GetInventoryConfiguration";
+	/** [Read] acm:GetInventoryInsights */
+	static readonly actionGetInventoryInsights = "acm:GetInventoryInsights";
 	/** [Write] acm:ImportCertificate */
 	static readonly ImportCertificate = "acm:ImportCertificate";
 	/** [List] acm:ListAcmeAccounts */
@@ -69,20 +79,34 @@ export class ACMActions {
 		"acm:ListCertificateDomainValidations";
 	/** [List] acm:ListCertificates */
 	static readonly ListCertificates = "acm:ListCertificates";
+	/** [Read] acm:ListInventoryFindings */
+	static readonly ListInventoryFindings = "acm:ListInventoryFindings";
+	/** [List] acm:ListInventoryRelatedResources */
+	static readonly ListInventoryRelatedResources =
+		"acm:ListInventoryRelatedResources";
+	/** [List] acm:ListInventoryUsages */
+	static readonly ListInventoryUsages = "acm:ListInventoryUsages";
 	/** [Read] acm:ListTagsForCertificate */
 	static readonly ListTagsForCertificate = "acm:ListTagsForCertificate";
 	/** [Read] acm:ListTagsForResource */
 	static readonly ListTagsForResource = "acm:ListTagsForResource";
 	/** [Write] acm:PutAccountConfiguration */
 	static readonly PutAccountConfiguration = "acm:PutAccountConfiguration";
+	/** [Write] acm:PutInventoryConfiguration */
+	static readonly PutInventoryConfiguration = "acm:PutInventoryConfiguration";
 	/** [Tagging] acm:RemoveTagsFromCertificate */
 	static readonly RemoveTagsFromCertificate = "acm:RemoveTagsFromCertificate";
 	/** [Write] acm:RenewCertificate */
 	static readonly RenewCertificate = "acm:RenewCertificate";
+	/** [Write] acm:RenewMemberCertificate */
+	static readonly RenewMemberCertificate = "acm:RenewMemberCertificate";
 	/** [Write] acm:RequestCertificate */
 	static readonly RequestCertificate = "acm:RequestCertificate";
 	/** [Write] acm:ResendValidationEmail */
 	static readonly ResendValidationEmail = "acm:ResendValidationEmail";
+	/** [Write] acm:RestoreMemberCertificateAuthority */
+	static readonly RestoreMemberCertificateAuthority =
+		"acm:RestoreMemberCertificateAuthority";
 	/** [Write] acm:RevokeAcmeAccount */
 	static readonly RevokeAcmeAccount = "acm:RevokeAcmeAccount";
 	/** [Write] acm:RevokeAcmeExternalAccountBinding */
@@ -90,8 +114,15 @@ export class ACMActions {
 		"acm:RevokeAcmeExternalAccountBinding";
 	/** [Write] acm:RevokeCertificate */
 	static readonly RevokeCertificate = "acm:RevokeCertificate";
+	/** [Write] acm:RevokeMemberCertificate */
+	static readonly RevokeMemberCertificate = "acm:RevokeMemberCertificate";
+	/** [Write] acm:RevokeMemberIssuedCertificate */
+	static readonly RevokeMemberIssuedCertificate =
+		"acm:RevokeMemberIssuedCertificate";
 	/** [List] acm:SearchCertificates */
 	static readonly SearchCertificates = "acm:SearchCertificates";
+	/** [List] acm:SearchInventory */
+	static readonly SearchInventory = "acm:SearchInventory";
 	/** [Tagging] acm:TagResource */
 	static readonly TagResource = "acm:TagResource";
 	/** [Tagging] acm:UntagResource */
@@ -104,6 +135,12 @@ export class ACMActions {
 	static readonly UpdateCertificate = "acm:UpdateCertificate";
 	/** [Write] acm:UpdateCertificateOptions */
 	static readonly UpdateCertificateOptions = "acm:UpdateCertificateOptions";
+	/** [Write] acm:UpdateMemberCertificateAuthority */
+	static readonly UpdateMemberCertificateAuthority =
+		"acm:UpdateMemberCertificateAuthority";
+	/** [Write] acm:UpdateMemberCertificateOptions */
+	static readonly UpdateMemberCertificateOptions =
+		"acm:UpdateMemberCertificateOptions";
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
@@ -116,6 +153,9 @@ export class ACMActions {
 		ACMActions.actionGetAccountConfiguration,
 		ACMActions.actionGetAcmeExternalAccountBindingCredentials,
 		ACMActions.actionGetCertificate,
+		ACMActions.actionGetInventoryConfiguration,
+		ACMActions.actionGetInventoryInsights,
+		ACMActions.ListInventoryFindings,
 		ACMActions.ListTagsForCertificate,
 		ACMActions.ListTagsForResource,
 	];
@@ -129,18 +169,27 @@ export class ACMActions {
 		ACMActions.DeleteAcmeEndpoint,
 		ACMActions.DeleteAcmeExternalAccountBinding,
 		ACMActions.DeleteCertificate,
+		ACMActions.DeleteMemberCertificate,
+		ACMActions.DeleteMemberCertificateAuthority,
 		ACMActions.ImportCertificate,
 		ACMActions.PutAccountConfiguration,
+		ACMActions.PutInventoryConfiguration,
 		ACMActions.RenewCertificate,
+		ACMActions.RenewMemberCertificate,
 		ACMActions.RequestCertificate,
 		ACMActions.ResendValidationEmail,
+		ACMActions.RestoreMemberCertificateAuthority,
 		ACMActions.RevokeAcmeAccount,
 		ACMActions.RevokeAcmeExternalAccountBinding,
 		ACMActions.RevokeCertificate,
+		ACMActions.RevokeMemberCertificate,
+		ACMActions.RevokeMemberIssuedCertificate,
 		ACMActions.UpdateAcmeDomainValidation,
 		ACMActions.UpdateAcmeEndpoint,
 		ACMActions.UpdateCertificate,
 		ACMActions.UpdateCertificateOptions,
+		ACMActions.UpdateMemberCertificateAuthority,
+		ACMActions.UpdateMemberCertificateOptions,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
@@ -150,7 +199,10 @@ export class ACMActions {
 		ACMActions.ListAcmeExternalAccountBindings,
 		ACMActions.ListCertificateDomainValidations,
 		ACMActions.ListCertificates,
+		ACMActions.ListInventoryRelatedResources,
+		ACMActions.ListInventoryUsages,
 		ACMActions.SearchCertificates,
+		ACMActions.SearchInventory,
 	];
 	/** All permission-management-level actions. */
 	static readonly AllPermissionManagementActions: string[] = [];
@@ -449,6 +501,10 @@ export class ACMOperations {
 	static readonly DeleteAcmeExternalAccountBinding: string[] = [];
 	/** IAM actions required for the DeleteCertificate API call. */
 	static readonly DeleteCertificate: string[] = ["acm:DeleteCertificate"];
+	/** IAM actions required for the DeleteMemberCertificate API call. */
+	static readonly DeleteMemberCertificate: string[] = [];
+	/** IAM actions required for the DeleteMemberCertificateAuthority API call. */
+	static readonly DeleteMemberCertificateAuthority: string[] = [];
 	/** IAM actions required for the DescribeAcmeAccount API call. */
 	static readonly DescribeAcmeAccount: string[] = [];
 	/** IAM actions required for the DescribeAcmeDomainValidation API call. */
@@ -469,6 +525,10 @@ export class ACMOperations {
 	static readonly opGetAcmeExternalAccountBindingCredentials: string[] = [];
 	/** IAM actions required for the GetCertificate API call. */
 	static readonly opGetCertificate: string[] = ["acm:GetCertificate"];
+	/** IAM actions required for the GetInventoryConfiguration API call. */
+	static readonly opGetInventoryConfiguration: string[] = [];
+	/** IAM actions required for the GetInventoryInsights API call. */
+	static readonly opGetInventoryInsights: string[] = [];
 	/** IAM actions required for the ImportCertificate API call. */
 	static readonly ImportCertificate: string[] = [
 		"acm:AddTagsToCertificate",
@@ -488,6 +548,12 @@ export class ACMOperations {
 	];
 	/** IAM actions required for the ListCertificates API call. */
 	static readonly ListCertificates: string[] = ["acm:ListCertificates"];
+	/** IAM actions required for the ListInventoryFindings API call. */
+	static readonly ListInventoryFindings: string[] = [];
+	/** IAM actions required for the ListInventoryRelatedResources API call. */
+	static readonly ListInventoryRelatedResources: string[] = [];
+	/** IAM actions required for the ListInventoryUsages API call. */
+	static readonly ListInventoryUsages: string[] = [];
 	/** IAM actions required for the ListTagsForCertificate API call. */
 	static readonly ListTagsForCertificate: string[] = [
 		"acm:ListTagsForCertificate",
@@ -498,12 +564,16 @@ export class ACMOperations {
 	static readonly PutAccountConfiguration: string[] = [
 		"acm:PutAccountConfiguration",
 	];
+	/** IAM actions required for the PutInventoryConfiguration API call. */
+	static readonly PutInventoryConfiguration: string[] = [];
 	/** IAM actions required for the RemoveTagsFromCertificate API call. */
 	static readonly RemoveTagsFromCertificate: string[] = [
 		"acm:RemoveTagsFromCertificate",
 	];
 	/** IAM actions required for the RenewCertificate API call. */
 	static readonly RenewCertificate: string[] = ["acm:RenewCertificate"];
+	/** IAM actions required for the RenewMemberCertificate API call. */
+	static readonly RenewMemberCertificate: string[] = [];
 	/** IAM actions required for the RequestCertificate API call. */
 	static readonly RequestCertificate: string[] = [
 		"acm:AddTagsToCertificate",
@@ -513,14 +583,22 @@ export class ACMOperations {
 	static readonly ResendValidationEmail: string[] = [
 		"acm:ResendValidationEmail",
 	];
+	/** IAM actions required for the RestoreMemberCertificateAuthority API call. */
+	static readonly RestoreMemberCertificateAuthority: string[] = [];
 	/** IAM actions required for the RevokeAcmeAccount API call. */
 	static readonly RevokeAcmeAccount: string[] = [];
 	/** IAM actions required for the RevokeAcmeExternalAccountBinding API call. */
 	static readonly RevokeAcmeExternalAccountBinding: string[] = [];
 	/** IAM actions required for the RevokeCertificate API call. */
 	static readonly RevokeCertificate: string[] = ["acm:RevokeCertificate"];
+	/** IAM actions required for the RevokeMemberCertificate API call. */
+	static readonly RevokeMemberCertificate: string[] = [];
+	/** IAM actions required for the RevokeMemberIssuedCertificate API call. */
+	static readonly RevokeMemberIssuedCertificate: string[] = [];
 	/** IAM actions required for the SearchCertificates API call. */
 	static readonly SearchCertificates: string[] = ["acm:SearchCertificates"];
+	/** IAM actions required for the SearchInventory API call. */
+	static readonly SearchInventory: string[] = [];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["acm:TagResource"];
 	/** IAM actions required for the UntagResource API call. */
@@ -533,6 +611,10 @@ export class ACMOperations {
 	static readonly UpdateCertificateOptions: string[] = [
 		"acm:UpdateCertificateOptions",
 	];
+	/** IAM actions required for the UpdateMemberCertificateAuthority API call. */
+	static readonly UpdateMemberCertificateAuthority: string[] = [];
+	/** IAM actions required for the UpdateMemberCertificateOptions API call. */
+	static readonly UpdateMemberCertificateOptions: string[] = [];
 }
 
 /**
@@ -564,6 +646,18 @@ export class ACMConditions {
 	static readonly DeleteCertificateConditionKeys: string[] = [
 		"acm:CertificateKeyPairOrigin",
 	];
+	/** Condition keys applicable to the DeleteMemberCertificate action. */
+	static readonly DeleteMemberCertificateConditionKeys: string[] = [
+		"acm:MemberAccountId",
+		"acm:MemberRegion",
+		"acm:MemberResourceArn",
+	];
+	/** Condition keys applicable to the DeleteMemberCertificateAuthority action. */
+	static readonly DeleteMemberCertificateAuthorityConditionKeys: string[] = [
+		"acm:MemberAccountId",
+		"acm:MemberRegion",
+		"acm:MemberResourceArn",
+	];
 	/** Condition keys applicable to the ExportCertificate action. */
 	static readonly ExportCertificateConditionKeys: string[] = [
 		"acm:DomainNames",
@@ -578,6 +672,12 @@ export class ACMConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the RenewMemberCertificate action. */
+	static readonly RenewMemberCertificateConditionKeys: string[] = [
+		"acm:MemberAccountId",
+		"acm:MemberRegion",
+		"acm:MemberResourceArn",
+	];
 	/** Condition keys applicable to the RequestCertificate action. */
 	static readonly RequestCertificateConditionKeys: string[] = [
 		"acm:CertificateAuthority",
@@ -590,10 +690,28 @@ export class ACMConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the RestoreMemberCertificateAuthority action. */
+	static readonly RestoreMemberCertificateAuthorityConditionKeys: string[] = [
+		"acm:MemberAccountId",
+		"acm:MemberRegion",
+		"acm:MemberResourceArn",
+	];
 	/** Condition keys applicable to the RevokeCertificate action. */
 	static readonly RevokeCertificateConditionKeys: string[] = [
 		"acm:CertificateKeyPairOrigin",
 		"acm:DomainNames",
+	];
+	/** Condition keys applicable to the RevokeMemberCertificate action. */
+	static readonly RevokeMemberCertificateConditionKeys: string[] = [
+		"acm:MemberAccountId",
+		"acm:MemberRegion",
+		"acm:MemberResourceArn",
+	];
+	/** Condition keys applicable to the RevokeMemberIssuedCertificate action. */
+	static readonly RevokeMemberIssuedCertificateConditionKeys: string[] = [
+		"acm:MemberAccountId",
+		"acm:MemberRegion",
+		"acm:MemberResourceArn",
 	];
 	/** Condition keys applicable to the TagResource action. */
 	static readonly TagResourceConditionKeys: string[] = [
@@ -610,6 +728,18 @@ export class ACMConditions {
 	static readonly UpdateCertificateOptionsConditionKeys: string[] = [
 		"acm:ValidationMethod",
 	];
+	/** Condition keys applicable to the UpdateMemberCertificateAuthority action. */
+	static readonly UpdateMemberCertificateAuthorityConditionKeys: string[] = [
+		"acm:MemberAccountId",
+		"acm:MemberRegion",
+		"acm:MemberResourceArn",
+	];
+	/** Condition keys applicable to the UpdateMemberCertificateOptions action. */
+	static readonly UpdateMemberCertificateOptionsConditionKeys: string[] = [
+		"acm:MemberAccountId",
+		"acm:MemberRegion",
+		"acm:MemberResourceArn",
+	];
 
 	/** Condition key: acm:CertificateAuthority (String) */
 	static readonly CERTIFICATE_AUTHORITY = "acm:CertificateAuthority";
@@ -624,6 +754,12 @@ export class ACMConditions {
 	static readonly EXPORT = "acm:Export";
 	/** Condition key: acm:KeyAlgorithm (String) */
 	static readonly KEY_ALGORITHM = "acm:KeyAlgorithm";
+	/** Condition key: acm:MemberAccountId (String) */
+	static readonly MEMBER_ACCOUNT_ID = "acm:MemberAccountId";
+	/** Condition key: acm:MemberRegion (String) */
+	static readonly MEMBER_REGION = "acm:MemberRegion";
+	/** Condition key: acm:MemberResourceArn (ARN) */
+	static readonly MEMBER_RESOURCE_ARN = "acm:MemberResourceArn";
 	/** Condition key: acm:ValidationMethod (String) */
 	static readonly VALIDATION_METHOD = "acm:ValidationMethod";
 	/** Condition key: aws:RequestTag/${TagKey} (String) */
@@ -681,6 +817,31 @@ export class ACMConditions {
 	 */
 	static keyAlgorithm(value: string): Record<string, Record<string, string>> {
 		return { StringEquals: { "acm:KeyAlgorithm": value } };
+	}
+
+	/**
+	 * Generates a condition block for `acm:MemberAccountId`.
+	 */
+	static memberAccountId(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { StringEquals: { "acm:MemberAccountId": value } };
+	}
+
+	/**
+	 * Generates a condition block for `acm:MemberRegion`.
+	 */
+	static memberRegion(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "acm:MemberRegion": value } };
+	}
+
+	/**
+	 * Generates a condition block for `acm:MemberResourceArn`.
+	 */
+	static memberResourceARN(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { ArnEquals: { "acm:MemberResourceArn": value } };
 	}
 
 	/**
