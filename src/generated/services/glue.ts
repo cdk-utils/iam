@@ -15,6 +15,8 @@ export class GlueActions {
 	/** [Read] glue:AccessDataQualityRuntimeConfiguration */
 	static readonly AccessDataQualityRuntimeConfiguration =
 		"glue:AccessDataQualityRuntimeConfiguration";
+	/** [Write] glue:AssociateGlossaryTerms */
+	static readonly AssociateGlossaryTerms = "glue:AssociateGlossaryTerms";
 	/** [Write] glue:AuthorizeInboundIntegration */
 	static readonly AuthorizeInboundIntegration =
 		"glue:AuthorizeInboundIntegration";
@@ -36,6 +38,8 @@ export class GlueActions {
 	static readonly BatchGetCustomEntityTypes = "glue:BatchGetCustomEntityTypes";
 	/** [Read] glue:BatchGetDevEndpoints */
 	static readonly BatchGetDevEndpoints = "glue:BatchGetDevEndpoints";
+	/** [Read] glue:BatchGetIterableForms */
+	static readonly BatchGetIterableForms = "glue:BatchGetIterableForms";
 	/** [Read] glue:BatchGetJobs */
 	static readonly BatchGetJobs = "glue:BatchGetJobs";
 	/** [Read] glue:BatchGetPartition */
@@ -89,6 +93,10 @@ export class GlueActions {
 	static readonly CreateDatabase = "glue:CreateDatabase";
 	/** [Write] glue:CreateDevEndpoint */
 	static readonly CreateDevEndpoint = "glue:CreateDevEndpoint";
+	/** [Write] glue:CreateGlossary */
+	static readonly CreateGlossary = "glue:CreateGlossary";
+	/** [Write] glue:CreateGlossaryTerm */
+	static readonly CreateGlossaryTerm = "glue:CreateGlossaryTerm";
 	/** [Write] glue:CreateGlueIdentityCenterConfiguration */
 	static readonly CreateGlueIdentityCenterConfiguration =
 		"glue:CreateGlueIdentityCenterConfiguration";
@@ -133,6 +141,10 @@ export class GlueActions {
 	static readonly CreateUserDefinedFunction = "glue:CreateUserDefinedFunction";
 	/** [Write] glue:CreateWorkflow */
 	static readonly CreateWorkflow = "glue:CreateWorkflow";
+	/** [Write] glue:DeleteAsset */
+	static readonly DeleteAsset = "glue:DeleteAsset";
+	/** [Write] glue:DeleteAttachment */
+	static readonly DeleteAttachment = "glue:DeleteAttachment";
 	/** [Write] glue:DeleteBlueprint */
 	static readonly DeleteBlueprint = "glue:DeleteBlueprint";
 	/** [Write] glue:DeleteCatalog */
@@ -165,6 +177,12 @@ export class GlueActions {
 	static readonly DeleteDatabase = "glue:DeleteDatabase";
 	/** [Write] glue:DeleteDevEndpoint */
 	static readonly DeleteDevEndpoint = "glue:DeleteDevEndpoint";
+	/** [Write] glue:DeleteFormType */
+	static readonly DeleteFormType = "glue:DeleteFormType";
+	/** [Write] glue:DeleteGlossary */
+	static readonly DeleteGlossary = "glue:DeleteGlossary";
+	/** [Write] glue:DeleteGlossaryTerm */
+	static readonly DeleteGlossaryTerm = "glue:DeleteGlossaryTerm";
 	/** [Write] glue:DeleteGlueIdentityCenterConfiguration */
 	static readonly DeleteGlueIdentityCenterConfiguration =
 		"glue:DeleteGlueIdentityCenterConfiguration";
@@ -222,8 +240,14 @@ export class GlueActions {
 		"glue:DescribeInboundIntegrations";
 	/** [List] glue:DescribeIntegrations */
 	static readonly DescribeIntegrations = "glue:DescribeIntegrations";
+	/** [Write] glue:DisassociateGlossaryTerms */
+	static readonly DisassociateGlossaryTerms = "glue:DisassociateGlossaryTerms";
 	/** [Write] glue:FederateAuthorization */
 	static readonly FederateAuthorization = "glue:FederateAuthorization";
+	/** [Read] glue:GetAsset */
+	static readonly actionGetAsset = "glue:GetAsset";
+	/** [Read] glue:GetAssetType */
+	static readonly actionGetAssetType = "glue:GetAssetType";
 	/** [Read] glue:GetBlueprint */
 	static readonly actionGetBlueprint = "glue:GetBlueprint";
 	/** [Read] glue:GetBlueprintRun */
@@ -274,6 +298,9 @@ export class GlueActions {
 	/** [Read] glue:GetDataCatalogEncryptionSettings */
 	static readonly actionGetDataCatalogEncryptionSettings =
 		"glue:GetDataCatalogEncryptionSettings";
+	/** [Read] glue:GetDataCatalogExportConfiguration */
+	static readonly actionGetDataCatalogExportConfiguration =
+		"glue:GetDataCatalogExportConfiguration";
 	/** [PermissionManagement] glue:GetDataPreviewStatement */
 	static readonly actionGetDataPreviewStatement =
 		"glue:GetDataPreviewStatement";
@@ -313,8 +340,14 @@ export class GlueActions {
 	static readonly actionGetExecutors = "glue:GetExecutors";
 	/** [PermissionManagement] glue:GetExecutorsThreads */
 	static readonly actionGetExecutorsThreads = "glue:GetExecutorsThreads";
+	/** [Read] glue:GetFormType */
+	static readonly actionGetFormType = "glue:GetFormType";
 	/** [Read] glue:GetGeneratedCode */
 	static readonly actionGetGeneratedCode = "glue:GetGeneratedCode";
+	/** [Read] glue:GetGlossary */
+	static readonly actionGetGlossary = "glue:GetGlossary";
+	/** [Read] glue:GetGlossaryTerm */
+	static readonly actionGetGlossaryTerm = "glue:GetGlossaryTerm";
 	/** [Read] glue:GetGlueIdentityCenterConfiguration */
 	static readonly actionGetGlueIdentityCenterConfiguration =
 		"glue:GetGlueIdentityCenterConfiguration";
@@ -336,6 +369,8 @@ export class GlueActions {
 	static readonly actionGetJobUpgradeAnalysis = "glue:GetJobUpgradeAnalysis";
 	/** [Read] glue:GetJobs */
 	static readonly actionGetJobs = "glue:GetJobs";
+	/** [Read] glue:GetLineageNode */
+	static readonly actionGetLineageNode = "glue:GetLineageNode";
 	/** [PermissionManagement] glue:GetLogParsingStatus */
 	static readonly actionGetLogParsingStatus = "glue:GetLogParsingStatus";
 	/** [Read] glue:GetMLTaskRun */
@@ -348,6 +383,9 @@ export class GlueActions {
 	static readonly actionGetMLTransforms = "glue:GetMLTransforms";
 	/** [Read] glue:GetMapping */
 	static readonly actionGetMapping = "glue:GetMapping";
+	/** [Read] glue:GetMaterializedViewRefreshTaskRun */
+	static readonly actionGetMaterializedViewRefreshTaskRun =
+		"glue:GetMaterializedViewRefreshTaskRun";
 	/** [PermissionManagement] glue:GetNotebookInstanceStatus */
 	static readonly actionGetNotebookInstanceStatus =
 		"glue:GetNotebookInstanceStatus";
@@ -414,6 +452,8 @@ export class GlueActions {
 	/** [Read] glue:GetSystemLogsForSession */
 	static readonly actionGetSystemLogsForSession =
 		"glue:GetSystemLogsForSession";
+	/** [Read] glue:GetSystemTable */
+	static readonly actionGetSystemTable = "glue:GetSystemTable";
 	/** [Read] glue:GetTable */
 	static readonly actionGetTable = "glue:GetTable";
 	/** [Read] glue:GetTableOptimizer */
@@ -453,6 +493,8 @@ export class GlueActions {
 		"glue:GlueNotebookRefreshCredentials";
 	/** [Write] glue:ImportCatalogToGlue */
 	static readonly ImportCatalogToGlue = "glue:ImportCatalogToGlue";
+	/** [List] glue:ListAssetTypes */
+	static readonly ListAssetTypes = "glue:ListAssetTypes";
 	/** [List] glue:ListBlueprints */
 	static readonly ListBlueprints = "glue:ListBlueprints";
 	/** [Read] glue:ListColumnStatisticsTaskRuns */
@@ -483,18 +525,29 @@ export class GlueActions {
 	static readonly ListDevEndpoints = "glue:ListDevEndpoints";
 	/** [PermissionManagement] glue:ListEntities */
 	static readonly ListEntities = "glue:ListEntities";
+	/** [List] glue:ListFormTypes */
+	static readonly ListFormTypes = "glue:ListFormTypes";
+	/** [List] glue:ListGlossaries */
+	static readonly ListGlossaries = "glue:ListGlossaries";
+	/** [List] glue:ListGlossaryTerms */
+	static readonly ListGlossaryTerms = "glue:ListGlossaryTerms";
 	/** [List] glue:ListIntegrationResourceProperties */
 	static readonly ListIntegrationResourceProperties =
 		"glue:ListIntegrationResourceProperties";
 	/** [List] glue:ListIntegrationTableProperties */
 	static readonly ListIntegrationTableProperties =
 		"glue:ListIntegrationTableProperties";
+	/** [List] glue:ListIterableForms */
+	static readonly ListIterableForms = "glue:ListIterableForms";
 	/** [List] glue:ListJobUpgradeAnalyses */
 	static readonly ListJobUpgradeAnalyses = "glue:ListJobUpgradeAnalyses";
 	/** [List] glue:ListJobs */
 	static readonly ListJobs = "glue:ListJobs";
 	/** [List] glue:ListMLTransforms */
 	static readonly ListMLTransforms = "glue:ListMLTransforms";
+	/** [List] glue:ListMaterializedViewRefreshTaskRuns */
+	static readonly ListMaterializedViewRefreshTaskRuns =
+		"glue:ListMaterializedViewRefreshTaskRuns";
 	/** [List] glue:ListRegistries */
 	static readonly ListRegistries = "glue:ListRegistries";
 	/** [List] glue:ListSchemaVersions */
@@ -521,17 +574,28 @@ export class GlueActions {
 	static readonly NotifyEvent = "glue:NotifyEvent";
 	/** [Write] glue:PassConnection */
 	static readonly PassConnection = "glue:PassConnection";
+	/** [Write] glue:PostLineageEvent */
+	static readonly PostLineageEvent = "glue:PostLineageEvent";
 	/** [Write] glue:PublishDataQuality */
 	static readonly PublishDataQuality = "glue:PublishDataQuality";
+	/** [Write] glue:PutAsset */
+	static readonly PutAsset = "glue:PutAsset";
+	/** [Write] glue:PutAttachment */
+	static readonly PutAttachment = "glue:PutAttachment";
 	/** [Write] glue:PutDataCatalogEncryptionSettings */
 	static readonly PutDataCatalogEncryptionSettings =
 		"glue:PutDataCatalogEncryptionSettings";
+	/** [Write] glue:PutDataCatalogExportConfiguration */
+	static readonly PutDataCatalogExportConfiguration =
+		"glue:PutDataCatalogExportConfiguration";
 	/** [Write] glue:PutDataQualityProfileAnnotation */
 	static readonly PutDataQualityProfileAnnotation =
 		"glue:PutDataQualityProfileAnnotation";
 	/** [Write] glue:PutDataQualityStatisticAnnotation */
 	static readonly PutDataQualityStatisticAnnotation =
 		"glue:PutDataQualityStatisticAnnotation";
+	/** [Write] glue:PutFormType */
+	static readonly PutFormType = "glue:PutFormType";
 	/** [PermissionManagement] glue:PutResourcePolicy */
 	static readonly PutResourcePolicy = "glue:PutResourcePolicy";
 	/** [Write] glue:PutSchemaVersionMetadata */
@@ -562,6 +626,8 @@ export class GlueActions {
 	static readonly RunDataPreviewStatement = "glue:RunDataPreviewStatement";
 	/** [Write] glue:RunStatement */
 	static readonly RunStatement = "glue:RunStatement";
+	/** [Read] glue:SearchAssets */
+	static readonly SearchAssets = "glue:SearchAssets";
 	/** [Read] glue:SearchTables */
 	static readonly SearchTables = "glue:SearchTables";
 	/** [Write] glue:SendFeedback */
@@ -601,6 +667,9 @@ export class GlueActions {
 	/** [Write] glue:StartMLLabelingSetGenerationTaskRun */
 	static readonly StartMLLabelingSetGenerationTaskRun =
 		"glue:StartMLLabelingSetGenerationTaskRun";
+	/** [Write] glue:StartMaterializedViewRefreshTaskRun */
+	static readonly StartMaterializedViewRefreshTaskRun =
+		"glue:StartMaterializedViewRefreshTaskRun";
 	/** [PermissionManagement] glue:StartNotebook */
 	static readonly StartNotebook = "glue:StartNotebook";
 	/** [Write] glue:StartTrigger */
@@ -619,6 +688,9 @@ export class GlueActions {
 	static readonly StopCrawlerSchedule = "glue:StopCrawlerSchedule";
 	/** [Write] glue:StopJobUpgradeAnalysis */
 	static readonly StopJobUpgradeAnalysis = "glue:StopJobUpgradeAnalysis";
+	/** [Write] glue:StopMaterializedViewRefreshTaskRun */
+	static readonly StopMaterializedViewRefreshTaskRun =
+		"glue:StopMaterializedViewRefreshTaskRun";
 	/** [Write] glue:StopSession */
 	static readonly StopSession = "glue:StopSession";
 	/** [Write] glue:StopTrigger */
@@ -633,6 +705,8 @@ export class GlueActions {
 	static readonly TestConnection = "glue:TestConnection";
 	/** [Tagging] glue:UntagResource */
 	static readonly UntagResource = "glue:UntagResource";
+	/** [Write] glue:UpdateAsset */
+	static readonly UpdateAsset = "glue:UpdateAsset";
 	/** [Write] glue:UpdateBlueprint */
 	static readonly UpdateBlueprint = "glue:UpdateBlueprint";
 	/** [Write] glue:UpdateCatalog */
@@ -663,6 +737,10 @@ export class GlueActions {
 	static readonly UpdateDatabase = "glue:UpdateDatabase";
 	/** [Write] glue:UpdateDevEndpoint */
 	static readonly UpdateDevEndpoint = "glue:UpdateDevEndpoint";
+	/** [Write] glue:UpdateGlossary */
+	static readonly UpdateGlossary = "glue:UpdateGlossary";
+	/** [Write] glue:UpdateGlossaryTerm */
+	static readonly UpdateGlossaryTerm = "glue:UpdateGlossaryTerm";
 	/** [Write] glue:UpdateGlueIdentityCenterConfiguration */
 	static readonly UpdateGlueIdentityCenterConfiguration =
 		"glue:UpdateGlueIdentityCenterConfiguration";
@@ -688,6 +766,8 @@ export class GlueActions {
 	/** [Write] glue:UpdateSourceControlFromJob */
 	static readonly UpdateSourceControlFromJob =
 		"glue:UpdateSourceControlFromJob";
+	/** [Write] glue:UpdateSystemTable */
+	static readonly UpdateSystemTable = "glue:UpdateSystemTable";
 	/** [Write] glue:UpdateTable */
 	static readonly UpdateTable = "glue:UpdateTable";
 	/** [Write] glue:UpdateTableOptimizer */
@@ -714,12 +794,15 @@ export class GlueActions {
 		GlueActions.BatchGetCrawlers,
 		GlueActions.BatchGetCustomEntityTypes,
 		GlueActions.BatchGetDevEndpoints,
+		GlueActions.BatchGetIterableForms,
 		GlueActions.BatchGetJobs,
 		GlueActions.BatchGetPartition,
 		GlueActions.BatchGetTableOptimizer,
 		GlueActions.BatchGetTriggers,
 		GlueActions.BatchGetWorkflows,
 		GlueActions.CheckSchemaVersionValidity,
+		GlueActions.actionGetAsset,
+		GlueActions.actionGetAssetType,
 		GlueActions.actionGetBlueprint,
 		GlueActions.actionGetBlueprintRun,
 		GlueActions.actionGetBlueprintRuns,
@@ -742,6 +825,7 @@ export class GlueActions {
 		GlueActions.actionGetCustomEntityType,
 		GlueActions.actionGetDashboardUrl,
 		GlueActions.actionGetDataCatalogEncryptionSettings,
+		GlueActions.actionGetDataCatalogExportConfiguration,
 		GlueActions.actionGetDataQualityEvaluationConfig,
 		GlueActions.actionGetDataQualityModel,
 		GlueActions.actionGetDataQualityModelResult,
@@ -755,7 +839,10 @@ export class GlueActions {
 		GlueActions.actionGetDevEndpoint,
 		GlueActions.actionGetDevEndpoints,
 		GlueActions.actionGetEntityRecords,
+		GlueActions.actionGetFormType,
 		GlueActions.actionGetGeneratedCode,
+		GlueActions.actionGetGlossary,
+		GlueActions.actionGetGlossaryTerm,
 		GlueActions.actionGetGlueIdentityCenterConfiguration,
 		GlueActions.actionGetIntegrationResourceProperty,
 		GlueActions.actionGetIntegrationTableProperties,
@@ -765,9 +852,11 @@ export class GlueActions {
 		GlueActions.actionGetJobRuns,
 		GlueActions.actionGetJobUpgradeAnalysis,
 		GlueActions.actionGetJobs,
+		GlueActions.actionGetLineageNode,
 		GlueActions.actionGetMLTaskRun,
 		GlueActions.actionGetMLTransform,
 		GlueActions.actionGetMapping,
+		GlueActions.actionGetMaterializedViewRefreshTaskRun,
 		GlueActions.actionGetPartition,
 		GlueActions.actionGetPartitionIndexes,
 		GlueActions.actionGetPartitions,
@@ -786,6 +875,7 @@ export class GlueActions {
 		GlueActions.actionGetStatement,
 		GlueActions.actionGetSystemLogsForJobRun,
 		GlueActions.actionGetSystemLogsForSession,
+		GlueActions.actionGetSystemTable,
 		GlueActions.actionGetTable,
 		GlueActions.actionGetTableOptimizer,
 		GlueActions.actionGetTableVersion,
@@ -802,10 +892,12 @@ export class GlueActions {
 		GlueActions.actionGetWorkflowRunProperties,
 		GlueActions.actionGetWorkflowRuns,
 		GlueActions.ListColumnStatisticsTaskRuns,
+		GlueActions.SearchAssets,
 		GlueActions.SearchTables,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
+		GlueActions.AssociateGlossaryTerms,
 		GlueActions.AuthorizeInboundIntegration,
 		GlueActions.BatchCreatePartition,
 		GlueActions.BatchDeleteConnection,
@@ -829,6 +921,8 @@ export class GlueActions {
 		GlueActions.CreateDataQualityRuleset,
 		GlueActions.CreateDatabase,
 		GlueActions.CreateDevEndpoint,
+		GlueActions.CreateGlossary,
+		GlueActions.CreateGlossaryTerm,
 		GlueActions.CreateGlueIdentityCenterConfiguration,
 		GlueActions.CreateInboundIntegration,
 		GlueActions.CreateIntegration,
@@ -849,6 +943,8 @@ export class GlueActions {
 		GlueActions.CreateUsageProfile,
 		GlueActions.CreateUserDefinedFunction,
 		GlueActions.CreateWorkflow,
+		GlueActions.DeleteAsset,
+		GlueActions.DeleteAttachment,
 		GlueActions.DeleteBlueprint,
 		GlueActions.DeleteCatalog,
 		GlueActions.DeleteClassifier,
@@ -863,6 +959,9 @@ export class GlueActions {
 		GlueActions.DeleteDataQualityRuleset,
 		GlueActions.DeleteDatabase,
 		GlueActions.DeleteDevEndpoint,
+		GlueActions.DeleteFormType,
+		GlueActions.DeleteGlossary,
+		GlueActions.DeleteGlossaryTerm,
 		GlueActions.DeleteGlueIdentityCenterConfiguration,
 		GlueActions.DeleteIntegration,
 		GlueActions.DeleteIntegrationResourceProperty,
@@ -883,15 +982,21 @@ export class GlueActions {
 		GlueActions.DeleteUsageProfile,
 		GlueActions.DeleteUserDefinedFunction,
 		GlueActions.DeleteWorkflow,
+		GlueActions.DisassociateGlossaryTerms,
 		GlueActions.FederateAuthorization,
 		GlueActions.ImportCatalogToGlue,
 		GlueActions.ModifyIntegration,
 		GlueActions.NotifyEvent,
 		GlueActions.PassConnection,
+		GlueActions.PostLineageEvent,
 		GlueActions.PublishDataQuality,
+		GlueActions.PutAsset,
+		GlueActions.PutAttachment,
 		GlueActions.PutDataCatalogEncryptionSettings,
+		GlueActions.PutDataCatalogExportConfiguration,
 		GlueActions.PutDataQualityProfileAnnotation,
 		GlueActions.PutDataQualityStatisticAnnotation,
+		GlueActions.PutFormType,
 		GlueActions.PutSchemaVersionMetadata,
 		GlueActions.PutWorkflowRunProperties,
 		GlueActions.RegisterConnectionType,
@@ -916,6 +1021,7 @@ export class GlueActions {
 		GlueActions.StartJobUpgradeAnalysis,
 		GlueActions.StartMLEvaluationTaskRun,
 		GlueActions.StartMLLabelingSetGenerationTaskRun,
+		GlueActions.StartMaterializedViewRefreshTaskRun,
 		GlueActions.StartTrigger,
 		GlueActions.StartWorkflowRun,
 		GlueActions.StopColumnStatisticsTaskRun,
@@ -923,9 +1029,11 @@ export class GlueActions {
 		GlueActions.StopCrawler,
 		GlueActions.StopCrawlerSchedule,
 		GlueActions.StopJobUpgradeAnalysis,
+		GlueActions.StopMaterializedViewRefreshTaskRun,
 		GlueActions.StopSession,
 		GlueActions.StopTrigger,
 		GlueActions.StopWorkflowRun,
+		GlueActions.UpdateAsset,
 		GlueActions.UpdateBlueprint,
 		GlueActions.UpdateCatalog,
 		GlueActions.UpdateClassifier,
@@ -939,6 +1047,8 @@ export class GlueActions {
 		GlueActions.UpdateDataQualityRuleset,
 		GlueActions.UpdateDatabase,
 		GlueActions.UpdateDevEndpoint,
+		GlueActions.UpdateGlossary,
+		GlueActions.UpdateGlossaryTerm,
 		GlueActions.UpdateGlueIdentityCenterConfiguration,
 		GlueActions.UpdateIntegrationResourceProperty,
 		GlueActions.UpdateIntegrationTableProperties,
@@ -949,6 +1059,7 @@ export class GlueActions {
 		GlueActions.UpdateRegistry,
 		GlueActions.UpdateSchema,
 		GlueActions.UpdateSourceControlFromJob,
+		GlueActions.UpdateSystemTable,
 		GlueActions.UpdateTable,
 		GlueActions.UpdateTableOptimizer,
 		GlueActions.UpdateTrigger,
@@ -964,6 +1075,7 @@ export class GlueActions {
 		GlueActions.DescribeIntegrations,
 		GlueActions.actionGetMLTaskRuns,
 		GlueActions.actionGetMLTransforms,
+		GlueActions.ListAssetTypes,
 		GlueActions.ListBlueprints,
 		GlueActions.ListCrawlers,
 		GlueActions.ListCrawls,
@@ -974,11 +1086,16 @@ export class GlueActions {
 		GlueActions.ListDataQualityRulesetEvaluationRuns,
 		GlueActions.ListDataQualityRulesets,
 		GlueActions.ListDevEndpoints,
+		GlueActions.ListFormTypes,
+		GlueActions.ListGlossaries,
+		GlueActions.ListGlossaryTerms,
 		GlueActions.ListIntegrationResourceProperties,
 		GlueActions.ListIntegrationTableProperties,
+		GlueActions.ListIterableForms,
 		GlueActions.ListJobUpgradeAnalyses,
 		GlueActions.ListJobs,
 		GlueActions.ListMLTransforms,
+		GlueActions.ListMaterializedViewRefreshTaskRuns,
 		GlueActions.ListRegistries,
 		GlueActions.ListSchemaVersions,
 		GlueActions.ListSchemas,
@@ -2606,7 +2723,9 @@ export class GlueResources {
  */
 export class GlueOperations {
 	/** IAM actions required for the AssociateGlossaryTerms API call. */
-	static readonly AssociateGlossaryTerms: string[] = [];
+	static readonly AssociateGlossaryTerms: string[] = [
+		"glue:AssociateGlossaryTerms",
+	];
 	/** IAM actions required for the BatchCreatePartition API call. */
 	static readonly BatchCreatePartition: string[] = [];
 	/** IAM actions required for the BatchDeleteConnection API call. */
@@ -2653,7 +2772,9 @@ export class GlueOperations {
 		"glue:GetDevEndpoint",
 	];
 	/** IAM actions required for the BatchGetIterableForms API call. */
-	static readonly BatchGetIterableForms: string[] = [];
+	static readonly BatchGetIterableForms: string[] = [
+		"glue:BatchGetIterableForms",
+	];
 	/** IAM actions required for the BatchGetJobs API call. */
 	static readonly BatchGetJobs: string[] = ["glue:BatchGetJobs", "glue:GetJob"];
 	/** IAM actions required for the BatchGetPartition API call. */
@@ -2757,9 +2878,9 @@ export class GlueOperations {
 		"glue:TagResource",
 	];
 	/** IAM actions required for the CreateGlossary API call. */
-	static readonly CreateGlossary: string[] = [];
+	static readonly CreateGlossary: string[] = ["glue:CreateGlossary"];
 	/** IAM actions required for the CreateGlossaryTerm API call. */
-	static readonly CreateGlossaryTerm: string[] = [];
+	static readonly CreateGlossaryTerm: string[] = ["glue:CreateGlossaryTerm"];
 	/** IAM actions required for the CreateGlueIdentityCenterConfiguration API call. */
 	static readonly CreateGlueIdentityCenterConfiguration: string[] = [
 		"glue:CreateGlueIdentityCenterConfiguration",
@@ -2851,9 +2972,9 @@ export class GlueOperations {
 		"glue:TagResource",
 	];
 	/** IAM actions required for the DeleteAsset API call. */
-	static readonly DeleteAsset: string[] = [];
+	static readonly DeleteAsset: string[] = ["glue:DeleteAsset"];
 	/** IAM actions required for the DeleteAttachment API call. */
-	static readonly DeleteAttachment: string[] = [];
+	static readonly DeleteAttachment: string[] = ["glue:DeleteAttachment"];
 	/** IAM actions required for the DeleteBlueprint API call. */
 	static readonly DeleteBlueprint: string[] = ["glue:DeleteBlueprint"];
 	/** IAM actions required for the DeleteCatalog API call. */
@@ -2897,11 +3018,11 @@ export class GlueOperations {
 	/** IAM actions required for the DeleteDevEndpoint API call. */
 	static readonly DeleteDevEndpoint: string[] = ["glue:DeleteDevEndpoint"];
 	/** IAM actions required for the DeleteFormType API call. */
-	static readonly DeleteFormType: string[] = [];
+	static readonly DeleteFormType: string[] = ["glue:DeleteFormType"];
 	/** IAM actions required for the DeleteGlossary API call. */
-	static readonly DeleteGlossary: string[] = [];
+	static readonly DeleteGlossary: string[] = ["glue:DeleteGlossary"];
 	/** IAM actions required for the DeleteGlossaryTerm API call. */
-	static readonly DeleteGlossaryTerm: string[] = [];
+	static readonly DeleteGlossaryTerm: string[] = ["glue:DeleteGlossaryTerm"];
 	/** IAM actions required for the DeleteGlueIdentityCenterConfiguration API call. */
 	static readonly DeleteGlueIdentityCenterConfiguration: string[] = [
 		"glue:DeleteGlueIdentityCenterConfiguration",
@@ -2973,11 +3094,13 @@ export class GlueOperations {
 		"glue:DescribeIntegrations",
 	];
 	/** IAM actions required for the DisassociateGlossaryTerms API call. */
-	static readonly DisassociateGlossaryTerms: string[] = [];
+	static readonly DisassociateGlossaryTerms: string[] = [
+		"glue:DisassociateGlossaryTerms",
+	];
 	/** IAM actions required for the GetAsset API call. */
-	static readonly opGetAsset: string[] = [];
+	static readonly opGetAsset: string[] = ["glue:GetAsset"];
 	/** IAM actions required for the GetAssetType API call. */
-	static readonly opGetAssetType: string[] = [];
+	static readonly opGetAssetType: string[] = ["glue:GetAssetType"];
 	/** IAM actions required for the GetBlueprint API call. */
 	static readonly opGetBlueprint: string[] = ["glue:GetBlueprint"];
 	/** IAM actions required for the GetBlueprintRun API call. */
@@ -2986,6 +3109,10 @@ export class GlueOperations {
 	static readonly opGetBlueprintRuns: string[] = ["glue:GetBlueprintRuns"];
 	/** IAM actions required for the GetCatalog API call. */
 	static readonly opGetCatalog: string[] = ["glue:GetCatalog"];
+	/** IAM actions required for the GetCatalogDiscovery API call. */
+	static readonly opGetCatalogDiscovery: string[] = [
+		"aws-catalog:GetCatalogDiscovery",
+	];
 	/** IAM actions required for the GetCatalogImportStatus API call. */
 	static readonly opGetCatalogImportStatus: string[] = [
 		"glue:GetCatalogImportStatus",
@@ -3038,7 +3165,9 @@ export class GlueOperations {
 		"glue:GetDataCatalogEncryptionSettings",
 	];
 	/** IAM actions required for the GetDataCatalogExportConfiguration API call. */
-	static readonly opGetDataCatalogExportConfiguration: string[] = [];
+	static readonly opGetDataCatalogExportConfiguration: string[] = [
+		"glue:GetDataCatalogExportConfiguration",
+	];
 	/** IAM actions required for the GetDataQualityEvaluationConfig API call. */
 	static readonly opGetDataQualityEvaluationConfig: string[] = [
 		"glue:GetDataQualityEvaluationConfig",
@@ -3084,11 +3213,11 @@ export class GlueOperations {
 	/** IAM actions required for the GetEntityRecords API call. */
 	static readonly opGetEntityRecords: string[] = ["glue:GetEntityRecords"];
 	/** IAM actions required for the GetFormType API call. */
-	static readonly opGetFormType: string[] = [];
+	static readonly opGetFormType: string[] = ["glue:GetFormType"];
 	/** IAM actions required for the GetGlossary API call. */
-	static readonly opGetGlossary: string[] = [];
+	static readonly opGetGlossary: string[] = ["glue:GetGlossary"];
 	/** IAM actions required for the GetGlossaryTerm API call. */
-	static readonly opGetGlossaryTerm: string[] = [];
+	static readonly opGetGlossaryTerm: string[] = ["glue:GetGlossaryTerm"];
 	/** IAM actions required for the GetGlueIdentityCenterConfiguration API call. */
 	static readonly opGetGlueIdentityCenterConfiguration: string[] = [
 		"glue:GetGlueIdentityCenterConfiguration",
@@ -3115,6 +3244,8 @@ export class GlueOperations {
 	];
 	/** IAM actions required for the GetJobs API call. */
 	static readonly opGetJobs: string[] = ["glue:GetJobs", "iam:PassRole"];
+	/** IAM actions required for the GetLineageNode API call. */
+	static readonly opGetLineageNode: string[] = ["glue:GetLineageNode"];
 	/** IAM actions required for the GetMLTaskRun API call. */
 	static readonly opGetMLTaskRun: string[] = ["glue:GetMLTaskRun"];
 	/** IAM actions required for the GetMLTaskRuns API call. */
@@ -3126,7 +3257,9 @@ export class GlueOperations {
 	/** IAM actions required for the GetMapping API call. */
 	static readonly opGetMapping: string[] = ["glue:GetMapping"];
 	/** IAM actions required for the GetMaterializedViewRefreshTaskRun API call. */
-	static readonly opGetMaterializedViewRefreshTaskRun: string[] = [];
+	static readonly opGetMaterializedViewRefreshTaskRun: string[] = [
+		"glue:GetMaterializedViewRefreshTaskRun",
+	];
 	/** IAM actions required for the GetPartition API call. */
 	static readonly opGetPartition: string[] = ["glue:GetPartition"];
 	/** IAM actions required for the GetPartitionIndexes API call. */
@@ -3179,6 +3312,8 @@ export class GlueOperations {
 		"glue:GetSystemLogsForSession",
 		"glue:SearchTables",
 	];
+	/** IAM actions required for the GetSystemTable API call. */
+	static readonly opGetSystemTable: string[] = ["glue:GetSystemTable"];
 	/** IAM actions required for the GetTable API call. */
 	static readonly opGetTable: string[] = ["athena:GetTable", "glue:GetTable"];
 	/** IAM actions required for the GetTableOptimizer API call. */
@@ -3227,7 +3362,7 @@ export class GlueOperations {
 	/** IAM actions required for the ImportCatalogToGlue API call. */
 	static readonly ImportCatalogToGlue: string[] = ["glue:ImportCatalogToGlue"];
 	/** IAM actions required for the ListAssetTypes API call. */
-	static readonly ListAssetTypes: string[] = [];
+	static readonly ListAssetTypes: string[] = ["glue:ListAssetTypes"];
 	/** IAM actions required for the ListBlueprints API call. */
 	static readonly ListBlueprints: string[] = ["glue:ListBlueprints"];
 	/** IAM actions required for the ListColumnStatisticsTaskRuns API call. */
@@ -3281,11 +3416,11 @@ export class GlueOperations {
 	/** IAM actions required for the ListEntities API call. */
 	static readonly ListEntities: string[] = ["glue:ListEntities"];
 	/** IAM actions required for the ListFormTypes API call. */
-	static readonly ListFormTypes: string[] = [];
+	static readonly ListFormTypes: string[] = ["glue:ListFormTypes"];
 	/** IAM actions required for the ListGlossaries API call. */
-	static readonly ListGlossaries: string[] = [];
+	static readonly ListGlossaries: string[] = ["glue:ListGlossaries"];
 	/** IAM actions required for the ListGlossaryTerms API call. */
-	static readonly ListGlossaryTerms: string[] = [];
+	static readonly ListGlossaryTerms: string[] = ["glue:ListGlossaryTerms"];
 	/** IAM actions required for the ListIntegrationResourceProperties API call. */
 	static readonly ListIntegrationResourceProperties: string[] = [
 		"glue:ListIntegrationResourceProperties",
@@ -3295,13 +3430,15 @@ export class GlueOperations {
 		"glue:ListIntegrationTableProperties",
 	];
 	/** IAM actions required for the ListIterableForms API call. */
-	static readonly ListIterableForms: string[] = [];
+	static readonly ListIterableForms: string[] = ["glue:ListIterableForms"];
 	/** IAM actions required for the ListJobs API call. */
 	static readonly ListJobs: string[] = ["glue:ListJobs"];
 	/** IAM actions required for the ListMLTransforms API call. */
 	static readonly ListMLTransforms: string[] = ["glue:ListMLTransforms"];
 	/** IAM actions required for the ListMaterializedViewRefreshTaskRuns API call. */
-	static readonly ListMaterializedViewRefreshTaskRuns: string[] = [];
+	static readonly ListMaterializedViewRefreshTaskRuns: string[] = [
+		"glue:ListMaterializedViewRefreshTaskRuns",
+	];
 	/** IAM actions required for the ListRegistries API call. */
 	static readonly ListRegistries: string[] = ["glue:ListRegistries"];
 	/** IAM actions required for the ListSchemaVersions API call. */
@@ -3324,27 +3461,35 @@ export class GlueOperations {
 	static readonly ListWorkflows: string[] = ["glue:ListWorkflows"];
 	/** IAM actions required for the ModifyIntegration API call. */
 	static readonly ModifyIntegration: string[] = ["glue:ModifyIntegration"];
+	/** IAM actions required for the PostLineageEvent API call. */
+	static readonly PostLineageEvent: string[] = ["glue:PostLineageEvent"];
 	/** IAM actions required for the PublishDataQualityResultV2 API call. */
 	static readonly PublishDataQualityResultV2: string[] = [
 		"glue:PublishDataQuality",
 	];
 	/** IAM actions required for the PutAsset API call. */
-	static readonly PutAsset: string[] = [];
+	static readonly PutAsset: string[] = ["glue:PutAsset"];
 	/** IAM actions required for the PutAttachment API call. */
-	static readonly PutAttachment: string[] = [];
+	static readonly PutAttachment: string[] = ["glue:PutAttachment"];
+	/** IAM actions required for the PutCatalogDiscovery API call. */
+	static readonly PutCatalogDiscovery: string[] = [
+		"aws-catalog:PutCatalogDiscovery",
+	];
 	/** IAM actions required for the PutDataCatalogEncryptionSettings API call. */
 	static readonly PutDataCatalogEncryptionSettings: string[] = [
 		"iam:PassRole",
 		"glue:PutDataCatalogEncryptionSettings",
 	];
 	/** IAM actions required for the PutDataCatalogExportConfiguration API call. */
-	static readonly PutDataCatalogExportConfiguration: string[] = [];
+	static readonly PutDataCatalogExportConfiguration: string[] = [
+		"glue:PutDataCatalogExportConfiguration",
+	];
 	/** IAM actions required for the PutDataQualityProfileAnnotation API call. */
 	static readonly PutDataQualityProfileAnnotation: string[] = [
 		"glue:PutDataQualityProfileAnnotation",
 	];
 	/** IAM actions required for the PutFormType API call. */
-	static readonly PutFormType: string[] = [];
+	static readonly PutFormType: string[] = ["glue:PutFormType"];
 	/** IAM actions required for the PutResourcePolicy API call. */
 	static readonly PutResourcePolicy: string[] = [];
 	/** IAM actions required for the PutSchemaVersionMetadata API call. */
@@ -3379,7 +3524,7 @@ export class GlueOperations {
 	/** IAM actions required for the RunStatement API call. */
 	static readonly RunStatement: string[] = ["glue:RunStatement"];
 	/** IAM actions required for the SearchAssets API call. */
-	static readonly SearchAssets: string[] = [];
+	static readonly SearchAssets: string[] = ["glue:SearchAssets"];
 	/** IAM actions required for the SearchTables API call. */
 	static readonly SearchTables: string[] = ["glue:SearchTables"];
 	/** IAM actions required for the StartBlueprintRun API call. */
@@ -3438,7 +3583,9 @@ export class GlueOperations {
 		"glue:StartMLLabelingSetGenerationTaskRun",
 	];
 	/** IAM actions required for the StartMaterializedViewRefreshTaskRun API call. */
-	static readonly StartMaterializedViewRefreshTaskRun: string[] = [];
+	static readonly StartMaterializedViewRefreshTaskRun: string[] = [
+		"glue:StartMaterializedViewRefreshTaskRun",
+	];
 	/** IAM actions required for the StartTrigger API call. */
 	static readonly StartTrigger: string[] = ["glue:StartTrigger"];
 	/** IAM actions required for the StartWorkflowRun API call. */
@@ -3460,7 +3607,9 @@ export class GlueOperations {
 		"glue:StopJobUpgradeAnalysis",
 	];
 	/** IAM actions required for the StopMaterializedViewRefreshTaskRun API call. */
-	static readonly StopMaterializedViewRefreshTaskRun: string[] = [];
+	static readonly StopMaterializedViewRefreshTaskRun: string[] = [
+		"glue:StopMaterializedViewRefreshTaskRun",
+	];
 	/** IAM actions required for the StopSession API call. */
 	static readonly StopSession: string[] = ["glue:StopSession"];
 	/** IAM actions required for the StopTrigger API call. */
@@ -3477,7 +3626,7 @@ export class GlueOperations {
 	/** IAM actions required for the UntagResource API call. */
 	static readonly UntagResource: string[] = ["glue:UntagResource"];
 	/** IAM actions required for the UpdateAsset API call. */
-	static readonly UpdateAsset: string[] = [];
+	static readonly UpdateAsset: string[] = ["glue:UpdateAsset"];
 	/** IAM actions required for the UpdateBlueprint API call. */
 	static readonly UpdateBlueprint: string[] = ["glue:UpdateBlueprint"];
 	/** IAM actions required for the UpdateCatalog API call. */
@@ -3529,9 +3678,9 @@ export class GlueOperations {
 	/** IAM actions required for the UpdateDevEndpoint API call. */
 	static readonly UpdateDevEndpoint: string[] = ["glue:UpdateDevEndpoint"];
 	/** IAM actions required for the UpdateGlossary API call. */
-	static readonly UpdateGlossary: string[] = [];
+	static readonly UpdateGlossary: string[] = ["glue:UpdateGlossary"];
 	/** IAM actions required for the UpdateGlossaryTerm API call. */
-	static readonly UpdateGlossaryTerm: string[] = [];
+	static readonly UpdateGlossaryTerm: string[] = ["glue:UpdateGlossaryTerm"];
 	/** IAM actions required for the UpdateGlueIdentityCenterConfiguration API call. */
 	static readonly UpdateGlueIdentityCenterConfiguration: string[] = [
 		"glue:UpdateGlueIdentityCenterConfiguration",
@@ -3570,6 +3719,8 @@ export class GlueOperations {
 	static readonly UpdateSourceControlFromJob: string[] = [
 		"glue:UpdateSourceControlFromJob",
 	];
+	/** IAM actions required for the UpdateSystemTable API call. */
+	static readonly UpdateSystemTable: string[] = ["glue:UpdateSystemTable"];
 	/** IAM actions required for the UpdateTable API call. */
 	static readonly UpdateTable: string[] = [
 		"glue:PassConnection",

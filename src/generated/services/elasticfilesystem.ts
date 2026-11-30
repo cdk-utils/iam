@@ -24,6 +24,8 @@ export class ElasticfilesystemActions {
 	static readonly CreateAccessPoint = "elasticfilesystem:CreateAccessPoint";
 	/** [Write] elasticfilesystem:CreateFileSystem */
 	static readonly CreateFileSystem = "elasticfilesystem:CreateFileSystem";
+	/** [Read] elasticfilesystem:CreateMountSession */
+	static readonly CreateMountSession = "elasticfilesystem:CreateMountSession";
 	/** [Write] elasticfilesystem:CreateMountTarget */
 	static readonly CreateMountTarget = "elasticfilesystem:CreateMountTarget";
 	/** [Write] elasticfilesystem:CreateReplicationConfiguration */
@@ -107,6 +109,7 @@ export class ElasticfilesystemActions {
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
 		ElasticfilesystemActions.ClientMount,
+		ElasticfilesystemActions.CreateMountSession,
 		ElasticfilesystemActions.DescribeBackupPolicy,
 		ElasticfilesystemActions.DescribeFileSystemPolicy,
 		ElasticfilesystemActions.DescribeLifecycleConfiguration,
@@ -305,6 +308,11 @@ export class ElasticfilesystemOperations {
 		"elasticfilesystem:CreateFileSystem",
 		"elasticfilesystem:TagResource",
 	];
+	/** IAM actions required for the CreateMountSession API call. */
+	static readonly CreateMountSession: string[] = [
+		"elasticfilesystem:ClientMount",
+		"elasticfilesystem:CreateMountSession",
+	];
 	/** IAM actions required for the CreateMountTarget API call. */
 	static readonly CreateMountTarget: string[] = [
 		"elasticfilesystem:CreateMountTarget",
@@ -422,16 +430,19 @@ export class ElasticfilesystemConditions {
 	static readonly ClientMountConditionKeys: string[] = [
 		"elasticfilesystem:AccessPointArn",
 		"elasticfilesystem:AccessedViaMountTarget",
+		"elasticfilesystem:AccessedViaRegionalEndpoint",
 	];
 	/** Condition keys applicable to the ClientRootAccess action. */
 	static readonly ClientRootAccessConditionKeys: string[] = [
 		"elasticfilesystem:AccessPointArn",
 		"elasticfilesystem:AccessedViaMountTarget",
+		"elasticfilesystem:AccessedViaRegionalEndpoint",
 	];
 	/** Condition keys applicable to the ClientWrite action. */
 	static readonly ClientWriteConditionKeys: string[] = [
 		"elasticfilesystem:AccessPointArn",
 		"elasticfilesystem:AccessedViaMountTarget",
+		"elasticfilesystem:AccessedViaRegionalEndpoint",
 	];
 	/** Condition keys applicable to the CreateAccessPoint action. */
 	static readonly CreateAccessPointConditionKeys: string[] = [
@@ -471,6 +482,9 @@ export class ElasticfilesystemConditions {
 	/** Condition key: elasticfilesystem:AccessedViaMountTarget (Bool) */
 	static readonly ACCESSED_VIA_MOUNT_TARGET =
 		"elasticfilesystem:AccessedViaMountTarget";
+	/** Condition key: elasticfilesystem:AccessedViaRegionalEndpoint (Bool) */
+	static readonly ACCESSED_VIA_REGIONAL_ENDPOINT =
+		"elasticfilesystem:AccessedViaRegionalEndpoint";
 	/** Condition key: elasticfilesystem:CreateAction (String) */
 	static readonly CREATE_ACTION = "elasticfilesystem:CreateAction";
 	/** Condition key: elasticfilesystem:Encrypted (Bool) */
@@ -511,6 +525,15 @@ export class ElasticfilesystemConditions {
 		value: boolean,
 	): Record<string, Record<string, boolean>> {
 		return { Bool: { "elasticfilesystem:AccessedViaMountTarget": value } };
+	}
+
+	/**
+	 * Generates a condition block for `elasticfilesystem:AccessedViaRegionalEndpoint`.
+	 */
+	static accessedViaRegionalEndpoint(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "elasticfilesystem:AccessedViaRegionalEndpoint": value } };
 	}
 
 	/**

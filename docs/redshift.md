@@ -6558,6 +6558,7 @@ new redshift.RedshiftOperations()
 | <code><a href="#@cdk_utils/iam.redshift.RedshiftOperations.property.EnableSnapshotCopy">EnableSnapshotCopy</a></code> | <code>string[]</code> | IAM actions required for the EnableSnapshotCopy API call. |
 | <code><a href="#@cdk_utils/iam.redshift.RedshiftOperations.property.FailoverPrimaryCompute">FailoverPrimaryCompute</a></code> | <code>string[]</code> | IAM actions required for the FailoverPrimaryCompute API call. |
 | <code><a href="#@cdk_utils/iam.redshift.RedshiftOperations.property.ListRecommendations">ListRecommendations</a></code> | <code>string[]</code> | IAM actions required for the ListRecommendations API call. |
+| <code><a href="#@cdk_utils/iam.redshift.RedshiftOperations.property.ModifyAccountAttributes">ModifyAccountAttributes</a></code> | <code>string[]</code> | IAM actions required for the ModifyAccountAttributes API call. |
 | <code><a href="#@cdk_utils/iam.redshift.RedshiftOperations.property.ModifyAquaConfiguration">ModifyAquaConfiguration</a></code> | <code>string[]</code> | IAM actions required for the ModifyAquaConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.redshift.RedshiftOperations.property.ModifyAuthenticationProfile">ModifyAuthenticationProfile</a></code> | <code>string[]</code> | IAM actions required for the ModifyAuthenticationProfile API call. |
 | <code><a href="#@cdk_utils/iam.redshift.RedshiftOperations.property.ModifyCluster">ModifyCluster</a></code> | <code>string[]</code> | IAM actions required for the ModifyCluster API call. |
@@ -7825,6 +7826,18 @@ public readonly ListRecommendations: string[];
 - *Type:* string[]
 
 IAM actions required for the ListRecommendations API call.
+
+---
+
+##### `ModifyAccountAttributes`<sup>Required</sup> <a name="ModifyAccountAttributes" id="@cdk_utils/iam.redshift.RedshiftOperations.property.ModifyAccountAttributes"></a>
+
+```typescript
+public readonly ModifyAccountAttributes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ModifyAccountAttributes API call.
 
 ---
 

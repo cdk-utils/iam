@@ -947,7 +947,9 @@ export class DRSOperations {
 		"drs:AssociateSourceNetworkStack",
 	];
 	/** IAM actions required for the CancelRecoveryPlanExecution API call. */
-	static readonly CancelRecoveryPlanExecution: string[] = [];
+	static readonly CancelRecoveryPlanExecution: string[] = [
+		"drs:CancelRecoveryPlanExecution",
+	];
 	/** IAM actions required for the CreateExtendedSourceServer API call. */
 	static readonly CreateExtendedSourceServer: string[] = [
 		"drs:CreateExtendedSourceServer",
@@ -1110,7 +1112,10 @@ export class DRSOperations {
 	/** IAM actions required for the ReverseReplication API call. */
 	static readonly ReverseReplication: string[] = ["drs:ReverseReplication"];
 	/** IAM actions required for the StartFailbackLaunch API call. */
-	static readonly StartFailbackLaunch: string[] = [];
+	static readonly StartFailbackLaunch: string[] = [
+		"drs:StartFailbackLaunch",
+		"drs:TagResource",
+	];
 	/** IAM actions required for the StartRecovery API call. */
 	static readonly StartRecovery: string[] = [
 		"drs:StartRecovery",

@@ -241,6 +241,30 @@
       }
     },
     {
+      "Name": "CreateLocalBackupVault",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "backupVault"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateLogicallyAirGappedBackupVault",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -2717,6 +2741,16 @@
         {
           "Name": "backup",
           "Method": "create_legal_hold",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateLocalBackupVault",
+      "SDK": [
+        {
+          "Name": "backup",
+          "Method": "create_local_backup_vault",
           "Package": "Boto3"
         }
       ]

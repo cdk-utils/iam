@@ -3393,6 +3393,7 @@ new appconfig.AppconfigOperations()
 | <code><a href="#@cdk_utils/iam.appconfig.AppconfigOperations.property.opGetExperimentRun">opGetExperimentRun</a></code> | <code>string[]</code> | IAM actions required for the GetExperimentRun API call. |
 | <code><a href="#@cdk_utils/iam.appconfig.AppconfigOperations.property.opGetExtension">opGetExtension</a></code> | <code>string[]</code> | IAM actions required for the GetExtension API call. |
 | <code><a href="#@cdk_utils/iam.appconfig.AppconfigOperations.property.opGetExtensionAssociation">opGetExtensionAssociation</a></code> | <code>string[]</code> | IAM actions required for the GetExtensionAssociation API call. |
+| <code><a href="#@cdk_utils/iam.appconfig.AppconfigOperations.property.opGetFlag">opGetFlag</a></code> | <code>string[]</code> | IAM actions required for the GetFlag API call. |
 | <code><a href="#@cdk_utils/iam.appconfig.AppconfigOperations.property.opGetHostedConfigurationVersion">opGetHostedConfigurationVersion</a></code> | <code>string[]</code> | IAM actions required for the GetHostedConfigurationVersion API call. |
 | <code><a href="#@cdk_utils/iam.appconfig.AppconfigOperations.property.opGetLatestConfiguration">opGetLatestConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetLatestConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.appconfig.AppconfigOperations.property.StartConfigurationSession">StartConfigurationSession</a></code> | <code>string[]</code> | IAM actions required for the StartConfigurationSession API call. |
@@ -3880,6 +3881,18 @@ public readonly opGetExtensionAssociation: string[];
 - *Type:* string[]
 
 IAM actions required for the GetExtensionAssociation API call.
+
+---
+
+##### `opGetFlag`<sup>Required</sup> <a name="opGetFlag" id="@cdk_utils/iam.appconfig.AppconfigOperations.property.opGetFlag"></a>
+
+```typescript
+public readonly opGetFlag: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetFlag API call.
 
 ---
 

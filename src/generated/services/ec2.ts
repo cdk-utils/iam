@@ -10203,6 +10203,8 @@ export class EC2Operations {
 	static readonly AcceptTransitGatewayPeeringAttachment: string[] = [
 		"ec2:AcceptTransitGatewayPeeringAttachment",
 	];
+	/** IAM actions required for the AcceptTransitGatewaySseConnectAttachment API call. */
+	static readonly AcceptTransitGatewaySseConnectAttachment: string[] = [];
 	/** IAM actions required for the AcceptTransitGatewayVpcAttachment API call. */
 	static readonly AcceptTransitGatewayVpcAttachment: string[] = [
 		"ec2:AcceptTransitGatewayVpcAttachment",
@@ -10729,6 +10731,12 @@ export class EC2Operations {
 		"ec2:CreateSecondaryNetwork",
 		"ec2:CreateTags",
 	];
+	/** IAM actions required for the CreateSecondaryNetworkAcl API call. */
+	static readonly CreateSecondaryNetworkAcl: string[] = ["ec2:CreateTags"];
+	/** IAM actions required for the CreateSecondaryNetworkAclAssociation API call. */
+	static readonly CreateSecondaryNetworkAclAssociation: string[] = [];
+	/** IAM actions required for the CreateSecondaryNetworkAclEntries API call. */
+	static readonly CreateSecondaryNetworkAclEntries: string[] = [];
 	/** IAM actions required for the CreateSecondarySubnet API call. */
 	static readonly CreateSecondarySubnet: string[] = [
 		"ec2:CreateSecondarySubnet",
@@ -10876,6 +10884,26 @@ export class EC2Operations {
 	static readonly CreateVerifiedAccessTrustProvider: string[] = [
 		"ec2:CreateTags",
 		"ec2:CreateVerifiedAccessTrustProvider",
+	];
+	/** IAM actions required for the CreateVirtualEdgeNetworkGateway API call. */
+	static readonly CreateVirtualEdgeNetworkGateway: string[] = [
+		"ec2:CreateTags",
+	];
+	/** IAM actions required for the CreateVirtualEdgeNetworkGatewayAllowedAdvertisement API call. */
+	static readonly CreateVirtualEdgeNetworkGatewayAllowedAdvertisement: string[] =
+		[];
+	/** IAM actions required for the CreateVirtualEdgeNetworkGatewayRouteTable API call. */
+	static readonly CreateVirtualEdgeNetworkGatewayRouteTable: string[] = [
+		"ec2:CreateTags",
+	];
+	/** IAM actions required for the CreateVirtualEdgeNetworkGatewayRouteTableAssociation API call. */
+	static readonly CreateVirtualEdgeNetworkGatewayRouteTableAssociation: string[] =
+		["ec2:CreateTags"];
+	/** IAM actions required for the CreateVirtualEdgeNetworkGatewayRoutes API call. */
+	static readonly CreateVirtualEdgeNetworkGatewayRoutes: string[] = [];
+	/** IAM actions required for the CreateVirtualEdgeNetworkRouteServerPeer API call. */
+	static readonly CreateVirtualEdgeNetworkRouteServerPeer: string[] = [
+		"ec2:CreateTags",
 	];
 	/** IAM actions required for the CreateVolume API call. */
 	static readonly CreateVolume: string[] = [
@@ -11117,6 +11145,12 @@ export class EC2Operations {
 	static readonly DeleteSecondaryNetwork: string[] = [
 		"ec2:DeleteSecondaryNetwork",
 	];
+	/** IAM actions required for the DeleteSecondaryNetworkAcl API call. */
+	static readonly DeleteSecondaryNetworkAcl: string[] = [];
+	/** IAM actions required for the DeleteSecondaryNetworkAclAssociation API call. */
+	static readonly DeleteSecondaryNetworkAclAssociation: string[] = [];
+	/** IAM actions required for the DeleteSecondaryNetworkAclEntries API call. */
+	static readonly DeleteSecondaryNetworkAclEntries: string[] = [];
 	/** IAM actions required for the DeleteSecondarySubnet API call. */
 	static readonly DeleteSecondarySubnet: string[] = [
 		"ec2:DeleteSecondarySubnet",
@@ -11229,6 +11263,20 @@ export class EC2Operations {
 	static readonly DeleteVerifiedAccessTrustProvider: string[] = [
 		"ec2:DeleteVerifiedAccessTrustProvider",
 	];
+	/** IAM actions required for the DeleteVirtualEdgeNetworkGateway API call. */
+	static readonly DeleteVirtualEdgeNetworkGateway: string[] = [];
+	/** IAM actions required for the DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement API call. */
+	static readonly DeleteVirtualEdgeNetworkGatewayAllowedAdvertisement: string[] =
+		[];
+	/** IAM actions required for the DeleteVirtualEdgeNetworkGatewayRouteTable API call. */
+	static readonly DeleteVirtualEdgeNetworkGatewayRouteTable: string[] = [];
+	/** IAM actions required for the DeleteVirtualEdgeNetworkGatewayRouteTableAssociation API call. */
+	static readonly DeleteVirtualEdgeNetworkGatewayRouteTableAssociation: string[] =
+		[];
+	/** IAM actions required for the DeleteVirtualEdgeNetworkGatewayRoutes API call. */
+	static readonly DeleteVirtualEdgeNetworkGatewayRoutes: string[] = [];
+	/** IAM actions required for the DeleteVirtualEdgeNetworkRouteServerPeer API call. */
+	static readonly DeleteVirtualEdgeNetworkRouteServerPeer: string[] = [];
 	/** IAM actions required for the DeleteVolume API call. */
 	static readonly DeleteVolume: string[] = ["ec2:DeleteVolume"];
 	/** IAM actions required for the DeleteVpc API call. */
@@ -11759,6 +11807,12 @@ export class EC2Operations {
 	static readonly DescribeSecondaryInterfaces: string[] = [
 		"ec2:DescribeSecondaryInterfaces",
 	];
+	/** IAM actions required for the DescribeSecondaryNetworkAclAssociations API call. */
+	static readonly DescribeSecondaryNetworkAclAssociations: string[] = [];
+	/** IAM actions required for the DescribeSecondaryNetworkAclEntries API call. */
+	static readonly DescribeSecondaryNetworkAclEntries: string[] = [];
+	/** IAM actions required for the DescribeSecondaryNetworkAcls API call. */
+	static readonly DescribeSecondaryNetworkAcls: string[] = [];
 	/** IAM actions required for the DescribeSecondaryNetworks API call. */
 	static readonly DescribeSecondaryNetworks: string[] = [
 		"ec2:DescribeSecondaryNetworks",
@@ -11919,6 +11973,24 @@ export class EC2Operations {
 	static readonly DescribeVerifiedAccessTrustProviders: string[] = [
 		"ec2:DescribeVerifiedAccessTrustProviders",
 	];
+	/** IAM actions required for the DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements API call. */
+	static readonly DescribeVirtualEdgeNetworkGatewayAllowedAdvertisements: string[] =
+		[];
+	/** IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableAssociations API call. */
+	static readonly DescribeVirtualEdgeNetworkGatewayRouteTableAssociations: string[] =
+		[];
+	/** IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableFib API call. */
+	static readonly DescribeVirtualEdgeNetworkGatewayRouteTableFib: string[] = [];
+	/** IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTableRib API call. */
+	static readonly DescribeVirtualEdgeNetworkGatewayRouteTableRib: string[] = [];
+	/** IAM actions required for the DescribeVirtualEdgeNetworkGatewayRouteTables API call. */
+	static readonly DescribeVirtualEdgeNetworkGatewayRouteTables: string[] = [];
+	/** IAM actions required for the DescribeVirtualEdgeNetworkGatewayRoutes API call. */
+	static readonly DescribeVirtualEdgeNetworkGatewayRoutes: string[] = [];
+	/** IAM actions required for the DescribeVirtualEdgeNetworkGateways API call. */
+	static readonly DescribeVirtualEdgeNetworkGateways: string[] = [];
+	/** IAM actions required for the DescribeVirtualEdgeNetworkRouteServerPeers API call. */
+	static readonly DescribeVirtualEdgeNetworkRouteServerPeers: string[] = [];
 	/** IAM actions required for the DescribeVolumeAttribute API call. */
 	static readonly DescribeVolumeAttribute: string[] = [
 		"ec2:DescribeVolumeAttribute",
@@ -13025,6 +13097,8 @@ export class EC2Operations {
 	static readonly RejectTransitGatewayPeeringAttachment: string[] = [
 		"ec2:RejectTransitGatewayPeeringAttachment",
 	];
+	/** IAM actions required for the RejectTransitGatewaySseConnectAttachment API call. */
+	static readonly RejectTransitGatewaySseConnectAttachment: string[] = [];
 	/** IAM actions required for the RejectTransitGatewayVpcAttachment API call. */
 	static readonly RejectTransitGatewayVpcAttachment: string[] = [
 		"ec2:RejectTransitGatewayVpcAttachment",

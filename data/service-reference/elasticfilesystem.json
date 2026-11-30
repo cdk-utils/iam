@@ -26,10 +26,12 @@
       "Name": "ClientMount",
       "ActionConditionKeys": [
         "elasticfilesystem:AccessPointArn",
-        "elasticfilesystem:AccessedViaMountTarget"
+        "elasticfilesystem:AccessedViaMountTarget",
+        "elasticfilesystem:AccessedViaRegionalEndpoint"
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -50,7 +52,8 @@
       "Name": "ClientRootAccess",
       "ActionConditionKeys": [
         "elasticfilesystem:AccessPointArn",
-        "elasticfilesystem:AccessedViaMountTarget"
+        "elasticfilesystem:AccessedViaMountTarget",
+        "elasticfilesystem:AccessedViaRegionalEndpoint"
       ],
       "Annotations": {
         "Properties": {
@@ -74,7 +77,8 @@
       "Name": "ClientWrite",
       "ActionConditionKeys": [
         "elasticfilesystem:AccessPointArn",
-        "elasticfilesystem:AccessedViaMountTarget"
+        "elasticfilesystem:AccessedViaMountTarget",
+        "elasticfilesystem:AccessedViaRegionalEndpoint"
       ],
       "Annotations": {
         "Properties": {
@@ -138,6 +142,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "CreateMountSession",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "file-system"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -862,6 +887,12 @@
       ]
     },
     {
+      "Name": "elasticfilesystem:AccessedViaRegionalEndpoint",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
       "Name": "elasticfilesystem:CreateAction",
       "Types": [
         "String"
@@ -911,6 +942,26 @@
         {
           "Name": "efs",
           "Method": "create_file_system",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateMountSession",
+      "AuthorizedActions": [
+        {
+          "Name": "ClientMount",
+          "Service": "elasticfilesystem"
+        },
+        {
+          "Name": "CreateMountSession",
+          "Service": "elasticfilesystem"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "efs",
+          "Method": "create_mount_session",
           "Package": "Boto3"
         }
       ]

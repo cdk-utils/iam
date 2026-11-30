@@ -20,6 +20,8 @@ export class ProfileActions {
 	/** [Read] profile:BatchGetCalculatedAttributeForProfile */
 	static readonly BatchGetCalculatedAttributeForProfile =
 		"profile:BatchGetCalculatedAttributeForProfile";
+	/** [Read] profile:BatchGetIntentForProfile */
+	static readonly BatchGetIntentForProfile = "profile:BatchGetIntentForProfile";
 	/** [Read] profile:BatchGetProfile */
 	static readonly BatchGetProfile = "profile:BatchGetProfile";
 	/** [Write] profile:CreateCalculatedAttributeDefinition */
@@ -69,6 +71,8 @@ export class ProfileActions {
 	static readonly DeleteEventTrigger = "profile:DeleteEventTrigger";
 	/** [Write] profile:DeleteIntegration */
 	static readonly DeleteIntegration = "profile:DeleteIntegration";
+	/** [Write] profile:DeleteIntentDefinition */
+	static readonly DeleteIntentDefinition = "profile:DeleteIntentDefinition";
 	/** [Write] profile:DeleteProfile */
 	static readonly DeleteProfile = "profile:DeleteProfile";
 	/** [Write] profile:DeleteProfileKey */
@@ -118,6 +122,8 @@ export class ProfileActions {
 		"profile:GetIdentityResolutionJob";
 	/** [Read] profile:GetIntegration */
 	static readonly actionGetIntegration = "profile:GetIntegration";
+	/** [Read] profile:GetIntentDefinition */
+	static readonly actionGetIntentDefinition = "profile:GetIntentDefinition";
 	/** [List] profile:GetMatches */
 	static readonly actionGetMatches = "profile:GetMatches";
 	/** [Read] profile:GetObjectTypeAttributeStatistics */
@@ -192,6 +198,8 @@ export class ProfileActions {
 		"profile:ListIdentityResolutionJobs";
 	/** [List] profile:ListIntegrations */
 	static readonly ListIntegrations = "profile:ListIntegrations";
+	/** [List] profile:ListIntentTypes */
+	static readonly ListIntentTypes = "profile:ListIntentTypes";
 	/** [List] profile:ListObjectTypeAttributeValues */
 	static readonly ListObjectTypeAttributeValues =
 		"profile:ListObjectTypeAttributeValues";
@@ -237,6 +245,8 @@ export class ProfileActions {
 	static readonly PutDomainObjectType = "profile:PutDomainObjectType";
 	/** [Write] profile:PutIntegration */
 	static readonly PutIntegration = "profile:PutIntegration";
+	/** [Write] profile:PutIntentDefinition */
+	static readonly PutIntentDefinition = "profile:PutIntentDefinition";
 	/** [Write] profile:PutProfileObject */
 	static readonly PutProfileObject = "profile:PutProfileObject";
 	/** [Write] profile:PutProfileObjectType */
@@ -274,6 +284,7 @@ export class ProfileActions {
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
 		ProfileActions.BatchGetCalculatedAttributeForProfile,
+		ProfileActions.BatchGetIntentForProfile,
 		ProfileActions.BatchGetProfile,
 		ProfileActions.DetectProfileObjectType,
 		ProfileActions.actionGetAutoMergingPreview,
@@ -286,6 +297,7 @@ export class ProfileActions {
 		ProfileActions.actionGetEventTrigger,
 		ProfileActions.actionGetIdentityResolutionJob,
 		ProfileActions.actionGetIntegration,
+		ProfileActions.actionGetIntentDefinition,
 		ProfileActions.actionGetObjectTypeAttributeStatistics,
 		ProfileActions.actionGetProfileHistoryRecord,
 		ProfileActions.actionGetProfileInsights,
@@ -336,6 +348,7 @@ export class ProfileActions {
 		ProfileActions.DeleteEventStream,
 		ProfileActions.DeleteEventTrigger,
 		ProfileActions.DeleteIntegration,
+		ProfileActions.DeleteIntentDefinition,
 		ProfileActions.DeleteProfile,
 		ProfileActions.DeleteProfileKey,
 		ProfileActions.DeleteProfileObject,
@@ -350,6 +363,7 @@ export class ProfileActions {
 		ProfileActions.MergeProfiles,
 		ProfileActions.PutDomainObjectType,
 		ProfileActions.PutIntegration,
+		ProfileActions.PutIntentDefinition,
 		ProfileActions.PutProfileObject,
 		ProfileActions.PutProfileObjectType,
 		ProfileActions.PutSegmentSubscription,
@@ -379,6 +393,7 @@ export class ProfileActions {
 		ProfileActions.ListEventTriggers,
 		ProfileActions.ListIdentityResolutionJobs,
 		ProfileActions.ListIntegrations,
+		ProfileActions.ListIntentTypes,
 		ProfileActions.ListObjectTypeAttributeValues,
 		ProfileActions.ListObjectTypeAttributes,
 		ProfileActions.ListProfileAttributeValues,
@@ -593,6 +608,38 @@ export interface ProfileIntegrationsArnComponents {
 }
 
 /**
+ * Properties for building a intents ARN.
+ */
+export interface ProfileIntentsArnProps {
+	/** The DomainName component of the ARN. */
+	readonly domainName: string;
+	/** The IntentDomain component of the ARN. */
+	readonly intentDomain: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a intents ARN.
+ */
+export interface ProfileIntentsArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DomainName component. */
+	readonly domainName: string;
+	/** The IntentDomain component. */
+	readonly intentDomain: string;
+}
+
+/**
  * Properties for building a layouts ARN.
  */
 export interface ProfileLayoutsArnProps {
@@ -796,6 +843,8 @@ const EventTriggersArnRegex =
 	/^arn:(?<partition>[^:]+):profile:(?<region>[^:]*):(?<account>[^:]*):domains\/(?<domainName>[^:/?]+)\/event-triggers\/(?<eventTriggerName>[^:/?]+)$/;
 const IntegrationsArnRegex =
 	/^arn:(?<partition>[^:]+):profile:(?<region>[^:]*):(?<account>[^:]*):domains\/(?<domainName>[^:/?]+)\/integrations\/(?<uri>[^:/?]+)$/;
+const IntentsArnRegex =
+	/^arn:(?<partition>[^:]+):profile:(?<region>[^:]*):(?<account>[^:]*):domains\/(?<domainName>[^:/?]+)\/intents\/(?<intentDomain>[^:/?]+)$/;
 const LayoutsArnRegex =
 	/^arn:(?<partition>[^:]+):profile:(?<region>[^:]*):(?<account>[^:]*):domains\/(?<domainName>[^:/?]+)\/layouts\/(?<layoutDefinitionName>[^:/?]+)$/;
 const ObjectTypesArnRegex =
@@ -1007,6 +1056,38 @@ export class ProfileResources {
 			account: match.groups.account,
 			domainName: match.groups!.domainName,
 			uri: match.groups!.uri,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the intents resource.
+	 */
+	static intents(props: ProfileIntentsArnProps): string {
+		return `arn:${props.partition ?? "aws"}:profile:${props.region ?? "*"}:${props.account ?? "*"}:domains/${props.domainName}/intents/${props.intentDomain}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the intents resource.
+	 */
+	static isValidIntentsArn(arn: string): boolean {
+		return IntentsArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a intents ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseIntentsArn(arn: string): ProfileIntentsArnComponents {
+		const match = IntentsArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid intents ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			domainName: match.groups!.domainName,
+			intentDomain: match.groups!.intentDomain,
 		};
 	}
 
@@ -1223,6 +1304,10 @@ export class ProfileOperations {
 	static readonly BatchGetCalculatedAttributeForProfile: string[] = [
 		"profile:BatchGetCalculatedAttributeForProfile",
 	];
+	/** IAM actions required for the BatchGetIntentForProfile API call. */
+	static readonly BatchGetIntentForProfile: string[] = [
+		"profile:BatchGetIntentForProfile",
+	];
 	/** IAM actions required for the BatchGetProfile API call. */
 	static readonly BatchGetProfile: string[] = ["profile:BatchGetProfile"];
 	/** IAM actions required for the BatchPutProfileObject API call. */
@@ -1308,6 +1393,10 @@ export class ProfileOperations {
 	static readonly DeleteEventTrigger: string[] = ["profile:DeleteEventTrigger"];
 	/** IAM actions required for the DeleteIntegration API call. */
 	static readonly DeleteIntegration: string[] = ["profile:DeleteIntegration"];
+	/** IAM actions required for the DeleteIntentDefinition API call. */
+	static readonly DeleteIntentDefinition: string[] = [
+		"profile:DeleteIntentDefinition",
+	];
 	/** IAM actions required for the DeleteProfile API call. */
 	static readonly DeleteProfile: string[] = ["profile:DeleteProfile"];
 	/** IAM actions required for the DeleteProfileKey API call. */
@@ -1378,6 +1467,10 @@ export class ProfileOperations {
 	];
 	/** IAM actions required for the GetIntegration API call. */
 	static readonly opGetIntegration: string[] = ["profile:GetIntegration"];
+	/** IAM actions required for the GetIntentDefinition API call. */
+	static readonly opGetIntentDefinition: string[] = [
+		"profile:GetIntentDefinition",
+	];
 	/** IAM actions required for the GetMatches API call. */
 	static readonly opGetMatches: string[] = ["profile:GetMatches"];
 	/** IAM actions required for the GetObjectTypeAttributeStatistics API call. */
@@ -1476,6 +1569,8 @@ export class ProfileOperations {
 	];
 	/** IAM actions required for the ListIntegrations API call. */
 	static readonly ListIntegrations: string[] = ["profile:ListIntegrations"];
+	/** IAM actions required for the ListIntentTypes API call. */
+	static readonly ListIntentTypes: string[] = ["profile:ListIntentTypes"];
 	/** IAM actions required for the ListObjectTypeAttributeValues API call. */
 	static readonly ListObjectTypeAttributeValues: string[] = [
 		"profile:ListObjectTypeAttributeValues",
@@ -1546,6 +1641,11 @@ export class ProfileOperations {
 	/** IAM actions required for the PutIntegration API call. */
 	static readonly PutIntegration: string[] = [
 		"profile:PutIntegration",
+		"profile:TagResource",
+	];
+	/** IAM actions required for the PutIntentDefinition API call. */
+	static readonly PutIntentDefinition: string[] = [
+		"profile:PutIntentDefinition",
 		"profile:TagResource",
 	];
 	/** IAM actions required for the PutProfileObject API call. */

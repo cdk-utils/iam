@@ -5422,6 +5422,16 @@
       ]
     },
     {
+      "Name": "ModifyAccountAttributes",
+      "SDK": [
+        {
+          "Name": "redshift",
+          "Method": "modify_account_attributes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ModifyAquaConfiguration",
       "AuthorizedActions": [
         {

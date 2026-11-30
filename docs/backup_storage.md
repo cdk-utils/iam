@@ -30,6 +30,7 @@ new backup_storage.BackupStorageActions()
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.actionGetBaseBackup">actionGetBaseBackup</a></code> | <code>string</code> | [Write] backup-storage:GetBaseBackup. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.actionGetChunk">actionGetChunk</a></code> | <code>string</code> | [Write] backup-storage:GetChunk. |
+| <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.actionGetChunks">actionGetChunks</a></code> | <code>string</code> | [Write] backup-storage:GetChunks. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.actionGetIncrementalBaseBackup">actionGetIncrementalBaseBackup</a></code> | <code>string</code> | [Write] backup-storage:GetIncrementalBaseBackup. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.actionGetObjectMetadata">actionGetObjectMetadata</a></code> | <code>string</code> | [Write] backup-storage:GetObjectMetadata. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
@@ -38,13 +39,18 @@ new backup_storage.BackupStorageActions()
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.CommitBackupJob">CommitBackupJob</a></code> | <code>string</code> | [Write] backup-storage:CommitBackupJob. |
+| <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.DeleteChunk">DeleteChunk</a></code> | <code>string</code> | [Write] backup-storage:DeleteChunk. |
+| <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.DeleteObject">DeleteObject</a></code> | <code>string</code> | [Write] backup-storage:DeleteObject. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.DeleteObjects">DeleteObjects</a></code> | <code>string</code> | [Write] backup-storage:DeleteObjects. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.DescribeBackupJob">DescribeBackupJob</a></code> | <code>string</code> | [Write] backup-storage:DescribeBackupJob. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.ListChunks">ListChunks</a></code> | <code>string</code> | [Write] backup-storage:ListChunks. |
+| <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.ListInProcessChunks">ListInProcessChunks</a></code> | <code>string</code> | [Write] backup-storage:ListInProcessChunks. |
+| <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.ListInProcessObjects">ListInProcessObjects</a></code> | <code>string</code> | [Write] backup-storage:ListInProcessObjects. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.ListObjects">ListObjects</a></code> | <code>string</code> | [Write] backup-storage:ListObjects. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.MountCapsule">MountCapsule</a></code> | <code>string</code> | [Write] backup-storage:MountCapsule. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.NotifyObjectComplete">NotifyObjectComplete</a></code> | <code>string</code> | [Write] backup-storage:NotifyObjectComplete. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.PutChunk">PutChunk</a></code> | <code>string</code> | [Write] backup-storage:PutChunk. |
+| <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.PutChunks">PutChunks</a></code> | <code>string</code> | [Write] backup-storage:PutChunks. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.PutObject">PutObject</a></code> | <code>string</code> | [Write] backup-storage:PutObject. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.backup_storage.BackupStorageActions.property.StartObject">StartObject</a></code> | <code>string</code> | [Write] backup-storage:StartObject. |
@@ -73,6 +79,18 @@ public readonly actionGetChunk: string;
 - *Type:* string
 
 [Write] backup-storage:GetChunk.
+
+---
+
+##### `actionGetChunks`<sup>Required</sup> <a name="actionGetChunks" id="@cdk_utils/iam.backup_storage.BackupStorageActions.property.actionGetChunks"></a>
+
+```typescript
+public readonly actionGetChunks: string;
+```
+
+- *Type:* string
+
+[Write] backup-storage:GetChunks.
 
 ---
 
@@ -172,6 +190,30 @@ public readonly CommitBackupJob: string;
 
 ---
 
+##### `DeleteChunk`<sup>Required</sup> <a name="DeleteChunk" id="@cdk_utils/iam.backup_storage.BackupStorageActions.property.DeleteChunk"></a>
+
+```typescript
+public readonly DeleteChunk: string;
+```
+
+- *Type:* string
+
+[Write] backup-storage:DeleteChunk.
+
+---
+
+##### `DeleteObject`<sup>Required</sup> <a name="DeleteObject" id="@cdk_utils/iam.backup_storage.BackupStorageActions.property.DeleteObject"></a>
+
+```typescript
+public readonly DeleteObject: string;
+```
+
+- *Type:* string
+
+[Write] backup-storage:DeleteObject.
+
+---
+
 ##### `DeleteObjects`<sup>Required</sup> <a name="DeleteObjects" id="@cdk_utils/iam.backup_storage.BackupStorageActions.property.DeleteObjects"></a>
 
 ```typescript
@@ -205,6 +247,30 @@ public readonly ListChunks: string;
 - *Type:* string
 
 [Write] backup-storage:ListChunks.
+
+---
+
+##### `ListInProcessChunks`<sup>Required</sup> <a name="ListInProcessChunks" id="@cdk_utils/iam.backup_storage.BackupStorageActions.property.ListInProcessChunks"></a>
+
+```typescript
+public readonly ListInProcessChunks: string;
+```
+
+- *Type:* string
+
+[Write] backup-storage:ListInProcessChunks.
+
+---
+
+##### `ListInProcessObjects`<sup>Required</sup> <a name="ListInProcessObjects" id="@cdk_utils/iam.backup_storage.BackupStorageActions.property.ListInProcessObjects"></a>
+
+```typescript
+public readonly ListInProcessObjects: string;
+```
+
+- *Type:* string
+
+[Write] backup-storage:ListInProcessObjects.
 
 ---
 
@@ -253,6 +319,18 @@ public readonly PutChunk: string;
 - *Type:* string
 
 [Write] backup-storage:PutChunk.
+
+---
+
+##### `PutChunks`<sup>Required</sup> <a name="PutChunks" id="@cdk_utils/iam.backup_storage.BackupStorageActions.property.PutChunks"></a>
+
+```typescript
+public readonly PutChunks: string;
+```
+
+- *Type:* string
+
+[Write] backup-storage:PutChunks.
 
 ---
 

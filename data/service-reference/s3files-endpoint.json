@@ -1,0 +1,128 @@
+{
+  "Name": "s3files-endpoint",
+  "ServiceName": "S3 Files Endpoint",
+  "Actions": [
+    {
+      "Name": "ClientMount",
+      "ActionConditionKeys": [
+        "s3files:AccessPointArn",
+        "s3files:AccessedViaMountTarget",
+        "s3files:AccessedViaRegionalEndpoint"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "file-system"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ClientRootAccess",
+      "ActionConditionKeys": [
+        "s3files:AccessPointArn",
+        "s3files:AccessedViaMountTarget",
+        "s3files:AccessedViaRegionalEndpoint"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "file-system"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ClientWrite",
+      "ActionConditionKeys": [
+        "s3files:AccessPointArn",
+        "s3files:AccessedViaMountTarget",
+        "s3files:AccessedViaRegionalEndpoint"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "file-system"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    }
+  ],
+  "ConditionKeys": [
+    {
+      "Name": "aws:ResourceTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "s3files:AccessPointArn",
+      "Types": [
+        "ARN"
+      ]
+    },
+    {
+      "Name": "s3files:AccessedViaMountTarget",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "s3files:AccessedViaRegionalEndpoint",
+      "Types": [
+        "Bool"
+      ]
+    }
+  ],
+  "Resources": [
+    {
+      "Name": "access-point",
+      "ARNFormats": [
+        "arn:${Partition}:s3files:${Region}:${Account}:file-system/${FileSystemId}/access-point/${AccessPointId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "file-system",
+      "ARNFormats": [
+        "arn:${Partition}:s3files:${Region}:${Account}:file-system/${FileSystemId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    }
+  ],
+  "Version": "v1.5"
+}

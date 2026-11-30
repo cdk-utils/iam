@@ -130,6 +130,30 @@
       }
     },
     {
+      "Name": "AssociateNetworkScopePrincipal",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "networkmanager:ManagedBy"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AssociateTransitGatewayConnectPeer",
       "ActionConditionKeys": [
         "networkmanager:tgwConnectPeerArn"
@@ -409,6 +433,25 @@
       }
     },
     {
+      "Name": "CreateNetworkScope",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateSite",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -457,6 +500,80 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "CreateSseConnect",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateSseConnectAttachment",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "core-network"
+        },
+        {
+          "Name": "sse-connect"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateSseConnectTransitGatewayAttachment",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "networkmanager:tgwArn"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "sse-connect"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -761,6 +878,30 @@
       }
     },
     {
+      "Name": "DeleteNetworkScope",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "networkmanager:ManagedBy"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeletePeering",
       "Annotations": {
         "Properties": {
@@ -824,6 +965,48 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DeleteSseConnect",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "sse-connect"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteSseConnectTransitGatewayAttachment",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "sse-connect-tgw-attachment"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -966,6 +1149,30 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DisassociateNetworkScopePrincipal",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "networkmanager:ManagedBy"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -1459,6 +1666,30 @@
       }
     },
     {
+      "Name": "GetNetworkScope",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "networkmanager:ManagedBy"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetNetworkTelemetry",
       "Annotations": {
         "Properties": {
@@ -1564,6 +1795,90 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "GetSseConnect",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "sse-connect"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSseConnectAttachment",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "attachment"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSseConnectRoutes",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "sse-connect"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSseConnectTransitGatewayAttachment",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "sse-connect-tgw-attachment"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -1849,6 +2164,21 @@
       }
     },
     {
+      "Name": "ListCoreNetworkDryRunRoutes",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListCoreNetworkPolicyVersions",
       "Annotations": {
         "Properties": {
@@ -1928,6 +2258,70 @@
       }
     },
     {
+      "Name": "ListFindings",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListNetworkScopePrincipals",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "networkmanager:ManagedBy"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListNetworkScopes",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListOrganizationServiceAccessStatus",
       "Annotations": {
         "Properties": {
@@ -1957,6 +2351,54 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "ListSSERegions",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListSseConnectTransitGatewayAttachments",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListSseConnects",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2080,6 +2522,26 @@
       }
     },
     {
+      "Name": "QueryTopology",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "RegisterTransitGateway",
       "ActionConditionKeys": [
         "networkmanager:tgwArn"
@@ -2170,6 +2632,26 @@
       }
     },
     {
+      "Name": "StartCoreNetworkPolicyDryRun",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "core-network"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "StartOrganizationServiceAccessUpdate",
       "Annotations": {
         "Properties": {
@@ -2255,6 +2737,12 @@
         },
         {
           "Name": "site"
+        },
+        {
+          "Name": "sse-connect"
+        },
+        {
+          "Name": "sse-connect-tgw-attachment"
         }
       ],
       "SupportedBy": {
@@ -2309,6 +2797,12 @@
         },
         {
           "Name": "site"
+        },
+        {
+          "Name": "sse-connect"
+        },
+        {
+          "Name": "sse-connect-tgw-attachment"
         }
       ],
       "SupportedBy": {
@@ -2523,6 +3017,30 @@
       }
     },
     {
+      "Name": "UpdateNetworkScope",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "networkmanager:ManagedBy"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "network-scope"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "UpdateSite",
       "Annotations": {
         "Properties": {
@@ -2544,6 +3062,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "UpdateSseConnect",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "sse-connect"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -3011,6 +3550,62 @@
       ]
     },
     {
+      "Name": "CreateSseConnect",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateSseConnect",
+          "Service": "networkmanager"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "create_sse_connect",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateSseConnectAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateSseConnectAttachment",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "create_sse_connect_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateSseConnectTransitGatewayAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateSseConnectTransitGatewayAttachment",
+          "Service": "networkmanager"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "create_sse_connect_transit_gateway_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateTransitGatewayPeering",
       "AuthorizedActions": [
         {
@@ -3286,6 +3881,38 @@
         {
           "Name": "networkmanager",
           "Method": "delete_site",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteSseConnect",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteSseConnect",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "delete_sse_connect",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteSseConnectTransitGatewayAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteSseConnectTransitGatewayAttachment",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "delete_sse_connect_transit_gateway_attachment",
           "Package": "Boto3"
         }
       ]
@@ -3819,6 +4446,78 @@
       ]
     },
     {
+      "Name": "GetSseConnect",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSseConnect",
+          "Service": "networkmanager"
+        },
+        {
+          "Name": "ListTagsForResource",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "get_sse_connect",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSseConnectAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSseConnectAttachment",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "get_sse_connect_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSseConnectRoutes",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSseConnectRoutes",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "get_sse_connect_routes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSseConnectTransitGatewayAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSseConnectTransitGatewayAttachment",
+          "Service": "networkmanager"
+        },
+        {
+          "Name": "ListTagsForResource",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "get_sse_connect_transit_gateway_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetTransitGatewayConnectPeerAssociations",
       "AuthorizedActions": [
         {
@@ -4118,6 +4817,62 @@
         {
           "Name": "networkmanager",
           "Method": "list_peerings",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListSSERegions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListSSERegions",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "list_sse_regions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListSseConnectTransitGatewayAttachments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListSseConnectTransitGatewayAttachments",
+          "Service": "networkmanager"
+        },
+        {
+          "Name": "ListTagsForResource",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "list_sse_connect_transit_gateway_attachments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListSseConnects",
+      "AuthorizedActions": [
+        {
+          "Name": "ListSseConnects",
+          "Service": "networkmanager"
+        },
+        {
+          "Name": "ListTagsForResource",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "list_sse_connects",
           "Package": "Boto3"
         }
       ]
@@ -4475,6 +5230,26 @@
       ]
     },
     {
+      "Name": "UpdateSseConnect",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTagsForResource",
+          "Service": "networkmanager"
+        },
+        {
+          "Name": "UpdateSseConnect",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "update_sse_connect",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "UpdateVpcAttachment",
       "AuthorizedActions": [
         {
@@ -4587,6 +5362,24 @@
       "Name": "site",
       "ARNFormats": [
         "arn:${Partition}:networkmanager::${Account}:site/${GlobalNetworkId}/${ResourceId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "sse-connect",
+      "ARNFormats": [
+        "arn:${Partition}:networkmanager::${Account}:sse-connect/${ResourceId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "sse-connect-tgw-attachment",
+      "ARNFormats": [
+        "arn:${Partition}:networkmanager::${Account}:sse-connect-tgw-attachment/${ResourceId}"
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}"

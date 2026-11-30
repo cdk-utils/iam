@@ -3,6 +3,154 @@
 
 ## Structs <a name="Structs" id="Structs"></a>
 
+### S3tablesStorageLensArnComponents <a name="S3tablesStorageLensArnComponents" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents"></a>
+
+Parsed components of a StorageLens ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.Initializer"></a>
+
+```typescript
+import { s3tables } from '@cdk_utils/iam'
+
+const s3tablesStorageLensArnComponents: s3tables.S3tablesStorageLensArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.property.storageLensId">storageLensId</a></code> | <code>string</code> | The StorageLensId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `storageLensId`<sup>Required</sup> <a name="storageLensId" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnComponents.property.storageLensId"></a>
+
+```typescript
+public readonly storageLensId: string;
+```
+
+- *Type:* string
+
+The StorageLensId component.
+
+---
+
+### S3tablesStorageLensArnProps <a name="S3tablesStorageLensArnProps" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps"></a>
+
+Properties for building a StorageLens ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.Initializer"></a>
+
+```typescript
+import { s3tables } from '@cdk_utils/iam'
+
+const s3tablesStorageLensArnProps: s3tables.S3tablesStorageLensArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.property.storageLensId">storageLensId</a></code> | <code>string</code> | The StorageLensId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `storageLensId`<sup>Required</sup> <a name="storageLensId" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.property.storageLensId"></a>
+
+```typescript
+public readonly storageLensId: string;
+```
+
+- *Type:* string
+
+The StorageLensId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### S3tablesTableArnComponents <a name="S3tablesTableArnComponents" id="@cdk_utils/iam.s3tables.S3tablesTableArnComponents"></a>
 
 Parsed components of a Table ARN.
@@ -351,7 +499,10 @@ new s3tables.S3tablesActions()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetChannel">actionGetChannel</a></code> | <code>string</code> | [Read] s3tables:GetChannel. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetNamespace">actionGetNamespace</a></code> | <code>string</code> | [Read] s3tables:GetNamespace. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetStorageLensConfiguration">actionGetStorageLensConfiguration</a></code> | <code>string</code> | [Read] s3tables:GetStorageLensConfiguration. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetStorageLensDashboard">actionGetStorageLensDashboard</a></code> | <code>string</code> | [Read] s3tables:GetStorageLensDashboard. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetTable">actionGetTable</a></code> | <code>string</code> | [Read] s3tables:GetTable. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetTableBucket">actionGetTableBucket</a></code> | <code>string</code> | [Read] s3tables:GetTableBucket. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetTableBucketEncryption">actionGetTableBucketEncryption</a></code> | <code>string</code> | [Read] s3tables:GetTableBucketEncryption. |
@@ -383,6 +534,7 @@ new s3tables.S3tablesActions()
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.CreateTable">CreateTable</a></code> | <code>string</code> | [Write] s3tables:CreateTable. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.CreateTableBucket">CreateTableBucket</a></code> | <code>string</code> | [Write] s3tables:CreateTableBucket. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.DeleteNamespace">DeleteNamespace</a></code> | <code>string</code> | [Write] s3tables:DeleteNamespace. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.DeleteStorageLensConfiguration">DeleteStorageLensConfiguration</a></code> | <code>string</code> | [Write] s3tables:DeleteStorageLensConfiguration. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.DeleteTable">DeleteTable</a></code> | <code>string</code> | [Write] s3tables:DeleteTable. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.DeleteTableBucket">DeleteTableBucket</a></code> | <code>string</code> | [Write] s3tables:DeleteTableBucket. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.DeleteTableBucketEncryption">DeleteTableBucketEncryption</a></code> | <code>string</code> | [Write] s3tables:DeleteTableBucketEncryption. |
@@ -393,10 +545,12 @@ new s3tables.S3tablesActions()
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.DeleteTableReplication">DeleteTableReplication</a></code> | <code>string</code> | [Write] s3tables:DeleteTableReplication. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.DisassociateTableReplication">DisassociateTableReplication</a></code> | <code>string</code> | [Write] s3tables:DisassociateTableReplication. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.ListNamespaces">ListNamespaces</a></code> | <code>string</code> | [List] s3tables:ListNamespaces. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.ListStorageLensConfigurations">ListStorageLensConfigurations</a></code> | <code>string</code> | [List] s3tables:ListStorageLensConfigurations. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.ListTableBuckets">ListTableBuckets</a></code> | <code>string</code> | [List] s3tables:ListTableBuckets. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.ListTableMigrations">ListTableMigrations</a></code> | <code>string</code> | [List] s3tables:ListTableMigrations. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.ListTables">ListTables</a></code> | <code>string</code> | [List] s3tables:ListTables. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [List] s3tables:ListTagsForResource. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.PutStorageLensConfiguration">PutStorageLensConfiguration</a></code> | <code>string</code> | [Write] s3tables:PutStorageLensConfiguration. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.PutTableBucketEncryption">PutTableBucketEncryption</a></code> | <code>string</code> | [Write] s3tables:PutTableBucketEncryption. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.PutTableBucketLogging">PutTableBucketLogging</a></code> | <code>string</code> | [Write] s3tables:PutTableBucketLogging. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesActions.property.PutTableBucketMaintenanceConfiguration">PutTableBucketMaintenanceConfiguration</a></code> | <code>string</code> | [Write] s3tables:PutTableBucketMaintenanceConfiguration. |
@@ -422,6 +576,18 @@ new s3tables.S3tablesActions()
 
 ---
 
+##### `actionGetChannel`<sup>Required</sup> <a name="actionGetChannel" id="@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetChannel"></a>
+
+```typescript
+public readonly actionGetChannel: string;
+```
+
+- *Type:* string
+
+[Read] s3tables:GetChannel.
+
+---
+
 ##### `actionGetNamespace`<sup>Required</sup> <a name="actionGetNamespace" id="@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetNamespace"></a>
 
 ```typescript
@@ -431,6 +597,30 @@ public readonly actionGetNamespace: string;
 - *Type:* string
 
 [Read] s3tables:GetNamespace.
+
+---
+
+##### `actionGetStorageLensConfiguration`<sup>Required</sup> <a name="actionGetStorageLensConfiguration" id="@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetStorageLensConfiguration"></a>
+
+```typescript
+public readonly actionGetStorageLensConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] s3tables:GetStorageLensConfiguration.
+
+---
+
+##### `actionGetStorageLensDashboard`<sup>Required</sup> <a name="actionGetStorageLensDashboard" id="@cdk_utils/iam.s3tables.S3tablesActions.property.actionGetStorageLensDashboard"></a>
+
+```typescript
+public readonly actionGetStorageLensDashboard: string;
+```
+
+- *Type:* string
+
+[Read] s3tables:GetStorageLensDashboard.
 
 ---
 
@@ -806,6 +996,18 @@ public readonly DeleteNamespace: string;
 
 ---
 
+##### `DeleteStorageLensConfiguration`<sup>Required</sup> <a name="DeleteStorageLensConfiguration" id="@cdk_utils/iam.s3tables.S3tablesActions.property.DeleteStorageLensConfiguration"></a>
+
+```typescript
+public readonly DeleteStorageLensConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] s3tables:DeleteStorageLensConfiguration.
+
+---
+
 ##### `DeleteTable`<sup>Required</sup> <a name="DeleteTable" id="@cdk_utils/iam.s3tables.S3tablesActions.property.DeleteTable"></a>
 
 ```typescript
@@ -926,6 +1128,18 @@ public readonly ListNamespaces: string;
 
 ---
 
+##### `ListStorageLensConfigurations`<sup>Required</sup> <a name="ListStorageLensConfigurations" id="@cdk_utils/iam.s3tables.S3tablesActions.property.ListStorageLensConfigurations"></a>
+
+```typescript
+public readonly ListStorageLensConfigurations: string;
+```
+
+- *Type:* string
+
+[List] s3tables:ListStorageLensConfigurations.
+
+---
+
 ##### `ListTableBuckets`<sup>Required</sup> <a name="ListTableBuckets" id="@cdk_utils/iam.s3tables.S3tablesActions.property.ListTableBuckets"></a>
 
 ```typescript
@@ -971,6 +1185,18 @@ public readonly ListTagsForResource: string;
 - *Type:* string
 
 [List] s3tables:ListTagsForResource.
+
+---
+
+##### `PutStorageLensConfiguration`<sup>Required</sup> <a name="PutStorageLensConfiguration" id="@cdk_utils/iam.s3tables.S3tablesActions.property.PutStorageLensConfiguration"></a>
+
+```typescript
+public readonly PutStorageLensConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] s3tables:PutStorageLensConfiguration.
 
 ---
 
@@ -1421,7 +1647,9 @@ Generates a condition block for `aws:TagKeys`.
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetChannelConditionKeys">actionGetChannelConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetChannel action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetNamespaceConditionKeys">actionGetNamespaceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetNamespace action. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetStorageLensConfigurationConditionKeys">actionGetStorageLensConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetStorageLensConfiguration action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetTableConditionKeys">actionGetTableConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetTable action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetTableDataConditionKeys">actionGetTableDataConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetTableData action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetTableEncryptionConditionKeys">actionGetTableEncryptionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetTableEncryption action. |
@@ -1442,6 +1670,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.CreateTableBucketConditionKeys">CreateTableBucketConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTableBucket action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.CreateTableConditionKeys">CreateTableConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTable action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.DeleteNamespaceConditionKeys">DeleteNamespaceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteNamespace action. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.DeleteStorageLensConfigurationConditionKeys">DeleteStorageLensConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteStorageLensConfiguration action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.DeleteTableConditionKeys">DeleteTableConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTable action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.DeleteTablePolicyConditionKeys">DeleteTablePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTablePolicy action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.DeleteTableReplicationConditionKeys">DeleteTableReplicationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTableReplication action. |
@@ -1451,6 +1680,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.ListTablesConditionKeys">ListTablesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTables action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.NAMESPACE">NAMESPACE</a></code> | <code>string</code> | Condition key: s3tables:namespace (String). |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.PutStorageLensConfigurationConditionKeys">PutStorageLensConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutStorageLensConfiguration action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.PutTableBucketEncryptionConditionKeys">PutTableBucketEncryptionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutTableBucketEncryption action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.PutTableBucketStorageClassConditionKeys">PutTableBucketStorageClassConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutTableBucketStorageClass action. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesConditions.property.PutTableDataConditionKeys">PutTableDataConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutTableData action. |
@@ -1474,6 +1704,18 @@ Generates a condition block for `aws:TagKeys`.
 
 ---
 
+##### `actionGetChannelConditionKeys`<sup>Required</sup> <a name="actionGetChannelConditionKeys" id="@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetChannelConditionKeys"></a>
+
+```typescript
+public readonly actionGetChannelConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetChannel action.
+
+---
+
 ##### `actionGetNamespaceConditionKeys`<sup>Required</sup> <a name="actionGetNamespaceConditionKeys" id="@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetNamespaceConditionKeys"></a>
 
 ```typescript
@@ -1483,6 +1725,18 @@ public readonly actionGetNamespaceConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the GetNamespace action.
+
+---
+
+##### `actionGetStorageLensConfigurationConditionKeys`<sup>Required</sup> <a name="actionGetStorageLensConfigurationConditionKeys" id="@cdk_utils/iam.s3tables.S3tablesConditions.property.actionGetStorageLensConfigurationConditionKeys"></a>
+
+```typescript
+public readonly actionGetStorageLensConfigurationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetStorageLensConfiguration action.
 
 ---
 
@@ -1726,6 +1980,18 @@ Condition keys applicable to the DeleteNamespace action.
 
 ---
 
+##### `DeleteStorageLensConfigurationConditionKeys`<sup>Required</sup> <a name="DeleteStorageLensConfigurationConditionKeys" id="@cdk_utils/iam.s3tables.S3tablesConditions.property.DeleteStorageLensConfigurationConditionKeys"></a>
+
+```typescript
+public readonly DeleteStorageLensConfigurationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteStorageLensConfiguration action.
+
+---
+
 ##### `DeleteTableConditionKeys`<sup>Required</sup> <a name="DeleteTableConditionKeys" id="@cdk_utils/iam.s3tables.S3tablesConditions.property.DeleteTableConditionKeys"></a>
 
 ```typescript
@@ -1831,6 +2097,18 @@ public readonly NAMESPACE: string;
 - *Type:* string
 
 Condition key: s3tables:namespace (String).
+
+---
+
+##### `PutStorageLensConfigurationConditionKeys`<sup>Required</sup> <a name="PutStorageLensConfigurationConditionKeys" id="@cdk_utils/iam.s3tables.S3tablesConditions.property.PutStorageLensConfigurationConditionKeys"></a>
+
+```typescript
+public readonly PutStorageLensConfigurationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the PutStorageLensConfiguration action.
 
 ---
 
@@ -2103,6 +2381,7 @@ new s3tables.S3tablesOperations()
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.CreateTable">CreateTable</a></code> | <code>string[]</code> | IAM actions required for the CreateTable API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.CreateTableBucket">CreateTableBucket</a></code> | <code>string[]</code> | IAM actions required for the CreateTableBucket API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.DeleteNamespace">DeleteNamespace</a></code> | <code>string[]</code> | IAM actions required for the DeleteNamespace API call. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.DeleteStorageLensConfiguration">DeleteStorageLensConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DeleteStorageLensConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.DeleteTable">DeleteTable</a></code> | <code>string[]</code> | IAM actions required for the DeleteTable API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.DeleteTableBucket">DeleteTableBucket</a></code> | <code>string[]</code> | IAM actions required for the DeleteTableBucket API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.DeleteTableBucketEncryption">DeleteTableBucketEncryption</a></code> | <code>string[]</code> | IAM actions required for the DeleteTableBucketEncryption API call. |
@@ -2113,11 +2392,14 @@ new s3tables.S3tablesOperations()
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.DeleteTableReplication">DeleteTableReplication</a></code> | <code>string[]</code> | IAM actions required for the DeleteTableReplication API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.DisassociateTableReplication">DisassociateTableReplication</a></code> | <code>string[]</code> | IAM actions required for the DisassociateTableReplication API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.ListNamespaces">ListNamespaces</a></code> | <code>string[]</code> | IAM actions required for the ListNamespaces API call. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.ListStorageLensConfigurations">ListStorageLensConfigurations</a></code> | <code>string[]</code> | IAM actions required for the ListStorageLensConfigurations API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.ListTableBuckets">ListTableBuckets</a></code> | <code>string[]</code> | IAM actions required for the ListTableBuckets API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.ListTableMigrations">ListTableMigrations</a></code> | <code>string[]</code> | IAM actions required for the ListTableMigrations API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.ListTables">ListTables</a></code> | <code>string[]</code> | IAM actions required for the ListTables API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetChannel">opGetChannel</a></code> | <code>string[]</code> | IAM actions required for the GetChannel API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetNamespace">opGetNamespace</a></code> | <code>string[]</code> | IAM actions required for the GetNamespace API call. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetStorageLensConfiguration">opGetStorageLensConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetStorageLensConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetTable">opGetTable</a></code> | <code>string[]</code> | IAM actions required for the GetTable API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetTableBucket">opGetTableBucket</a></code> | <code>string[]</code> | IAM actions required for the GetTableBucket API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetTableBucketEncryption">opGetTableBucketEncryption</a></code> | <code>string[]</code> | IAM actions required for the GetTableBucketEncryption API call. |
@@ -2138,6 +2420,8 @@ new s3tables.S3tablesOperations()
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetTableReplication">opGetTableReplication</a></code> | <code>string[]</code> | IAM actions required for the GetTableReplication API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetTableReplicationStatus">opGetTableReplicationStatus</a></code> | <code>string[]</code> | IAM actions required for the GetTableReplicationStatus API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetTableStorageClass">opGetTableStorageClass</a></code> | <code>string[]</code> | IAM actions required for the GetTableStorageClass API call. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.PutRows">PutRows</a></code> | <code>string[]</code> | IAM actions required for the PutRows API call. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.PutStorageLensConfiguration">PutStorageLensConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutStorageLensConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.PutTableBucketEncryption">PutTableBucketEncryption</a></code> | <code>string[]</code> | IAM actions required for the PutTableBucketEncryption API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.PutTableBucketLogging">PutTableBucketLogging</a></code> | <code>string[]</code> | IAM actions required for the PutTableBucketLogging API call. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesOperations.property.PutTableBucketMaintenanceConfiguration">PutTableBucketMaintenanceConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutTableBucketMaintenanceConfiguration API call. |
@@ -2216,6 +2500,18 @@ public readonly DeleteNamespace: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteNamespace API call.
+
+---
+
+##### `DeleteStorageLensConfiguration`<sup>Required</sup> <a name="DeleteStorageLensConfiguration" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.DeleteStorageLensConfiguration"></a>
+
+```typescript
+public readonly DeleteStorageLensConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteStorageLensConfiguration API call.
 
 ---
 
@@ -2339,6 +2635,18 @@ IAM actions required for the ListNamespaces API call.
 
 ---
 
+##### `ListStorageLensConfigurations`<sup>Required</sup> <a name="ListStorageLensConfigurations" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.ListStorageLensConfigurations"></a>
+
+```typescript
+public readonly ListStorageLensConfigurations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListStorageLensConfigurations API call.
+
+---
+
 ##### `ListTableBuckets`<sup>Required</sup> <a name="ListTableBuckets" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.ListTableBuckets"></a>
 
 ```typescript
@@ -2387,6 +2695,18 @@ IAM actions required for the ListTagsForResource API call.
 
 ---
 
+##### `opGetChannel`<sup>Required</sup> <a name="opGetChannel" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetChannel"></a>
+
+```typescript
+public readonly opGetChannel: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetChannel API call.
+
+---
+
 ##### `opGetNamespace`<sup>Required</sup> <a name="opGetNamespace" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetNamespace"></a>
 
 ```typescript
@@ -2396,6 +2716,18 @@ public readonly opGetNamespace: string[];
 - *Type:* string[]
 
 IAM actions required for the GetNamespace API call.
+
+---
+
+##### `opGetStorageLensConfiguration`<sup>Required</sup> <a name="opGetStorageLensConfiguration" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.opGetStorageLensConfiguration"></a>
+
+```typescript
+public readonly opGetStorageLensConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetStorageLensConfiguration API call.
 
 ---
 
@@ -2639,6 +2971,30 @@ IAM actions required for the GetTableStorageClass API call.
 
 ---
 
+##### `PutRows`<sup>Required</sup> <a name="PutRows" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.PutRows"></a>
+
+```typescript
+public readonly PutRows: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutRows API call.
+
+---
+
+##### `PutStorageLensConfiguration`<sup>Required</sup> <a name="PutStorageLensConfiguration" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.PutStorageLensConfiguration"></a>
+
+```typescript
+public readonly PutStorageLensConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutStorageLensConfiguration API call.
+
+---
+
 ##### `PutTableBucketEncryption`<sup>Required</sup> <a name="PutTableBucketEncryption" id="@cdk_utils/iam.s3tables.S3tablesOperations.property.PutTableBucketEncryption"></a>
 
 ```typescript
@@ -2877,12 +3233,31 @@ new s3tables.S3tablesResources()
 
 | **Name** | **Description** |
 | --- | --- |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.isValidStorageLensArn">isValidStorageLensArn</a></code> | Validates whether a string is a valid ARN for the StorageLens resource. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.isValidTableArn">isValidTableArn</a></code> | Validates whether a string is a valid ARN for the Table resource. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.isValidTableBucketArn">isValidTableBucketArn</a></code> | Validates whether a string is a valid ARN for the TableBucket resource. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.parseStorageLensArn">parseStorageLensArn</a></code> | Parses a StorageLens ARN into its components. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.parseTableArn">parseTableArn</a></code> | Parses a Table ARN into its components. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.parseTableBucketArn">parseTableBucketArn</a></code> | Parses a TableBucket ARN into its components. |
+| <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.storageLens">storageLens</a></code> | Builds an ARN for the StorageLens resource. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.table">table</a></code> | Builds an ARN for the Table resource. |
 | <code><a href="#@cdk_utils/iam.s3tables.S3tablesResources.tableBucket">tableBucket</a></code> | Builds an ARN for the TableBucket resource. |
+
+---
+
+##### `isValidStorageLensArn` <a name="isValidStorageLensArn" id="@cdk_utils/iam.s3tables.S3tablesResources.isValidStorageLensArn"></a>
+
+```typescript
+import { s3tables } from '@cdk_utils/iam'
+
+s3tables.S3tablesResources.isValidStorageLensArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the StorageLens resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.s3tables.S3tablesResources.isValidStorageLensArn.parameter.arn"></a>
+
+- *Type:* string
 
 ---
 
@@ -2918,6 +3293,22 @@ Validates whether a string is a valid ARN for the TableBucket resource.
 
 ---
 
+##### `parseStorageLensArn` <a name="parseStorageLensArn" id="@cdk_utils/iam.s3tables.S3tablesResources.parseStorageLensArn"></a>
+
+```typescript
+import { s3tables } from '@cdk_utils/iam'
+
+s3tables.S3tablesResources.parseStorageLensArn(arn: string)
+```
+
+Parses a StorageLens ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.s3tables.S3tablesResources.parseStorageLensArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseTableArn` <a name="parseTableArn" id="@cdk_utils/iam.s3tables.S3tablesResources.parseTableArn"></a>
 
 ```typescript
@@ -2947,6 +3338,22 @@ Parses a TableBucket ARN into its components.
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.s3tables.S3tablesResources.parseTableBucketArn.parameter.arn"></a>
 
 - *Type:* string
+
+---
+
+##### `storageLens` <a name="storageLens" id="@cdk_utils/iam.s3tables.S3tablesResources.storageLens"></a>
+
+```typescript
+import { s3tables } from '@cdk_utils/iam'
+
+s3tables.S3tablesResources.storageLens(props: S3tablesStorageLensArnProps)
+```
+
+Builds an ARN for the StorageLens resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.s3tables.S3tablesResources.storageLens.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.s3tables.S3tablesStorageLensArnProps">S3tablesStorageLensArnProps</a>
 
 ---
 

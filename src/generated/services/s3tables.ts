@@ -22,6 +22,9 @@ export class S3tablesActions {
 	static readonly CreateTableBucket = "s3tables:CreateTableBucket";
 	/** [Write] s3tables:DeleteNamespace */
 	static readonly DeleteNamespace = "s3tables:DeleteNamespace";
+	/** [Write] s3tables:DeleteStorageLensConfiguration */
+	static readonly DeleteStorageLensConfiguration =
+		"s3tables:DeleteStorageLensConfiguration";
 	/** [Write] s3tables:DeleteTable */
 	static readonly DeleteTable = "s3tables:DeleteTable";
 	/** [Write] s3tables:DeleteTableBucket */
@@ -44,8 +47,16 @@ export class S3tablesActions {
 	/** [Write] s3tables:DisassociateTableReplication */
 	static readonly DisassociateTableReplication =
 		"s3tables:DisassociateTableReplication";
+	/** [Read] s3tables:GetChannel */
+	static readonly actionGetChannel = "s3tables:GetChannel";
 	/** [Read] s3tables:GetNamespace */
 	static readonly actionGetNamespace = "s3tables:GetNamespace";
+	/** [Read] s3tables:GetStorageLensConfiguration */
+	static readonly actionGetStorageLensConfiguration =
+		"s3tables:GetStorageLensConfiguration";
+	/** [Read] s3tables:GetStorageLensDashboard */
+	static readonly actionGetStorageLensDashboard =
+		"s3tables:GetStorageLensDashboard";
 	/** [Read] s3tables:GetTable */
 	static readonly actionGetTable = "s3tables:GetTable";
 	/** [Read] s3tables:GetTableBucket */
@@ -102,6 +113,9 @@ export class S3tablesActions {
 	static readonly actionGetTableStorageClass = "s3tables:GetTableStorageClass";
 	/** [List] s3tables:ListNamespaces */
 	static readonly ListNamespaces = "s3tables:ListNamespaces";
+	/** [List] s3tables:ListStorageLensConfigurations */
+	static readonly ListStorageLensConfigurations =
+		"s3tables:ListStorageLensConfigurations";
 	/** [List] s3tables:ListTableBuckets */
 	static readonly ListTableBuckets = "s3tables:ListTableBuckets";
 	/** [List] s3tables:ListTableMigrations */
@@ -110,6 +124,9 @@ export class S3tablesActions {
 	static readonly ListTables = "s3tables:ListTables";
 	/** [List] s3tables:ListTagsForResource */
 	static readonly ListTagsForResource = "s3tables:ListTagsForResource";
+	/** [Write] s3tables:PutStorageLensConfiguration */
+	static readonly PutStorageLensConfiguration =
+		"s3tables:PutStorageLensConfiguration";
 	/** [Write] s3tables:PutTableBucketEncryption */
 	static readonly PutTableBucketEncryption =
 		"s3tables:PutTableBucketEncryption";
@@ -163,7 +180,10 @@ export class S3tablesActions {
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
+		S3tablesActions.actionGetChannel,
 		S3tablesActions.actionGetNamespace,
+		S3tablesActions.actionGetStorageLensConfiguration,
+		S3tablesActions.actionGetStorageLensDashboard,
 		S3tablesActions.actionGetTable,
 		S3tablesActions.actionGetTableBucket,
 		S3tablesActions.actionGetTableBucketEncryption,
@@ -193,6 +213,7 @@ export class S3tablesActions {
 		S3tablesActions.CreateTable,
 		S3tablesActions.CreateTableBucket,
 		S3tablesActions.DeleteNamespace,
+		S3tablesActions.DeleteStorageLensConfiguration,
 		S3tablesActions.DeleteTable,
 		S3tablesActions.DeleteTableBucket,
 		S3tablesActions.DeleteTableBucketEncryption,
@@ -200,6 +221,7 @@ export class S3tablesActions {
 		S3tablesActions.DeleteTableBucketReplication,
 		S3tablesActions.DeleteTableReplication,
 		S3tablesActions.DisassociateTableReplication,
+		S3tablesActions.PutStorageLensConfiguration,
 		S3tablesActions.PutTableBucketEncryption,
 		S3tablesActions.PutTableBucketLogging,
 		S3tablesActions.PutTableBucketMaintenanceConfiguration,
@@ -221,6 +243,7 @@ export class S3tablesActions {
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
 		S3tablesActions.ListNamespaces,
+		S3tablesActions.ListStorageLensConfigurations,
 		S3tablesActions.ListTableBuckets,
 		S3tablesActions.ListTableMigrations,
 		S3tablesActions.ListTables,
@@ -238,6 +261,34 @@ export class S3tablesActions {
 		S3tablesActions.TagResource,
 		S3tablesActions.UntagResource,
 	];
+}
+
+/**
+ * Properties for building a StorageLens ARN.
+ */
+export interface S3tablesStorageLensArnProps {
+	/** The StorageLensId component of the ARN. */
+	readonly storageLensId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a StorageLens ARN.
+ */
+export interface S3tablesStorageLensArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The StorageLensId component. */
+	readonly storageLensId: string;
 }
 
 /**
@@ -300,6 +351,8 @@ export interface S3tablesTableBucketArnComponents {
 	readonly tableBucketName: string;
 }
 
+const StorageLensArnRegex =
+	/^arn:(?<partition>[^:]+):s3tables:(?<region>[^:]*):(?<account>[^:]*):storage-lens\/(?<storageLensId>[^:/?]+)$/;
 const TableArnRegex =
 	/^arn:(?<partition>[^:]+):s3tables:(?<region>[^:]*):(?<account>[^:]*):bucket\/(?<tableBucketName>[^:/?]+)\/table\/(?<tableId>[^:/?]+)$/;
 const TableBucketArnRegex =
@@ -309,6 +362,37 @@ const TableBucketArnRegex =
  * ARN builders, validators, and parsers for s3tables resources.
  */
 export class S3tablesResources {
+	/**
+	 * Builds an ARN for the StorageLens resource.
+	 */
+	static storageLens(props: S3tablesStorageLensArnProps): string {
+		return `arn:${props.partition ?? "aws"}:s3tables:${props.region ?? "*"}:${props.account ?? "*"}:storage-lens/${props.storageLensId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the StorageLens resource.
+	 */
+	static isValidStorageLensArn(arn: string): boolean {
+		return StorageLensArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a StorageLens ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseStorageLensArn(arn: string): S3tablesStorageLensArnComponents {
+		const match = StorageLensArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid StorageLens ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			storageLensId: match.groups!.storageLensId,
+		};
+	}
+
 	/**
 	 * Builds an ARN for the Table resource.
 	 */
@@ -400,6 +484,10 @@ export class S3tablesOperations {
 	];
 	/** IAM actions required for the DeleteNamespace API call. */
 	static readonly DeleteNamespace: string[] = ["s3tables:DeleteNamespace"];
+	/** IAM actions required for the DeleteStorageLensConfiguration API call. */
+	static readonly DeleteStorageLensConfiguration: string[] = [
+		"s3tables:DeleteStorageLensConfiguration",
+	];
 	/** IAM actions required for the DeleteTable API call. */
 	static readonly DeleteTable: string[] = ["s3tables:DeleteTable"];
 	/** IAM actions required for the DeleteTableBucket API call. */
@@ -430,8 +518,14 @@ export class S3tablesOperations {
 	static readonly DisassociateTableReplication: string[] = [
 		"s3tables:DisassociateTableReplication",
 	];
+	/** IAM actions required for the GetChannel API call. */
+	static readonly opGetChannel: string[] = [];
 	/** IAM actions required for the GetNamespace API call. */
 	static readonly opGetNamespace: string[] = ["s3tables:GetNamespace"];
+	/** IAM actions required for the GetStorageLensConfiguration API call. */
+	static readonly opGetStorageLensConfiguration: string[] = [
+		"s3tables:GetStorageLensConfiguration",
+	];
 	/** IAM actions required for the GetTable API call. */
 	static readonly opGetTable: string[] = ["s3tables:GetTable"];
 	/** IAM actions required for the GetTableBucket API call. */
@@ -508,6 +602,10 @@ export class S3tablesOperations {
 	];
 	/** IAM actions required for the ListNamespaces API call. */
 	static readonly ListNamespaces: string[] = ["s3tables:ListNamespaces"];
+	/** IAM actions required for the ListStorageLensConfigurations API call. */
+	static readonly ListStorageLensConfigurations: string[] = [
+		"s3tables:ListStorageLensConfigurations",
+	];
 	/** IAM actions required for the ListTableBuckets API call. */
 	static readonly ListTableBuckets: string[] = ["s3tables:ListTableBuckets"];
 	/** IAM actions required for the ListTableMigrations API call. */
@@ -519,6 +617,14 @@ export class S3tablesOperations {
 	/** IAM actions required for the ListTagsForResource API call. */
 	static readonly ListTagsForResource: string[] = [
 		"s3tables:ListTagsForResource",
+	];
+	/** IAM actions required for the PutRows API call. */
+	static readonly PutRows: string[] = [];
+	/** IAM actions required for the PutStorageLensConfiguration API call. */
+	static readonly PutStorageLensConfiguration: string[] = [
+		"s3tables:PutStorageLensConfiguration",
+		"s3tables:TagResource",
+		"s3tables:UntagResource",
 	];
 	/** IAM actions required for the PutTableBucketEncryption API call. */
 	static readonly PutTableBucketEncryption: string[] = [
@@ -624,6 +730,10 @@ export class S3tablesConditions {
 	static readonly DeleteNamespaceConditionKeys: string[] = [
 		"s3tables:namespace",
 	];
+	/** Condition keys applicable to the DeleteStorageLensConfiguration action. */
+	static readonly DeleteStorageLensConfigurationConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+	];
 	/** Condition keys applicable to the DeleteTable action. */
 	static readonly DeleteTableConditionKeys: string[] = [
 		"s3tables:namespace",
@@ -644,9 +754,18 @@ export class S3tablesConditions {
 		"s3tables:namespace",
 		"s3tables:tableName",
 	];
+	/** Condition keys applicable to the GetChannel action. */
+	static readonly actionGetChannelConditionKeys: string[] = [
+		"s3tables:namespace",
+		"s3tables:tableName",
+	];
 	/** Condition keys applicable to the GetNamespace action. */
 	static readonly actionGetNamespaceConditionKeys: string[] = [
 		"s3tables:namespace",
+	];
+	/** Condition keys applicable to the GetStorageLensConfiguration action. */
+	static readonly actionGetStorageLensConfigurationConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
 	];
 	/** Condition keys applicable to the GetTable action. */
 	static readonly actionGetTableConditionKeys: string[] = [
@@ -722,6 +841,12 @@ export class S3tablesConditions {
 	static readonly ListTagsForResourceConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 		"s3tables:TableBucketTag/${TagKey}",
+	];
+	/** Condition keys applicable to the PutStorageLensConfiguration action. */
+	static readonly PutStorageLensConfigurationConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:ResourceTag/${TagKey}",
+		"aws:TagKeys",
 	];
 	/** Condition keys applicable to the PutTableBucketEncryption action. */
 	static readonly PutTableBucketEncryptionConditionKeys: string[] = [

@@ -2198,6 +2198,12 @@ export class CloudWatchResources {
 export class CloudWatchOperations {
 	/** IAM actions required for the AssociateDatasetKmsKey API call. */
 	static readonly AssociateDatasetKmsKey: string[] = [];
+	/** IAM actions required for the BatchGetOmniSloReport API call. */
+	static readonly BatchGetOmniSloReport: string[] = [];
+	/** IAM actions required for the CompleteExperimentRun API call. */
+	static readonly CompleteExperimentRun: string[] = [
+		"cloudwatch:CompleteExperimentRun",
+	];
 	/** IAM actions required for the CreateAccessGrant API call. */
 	static readonly CreateAccessGrant: string[] = [
 		"cloudwatch:CreateAccessGrant",
@@ -2226,10 +2232,22 @@ export class CloudWatchOperations {
 		"iam:PassRole",
 		"cloudwatch:TagResource",
 	];
+	/** IAM actions required for the CreateExperiment API call. */
+	static readonly CreateExperiment: string[] = [
+		"cloudwatch:CreateExperiment",
+		"iam:PassRole",
+		"cloudwatch:TagResource",
+	];
 	/** IAM actions required for the CreateIntegration API call. */
 	static readonly CreateIntegration: string[] = [
 		"cloudwatch:CreateIntegration",
 		"iam:PassRole",
+		"cloudwatch:TagResource",
+	];
+	/** IAM actions required for the CreateLookup API call. */
+	static readonly CreateLookup: string[] = [
+		"cloudwatch:CreateLookup",
+		"cloudwatch:GetTelemetryQueryResults",
 		"cloudwatch:TagResource",
 	];
 	/** IAM actions required for the CreateOmniDashboard API call. */
@@ -2237,9 +2255,15 @@ export class CloudWatchOperations {
 		"cloudwatch:CreateOmniDashboard",
 		"cloudwatch:TagResource",
 	];
+	/** IAM actions required for the CreateOmniSlo API call. */
+	static readonly CreateOmniSlo: string[] = [];
 	/** IAM actions required for the CreateOneTimeDeepLinkCode API call. */
 	static readonly CreateOneTimeDeepLinkCode: string[] = [
 		"cloudwatch:CreateOneTimeDeepLinkCode",
+	];
+	/** IAM actions required for the CreateProvisioningRolesForOrganization API call. */
+	static readonly CreateProvisioningRolesForOrganization: string[] = [
+		"cloudwatch:CreateProvisioningRolesForOrganization",
 	];
 	/** IAM actions required for the CreateResourceMetricsConfiguration API call. */
 	static readonly CreateResourceMetricsConfiguration: string[] = [
@@ -2288,6 +2312,12 @@ export class CloudWatchOperations {
 	static readonly DeleteDomainForOrganization: string[] = [
 		"cloudwatch:DeleteDomainForOrganization",
 	];
+	/** IAM actions required for the DeleteExperiment API call. */
+	static readonly DeleteExperiment: string[] = ["cloudwatch:DeleteExperiment"];
+	/** IAM actions required for the DeleteExperimentRun API call. */
+	static readonly DeleteExperimentRun: string[] = [
+		"cloudwatch:DeleteExperimentRun",
+	];
 	/** IAM actions required for the DeleteInsightRules API call. */
 	static readonly DeleteInsightRules: string[] = [
 		"cloudwatch:DeleteInsightRules",
@@ -2296,6 +2326,8 @@ export class CloudWatchOperations {
 	static readonly DeleteIntegration: string[] = [
 		"cloudwatch:DeleteIntegration",
 	];
+	/** IAM actions required for the DeleteLookup API call. */
+	static readonly DeleteLookup: string[] = ["cloudwatch:DeleteLookup"];
 	/** IAM actions required for the DeleteMetricDataQueryDefinition API call. */
 	static readonly DeleteMetricDataQueryDefinition: string[] = [
 		"cloudwatch:DeleteMetricDataQueryDefinition",
@@ -2308,6 +2340,8 @@ export class CloudWatchOperations {
 	static readonly DeleteOmniDashboard: string[] = [
 		"cloudwatch:DeleteOmniDashboard",
 	];
+	/** IAM actions required for the DeleteOmniSlo API call. */
+	static readonly DeleteOmniSlo: string[] = ["cloudwatch:DeleteOmniSlo"];
 	/** IAM actions required for the DeleteResourceMetricsConfiguration API call. */
 	static readonly DeleteResourceMetricsConfiguration: string[] = [
 		"cloudwatch:DeleteResourceMetricsConfiguration",
@@ -2382,6 +2416,12 @@ export class CloudWatchOperations {
 	static readonly opGetDomainForOrganization: string[] = [
 		"cloudwatch:GetDomainForOrganization",
 	];
+	/** IAM actions required for the GetExperiment API call. */
+	static readonly opGetExperiment: string[] = ["cloudwatch:GetExperiment"];
+	/** IAM actions required for the GetExperimentRun API call. */
+	static readonly opGetExperimentRun: string[] = [
+		"cloudwatch:GetExperimentRun",
+	];
 	/** IAM actions required for the GetInsightRuleReport API call. */
 	static readonly opGetInsightRuleReport: string[] = [
 		"cloudwatch:GetInsightRuleReport",
@@ -2392,6 +2432,10 @@ export class CloudWatchOperations {
 	static readonly opGetIntelligenceConfiguration: string[] = [
 		"cloudwatch:GetIntelligenceConfiguration",
 	];
+	/** IAM actions required for the GetLookup API call. */
+	static readonly opGetLookup: string[] = ["cloudwatch:GetLookup"];
+	/** IAM actions required for the GetLookupData API call. */
+	static readonly opGetLookupData: string[] = ["cloudwatch:GetLookup"];
 	/** IAM actions required for the GetMetricData API call. */
 	static readonly opGetMetricData: string[] = ["cloudwatch:GetMetricData"];
 	/** IAM actions required for the GetMetricDataQueryDefinition API call. */
@@ -2416,6 +2460,8 @@ export class CloudWatchOperations {
 	static readonly opGetOmniDashboard: string[] = [
 		"cloudwatch:GetOmniDashboard",
 	];
+	/** IAM actions required for the GetOmniSlo API call. */
+	static readonly opGetOmniSlo: string[] = ["cloudwatch:GetOmniSlo"];
 	/** IAM actions required for the GetResourceMetricsConfiguration API call. */
 	static readonly opGetResourceMetricsConfiguration: string[] = [
 		"cloudwatch:GetResourceMetricsConfiguration",
@@ -2448,6 +2494,8 @@ export class CloudWatchOperations {
 	];
 	/** IAM actions required for the ListAlerts API call. */
 	static readonly ListAlerts: string[] = ["cloudwatch:ListAlerts"];
+	/** IAM actions required for the ListAnomalies API call. */
+	static readonly ListAnomalies: string[] = ["cloudwatch:ListAnomalies"];
 	/** IAM actions required for the ListDashboards API call. */
 	static readonly ListDashboards: string[] = ["cloudwatch:ListDashboards"];
 	/** IAM actions required for the ListDomainAccessGrantsForOrganization API call. */
@@ -2456,8 +2504,16 @@ export class CloudWatchOperations {
 	];
 	/** IAM actions required for the ListDomains API call. */
 	static readonly ListDomains: string[] = ["cloudwatch:ListDomains"];
+	/** IAM actions required for the ListExperimentRuns API call. */
+	static readonly ListExperimentRuns: string[] = [
+		"cloudwatch:ListExperimentRuns",
+	];
+	/** IAM actions required for the ListExperiments API call. */
+	static readonly ListExperiments: string[] = ["cloudwatch:ListExperiments"];
 	/** IAM actions required for the ListIntegrations API call. */
 	static readonly ListIntegrations: string[] = ["cloudwatch:ListIntegrations"];
+	/** IAM actions required for the ListLookups API call. */
+	static readonly ListLookups: string[] = ["cloudwatch:ListLookups"];
 	/** IAM actions required for the ListManagedInsightRules API call. */
 	static readonly ListManagedInsightRules: string[] = [
 		"cloudwatch:ListManagedInsightRules",
@@ -2472,10 +2528,14 @@ export class CloudWatchOperations {
 	];
 	/** IAM actions required for the ListMetrics API call. */
 	static readonly ListMetrics: string[] = ["cloudwatch:ListMetrics"];
+	/** IAM actions required for the ListObservations API call. */
+	static readonly ListObservations: string[] = ["cloudwatch:ListObservations"];
 	/** IAM actions required for the ListOmniDashboards API call. */
 	static readonly ListOmniDashboards: string[] = [
 		"cloudwatch:ListOmniDashboards",
 	];
+	/** IAM actions required for the ListOmniSlos API call. */
+	static readonly ListOmniSlos: string[] = ["cloudwatch:ListOmniSlos"];
 	/** IAM actions required for the ListSpaces API call. */
 	static readonly ListSpaces: string[] = ["cloudwatch:ListSpaces"];
 	/** IAM actions required for the ListSpacesForOrganization API call. */
@@ -2491,7 +2551,6 @@ export class CloudWatchOperations {
 	static readonly ListTelemetryFields: string[] = [
 		"cloudwatch:GetRecords",
 		"cloudwatch:ListMetrics",
-		"cloudwatch:ListTelemetryFields",
 	];
 	/** IAM actions required for the ListTelemetryQuerySessions API call. */
 	static readonly ListTelemetryQuerySessions: string[] = [
@@ -2518,6 +2577,10 @@ export class CloudWatchOperations {
 	static readonly PutDashboard: string[] = [
 		"cloudwatch:PutDashboard",
 		"cloudwatch:TagResource",
+	];
+	/** IAM actions required for the PutExperimentRunResults API call. */
+	static readonly PutExperimentRunResults: string[] = [
+		"cloudwatch:PutExperimentRunResults",
 	];
 	/** IAM actions required for the PutInsightRule API call. */
 	static readonly PutInsightRule: string[] = [
@@ -2562,6 +2625,10 @@ export class CloudWatchOperations {
 	static readonly SearchPrincipals: string[] = ["cloudwatch:SearchPrincipals"];
 	/** IAM actions required for the SetAlarmState API call. */
 	static readonly opSetAlarmState: string[] = ["cloudwatch:SetAlarmState"];
+	/** IAM actions required for the StartExperimentRun API call. */
+	static readonly StartExperimentRun: string[] = [
+		"cloudwatch:StartExperimentRun",
+	];
 	/** IAM actions required for the StartMetricStreams API call. */
 	static readonly StartMetricStreams: string[] = [
 		"cloudwatch:StartMetricStreams",
@@ -2580,6 +2647,10 @@ export class CloudWatchOperations {
 	static readonly StartTelemetryQuerySession: string[] = [
 		"cloudwatch:StartTelemetryQuerySession",
 	];
+	/** IAM actions required for the StopExperimentRun API call. */
+	static readonly StopExperimentRun: string[] = [
+		"cloudwatch:StopExperimentRun",
+	];
 	/** IAM actions required for the StopMetricStreams API call. */
 	static readonly StopMetricStreams: string[] = [
 		"cloudwatch:StopMetricStreams",
@@ -2596,6 +2667,8 @@ export class CloudWatchOperations {
 	static readonly StopTelemetryQuerySession: string[] = [
 		"cloudwatch:StopTelemetryQuerySession",
 	];
+	/** IAM actions required for the SubmitFeedback API call. */
+	static readonly SubmitFeedback: string[] = ["cloudwatch:SubmitFeedback"];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = [
 		"cloudwatch:TagResource",
@@ -2618,11 +2691,18 @@ export class CloudWatchOperations {
 	static readonly UpdateDomainForOrganization: string[] = [
 		"cloudwatch:UpdateDomainForOrganization",
 	];
+	/** IAM actions required for the UpdateExperiment API call. */
+	static readonly UpdateExperiment: string[] = [
+		"iam:PassRole",
+		"cloudwatch:UpdateExperiment",
+	];
 	/** IAM actions required for the UpdateIntegration API call. */
 	static readonly UpdateIntegration: string[] = [
 		"iam:PassRole",
 		"cloudwatch:UpdateIntegration",
 	];
+	/** IAM actions required for the UpdateLookup API call. */
+	static readonly UpdateLookup: string[] = ["cloudwatch:UpdateLookup"];
 	/** IAM actions required for the UpdateOTelEnrichment API call. */
 	static readonly UpdateOTelEnrichment: string[] = [
 		"cloudwatch:UpdateOTelEnrichment",
@@ -2631,6 +2711,8 @@ export class CloudWatchOperations {
 	static readonly UpdateOmniDashboard: string[] = [
 		"cloudwatch:UpdateOmniDashboard",
 	];
+	/** IAM actions required for the UpdateOmniSlo API call. */
+	static readonly UpdateOmniSlo: string[] = ["cloudwatch:UpdateOmniSlo"];
 	/** IAM actions required for the UpdateResourceMetricsConfiguration API call. */
 	static readonly UpdateResourceMetricsConfiguration: string[] = [
 		"cloudwatch:UpdateResourceMetricsConfiguration",

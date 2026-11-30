@@ -5426,6 +5426,7 @@ new bedrock_agentcore.BedrockAgentcoreActions()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPaymentCredentialProvider">actionGetPaymentCredentialProvider</a></code> | <code>string</code> | [Read] bedrock-agentcore:GetPaymentCredentialProvider. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPaymentInstrument">actionGetPaymentInstrument</a></code> | <code>string</code> | [Read] bedrock-agentcore:GetPaymentInstrument. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPaymentInstrumentBalance">actionGetPaymentInstrumentBalance</a></code> | <code>string</code> | [Read] bedrock-agentcore:GetPaymentInstrumentBalance. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPaymentIntent">actionGetPaymentIntent</a></code> | <code>string</code> | [Read] bedrock-agentcore:GetPaymentIntent. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPaymentManager">actionGetPaymentManager</a></code> | <code>string</code> | [Read] bedrock-agentcore:GetPaymentManager. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPaymentSession">actionGetPaymentSession</a></code> | <code>string</code> | [Read] bedrock-agentcore:GetPaymentSession. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPolicy">actionGetPolicy</a></code> | <code>string</code> | [Read] bedrock-agentcore:GetPolicy. |
@@ -5455,10 +5456,13 @@ new bedrock_agentcore.BedrockAgentcoreActions()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.AuthorizeAction">AuthorizeAction</a></code> | <code>string</code> | [PermissionManagement] bedrock-agentcore:AuthorizeAction. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.AuthorizePaymentIntent">AuthorizePaymentIntent</a></code> | <code>string</code> | [Write] bedrock-agentcore:AuthorizePaymentIntent. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.BatchCreateMemoryRecords">BatchCreateMemoryRecords</a></code> | <code>string</code> | [Write] bedrock-agentcore:BatchCreateMemoryRecords. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.BatchDeleteMemoryRecords">BatchDeleteMemoryRecords</a></code> | <code>string</code> | [Write] bedrock-agentcore:BatchDeleteMemoryRecords. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.BatchPutGatewayRateLimits">BatchPutGatewayRateLimits</a></code> | <code>string</code> | [Write] bedrock-agentcore:BatchPutGatewayRateLimits. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.BatchUpdateMemoryRecords">BatchUpdateMemoryRecords</a></code> | <code>string</code> | [Write] bedrock-agentcore:BatchUpdateMemoryRecords. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CancelPaymentIntent">CancelPaymentIntent</a></code> | <code>string</code> | [Write] bedrock-agentcore:CancelPaymentIntent. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CapturePaymentIntent">CapturePaymentIntent</a></code> | <code>string</code> | [Write] bedrock-agentcore:CapturePaymentIntent. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CompleteResourceTokenAuth">CompleteResourceTokenAuth</a></code> | <code>string</code> | [Read] bedrock-agentcore:CompleteResourceTokenAuth. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.ConnectBrowserAutomationStream">ConnectBrowserAutomationStream</a></code> | <code>string</code> | [Read] bedrock-agentcore:ConnectBrowserAutomationStream. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.ConnectBrowserLiveViewStream">ConnectBrowserLiveViewStream</a></code> | <code>string</code> | [Read] bedrock-agentcore:ConnectBrowserLiveViewStream. |
@@ -5468,6 +5472,7 @@ new bedrock_agentcore.BedrockAgentcoreActions()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreateApiKeyCredentialProvider">CreateApiKeyCredentialProvider</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreateApiKeyCredentialProvider. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreateBrowser">CreateBrowser</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreateBrowser. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreateBrowserProfile">CreateBrowserProfile</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreateBrowserProfile. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreateBuyerApprovalUrl">CreateBuyerApprovalUrl</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreateBuyerApprovalUrl. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreateCapacityProvider">CreateCapacityProvider</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreateCapacityProvider. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreateCodeInterpreter">CreateCodeInterpreter</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreateCodeInterpreter. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreateConfigurationBundle">CreateConfigurationBundle</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreateConfigurationBundle. |
@@ -5488,6 +5493,7 @@ new bedrock_agentcore.BedrockAgentcoreActions()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreatePaymentConnector">CreatePaymentConnector</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreatePaymentConnector. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreatePaymentCredentialProvider">CreatePaymentCredentialProvider</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreatePaymentCredentialProvider. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreatePaymentInstrument">CreatePaymentInstrument</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreatePaymentInstrument. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreatePaymentIntent">CreatePaymentIntent</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreatePaymentIntent. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreatePaymentManager">CreatePaymentManager</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreatePaymentManager. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreatePaymentSession">CreatePaymentSession</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreatePaymentSession. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreatePolicy">CreatePolicy</a></code> | <code>string</code> | [Write] bedrock-agentcore:CreatePolicy. |
@@ -5540,6 +5546,7 @@ new bedrock_agentcore.BedrockAgentcoreActions()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.GatewayGetWebACLForResource">GatewayGetWebACLForResource</a></code> | <code>string</code> | [Read] bedrock-agentcore:GatewayGetWebACLForResource. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.GatewayListResourcesForWebACL">GatewayListResourcesForWebACL</a></code> | <code>string</code> | [List] bedrock-agentcore:GatewayListResourcesForWebACL. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.IngestData">IngestData</a></code> | <code>string</code> | [Write] bedrock-agentcore:IngestData. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.InitiatePaymentIntent">InitiatePaymentIntent</a></code> | <code>string</code> | [Write] bedrock-agentcore:InitiatePaymentIntent. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.InvokeAgentRuntime">InvokeAgentRuntime</a></code> | <code>string</code> | [Write] bedrock-agentcore:InvokeAgentRuntime. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.InvokeAgentRuntimeCommand">InvokeAgentRuntimeCommand</a></code> | <code>string</code> | [Write] bedrock-agentcore:InvokeAgentRuntimeCommand. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.InvokeAgentRuntimeCommandShell">InvokeAgentRuntimeCommandShell</a></code> | <code>string</code> | [Write] bedrock-agentcore:InvokeAgentRuntimeCommandShell. |
@@ -5616,6 +5623,7 @@ new bedrock_agentcore.BedrockAgentcoreActions()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.PutSystemLogEvents">PutSystemLogEvents</a></code> | <code>string</code> | [Write] bedrock-agentcore:PutSystemLogEvents. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.ResetTokenVaultKeyMaterial">ResetTokenVaultKeyMaterial</a></code> | <code>string</code> | [Write] bedrock-agentcore:ResetTokenVaultKeyMaterial. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.RetrieveMemoryRecords">RetrieveMemoryRecords</a></code> | <code>string</code> | [List] bedrock-agentcore:RetrieveMemoryRecords. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.RotatePaymentConnectorCredentials">RotatePaymentConnectorCredentials</a></code> | <code>string</code> | [Write] bedrock-agentcore:RotatePaymentConnectorCredentials. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.SaveBrowserSessionProfile">SaveBrowserSessionProfile</a></code> | <code>string</code> | [Write] bedrock-agentcore:SaveBrowserSessionProfile. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.SearchRegistryRecords">SearchRegistryRecords</a></code> | <code>string</code> | [Read] bedrock-agentcore:SearchRegistryRecords. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
@@ -6089,6 +6097,18 @@ public readonly actionGetPaymentInstrumentBalance: string;
 
 ---
 
+##### `actionGetPaymentIntent`<sup>Required</sup> <a name="actionGetPaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPaymentIntent"></a>
+
+```typescript
+public readonly actionGetPaymentIntent: string;
+```
+
+- *Type:* string
+
+[Read] bedrock-agentcore:GetPaymentIntent.
+
+---
+
 ##### `actionGetPaymentManager`<sup>Required</sup> <a name="actionGetPaymentManager" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.actionGetPaymentManager"></a>
 
 ```typescript
@@ -6437,6 +6457,18 @@ public readonly AuthorizeAction: string;
 
 ---
 
+##### `AuthorizePaymentIntent`<sup>Required</sup> <a name="AuthorizePaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.AuthorizePaymentIntent"></a>
+
+```typescript
+public readonly AuthorizePaymentIntent: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:AuthorizePaymentIntent.
+
+---
+
 ##### `BatchCreateMemoryRecords`<sup>Required</sup> <a name="BatchCreateMemoryRecords" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.BatchCreateMemoryRecords"></a>
 
 ```typescript
@@ -6482,6 +6514,30 @@ public readonly BatchUpdateMemoryRecords: string;
 - *Type:* string
 
 [Write] bedrock-agentcore:BatchUpdateMemoryRecords.
+
+---
+
+##### `CancelPaymentIntent`<sup>Required</sup> <a name="CancelPaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CancelPaymentIntent"></a>
+
+```typescript
+public readonly CancelPaymentIntent: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:CancelPaymentIntent.
+
+---
+
+##### `CapturePaymentIntent`<sup>Required</sup> <a name="CapturePaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CapturePaymentIntent"></a>
+
+```typescript
+public readonly CapturePaymentIntent: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:CapturePaymentIntent.
 
 ---
 
@@ -6590,6 +6646,18 @@ public readonly CreateBrowserProfile: string;
 - *Type:* string
 
 [Write] bedrock-agentcore:CreateBrowserProfile.
+
+---
+
+##### `CreateBuyerApprovalUrl`<sup>Required</sup> <a name="CreateBuyerApprovalUrl" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreateBuyerApprovalUrl"></a>
+
+```typescript
+public readonly CreateBuyerApprovalUrl: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:CreateBuyerApprovalUrl.
 
 ---
 
@@ -6830,6 +6898,18 @@ public readonly CreatePaymentInstrument: string;
 - *Type:* string
 
 [Write] bedrock-agentcore:CreatePaymentInstrument.
+
+---
+
+##### `CreatePaymentIntent`<sup>Required</sup> <a name="CreatePaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.CreatePaymentIntent"></a>
+
+```typescript
+public readonly CreatePaymentIntent: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:CreatePaymentIntent.
 
 ---
 
@@ -7454,6 +7534,18 @@ public readonly IngestData: string;
 - *Type:* string
 
 [Write] bedrock-agentcore:IngestData.
+
+---
+
+##### `InitiatePaymentIntent`<sup>Required</sup> <a name="InitiatePaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.InitiatePaymentIntent"></a>
+
+```typescript
+public readonly InitiatePaymentIntent: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:InitiatePaymentIntent.
 
 ---
 
@@ -8366,6 +8458,18 @@ public readonly RetrieveMemoryRecords: string;
 - *Type:* string
 
 [List] bedrock-agentcore:RetrieveMemoryRecords.
+
+---
+
+##### `RotatePaymentConnectorCredentials`<sup>Required</sup> <a name="RotatePaymentConnectorCredentials" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.RotatePaymentConnectorCredentials"></a>
+
+```typescript
+public readonly RotatePaymentConnectorCredentials: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:RotatePaymentConnectorCredentials.
 
 ---
 
@@ -10666,10 +10770,13 @@ new bedrock_agentcore.BedrockAgentcoreOperations()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.AddDatasetExamples">AddDatasetExamples</a></code> | <code>string[]</code> | IAM actions required for the AddDatasetExamples API call. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.AuthorizePaymentIntent">AuthorizePaymentIntent</a></code> | <code>string[]</code> | IAM actions required for the AuthorizePaymentIntent API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.BatchCreateMemoryRecords">BatchCreateMemoryRecords</a></code> | <code>string[]</code> | IAM actions required for the BatchCreateMemoryRecords API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.BatchDeleteMemoryRecords">BatchDeleteMemoryRecords</a></code> | <code>string[]</code> | IAM actions required for the BatchDeleteMemoryRecords API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.BatchPutGatewayRateLimits">BatchPutGatewayRateLimits</a></code> | <code>string[]</code> | IAM actions required for the BatchPutGatewayRateLimits API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.BatchUpdateMemoryRecords">BatchUpdateMemoryRecords</a></code> | <code>string[]</code> | IAM actions required for the BatchUpdateMemoryRecords API call. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CancelPaymentIntent">CancelPaymentIntent</a></code> | <code>string[]</code> | IAM actions required for the CancelPaymentIntent API call. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CapturePaymentIntent">CapturePaymentIntent</a></code> | <code>string[]</code> | IAM actions required for the CapturePaymentIntent API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CompleteResourceTokenAuth">CompleteResourceTokenAuth</a></code> | <code>string[]</code> | IAM actions required for the CompleteResourceTokenAuth API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateABTest">CreateABTest</a></code> | <code>string[]</code> | IAM actions required for the CreateABTest API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateAgentRuntime">CreateAgentRuntime</a></code> | <code>string[]</code> | IAM actions required for the CreateAgentRuntime API call. |
@@ -10677,6 +10784,7 @@ new bedrock_agentcore.BedrockAgentcoreOperations()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateApiKeyCredentialProvider">CreateApiKeyCredentialProvider</a></code> | <code>string[]</code> | IAM actions required for the CreateApiKeyCredentialProvider API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateBrowser">CreateBrowser</a></code> | <code>string[]</code> | IAM actions required for the CreateBrowser API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateBrowserProfile">CreateBrowserProfile</a></code> | <code>string[]</code> | IAM actions required for the CreateBrowserProfile API call. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateBuyerApprovalUrl">CreateBuyerApprovalUrl</a></code> | <code>string[]</code> | IAM actions required for the CreateBuyerApprovalUrl API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateCapacityProvider">CreateCapacityProvider</a></code> | <code>string[]</code> | IAM actions required for the CreateCapacityProvider API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateCodeInterpreter">CreateCodeInterpreter</a></code> | <code>string[]</code> | IAM actions required for the CreateCodeInterpreter API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateConfigurationBundle">CreateConfigurationBundle</a></code> | <code>string[]</code> | IAM actions required for the CreateConfigurationBundle API call. |
@@ -10697,6 +10805,7 @@ new bedrock_agentcore.BedrockAgentcoreOperations()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreatePaymentConnector">CreatePaymentConnector</a></code> | <code>string[]</code> | IAM actions required for the CreatePaymentConnector API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreatePaymentCredentialProvider">CreatePaymentCredentialProvider</a></code> | <code>string[]</code> | IAM actions required for the CreatePaymentCredentialProvider API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreatePaymentInstrument">CreatePaymentInstrument</a></code> | <code>string[]</code> | IAM actions required for the CreatePaymentInstrument API call. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreatePaymentIntent">CreatePaymentIntent</a></code> | <code>string[]</code> | IAM actions required for the CreatePaymentIntent API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreatePaymentManager">CreatePaymentManager</a></code> | <code>string[]</code> | IAM actions required for the CreatePaymentManager API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreatePaymentSession">CreatePaymentSession</a></code> | <code>string[]</code> | IAM actions required for the CreatePaymentSession API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreatePolicy">CreatePolicy</a></code> | <code>string[]</code> | IAM actions required for the CreatePolicy API call. |
@@ -10745,6 +10854,7 @@ new bedrock_agentcore.BedrockAgentcoreOperations()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.DeleteWorkloadIdentity">DeleteWorkloadIdentity</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkloadIdentity API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.Evaluate">Evaluate</a></code> | <code>string[]</code> | IAM actions required for the Evaluate API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.IngestData">IngestData</a></code> | <code>string[]</code> | IAM actions required for the IngestData API call. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.InitiatePaymentIntent">InitiatePaymentIntent</a></code> | <code>string[]</code> | IAM actions required for the InitiatePaymentIntent API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.InvokeAgentRuntime">InvokeAgentRuntime</a></code> | <code>string[]</code> | IAM actions required for the InvokeAgentRuntime API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.InvokeAgentRuntimeCommand">InvokeAgentRuntimeCommand</a></code> | <code>string[]</code> | IAM actions required for the InvokeAgentRuntimeCommand API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.InvokeBrowser">InvokeBrowser</a></code> | <code>string[]</code> | IAM actions required for the InvokeBrowser API call. |
@@ -10841,6 +10951,7 @@ new bedrock_agentcore.BedrockAgentcoreOperations()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.opGetPaymentCredentialProvider">opGetPaymentCredentialProvider</a></code> | <code>string[]</code> | IAM actions required for the GetPaymentCredentialProvider API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.opGetPaymentInstrument">opGetPaymentInstrument</a></code> | <code>string[]</code> | IAM actions required for the GetPaymentInstrument API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.opGetPaymentInstrumentBalance">opGetPaymentInstrumentBalance</a></code> | <code>string[]</code> | IAM actions required for the GetPaymentInstrumentBalance API call. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.opGetPaymentIntent">opGetPaymentIntent</a></code> | <code>string[]</code> | IAM actions required for the GetPaymentIntent API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.opGetPaymentManager">opGetPaymentManager</a></code> | <code>string[]</code> | IAM actions required for the GetPaymentManager API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.opGetPaymentSession">opGetPaymentSession</a></code> | <code>string[]</code> | IAM actions required for the GetPaymentSession API call. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.opGetPolicy">opGetPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetPolicy API call. |
@@ -10930,6 +11041,18 @@ IAM actions required for the AddDatasetExamples API call.
 
 ---
 
+##### `AuthorizePaymentIntent`<sup>Required</sup> <a name="AuthorizePaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.AuthorizePaymentIntent"></a>
+
+```typescript
+public readonly AuthorizePaymentIntent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AuthorizePaymentIntent API call.
+
+---
+
 ##### `BatchCreateMemoryRecords`<sup>Required</sup> <a name="BatchCreateMemoryRecords" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.BatchCreateMemoryRecords"></a>
 
 ```typescript
@@ -10975,6 +11098,30 @@ public readonly BatchUpdateMemoryRecords: string[];
 - *Type:* string[]
 
 IAM actions required for the BatchUpdateMemoryRecords API call.
+
+---
+
+##### `CancelPaymentIntent`<sup>Required</sup> <a name="CancelPaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CancelPaymentIntent"></a>
+
+```typescript
+public readonly CancelPaymentIntent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CancelPaymentIntent API call.
+
+---
+
+##### `CapturePaymentIntent`<sup>Required</sup> <a name="CapturePaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CapturePaymentIntent"></a>
+
+```typescript
+public readonly CapturePaymentIntent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CapturePaymentIntent API call.
 
 ---
 
@@ -11059,6 +11206,18 @@ public readonly CreateBrowserProfile: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateBrowserProfile API call.
+
+---
+
+##### `CreateBuyerApprovalUrl`<sup>Required</sup> <a name="CreateBuyerApprovalUrl" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreateBuyerApprovalUrl"></a>
+
+```typescript
+public readonly CreateBuyerApprovalUrl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateBuyerApprovalUrl API call.
 
 ---
 
@@ -11299,6 +11458,18 @@ public readonly CreatePaymentInstrument: string[];
 - *Type:* string[]
 
 IAM actions required for the CreatePaymentInstrument API call.
+
+---
+
+##### `CreatePaymentIntent`<sup>Required</sup> <a name="CreatePaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.CreatePaymentIntent"></a>
+
+```typescript
+public readonly CreatePaymentIntent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreatePaymentIntent API call.
 
 ---
 
@@ -11875,6 +12046,18 @@ public readonly IngestData: string[];
 - *Type:* string[]
 
 IAM actions required for the IngestData API call.
+
+---
+
+##### `InitiatePaymentIntent`<sup>Required</sup> <a name="InitiatePaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.InitiatePaymentIntent"></a>
+
+```typescript
+public readonly InitiatePaymentIntent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the InitiatePaymentIntent API call.
 
 ---
 
@@ -13027,6 +13210,18 @@ public readonly opGetPaymentInstrumentBalance: string[];
 - *Type:* string[]
 
 IAM actions required for the GetPaymentInstrumentBalance API call.
+
+---
+
+##### `opGetPaymentIntent`<sup>Required</sup> <a name="opGetPaymentIntent" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreOperations.property.opGetPaymentIntent"></a>
+
+```typescript
+public readonly opGetPaymentIntent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetPaymentIntent API call.
 
 ---
 

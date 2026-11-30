@@ -6627,6 +6627,154 @@ Defaults to "*".
 
 ---
 
+### SageMakerLeaderboardArnComponents <a name="SageMakerLeaderboardArnComponents" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents"></a>
+
+Parsed components of a leaderboard ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.Initializer"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+const sageMakerLeaderboardArnComponents: sagemaker.SageMakerLeaderboardArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.property.leaderboardName">leaderboardName</a></code> | <code>string</code> | The LeaderboardName component. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `leaderboardName`<sup>Required</sup> <a name="leaderboardName" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.property.leaderboardName"></a>
+
+```typescript
+public readonly leaderboardName: string;
+```
+
+- *Type:* string
+
+The LeaderboardName component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### SageMakerLeaderboardArnProps <a name="SageMakerLeaderboardArnProps" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps"></a>
+
+Properties for building a leaderboard ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.Initializer"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+const sageMakerLeaderboardArnProps: sagemaker.SageMakerLeaderboardArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.property.leaderboardName">leaderboardName</a></code> | <code>string</code> | The LeaderboardName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `leaderboardName`<sup>Required</sup> <a name="leaderboardName" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.property.leaderboardName"></a>
+
+```typescript
+public readonly leaderboardName: string;
+```
+
+- *Type:* string
+
+The LeaderboardName component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### SageMakerLineageGroupArnComponents <a name="SageMakerLineageGroupArnComponents" id="@cdk_utils/iam.sagemaker.SageMakerLineageGroupArnComponents"></a>
 
 Parsed components of a lineage-group ARN.
@@ -7824,6 +7972,154 @@ Defaults to "aws".
 ---
 
 ##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.sagemaker.SageMakerModelExplainabilityJobDefinitionArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### SageMakerModelMonitorConfigArnComponents <a name="SageMakerModelMonitorConfigArnComponents" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents"></a>
+
+Parsed components of a model-monitor-config ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.Initializer"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+const sageMakerModelMonitorConfigArnComponents: sagemaker.SageMakerModelMonitorConfigArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.property.modelMonitorConfigName">modelMonitorConfigName</a></code> | <code>string</code> | The ModelMonitorConfigName component. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `modelMonitorConfigName`<sup>Required</sup> <a name="modelMonitorConfigName" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.property.modelMonitorConfigName"></a>
+
+```typescript
+public readonly modelMonitorConfigName: string;
+```
+
+- *Type:* string
+
+The ModelMonitorConfigName component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### SageMakerModelMonitorConfigArnProps <a name="SageMakerModelMonitorConfigArnProps" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps"></a>
+
+Properties for building a model-monitor-config ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.Initializer"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+const sageMakerModelMonitorConfigArnProps: sagemaker.SageMakerModelMonitorConfigArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.property.modelMonitorConfigName">modelMonitorConfigName</a></code> | <code>string</code> | The ModelMonitorConfigName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `modelMonitorConfigName`<sup>Required</sup> <a name="modelMonitorConfigName" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.property.modelMonitorConfigName"></a>
+
+```typescript
+public readonly modelMonitorConfigName: string;
+```
+
+- *Type:* string
+
+The ModelMonitorConfigName component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps.property.region"></a>
 
 ```typescript
 public readonly region: string;
@@ -11964,12 +12260,18 @@ new sagemaker.SageMakerActions()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.AccessModelPackage">AccessModelPackage</a></code> | <code>string</code> | [Read] sagemaker:AccessModelPackage. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetAgentSession">actionGetAgentSession</a></code> | <code>string</code> | [Read] sagemaker:GetAgentSession. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetCandidate">actionGetCandidate</a></code> | <code>string</code> | [Read] sagemaker:GetCandidate. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetCapacityReservationUsage">actionGetCapacityReservationUsage</a></code> | <code>string</code> | [Read] sagemaker:GetCapacityReservationUsage. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetConversation">actionGetConversation</a></code> | <code>string</code> | [Read] sagemaker:GetConversation. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetDeployments">actionGetDeployments</a></code> | <code>string</code> | [Read] sagemaker:GetDeployments. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetDeviceFleetReport">actionGetDeviceFleetReport</a></code> | <code>string</code> | [Read] sagemaker:GetDeviceFleetReport. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetDeviceRegistration">actionGetDeviceRegistration</a></code> | <code>string</code> | [Read] sagemaker:GetDeviceRegistration. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetEndpointPolicy">actionGetEndpointPolicy</a></code> | <code>string</code> | [Read] sagemaker:GetEndpointPolicy. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetLeaderboard">actionGetLeaderboard</a></code> | <code>string</code> | [Read] sagemaker:GetLeaderboard. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetLineageGroupPolicy">actionGetLineageGroupPolicy</a></code> | <code>string</code> | [Read] sagemaker:GetLineageGroupPolicy. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetModelMonitorConfig">actionGetModelMonitorConfig</a></code> | <code>string</code> | [Read] sagemaker:GetModelMonitorConfig. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetModelMonitorExecution">actionGetModelMonitorExecution</a></code> | <code>string</code> | [Read] sagemaker:GetModelMonitorExecution. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetModelPackageGroupPolicy">actionGetModelPackageGroupPolicy</a></code> | <code>string</code> | [Read] sagemaker:GetModelPackageGroupPolicy. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetRecord">actionGetRecord</a></code> | <code>string</code> | [Read] sagemaker:GetRecord. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetResourcePolicy">actionGetResourcePolicy</a></code> | <code>string</code> | [Read] sagemaker:GetResourcePolicy. |
@@ -11979,6 +12281,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetSearchSuggestions">actionGetSearchSuggestions</a></code> | <code>string</code> | [Read] sagemaker:GetSearchSuggestions. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetTrainingOperationResult">actionGetTrainingOperationResult</a></code> | <code>string</code> | [Read] sagemaker:GetTrainingOperationResult. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.AddAssociation">AddAssociation</a></code> | <code>string</code> | [Write] sagemaker:AddAssociation. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.AddCandidate">AddCandidate</a></code> | <code>string</code> | [Write] sagemaker:AddCandidate. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.AddInferenceGateway">AddInferenceGateway</a></code> | <code>string</code> | [Write] sagemaker:AddInferenceGateway. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.AddTags">AddTags</a></code> | <code>string</code> | [Tagging] sagemaker:AddTags. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
@@ -12019,6 +12322,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateCompilationJob">CreateCompilationJob</a></code> | <code>string</code> | [Write] sagemaker:CreateCompilationJob. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateComputeQuota">CreateComputeQuota</a></code> | <code>string</code> | [Write] sagemaker:CreateComputeQuota. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateContext">CreateContext</a></code> | <code>string</code> | [Write] sagemaker:CreateContext. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateConversation">CreateConversation</a></code> | <code>string</code> | [Write] sagemaker:CreateConversation. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateDataQualityJobDefinition">CreateDataQualityJobDefinition</a></code> | <code>string</code> | [Write] sagemaker:CreateDataQualityJobDefinition. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateDeviceFleet">CreateDeviceFleet</a></code> | <code>string</code> | [Write] sagemaker:CreateDeviceFleet. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateDomain">CreateDomain</a></code> | <code>string</code> | [Write] sagemaker:CreateDomain. |
@@ -12044,6 +12348,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateInferenceRouter">CreateInferenceRouter</a></code> | <code>string</code> | [Write] sagemaker:CreateInferenceRouter. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateJob">CreateJob</a></code> | <code>string</code> | [Write] sagemaker:CreateJob. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateLabelingJob">CreateLabelingJob</a></code> | <code>string</code> | [Write] sagemaker:CreateLabelingJob. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateLeaderboard">CreateLeaderboard</a></code> | <code>string</code> | [Write] sagemaker:CreateLeaderboard. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateLineageGroupPolicy">CreateLineageGroupPolicy</a></code> | <code>string</code> | [Write] sagemaker:CreateLineageGroupPolicy. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateMlflowApp">CreateMlflowApp</a></code> | <code>string</code> | [Write] sagemaker:CreateMlflowApp. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateMlflowTrackingServer">CreateMlflowTrackingServer</a></code> | <code>string</code> | [Write] sagemaker:CreateMlflowTrackingServer. |
@@ -12052,6 +12357,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateModelCard">CreateModelCard</a></code> | <code>string</code> | [Write] sagemaker:CreateModelCard. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateModelCardExportJob">CreateModelCardExportJob</a></code> | <code>string</code> | [Write] sagemaker:CreateModelCardExportJob. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateModelExplainabilityJobDefinition">CreateModelExplainabilityJobDefinition</a></code> | <code>string</code> | [Write] sagemaker:CreateModelExplainabilityJobDefinition. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateModelMonitorConfig">CreateModelMonitorConfig</a></code> | <code>string</code> | [Write] sagemaker:CreateModelMonitorConfig. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateModelPackage">CreateModelPackage</a></code> | <code>string</code> | [Write] sagemaker:CreateModelPackage. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateModelPackageGroup">CreateModelPackageGroup</a></code> | <code>string</code> | [Write] sagemaker:CreateModelPackageGroup. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateModelQualityJobDefinition">CreateModelQualityJobDefinition</a></code> | <code>string</code> | [Write] sagemaker:CreateModelQualityJobDefinition. |
@@ -12090,6 +12396,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteAppImageConfig">DeleteAppImageConfig</a></code> | <code>string</code> | [Write] sagemaker:DeleteAppImageConfig. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteArtifact">DeleteArtifact</a></code> | <code>string</code> | [Write] sagemaker:DeleteArtifact. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteAssociation">DeleteAssociation</a></code> | <code>string</code> | [Write] sagemaker:DeleteAssociation. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteCandidate">DeleteCandidate</a></code> | <code>string</code> | [Write] sagemaker:DeleteCandidate. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteCluster">DeleteCluster</a></code> | <code>string</code> | [Write] sagemaker:DeleteCluster. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteClusterExtension">DeleteClusterExtension</a></code> | <code>string</code> | [Write] sagemaker:DeleteClusterExtension. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteClusterSchedulerConfig">DeleteClusterSchedulerConfig</a></code> | <code>string</code> | [Write] sagemaker:DeleteClusterSchedulerConfig. |
@@ -12097,6 +12404,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteCompilationJob">DeleteCompilationJob</a></code> | <code>string</code> | [Write] sagemaker:DeleteCompilationJob. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteComputeQuota">DeleteComputeQuota</a></code> | <code>string</code> | [Write] sagemaker:DeleteComputeQuota. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteContext">DeleteContext</a></code> | <code>string</code> | [Write] sagemaker:DeleteContext. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteConversation">DeleteConversation</a></code> | <code>string</code> | [Write] sagemaker:DeleteConversation. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteDataQualityJobDefinition">DeleteDataQualityJobDefinition</a></code> | <code>string</code> | [Write] sagemaker:DeleteDataQualityJobDefinition. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteDeviceFleet">DeleteDeviceFleet</a></code> | <code>string</code> | [Write] sagemaker:DeleteDeviceFleet. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteDomain">DeleteDomain</a></code> | <code>string</code> | [Write] sagemaker:DeleteDomain. |
@@ -12121,6 +12429,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteInferenceExperiment">DeleteInferenceExperiment</a></code> | <code>string</code> | [Write] sagemaker:DeleteInferenceExperiment. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteInferenceRouter">DeleteInferenceRouter</a></code> | <code>string</code> | [Write] sagemaker:DeleteInferenceRouter. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteJob">DeleteJob</a></code> | <code>string</code> | [Write] sagemaker:DeleteJob. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteLeaderboard">DeleteLeaderboard</a></code> | <code>string</code> | [Write] sagemaker:DeleteLeaderboard. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteLineageGroupPolicy">DeleteLineageGroupPolicy</a></code> | <code>string</code> | [Write] sagemaker:DeleteLineageGroupPolicy. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteMlflowApp">DeleteMlflowApp</a></code> | <code>string</code> | [Write] sagemaker:DeleteMlflowApp. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteMlflowTrackingServer">DeleteMlflowTrackingServer</a></code> | <code>string</code> | [Write] sagemaker:DeleteMlflowTrackingServer. |
@@ -12128,6 +12437,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteModelBiasJobDefinition">DeleteModelBiasJobDefinition</a></code> | <code>string</code> | [Write] sagemaker:DeleteModelBiasJobDefinition. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteModelCard">DeleteModelCard</a></code> | <code>string</code> | [Write] sagemaker:DeleteModelCard. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteModelExplainabilityJobDefinition">DeleteModelExplainabilityJobDefinition</a></code> | <code>string</code> | [Write] sagemaker:DeleteModelExplainabilityJobDefinition. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteModelMonitorConfig">DeleteModelMonitorConfig</a></code> | <code>string</code> | [Write] sagemaker:DeleteModelMonitorConfig. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteModelPackage">DeleteModelPackage</a></code> | <code>string</code> | [Write] sagemaker:DeleteModelPackage. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteModelPackageGroup">DeleteModelPackageGroup</a></code> | <code>string</code> | [Write] sagemaker:DeleteModelPackageGroup. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteModelPackageGroupPolicy">DeleteModelPackageGroupPolicy</a></code> | <code>string</code> | [Write] sagemaker:DeleteModelPackageGroupPolicy. |
@@ -12247,6 +12557,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ExecuteTrainingOperation">ExecuteTrainingOperation</a></code> | <code>string</code> | [Write] sagemaker:ExecuteTrainingOperation. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ExtendTrainingPlan">ExtendTrainingPlan</a></code> | <code>string</code> | [Write] sagemaker:ExtendTrainingPlan. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ImportHubContent">ImportHubContent</a></code> | <code>string</code> | [Write] sagemaker:ImportHubContent. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.InvokeAgent">InvokeAgent</a></code> | <code>string</code> | [Write] sagemaker:InvokeAgent. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.InvokeEndpoint">InvokeEndpoint</a></code> | <code>string</code> | [Read] sagemaker:InvokeEndpoint. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.InvokeEndpointAsync">InvokeEndpointAsync</a></code> | <code>string</code> | [Read] sagemaker:InvokeEndpointAsync. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.InvokeEndpointWithResponseStream">InvokeEndpointWithResponseStream</a></code> | <code>string</code> | [Read] sagemaker:InvokeEndpointWithResponseStream. |
@@ -12265,6 +12576,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListArtifacts">ListArtifacts</a></code> | <code>string</code> | [List] sagemaker:ListArtifacts. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListAssociations">ListAssociations</a></code> | <code>string</code> | [List] sagemaker:ListAssociations. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListAutoMLJobs">ListAutoMLJobs</a></code> | <code>string</code> | [List] sagemaker:ListAutoMLJobs. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListCandidates">ListCandidates</a></code> | <code>string</code> | [List] sagemaker:ListCandidates. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListCandidatesForAutoMLJob">ListCandidatesForAutoMLJob</a></code> | <code>string</code> | [List] sagemaker:ListCandidatesForAutoMLJob. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListCapacityReservations">ListCapacityReservations</a></code> | <code>string</code> | [List] sagemaker:ListCapacityReservations. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListClusterEvents">ListClusterEvents</a></code> | <code>string</code> | [List] sagemaker:ListClusterEvents. |
@@ -12277,6 +12589,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListCompilationJobs">ListCompilationJobs</a></code> | <code>string</code> | [List] sagemaker:ListCompilationJobs. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListComputeQuotas">ListComputeQuotas</a></code> | <code>string</code> | [List] sagemaker:ListComputeQuotas. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListContexts">ListContexts</a></code> | <code>string</code> | [List] sagemaker:ListContexts. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListConversations">ListConversations</a></code> | <code>string</code> | [List] sagemaker:ListConversations. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListDataQualityJobDefinitions">ListDataQualityJobDefinitions</a></code> | <code>string</code> | [List] sagemaker:ListDataQualityJobDefinitions. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListDeviceFleets">ListDeviceFleets</a></code> | <code>string</code> | [List] sagemaker:ListDeviceFleets. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListDevices">ListDevices</a></code> | <code>string</code> | [List] sagemaker:ListDevices. |
@@ -12307,6 +12620,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListJobSchemaVersions">ListJobSchemaVersions</a></code> | <code>string</code> | [List] sagemaker:ListJobSchemaVersions. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListLabelingJobs">ListLabelingJobs</a></code> | <code>string</code> | [List] sagemaker:ListLabelingJobs. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListLabelingJobsForWorkteam">ListLabelingJobsForWorkteam</a></code> | <code>string</code> | [List] sagemaker:ListLabelingJobsForWorkteam. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListLeaderboards">ListLeaderboards</a></code> | <code>string</code> | [List] sagemaker:ListLeaderboards. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListLineageGroups">ListLineageGroups</a></code> | <code>string</code> | [List] sagemaker:ListLineageGroups. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListMlflowApps">ListMlflowApps</a></code> | <code>string</code> | [List] sagemaker:ListMlflowApps. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListMlflowTrackingServers">ListMlflowTrackingServers</a></code> | <code>string</code> | [List] sagemaker:ListMlflowTrackingServers. |
@@ -12316,6 +12630,8 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelCardVersions">ListModelCardVersions</a></code> | <code>string</code> | [List] sagemaker:ListModelCardVersions. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelExplainabilityJobDefinitions">ListModelExplainabilityJobDefinitions</a></code> | <code>string</code> | [List] sagemaker:ListModelExplainabilityJobDefinitions. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelMetadata">ListModelMetadata</a></code> | <code>string</code> | [List] sagemaker:ListModelMetadata. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelMonitorConfigs">ListModelMonitorConfigs</a></code> | <code>string</code> | [List] sagemaker:ListModelMonitorConfigs. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelMonitorExecutions">ListModelMonitorExecutions</a></code> | <code>string</code> | [List] sagemaker:ListModelMonitorExecutions. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelPackageGroups">ListModelPackageGroups</a></code> | <code>string</code> | [List] sagemaker:ListModelPackageGroups. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelPackages">ListModelPackages</a></code> | <code>string</code> | [List] sagemaker:ListModelPackages. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelQualityJobDefinitions">ListModelQualityJobDefinitions</a></code> | <code>string</code> | [List] sagemaker:ListModelQualityJobDefinitions. |
@@ -12356,6 +12672,8 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListUserProfiles">ListUserProfiles</a></code> | <code>string</code> | [List] sagemaker:ListUserProfiles. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListWorkforces">ListWorkforces</a></code> | <code>string</code> | [List] sagemaker:ListWorkforces. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.ListWorkteams">ListWorkteams</a></code> | <code>string</code> | [List] sagemaker:ListWorkteams. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.MoveClusterNodesFrom">MoveClusterNodesFrom</a></code> | <code>string</code> | [Write] sagemaker:MoveClusterNodesFrom. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.MoveClusterNodesTo">MoveClusterNodesTo</a></code> | <code>string</code> | [Write] sagemaker:MoveClusterNodesTo. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.PutEndpointPolicy">PutEndpointPolicy</a></code> | <code>string</code> | [PermissionManagement] sagemaker:PutEndpointPolicy. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.PutLineageGroupPolicy">PutLineageGroupPolicy</a></code> | <code>string</code> | [Write] sagemaker:PutLineageGroupPolicy. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.PutModelPackageGroupPolicy">PutModelPackageGroupPolicy</a></code> | <code>string</code> | [Write] sagemaker:PutModelPackageGroupPolicy. |
@@ -12376,7 +12694,9 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.SendPipelineExecutionStepFailure">SendPipelineExecutionStepFailure</a></code> | <code>string</code> | [Write] sagemaker:SendPipelineExecutionStepFailure. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.SendPipelineExecutionStepSuccess">SendPipelineExecutionStepSuccess</a></code> | <code>string</code> | [Write] sagemaker:SendPipelineExecutionStepSuccess. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.SendSharedModelEvent">SendSharedModelEvent</a></code> | <code>string</code> | [Write] sagemaker:SendSharedModelEvent. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.SendTurnAction">SendTurnAction</a></code> | <code>string</code> | [Write] sagemaker:SendTurnAction. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.StartAgentSession">StartAgentSession</a></code> | <code>string</code> | [Write] sagemaker:StartAgentSession. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.StartClusterHealthCheck">StartClusterHealthCheck</a></code> | <code>string</code> | [Write] sagemaker:StartClusterHealthCheck. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.StartEdgeDeploymentStage">StartEdgeDeploymentStage</a></code> | <code>string</code> | [Write] sagemaker:StartEdgeDeploymentStage. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.StartHumanLoop">StartHumanLoop</a></code> | <code>string</code> | [Write] sagemaker:StartHumanLoop. |
@@ -12409,6 +12729,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.StopTransformJob">StopTransformJob</a></code> | <code>string</code> | [Write] sagemaker:StopTransformJob. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.TrainHubModel">TrainHubModel</a></code> | <code>string</code> | [Write] sagemaker:TrainHubModel. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateAction">UpdateAction</a></code> | <code>string</code> | [Write] sagemaker:UpdateAction. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateAgentSession">UpdateAgentSession</a></code> | <code>string</code> | [Write] sagemaker:UpdateAgentSession. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateAppImageConfig">UpdateAppImageConfig</a></code> | <code>string</code> | [Write] sagemaker:UpdateAppImageConfig. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateArtifact">UpdateArtifact</a></code> | <code>string</code> | [Write] sagemaker:UpdateArtifact. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateCluster">UpdateCluster</a></code> | <code>string</code> | [Write] sagemaker:UpdateCluster. |
@@ -12419,6 +12740,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateCodeRepository">UpdateCodeRepository</a></code> | <code>string</code> | [Write] sagemaker:UpdateCodeRepository. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateComputeQuota">UpdateComputeQuota</a></code> | <code>string</code> | [Write] sagemaker:UpdateComputeQuota. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateContext">UpdateContext</a></code> | <code>string</code> | [Write] sagemaker:UpdateContext. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateConversation">UpdateConversation</a></code> | <code>string</code> | [Write] sagemaker:UpdateConversation. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateDeviceFleet">UpdateDeviceFleet</a></code> | <code>string</code> | [Write] sagemaker:UpdateDeviceFleet. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateDevices">UpdateDevices</a></code> | <code>string</code> | [Write] sagemaker:UpdateDevices. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateDomain">UpdateDomain</a></code> | <code>string</code> | [Write] sagemaker:UpdateDomain. |
@@ -12440,6 +12762,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateMlflowApp">UpdateMlflowApp</a></code> | <code>string</code> | [Write] sagemaker:UpdateMlflowApp. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateMlflowTrackingServer">UpdateMlflowTrackingServer</a></code> | <code>string</code> | [Write] sagemaker:UpdateMlflowTrackingServer. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateModelCard">UpdateModelCard</a></code> | <code>string</code> | [Write] sagemaker:UpdateModelCard. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateModelMonitorConfig">UpdateModelMonitorConfig</a></code> | <code>string</code> | [Write] sagemaker:UpdateModelMonitorConfig. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateModelPackage">UpdateModelPackage</a></code> | <code>string</code> | [Write] sagemaker:UpdateModelPackage. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateMonitoringAlert">UpdateMonitoringAlert</a></code> | <code>string</code> | [Write] sagemaker:UpdateMonitoringAlert. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateMonitoringSchedule">UpdateMonitoringSchedule</a></code> | <code>string</code> | [Write] sagemaker:UpdateMonitoringSchedule. |
@@ -12474,6 +12797,30 @@ public readonly AccessModelPackage: string;
 
 ---
 
+##### `actionGetAgentSession`<sup>Required</sup> <a name="actionGetAgentSession" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetAgentSession"></a>
+
+```typescript
+public readonly actionGetAgentSession: string;
+```
+
+- *Type:* string
+
+[Read] sagemaker:GetAgentSession.
+
+---
+
+##### `actionGetCandidate`<sup>Required</sup> <a name="actionGetCandidate" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetCandidate"></a>
+
+```typescript
+public readonly actionGetCandidate: string;
+```
+
+- *Type:* string
+
+[Read] sagemaker:GetCandidate.
+
+---
+
 ##### `actionGetCapacityReservationUsage`<sup>Required</sup> <a name="actionGetCapacityReservationUsage" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetCapacityReservationUsage"></a>
 
 ```typescript
@@ -12483,6 +12830,18 @@ public readonly actionGetCapacityReservationUsage: string;
 - *Type:* string
 
 [Read] sagemaker:GetCapacityReservationUsage.
+
+---
+
+##### `actionGetConversation`<sup>Required</sup> <a name="actionGetConversation" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetConversation"></a>
+
+```typescript
+public readonly actionGetConversation: string;
+```
+
+- *Type:* string
+
+[Read] sagemaker:GetConversation.
 
 ---
 
@@ -12534,6 +12893,18 @@ public readonly actionGetEndpointPolicy: string;
 
 ---
 
+##### `actionGetLeaderboard`<sup>Required</sup> <a name="actionGetLeaderboard" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetLeaderboard"></a>
+
+```typescript
+public readonly actionGetLeaderboard: string;
+```
+
+- *Type:* string
+
+[Read] sagemaker:GetLeaderboard.
+
+---
+
 ##### `actionGetLineageGroupPolicy`<sup>Required</sup> <a name="actionGetLineageGroupPolicy" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetLineageGroupPolicy"></a>
 
 ```typescript
@@ -12543,6 +12914,30 @@ public readonly actionGetLineageGroupPolicy: string;
 - *Type:* string
 
 [Read] sagemaker:GetLineageGroupPolicy.
+
+---
+
+##### `actionGetModelMonitorConfig`<sup>Required</sup> <a name="actionGetModelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetModelMonitorConfig"></a>
+
+```typescript
+public readonly actionGetModelMonitorConfig: string;
+```
+
+- *Type:* string
+
+[Read] sagemaker:GetModelMonitorConfig.
+
+---
+
+##### `actionGetModelMonitorExecution`<sup>Required</sup> <a name="actionGetModelMonitorExecution" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.actionGetModelMonitorExecution"></a>
+
+```typescript
+public readonly actionGetModelMonitorExecution: string;
+```
+
+- *Type:* string
+
+[Read] sagemaker:GetModelMonitorExecution.
 
 ---
 
@@ -12651,6 +13046,18 @@ public readonly AddAssociation: string;
 - *Type:* string
 
 [Write] sagemaker:AddAssociation.
+
+---
+
+##### `AddCandidate`<sup>Required</sup> <a name="AddCandidate" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.AddCandidate"></a>
+
+```typescript
+public readonly AddCandidate: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:AddCandidate.
 
 ---
 
@@ -13134,6 +13541,18 @@ public readonly CreateContext: string;
 
 ---
 
+##### `CreateConversation`<sup>Required</sup> <a name="CreateConversation" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateConversation"></a>
+
+```typescript
+public readonly CreateConversation: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:CreateConversation.
+
+---
+
 ##### `CreateDataQualityJobDefinition`<sup>Required</sup> <a name="CreateDataQualityJobDefinition" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateDataQualityJobDefinition"></a>
 
 ```typescript
@@ -13434,6 +13853,18 @@ public readonly CreateLabelingJob: string;
 
 ---
 
+##### `CreateLeaderboard`<sup>Required</sup> <a name="CreateLeaderboard" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateLeaderboard"></a>
+
+```typescript
+public readonly CreateLeaderboard: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:CreateLeaderboard.
+
+---
+
 ##### `CreateLineageGroupPolicy`<sup>Required</sup> <a name="CreateLineageGroupPolicy" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateLineageGroupPolicy"></a>
 
 ```typescript
@@ -13527,6 +13958,18 @@ public readonly CreateModelExplainabilityJobDefinition: string;
 - *Type:* string
 
 [Write] sagemaker:CreateModelExplainabilityJobDefinition.
+
+---
+
+##### `CreateModelMonitorConfig`<sup>Required</sup> <a name="CreateModelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.CreateModelMonitorConfig"></a>
+
+```typescript
+public readonly CreateModelMonitorConfig: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:CreateModelMonitorConfig.
 
 ---
 
@@ -13986,6 +14429,18 @@ public readonly DeleteAssociation: string;
 
 ---
 
+##### `DeleteCandidate`<sup>Required</sup> <a name="DeleteCandidate" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteCandidate"></a>
+
+```typescript
+public readonly DeleteCandidate: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:DeleteCandidate.
+
+---
+
 ##### `DeleteCluster`<sup>Required</sup> <a name="DeleteCluster" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteCluster"></a>
 
 ```typescript
@@ -14067,6 +14522,18 @@ public readonly DeleteContext: string;
 - *Type:* string
 
 [Write] sagemaker:DeleteContext.
+
+---
+
+##### `DeleteConversation`<sup>Required</sup> <a name="DeleteConversation" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteConversation"></a>
+
+```typescript
+public readonly DeleteConversation: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:DeleteConversation.
 
 ---
 
@@ -14358,6 +14825,18 @@ public readonly DeleteJob: string;
 
 ---
 
+##### `DeleteLeaderboard`<sup>Required</sup> <a name="DeleteLeaderboard" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteLeaderboard"></a>
+
+```typescript
+public readonly DeleteLeaderboard: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:DeleteLeaderboard.
+
+---
+
 ##### `DeleteLineageGroupPolicy`<sup>Required</sup> <a name="DeleteLineageGroupPolicy" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteLineageGroupPolicy"></a>
 
 ```typescript
@@ -14439,6 +14918,18 @@ public readonly DeleteModelExplainabilityJobDefinition: string;
 - *Type:* string
 
 [Write] sagemaker:DeleteModelExplainabilityJobDefinition.
+
+---
+
+##### `DeleteModelMonitorConfig`<sup>Required</sup> <a name="DeleteModelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.DeleteModelMonitorConfig"></a>
+
+```typescript
+public readonly DeleteModelMonitorConfig: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:DeleteModelMonitorConfig.
 
 ---
 
@@ -15870,6 +16361,18 @@ public readonly ImportHubContent: string;
 
 ---
 
+##### `InvokeAgent`<sup>Required</sup> <a name="InvokeAgent" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.InvokeAgent"></a>
+
+```typescript
+public readonly InvokeAgent: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:InvokeAgent.
+
+---
+
 ##### `InvokeEndpoint`<sup>Required</sup> <a name="InvokeEndpoint" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.InvokeEndpoint"></a>
 
 ```typescript
@@ -16086,6 +16589,18 @@ public readonly ListAutoMLJobs: string;
 
 ---
 
+##### `ListCandidates`<sup>Required</sup> <a name="ListCandidates" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.ListCandidates"></a>
+
+```typescript
+public readonly ListCandidates: string;
+```
+
+- *Type:* string
+
+[List] sagemaker:ListCandidates.
+
+---
+
 ##### `ListCandidatesForAutoMLJob`<sup>Required</sup> <a name="ListCandidatesForAutoMLJob" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.ListCandidatesForAutoMLJob"></a>
 
 ```typescript
@@ -16227,6 +16742,18 @@ public readonly ListContexts: string;
 - *Type:* string
 
 [List] sagemaker:ListContexts.
+
+---
+
+##### `ListConversations`<sup>Required</sup> <a name="ListConversations" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.ListConversations"></a>
+
+```typescript
+public readonly ListConversations: string;
+```
+
+- *Type:* string
+
+[List] sagemaker:ListConversations.
 
 ---
 
@@ -16590,6 +17117,18 @@ public readonly ListLabelingJobsForWorkteam: string;
 
 ---
 
+##### `ListLeaderboards`<sup>Required</sup> <a name="ListLeaderboards" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.ListLeaderboards"></a>
+
+```typescript
+public readonly ListLeaderboards: string;
+```
+
+- *Type:* string
+
+[List] sagemaker:ListLeaderboards.
+
+---
+
 ##### `ListLineageGroups`<sup>Required</sup> <a name="ListLineageGroups" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.ListLineageGroups"></a>
 
 ```typescript
@@ -16695,6 +17234,30 @@ public readonly ListModelMetadata: string;
 - *Type:* string
 
 [List] sagemaker:ListModelMetadata.
+
+---
+
+##### `ListModelMonitorConfigs`<sup>Required</sup> <a name="ListModelMonitorConfigs" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelMonitorConfigs"></a>
+
+```typescript
+public readonly ListModelMonitorConfigs: string;
+```
+
+- *Type:* string
+
+[List] sagemaker:ListModelMonitorConfigs.
+
+---
+
+##### `ListModelMonitorExecutions`<sup>Required</sup> <a name="ListModelMonitorExecutions" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.ListModelMonitorExecutions"></a>
+
+```typescript
+public readonly ListModelMonitorExecutions: string;
+```
+
+- *Type:* string
+
+[List] sagemaker:ListModelMonitorExecutions.
 
 ---
 
@@ -17178,6 +17741,30 @@ public readonly ListWorkteams: string;
 
 ---
 
+##### `MoveClusterNodesFrom`<sup>Required</sup> <a name="MoveClusterNodesFrom" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.MoveClusterNodesFrom"></a>
+
+```typescript
+public readonly MoveClusterNodesFrom: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:MoveClusterNodesFrom.
+
+---
+
+##### `MoveClusterNodesTo`<sup>Required</sup> <a name="MoveClusterNodesTo" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.MoveClusterNodesTo"></a>
+
+```typescript
+public readonly MoveClusterNodesTo: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:MoveClusterNodesTo.
+
+---
+
 ##### `PutEndpointPolicy`<sup>Required</sup> <a name="PutEndpointPolicy" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.PutEndpointPolicy"></a>
 
 ```typescript
@@ -17418,6 +18005,18 @@ public readonly SendSharedModelEvent: string;
 
 ---
 
+##### `SendTurnAction`<sup>Required</sup> <a name="SendTurnAction" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.SendTurnAction"></a>
+
+```typescript
+public readonly SendTurnAction: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:SendTurnAction.
+
+---
+
 ##### `SERVICE_PREFIX`<sup>Required</sup> <a name="SERVICE_PREFIX" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.SERVICE_PREFIX"></a>
 
 ```typescript
@@ -17427,6 +18026,18 @@ public readonly SERVICE_PREFIX: string;
 - *Type:* string
 
 The IAM service prefix.
+
+---
+
+##### `StartAgentSession`<sup>Required</sup> <a name="StartAgentSession" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.StartAgentSession"></a>
+
+```typescript
+public readonly StartAgentSession: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:StartAgentSession.
 
 ---
 
@@ -17814,6 +18425,18 @@ public readonly UpdateAction: string;
 
 ---
 
+##### `UpdateAgentSession`<sup>Required</sup> <a name="UpdateAgentSession" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateAgentSession"></a>
+
+```typescript
+public readonly UpdateAgentSession: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:UpdateAgentSession.
+
+---
+
 ##### `UpdateAppImageConfig`<sup>Required</sup> <a name="UpdateAppImageConfig" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateAppImageConfig"></a>
 
 ```typescript
@@ -17931,6 +18554,18 @@ public readonly UpdateContext: string;
 - *Type:* string
 
 [Write] sagemaker:UpdateContext.
+
+---
+
+##### `UpdateConversation`<sup>Required</sup> <a name="UpdateConversation" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateConversation"></a>
+
+```typescript
+public readonly UpdateConversation: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:UpdateConversation.
 
 ---
 
@@ -18186,6 +18821,18 @@ public readonly UpdateModelCard: string;
 
 ---
 
+##### `UpdateModelMonitorConfig`<sup>Required</sup> <a name="UpdateModelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateModelMonitorConfig"></a>
+
+```typescript
+public readonly UpdateModelMonitorConfig: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:UpdateModelMonitorConfig.
+
+---
+
 ##### `UpdateModelPackage`<sup>Required</sup> <a name="UpdateModelPackage" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateModelPackage"></a>
 
 ```typescript
@@ -18437,6 +19084,7 @@ new sagemaker.SageMakerConditions()
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.acceleratorTypes">acceleratorTypes</a></code> | Generates a condition block for `sagemaker:AcceleratorTypes`. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.agentType">agentType</a></code> | Generates a condition block for `sagemaker:AgentType`. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.appNetworkAccessType">appNetworkAccessType</a></code> | Generates a condition block for `sagemaker:AppNetworkAccessType`. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.authMode">authMode</a></code> | Generates a condition block for `sagemaker:AuthMode`. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.bearerTokenType">bearerTokenType</a></code> | Generates a condition block for `sagemaker:BearerTokenType`. |
@@ -18520,6 +19168,22 @@ Generates a condition block for `sagemaker:AcceleratorTypes`.
 ###### `values`<sup>Required</sup> <a name="values" id="@cdk_utils/iam.sagemaker.SageMakerConditions.acceleratorTypes.parameter.values"></a>
 
 - *Type:* string[]
+
+---
+
+##### `agentType` <a name="agentType" id="@cdk_utils/iam.sagemaker.SageMakerConditions.agentType"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+sagemaker.SageMakerConditions.agentType(value: string)
+```
+
+Generates a condition block for `sagemaker:AgentType`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.sagemaker.SageMakerConditions.agentType.parameter.value"></a>
+
+- *Type:* string
 
 ---
 
@@ -19601,7 +20265,10 @@ Generates a condition block for `sagemaker:WorkteamType`.
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.ACCELERATOR_TYPES">ACCELERATOR_TYPES</a></code> | <code>string</code> | Condition key: sagemaker:AcceleratorTypes (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.actionGetAgentSessionConditionKeys">actionGetAgentSessionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetAgentSession action. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.actionGetConversationConditionKeys">actionGetConversationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetConversation action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.AddTagsConditionKeys">AddTagsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AddTags action. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.AGENT_TYPE">AGENT_TYPE</a></code> | <code>string</code> | Condition key: sagemaker:AgentType (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.APP_NETWORK_ACCESS_TYPE">APP_NETWORK_ACCESS_TYPE</a></code> | <code>string</code> | Condition key: sagemaker:AppNetworkAccessType (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.AUTH_MODE">AUTH_MODE</a></code> | <code>string</code> | Condition key: sagemaker:AuthMode (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
@@ -19626,6 +20293,7 @@ Generates a condition block for `sagemaker:WorkteamType`.
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateCompilationJobConditionKeys">CreateCompilationJobConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateCompilationJob action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateComputeQuotaConditionKeys">CreateComputeQuotaConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateComputeQuota action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateContextConditionKeys">CreateContextConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateContext action. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateConversationConditionKeys">CreateConversationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateConversation action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateDataQualityJobDefinitionConditionKeys">CreateDataQualityJobDefinitionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDataQualityJobDefinition action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateDeviceFleetConditionKeys">CreateDeviceFleetConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDeviceFleet action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateDomainConditionKeys">CreateDomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDomain action. |
@@ -19649,12 +20317,14 @@ Generates a condition block for `sagemaker:WorkteamType`.
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateInferenceRouterConditionKeys">CreateInferenceRouterConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateInferenceRouter action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateJobConditionKeys">CreateJobConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateJob action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateLabelingJobConditionKeys">CreateLabelingJobConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLabelingJob action. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateLeaderboardConditionKeys">CreateLeaderboardConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLeaderboard action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateMlflowAppConditionKeys">CreateMlflowAppConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateMlflowApp action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateMlflowTrackingServerConditionKeys">CreateMlflowTrackingServerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateMlflowTrackingServer action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelBiasJobDefinitionConditionKeys">CreateModelBiasJobDefinitionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateModelBiasJobDefinition action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelCardConditionKeys">CreateModelCardConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateModelCard action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelConditionKeys">CreateModelConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateModel action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelExplainabilityJobDefinitionConditionKeys">CreateModelExplainabilityJobDefinitionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateModelExplainabilityJobDefinition action. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelMonitorConfigConditionKeys">CreateModelMonitorConfigConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateModelMonitorConfig action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelPackageConditionKeys">CreateModelPackageConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateModelPackage action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelPackageGroupConditionKeys">CreateModelPackageGroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateModelPackageGroup action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelQualityJobDefinitionConditionKeys">CreateModelQualityJobDefinitionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateModelQualityJobDefinition action. |
@@ -19684,6 +20354,7 @@ Generates a condition block for `sagemaker:WorkteamType`.
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CUSTOMER_METADATA_PROPERTIES">CUSTOMER_METADATA_PROPERTIES</a></code> | <code>string</code> | Condition key: sagemaker:CustomerMetadataProperties/${MetadataKey} (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.CUSTOMER_METADATA_PROPERTIES_TO_REMOVE">CUSTOMER_METADATA_PROPERTIES_TO_REMOVE</a></code> | <code>string</code> | Condition key: sagemaker:CustomerMetadataPropertiesToRemove (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.DeleteAppConditionKeys">DeleteAppConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteApp action. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.DeleteConversationConditionKeys">DeleteConversationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteConversation action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.DeleteSpaceConditionKeys">DeleteSpaceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteSpace action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.DeleteTagsConditionKeys">DeleteTagsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTags action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.DescribePipelineConditionKeys">DescribePipelineConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribePipeline action. |
@@ -19712,6 +20383,7 @@ Generates a condition block for `sagemaker:WorkteamType`.
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.ImportHubContentConditionKeys">ImportHubContentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ImportHubContent action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.INSTANCE_TYPES">INSTANCE_TYPES</a></code> | <code>string</code> | Condition key: sagemaker:InstanceTypes (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.INTER_CONTAINER_TRAFFIC_ENCRYPTION">INTER_CONTAINER_TRAFFIC_ENCRYPTION</a></code> | <code>string</code> | Condition key: sagemaker:InterContainerTrafficEncryption (Bool). |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.InvokeAgentConditionKeys">InvokeAgentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the InvokeAgent action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.InvokeEndpointAsyncConditionKeys">InvokeEndpointAsyncConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the InvokeEndpointAsync action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.InvokeEndpointConditionKeys">InvokeEndpointConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the InvokeEndpoint action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.IS_UPDATE_RECORD">IS_UPDATE_RECORD</a></code> | <code>string</code> | Condition key: sagemaker:IsUpdateRecord (Bool). |
@@ -19737,17 +20409,21 @@ Generates a condition block for `sagemaker:WorkteamType`.
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.ROOT_ACCESS">ROOT_ACCESS</a></code> | <code>string</code> | Condition key: sagemaker:RootAccess (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.SEARCH_VISIBILITY_CONDITION">SEARCH_VISIBILITY_CONDITION</a></code> | <code>string</code> | Condition key: sagemaker:SearchVisibilityCondition/${FilterKey} (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.SearchConditionKeys">SearchConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the Search action. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.SendTurnActionConditionKeys">SendTurnActionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SendTurnAction action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.SERVERLESS_MAX_CONCURRENCY">SERVERLESS_MAX_CONCURRENCY</a></code> | <code>string</code> | Condition key: sagemaker:ServerlessMaxConcurrency (Numeric). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.SERVERLESS_MEMORY_SIZE">SERVERLESS_MEMORY_SIZE</a></code> | <code>string</code> | Condition key: sagemaker:ServerlessMemorySize (Numeric). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.SOURCE_INFERENCE_ROUTER_ARN">SOURCE_INFERENCE_ROUTER_ARN</a></code> | <code>string</code> | Condition key: sagemaker:SourceInferenceRouterArn (ARN). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.SPACE_SHARING_TYPE">SPACE_SHARING_TYPE</a></code> | <code>string</code> | Condition key: sagemaker:SpaceSharingType (String). |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.StartAgentSessionConditionKeys">StartAgentSessionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StartAgentSession action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.StartPipelineExecutionConditionKeys">StartPipelineExecutionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StartPipelineExecution action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.StopPipelineExecutionConditionKeys">StopPipelineExecutionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StopPipelineExecution action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.STUDIO_LIFECYCLE_CONFIG_ARNS">STUDIO_LIFECYCLE_CONFIG_ARNS</a></code> | <code>string</code> | Condition key: sagemaker:StudioLifecycleConfigArns (ArrayOfARN). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.TAGGING_ACTION">TAGGING_ACTION</a></code> | <code>string</code> | Condition key: sagemaker:TaggingAction (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.TARGET_MODEL">TARGET_MODEL</a></code> | <code>string</code> | Condition key: sagemaker:TargetModel (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.UPDATABLE_FEATURES">UPDATABLE_FEATURES</a></code> | <code>string</code> | Condition key: sagemaker:UpdatableFeatures (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateAgentSessionConditionKeys">UpdateAgentSessionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAgentSession action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateClusterConditionKeys">UpdateClusterConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateCluster action. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateConversationConditionKeys">UpdateConversationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateConversation action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateDomainConditionKeys">UpdateDomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateDomain action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateModelPackageConditionKeys">UpdateModelPackageConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateModelPackage action. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateMonitoringScheduleConditionKeys">UpdateMonitoringScheduleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateMonitoringSchedule action. |
@@ -19779,6 +20455,30 @@ Condition key: sagemaker:AcceleratorTypes (ArrayOfString).
 
 ---
 
+##### `actionGetAgentSessionConditionKeys`<sup>Required</sup> <a name="actionGetAgentSessionConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.actionGetAgentSessionConditionKeys"></a>
+
+```typescript
+public readonly actionGetAgentSessionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetAgentSession action.
+
+---
+
+##### `actionGetConversationConditionKeys`<sup>Required</sup> <a name="actionGetConversationConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.actionGetConversationConditionKeys"></a>
+
+```typescript
+public readonly actionGetConversationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetConversation action.
+
+---
+
 ##### `AddTagsConditionKeys`<sup>Required</sup> <a name="AddTagsConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.AddTagsConditionKeys"></a>
 
 ```typescript
@@ -19788,6 +20488,18 @@ public readonly AddTagsConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the AddTags action.
+
+---
+
+##### `AGENT_TYPE`<sup>Required</sup> <a name="AGENT_TYPE" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.AGENT_TYPE"></a>
+
+```typescript
+public readonly AGENT_TYPE: string;
+```
+
+- *Type:* string
+
+Condition key: sagemaker:AgentType (String).
 
 ---
 
@@ -20079,6 +20791,18 @@ Condition keys applicable to the CreateContext action.
 
 ---
 
+##### `CreateConversationConditionKeys`<sup>Required</sup> <a name="CreateConversationConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateConversationConditionKeys"></a>
+
+```typescript
+public readonly CreateConversationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateConversation action.
+
+---
+
 ##### `CreateDataQualityJobDefinitionConditionKeys`<sup>Required</sup> <a name="CreateDataQualityJobDefinitionConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateDataQualityJobDefinitionConditionKeys"></a>
 
 ```typescript
@@ -20355,6 +21079,18 @@ Condition keys applicable to the CreateLabelingJob action.
 
 ---
 
+##### `CreateLeaderboardConditionKeys`<sup>Required</sup> <a name="CreateLeaderboardConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateLeaderboardConditionKeys"></a>
+
+```typescript
+public readonly CreateLeaderboardConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateLeaderboard action.
+
+---
+
 ##### `CreateMlflowAppConditionKeys`<sup>Required</sup> <a name="CreateMlflowAppConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateMlflowAppConditionKeys"></a>
 
 ```typescript
@@ -20424,6 +21160,18 @@ public readonly CreateModelExplainabilityJobDefinitionConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateModelExplainabilityJobDefinition action.
+
+---
+
+##### `CreateModelMonitorConfigConditionKeys`<sup>Required</sup> <a name="CreateModelMonitorConfigConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.CreateModelMonitorConfigConditionKeys"></a>
+
+```typescript
+public readonly CreateModelMonitorConfigConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateModelMonitorConfig action.
 
 ---
 
@@ -20775,6 +21523,18 @@ Condition keys applicable to the DeleteApp action.
 
 ---
 
+##### `DeleteConversationConditionKeys`<sup>Required</sup> <a name="DeleteConversationConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.DeleteConversationConditionKeys"></a>
+
+```typescript
+public readonly DeleteConversationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteConversation action.
+
+---
+
 ##### `DeleteSpaceConditionKeys`<sup>Required</sup> <a name="DeleteSpaceConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.DeleteSpaceConditionKeys"></a>
 
 ```typescript
@@ -21111,6 +21871,18 @@ Condition key: sagemaker:InterContainerTrafficEncryption (Bool).
 
 ---
 
+##### `InvokeAgentConditionKeys`<sup>Required</sup> <a name="InvokeAgentConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.InvokeAgentConditionKeys"></a>
+
+```typescript
+public readonly InvokeAgentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the InvokeAgent action.
+
+---
+
 ##### `InvokeEndpointAsyncConditionKeys`<sup>Required</sup> <a name="InvokeEndpointAsyncConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.InvokeEndpointAsyncConditionKeys"></a>
 
 ```typescript
@@ -21411,6 +22183,18 @@ Condition keys applicable to the Search action.
 
 ---
 
+##### `SendTurnActionConditionKeys`<sup>Required</sup> <a name="SendTurnActionConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.SendTurnActionConditionKeys"></a>
+
+```typescript
+public readonly SendTurnActionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the SendTurnAction action.
+
+---
+
 ##### `SERVERLESS_MAX_CONCURRENCY`<sup>Required</sup> <a name="SERVERLESS_MAX_CONCURRENCY" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.SERVERLESS_MAX_CONCURRENCY"></a>
 
 ```typescript
@@ -21456,6 +22240,18 @@ public readonly SPACE_SHARING_TYPE: string;
 - *Type:* string
 
 Condition key: sagemaker:SpaceSharingType (String).
+
+---
+
+##### `StartAgentSessionConditionKeys`<sup>Required</sup> <a name="StartAgentSessionConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.StartAgentSessionConditionKeys"></a>
+
+```typescript
+public readonly StartAgentSessionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the StartAgentSession action.
 
 ---
 
@@ -21531,6 +22327,18 @@ Condition key: sagemaker:UpdatableFeatures (ArrayOfString).
 
 ---
 
+##### `UpdateAgentSessionConditionKeys`<sup>Required</sup> <a name="UpdateAgentSessionConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateAgentSessionConditionKeys"></a>
+
+```typescript
+public readonly UpdateAgentSessionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateAgentSession action.
+
+---
+
 ##### `UpdateClusterConditionKeys`<sup>Required</sup> <a name="UpdateClusterConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateClusterConditionKeys"></a>
 
 ```typescript
@@ -21540,6 +22348,18 @@ public readonly UpdateClusterConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the UpdateCluster action.
+
+---
+
+##### `UpdateConversationConditionKeys`<sup>Required</sup> <a name="UpdateConversationConditionKeys" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.UpdateConversationConditionKeys"></a>
+
+```typescript
+public readonly UpdateConversationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateConversation action.
 
 ---
 
@@ -21760,6 +22580,7 @@ new sagemaker.SageMakerOperations()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.AddAssociation">AddAssociation</a></code> | <code>string[]</code> | IAM actions required for the AddAssociation API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.AddCandidate">AddCandidate</a></code> | <code>string[]</code> | IAM actions required for the AddCandidate API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.AddInferenceGateway">AddInferenceGateway</a></code> | <code>string[]</code> | IAM actions required for the AddInferenceGateway API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.AddTags">AddTags</a></code> | <code>string[]</code> | IAM actions required for the AddTags API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.AssociateTrialComponent">AssociateTrialComponent</a></code> | <code>string[]</code> | IAM actions required for the AssociateTrialComponent API call. |
@@ -21817,6 +22638,7 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateInferenceRouter">CreateInferenceRouter</a></code> | <code>string[]</code> | IAM actions required for the CreateInferenceRouter API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateJob">CreateJob</a></code> | <code>string[]</code> | IAM actions required for the CreateJob API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateLabelingJob">CreateLabelingJob</a></code> | <code>string[]</code> | IAM actions required for the CreateLabelingJob API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateLeaderboard">CreateLeaderboard</a></code> | <code>string[]</code> | IAM actions required for the CreateLeaderboard API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateMlflowApp">CreateMlflowApp</a></code> | <code>string[]</code> | IAM actions required for the CreateMlflowApp API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateMlflowTrackingServer">CreateMlflowTrackingServer</a></code> | <code>string[]</code> | IAM actions required for the CreateMlflowTrackingServer API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModel">CreateModel</a></code> | <code>string[]</code> | IAM actions required for the CreateModel API call. |
@@ -21824,6 +22646,7 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModelCard">CreateModelCard</a></code> | <code>string[]</code> | IAM actions required for the CreateModelCard API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModelCardExportJob">CreateModelCardExportJob</a></code> | <code>string[]</code> | IAM actions required for the CreateModelCardExportJob API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModelExplainabilityJobDefinition">CreateModelExplainabilityJobDefinition</a></code> | <code>string[]</code> | IAM actions required for the CreateModelExplainabilityJobDefinition API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModelMonitorConfig">CreateModelMonitorConfig</a></code> | <code>string[]</code> | IAM actions required for the CreateModelMonitorConfig API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModelPackage">CreateModelPackage</a></code> | <code>string[]</code> | IAM actions required for the CreateModelPackage API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModelPackageGroup">CreateModelPackageGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateModelPackageGroup API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModelQualityJobDefinition">CreateModelQualityJobDefinition</a></code> | <code>string[]</code> | IAM actions required for the CreateModelQualityJobDefinition API call. |
@@ -21860,6 +22683,7 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteAppImageConfig">DeleteAppImageConfig</a></code> | <code>string[]</code> | IAM actions required for the DeleteAppImageConfig API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteArtifact">DeleteArtifact</a></code> | <code>string[]</code> | IAM actions required for the DeleteArtifact API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteAssociation">DeleteAssociation</a></code> | <code>string[]</code> | IAM actions required for the DeleteAssociation API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteCandidate">DeleteCandidate</a></code> | <code>string[]</code> | IAM actions required for the DeleteCandidate API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteCluster">DeleteCluster</a></code> | <code>string[]</code> | IAM actions required for the DeleteCluster API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteClusterExtension">DeleteClusterExtension</a></code> | <code>string[]</code> | IAM actions required for the DeleteClusterExtension API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteClusterSchedulerConfig">DeleteClusterSchedulerConfig</a></code> | <code>string[]</code> | IAM actions required for the DeleteClusterSchedulerConfig API call. |
@@ -21891,12 +22715,14 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteInferenceExperiment">DeleteInferenceExperiment</a></code> | <code>string[]</code> | IAM actions required for the DeleteInferenceExperiment API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteInferenceRouter">DeleteInferenceRouter</a></code> | <code>string[]</code> | IAM actions required for the DeleteInferenceRouter API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteJob">DeleteJob</a></code> | <code>string[]</code> | IAM actions required for the DeleteJob API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteLeaderboard">DeleteLeaderboard</a></code> | <code>string[]</code> | IAM actions required for the DeleteLeaderboard API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteMlflowApp">DeleteMlflowApp</a></code> | <code>string[]</code> | IAM actions required for the DeleteMlflowApp API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteMlflowTrackingServer">DeleteMlflowTrackingServer</a></code> | <code>string[]</code> | IAM actions required for the DeleteMlflowTrackingServer API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModel">DeleteModel</a></code> | <code>string[]</code> | IAM actions required for the DeleteModel API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModelBiasJobDefinition">DeleteModelBiasJobDefinition</a></code> | <code>string[]</code> | IAM actions required for the DeleteModelBiasJobDefinition API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModelCard">DeleteModelCard</a></code> | <code>string[]</code> | IAM actions required for the DeleteModelCard API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModelExplainabilityJobDefinition">DeleteModelExplainabilityJobDefinition</a></code> | <code>string[]</code> | IAM actions required for the DeleteModelExplainabilityJobDefinition API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModelMonitorConfig">DeleteModelMonitorConfig</a></code> | <code>string[]</code> | IAM actions required for the DeleteModelMonitorConfig API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModelPackage">DeleteModelPackage</a></code> | <code>string[]</code> | IAM actions required for the DeleteModelPackage API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModelPackageGroup">DeleteModelPackageGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteModelPackageGroup API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModelPackageGroupPolicy">DeleteModelPackageGroupPolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteModelPackageGroupPolicy API call. |
@@ -22031,6 +22857,7 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListArtifacts">ListArtifacts</a></code> | <code>string[]</code> | IAM actions required for the ListArtifacts API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListAssociations">ListAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListAssociations API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListAutoMLJobs">ListAutoMLJobs</a></code> | <code>string[]</code> | IAM actions required for the ListAutoMLJobs API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListCandidates">ListCandidates</a></code> | <code>string[]</code> | IAM actions required for the ListCandidates API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListCandidatesForAutoMLJob">ListCandidatesForAutoMLJob</a></code> | <code>string[]</code> | IAM actions required for the ListCandidatesForAutoMLJob API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListCapacityReservations">ListCapacityReservations</a></code> | <code>string[]</code> | IAM actions required for the ListCapacityReservations API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListClusterEvents">ListClusterEvents</a></code> | <code>string[]</code> | IAM actions required for the ListClusterEvents API call. |
@@ -22074,6 +22901,7 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListJobSchemaVersions">ListJobSchemaVersions</a></code> | <code>string[]</code> | IAM actions required for the ListJobSchemaVersions API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListLabelingJobs">ListLabelingJobs</a></code> | <code>string[]</code> | IAM actions required for the ListLabelingJobs API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListLabelingJobsForWorkteam">ListLabelingJobsForWorkteam</a></code> | <code>string[]</code> | IAM actions required for the ListLabelingJobsForWorkteam API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListLeaderboards">ListLeaderboards</a></code> | <code>string[]</code> | IAM actions required for the ListLeaderboards API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListLineageGroups">ListLineageGroups</a></code> | <code>string[]</code> | IAM actions required for the ListLineageGroups API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListMlflowApps">ListMlflowApps</a></code> | <code>string[]</code> | IAM actions required for the ListMlflowApps API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListMlflowTrackingServers">ListMlflowTrackingServers</a></code> | <code>string[]</code> | IAM actions required for the ListMlflowTrackingServers API call. |
@@ -22083,6 +22911,8 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelCardVersions">ListModelCardVersions</a></code> | <code>string[]</code> | IAM actions required for the ListModelCardVersions API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelExplainabilityJobDefinitions">ListModelExplainabilityJobDefinitions</a></code> | <code>string[]</code> | IAM actions required for the ListModelExplainabilityJobDefinitions API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelMetadata">ListModelMetadata</a></code> | <code>string[]</code> | IAM actions required for the ListModelMetadata API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelMonitorConfigs">ListModelMonitorConfigs</a></code> | <code>string[]</code> | IAM actions required for the ListModelMonitorConfigs API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelMonitorExecutions">ListModelMonitorExecutions</a></code> | <code>string[]</code> | IAM actions required for the ListModelMonitorExecutions API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelPackageGroups">ListModelPackageGroups</a></code> | <code>string[]</code> | IAM actions required for the ListModelPackageGroups API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelPackages">ListModelPackages</a></code> | <code>string[]</code> | IAM actions required for the ListModelPackages API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelQualityJobDefinitions">ListModelQualityJobDefinitions</a></code> | <code>string[]</code> | IAM actions required for the ListModelQualityJobDefinitions API call. |
@@ -22121,12 +22951,16 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListWorkforces">ListWorkforces</a></code> | <code>string[]</code> | IAM actions required for the ListWorkforces API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListWorkteams">ListWorkteams</a></code> | <code>string[]</code> | IAM actions required for the ListWorkteams API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.MoveClusterNodes">MoveClusterNodes</a></code> | <code>string[]</code> | IAM actions required for the MoveClusterNodes API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetCandidate">opGetCandidate</a></code> | <code>string[]</code> | IAM actions required for the GetCandidate API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetCapacityReservationUsage">opGetCapacityReservationUsage</a></code> | <code>string[]</code> | IAM actions required for the GetCapacityReservationUsage API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetDeployments">opGetDeployments</a></code> | <code>string[]</code> | IAM actions required for the GetDeployments API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetDeviceFleetReport">opGetDeviceFleetReport</a></code> | <code>string[]</code> | IAM actions required for the GetDeviceFleetReport API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetDeviceRegistration">opGetDeviceRegistration</a></code> | <code>string[]</code> | IAM actions required for the GetDeviceRegistration API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetEndpointPolicy">opGetEndpointPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetEndpointPolicy API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetLeaderboard">opGetLeaderboard</a></code> | <code>string[]</code> | IAM actions required for the GetLeaderboard API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetLineageGroupPolicy">opGetLineageGroupPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetLineageGroupPolicy API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetModelMonitorConfig">opGetModelMonitorConfig</a></code> | <code>string[]</code> | IAM actions required for the GetModelMonitorConfig API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetModelMonitorExecution">opGetModelMonitorExecution</a></code> | <code>string[]</code> | IAM actions required for the GetModelMonitorExecution API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetModelPackageGroupPolicy">opGetModelPackageGroupPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetModelPackageGroupPolicy API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetRecord">opGetRecord</a></code> | <code>string[]</code> | IAM actions required for the GetRecord API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetSagemakerServicecatalogPortfolioStatus">opGetSagemakerServicecatalogPortfolioStatus</a></code> | <code>string[]</code> | IAM actions required for the GetSagemakerServicecatalogPortfolioStatus API call. |
@@ -22212,6 +23046,7 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateMlflowApp">UpdateMlflowApp</a></code> | <code>string[]</code> | IAM actions required for the UpdateMlflowApp API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateMlflowTrackingServer">UpdateMlflowTrackingServer</a></code> | <code>string[]</code> | IAM actions required for the UpdateMlflowTrackingServer API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateModelCard">UpdateModelCard</a></code> | <code>string[]</code> | IAM actions required for the UpdateModelCard API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateModelMonitorConfig">UpdateModelMonitorConfig</a></code> | <code>string[]</code> | IAM actions required for the UpdateModelMonitorConfig API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateModelPackage">UpdateModelPackage</a></code> | <code>string[]</code> | IAM actions required for the UpdateModelPackage API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateMonitoringAlert">UpdateMonitoringAlert</a></code> | <code>string[]</code> | IAM actions required for the UpdateMonitoringAlert API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateMonitoringSchedule">UpdateMonitoringSchedule</a></code> | <code>string[]</code> | IAM actions required for the UpdateMonitoringSchedule API call. |
@@ -22243,6 +23078,18 @@ public readonly AddAssociation: string[];
 - *Type:* string[]
 
 IAM actions required for the AddAssociation API call.
+
+---
+
+##### `AddCandidate`<sup>Required</sup> <a name="AddCandidate" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.AddCandidate"></a>
+
+```typescript
+public readonly AddCandidate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AddCandidate API call.
 
 ---
 
@@ -22930,6 +23777,18 @@ IAM actions required for the CreateLabelingJob API call.
 
 ---
 
+##### `CreateLeaderboard`<sup>Required</sup> <a name="CreateLeaderboard" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateLeaderboard"></a>
+
+```typescript
+public readonly CreateLeaderboard: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateLeaderboard API call.
+
+---
+
 ##### `CreateMlflowApp`<sup>Required</sup> <a name="CreateMlflowApp" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateMlflowApp"></a>
 
 ```typescript
@@ -23011,6 +23870,18 @@ public readonly CreateModelExplainabilityJobDefinition: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateModelExplainabilityJobDefinition API call.
+
+---
+
+##### `CreateModelMonitorConfig`<sup>Required</sup> <a name="CreateModelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.CreateModelMonitorConfig"></a>
+
+```typescript
+public readonly CreateModelMonitorConfig: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateModelMonitorConfig API call.
 
 ---
 
@@ -23446,6 +24317,18 @@ IAM actions required for the DeleteAssociation API call.
 
 ---
 
+##### `DeleteCandidate`<sup>Required</sup> <a name="DeleteCandidate" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteCandidate"></a>
+
+```typescript
+public readonly DeleteCandidate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteCandidate API call.
+
+---
+
 ##### `DeleteCluster`<sup>Required</sup> <a name="DeleteCluster" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteCluster"></a>
 
 ```typescript
@@ -23818,6 +24701,18 @@ IAM actions required for the DeleteJob API call.
 
 ---
 
+##### `DeleteLeaderboard`<sup>Required</sup> <a name="DeleteLeaderboard" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteLeaderboard"></a>
+
+```typescript
+public readonly DeleteLeaderboard: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteLeaderboard API call.
+
+---
+
 ##### `DeleteMlflowApp`<sup>Required</sup> <a name="DeleteMlflowApp" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteMlflowApp"></a>
 
 ```typescript
@@ -23887,6 +24782,18 @@ public readonly DeleteModelExplainabilityJobDefinition: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteModelExplainabilityJobDefinition API call.
+
+---
+
+##### `DeleteModelMonitorConfig`<sup>Required</sup> <a name="DeleteModelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.DeleteModelMonitorConfig"></a>
+
+```typescript
+public readonly DeleteModelMonitorConfig: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteModelMonitorConfig API call.
 
 ---
 
@@ -25498,6 +26405,18 @@ IAM actions required for the ListAutoMLJobs API call.
 
 ---
 
+##### `ListCandidates`<sup>Required</sup> <a name="ListCandidates" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListCandidates"></a>
+
+```typescript
+public readonly ListCandidates: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListCandidates API call.
+
+---
+
 ##### `ListCandidatesForAutoMLJob`<sup>Required</sup> <a name="ListCandidatesForAutoMLJob" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListCandidatesForAutoMLJob"></a>
 
 ```typescript
@@ -26014,6 +26933,18 @@ IAM actions required for the ListLabelingJobsForWorkteam API call.
 
 ---
 
+##### `ListLeaderboards`<sup>Required</sup> <a name="ListLeaderboards" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListLeaderboards"></a>
+
+```typescript
+public readonly ListLeaderboards: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListLeaderboards API call.
+
+---
+
 ##### `ListLineageGroups`<sup>Required</sup> <a name="ListLineageGroups" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListLineageGroups"></a>
 
 ```typescript
@@ -26119,6 +27050,30 @@ public readonly ListModelMetadata: string[];
 - *Type:* string[]
 
 IAM actions required for the ListModelMetadata API call.
+
+---
+
+##### `ListModelMonitorConfigs`<sup>Required</sup> <a name="ListModelMonitorConfigs" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelMonitorConfigs"></a>
+
+```typescript
+public readonly ListModelMonitorConfigs: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListModelMonitorConfigs API call.
+
+---
+
+##### `ListModelMonitorExecutions`<sup>Required</sup> <a name="ListModelMonitorExecutions" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.ListModelMonitorExecutions"></a>
+
+```typescript
+public readonly ListModelMonitorExecutions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListModelMonitorExecutions API call.
 
 ---
 
@@ -26578,6 +27533,18 @@ IAM actions required for the MoveClusterNodes API call.
 
 ---
 
+##### `opGetCandidate`<sup>Required</sup> <a name="opGetCandidate" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetCandidate"></a>
+
+```typescript
+public readonly opGetCandidate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetCandidate API call.
+
+---
+
 ##### `opGetCapacityReservationUsage`<sup>Required</sup> <a name="opGetCapacityReservationUsage" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetCapacityReservationUsage"></a>
 
 ```typescript
@@ -26638,6 +27605,18 @@ IAM actions required for the GetEndpointPolicy API call.
 
 ---
 
+##### `opGetLeaderboard`<sup>Required</sup> <a name="opGetLeaderboard" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetLeaderboard"></a>
+
+```typescript
+public readonly opGetLeaderboard: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetLeaderboard API call.
+
+---
+
 ##### `opGetLineageGroupPolicy`<sup>Required</sup> <a name="opGetLineageGroupPolicy" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetLineageGroupPolicy"></a>
 
 ```typescript
@@ -26647,6 +27626,30 @@ public readonly opGetLineageGroupPolicy: string[];
 - *Type:* string[]
 
 IAM actions required for the GetLineageGroupPolicy API call.
+
+---
+
+##### `opGetModelMonitorConfig`<sup>Required</sup> <a name="opGetModelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetModelMonitorConfig"></a>
+
+```typescript
+public readonly opGetModelMonitorConfig: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetModelMonitorConfig API call.
+
+---
+
+##### `opGetModelMonitorExecution`<sup>Required</sup> <a name="opGetModelMonitorExecution" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.opGetModelMonitorExecution"></a>
+
+```typescript
+public readonly opGetModelMonitorExecution: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetModelMonitorExecution API call.
 
 ---
 
@@ -27670,6 +28673,18 @@ IAM actions required for the UpdateModelCard API call.
 
 ---
 
+##### `UpdateModelMonitorConfig`<sup>Required</sup> <a name="UpdateModelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateModelMonitorConfig"></a>
+
+```typescript
+public readonly UpdateModelMonitorConfig: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateModelMonitorConfig API call.
+
+---
+
 ##### `UpdateModelPackage`<sup>Required</sup> <a name="UpdateModelPackage" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateModelPackage"></a>
 
 ```typescript
@@ -28004,6 +29019,7 @@ new sagemaker.SageMakerResources()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidInferenceRouterArn">isValidInferenceRouterArn</a></code> | Validates whether a string is a valid ARN for the inference-router resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidJobArn">isValidJobArn</a></code> | Validates whether a string is a valid ARN for the job resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidLabelingJobArn">isValidLabelingJobArn</a></code> | Validates whether a string is a valid ARN for the labeling-job resource. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidLeaderboardArn">isValidLeaderboardArn</a></code> | Validates whether a string is a valid ARN for the leaderboard resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidLineageGroupArn">isValidLineageGroupArn</a></code> | Validates whether a string is a valid ARN for the lineage-group resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidMlflowAppArn">isValidMlflowAppArn</a></code> | Validates whether a string is a valid ARN for the mlflow-app resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidMlflowTrackingServerArn">isValidMlflowTrackingServerArn</a></code> | Validates whether a string is a valid ARN for the mlflow-tracking-server resource. |
@@ -28012,6 +29028,7 @@ new sagemaker.SageMakerResources()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelCardArn">isValidModelCardArn</a></code> | Validates whether a string is a valid ARN for the model-card resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelCardExportJobArn">isValidModelCardExportJobArn</a></code> | Validates whether a string is a valid ARN for the model-card-export-job resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelExplainabilityJobDefinitionArn">isValidModelExplainabilityJobDefinitionArn</a></code> | Validates whether a string is a valid ARN for the model-explainability-job-definition resource. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelMonitorConfigArn">isValidModelMonitorConfigArn</a></code> | Validates whether a string is a valid ARN for the model-monitor-config resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelPackageArn">isValidModelPackageArn</a></code> | Validates whether a string is a valid ARN for the model-package resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelPackageGroupArn">isValidModelPackageGroupArn</a></code> | Validates whether a string is a valid ARN for the model-package-group resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelQualityJobDefinitionArn">isValidModelQualityJobDefinitionArn</a></code> | Validates whether a string is a valid ARN for the model-quality-job-definition resource. |
@@ -28041,6 +29058,7 @@ new sagemaker.SageMakerResources()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.isValidWorkteamArn">isValidWorkteamArn</a></code> | Validates whether a string is a valid ARN for the workteam resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.job">job</a></code> | Builds an ARN for the job resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.labelingJob">labelingJob</a></code> | Builds an ARN for the labeling-job resource. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.leaderboard">leaderboard</a></code> | Builds an ARN for the leaderboard resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.lineageGroup">lineageGroup</a></code> | Builds an ARN for the lineage-group resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.mlflowApp">mlflowApp</a></code> | Builds an ARN for the mlflow-app resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.mlflowTrackingServer">mlflowTrackingServer</a></code> | Builds an ARN for the mlflow-tracking-server resource. |
@@ -28049,6 +29067,7 @@ new sagemaker.SageMakerResources()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.modelCard">modelCard</a></code> | Builds an ARN for the model-card resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.modelCardExportJob">modelCardExportJob</a></code> | Builds an ARN for the model-card-export-job resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.modelExplainabilityJobDefinition">modelExplainabilityJobDefinition</a></code> | Builds an ARN for the model-explainability-job-definition resource. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.modelMonitorConfig">modelMonitorConfig</a></code> | Builds an ARN for the model-monitor-config resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.modelPackage">modelPackage</a></code> | Builds an ARN for the model-package resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.modelPackageGroup">modelPackageGroup</a></code> | Builds an ARN for the model-package-group resource. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.modelQualityJobDefinition">modelQualityJobDefinition</a></code> | Builds an ARN for the model-quality-job-definition resource. |
@@ -28100,6 +29119,7 @@ new sagemaker.SageMakerResources()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseInferenceRouterArn">parseInferenceRouterArn</a></code> | Parses a inference-router ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseJobArn">parseJobArn</a></code> | Parses a job ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseLabelingJobArn">parseLabelingJobArn</a></code> | Parses a labeling-job ARN into its components. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseLeaderboardArn">parseLeaderboardArn</a></code> | Parses a leaderboard ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseLineageGroupArn">parseLineageGroupArn</a></code> | Parses a lineage-group ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseMlflowAppArn">parseMlflowAppArn</a></code> | Parses a mlflow-app ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseMlflowTrackingServerArn">parseMlflowTrackingServerArn</a></code> | Parses a mlflow-tracking-server ARN into its components. |
@@ -28108,6 +29128,7 @@ new sagemaker.SageMakerResources()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseModelCardArn">parseModelCardArn</a></code> | Parses a model-card ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseModelCardExportJobArn">parseModelCardExportJobArn</a></code> | Parses a model-card-export-job ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseModelExplainabilityJobDefinitionArn">parseModelExplainabilityJobDefinitionArn</a></code> | Parses a model-explainability-job-definition ARN into its components. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseModelMonitorConfigArn">parseModelMonitorConfigArn</a></code> | Parses a model-monitor-config ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseModelPackageArn">parseModelPackageArn</a></code> | Parses a model-package ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseModelPackageGroupArn">parseModelPackageGroupArn</a></code> | Parses a model-package-group ARN into its components. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerResources.parseModelQualityJobDefinitionArn">parseModelQualityJobDefinitionArn</a></code> | Parses a model-quality-job-definition ARN into its components. |
@@ -29501,6 +30522,22 @@ Validates whether a string is a valid ARN for the labeling-job resource.
 
 ---
 
+##### `isValidLeaderboardArn` <a name="isValidLeaderboardArn" id="@cdk_utils/iam.sagemaker.SageMakerResources.isValidLeaderboardArn"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+sagemaker.SageMakerResources.isValidLeaderboardArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the leaderboard resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.sagemaker.SageMakerResources.isValidLeaderboardArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `isValidLineageGroupArn` <a name="isValidLineageGroupArn" id="@cdk_utils/iam.sagemaker.SageMakerResources.isValidLineageGroupArn"></a>
 
 ```typescript
@@ -29624,6 +30661,22 @@ sagemaker.SageMakerResources.isValidModelExplainabilityJobDefinitionArn(arn: str
 Validates whether a string is a valid ARN for the model-explainability-job-definition resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelExplainabilityJobDefinitionArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidModelMonitorConfigArn` <a name="isValidModelMonitorConfigArn" id="@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelMonitorConfigArn"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+sagemaker.SageMakerResources.isValidModelMonitorConfigArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the model-monitor-config resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.sagemaker.SageMakerResources.isValidModelMonitorConfigArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -30093,6 +31146,22 @@ Builds an ARN for the labeling-job resource.
 
 ---
 
+##### `leaderboard` <a name="leaderboard" id="@cdk_utils/iam.sagemaker.SageMakerResources.leaderboard"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+sagemaker.SageMakerResources.leaderboard(props: SageMakerLeaderboardArnProps)
+```
+
+Builds an ARN for the leaderboard resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.sagemaker.SageMakerResources.leaderboard.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.sagemaker.SageMakerLeaderboardArnProps">SageMakerLeaderboardArnProps</a>
+
+---
+
 ##### `lineageGroup` <a name="lineageGroup" id="@cdk_utils/iam.sagemaker.SageMakerResources.lineageGroup"></a>
 
 ```typescript
@@ -30218,6 +31287,22 @@ Builds an ARN for the model-explainability-job-definition resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.sagemaker.SageMakerResources.modelExplainabilityJobDefinition.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.sagemaker.SageMakerModelExplainabilityJobDefinitionArnProps">SageMakerModelExplainabilityJobDefinitionArnProps</a>
+
+---
+
+##### `modelMonitorConfig` <a name="modelMonitorConfig" id="@cdk_utils/iam.sagemaker.SageMakerResources.modelMonitorConfig"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+sagemaker.SageMakerResources.modelMonitorConfig(props: SageMakerModelMonitorConfigArnProps)
+```
+
+Builds an ARN for the model-monitor-config resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.sagemaker.SageMakerResources.modelMonitorConfig.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.sagemaker.SageMakerModelMonitorConfigArnProps">SageMakerModelMonitorConfigArnProps</a>
 
 ---
 
@@ -31037,6 +32122,22 @@ Parses a labeling-job ARN into its components.
 
 ---
 
+##### `parseLeaderboardArn` <a name="parseLeaderboardArn" id="@cdk_utils/iam.sagemaker.SageMakerResources.parseLeaderboardArn"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+sagemaker.SageMakerResources.parseLeaderboardArn(arn: string)
+```
+
+Parses a leaderboard ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.sagemaker.SageMakerResources.parseLeaderboardArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseLineageGroupArn` <a name="parseLineageGroupArn" id="@cdk_utils/iam.sagemaker.SageMakerResources.parseLineageGroupArn"></a>
 
 ```typescript
@@ -31160,6 +32261,22 @@ sagemaker.SageMakerResources.parseModelExplainabilityJobDefinitionArn(arn: strin
 Parses a model-explainability-job-definition ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.sagemaker.SageMakerResources.parseModelExplainabilityJobDefinitionArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseModelMonitorConfigArn` <a name="parseModelMonitorConfigArn" id="@cdk_utils/iam.sagemaker.SageMakerResources.parseModelMonitorConfigArn"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+sagemaker.SageMakerResources.parseModelMonitorConfigArn(arn: string)
+```
+
+Parses a model-monitor-config ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.sagemaker.SageMakerResources.parseModelMonitorConfigArn.parameter.arn"></a>
 
 - *Type:* string
 

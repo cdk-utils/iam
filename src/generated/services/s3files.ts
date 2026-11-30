@@ -22,6 +22,8 @@ export class S3filesActions {
 	static readonly CreateAccessPoint = "s3files:CreateAccessPoint";
 	/** [Write] s3files:CreateFileSystem */
 	static readonly CreateFileSystem = "s3files:CreateFileSystem";
+	/** [Read] s3files:CreateMountSession */
+	static readonly CreateMountSession = "s3files:CreateMountSession";
 	/** [Write] s3files:CreateMountTarget */
 	static readonly CreateMountTarget = "s3files:CreateMountTarget";
 	/** [Write] s3files:DeleteAccessPoint */
@@ -66,6 +68,7 @@ export class S3filesActions {
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
 		S3filesActions.ClientMount,
+		S3filesActions.CreateMountSession,
 		S3filesActions.actionGetAccessPoint,
 		S3filesActions.actionGetFileSystem,
 		S3filesActions.actionGetFileSystemPolicy,
@@ -252,6 +255,11 @@ export class S3filesOperations {
 		"iam:PassRole",
 		"s3files:TagResource",
 	];
+	/** IAM actions required for the CreateMountSession API call. */
+	static readonly CreateMountSession: string[] = [
+		"s3files:ClientMount",
+		"s3files:CreateMountSession",
+	];
 	/** IAM actions required for the CreateMountTarget API call. */
 	static readonly CreateMountTarget: string[] = ["s3files:CreateMountTarget"];
 	/** IAM actions required for the DeleteAccessPoint API call. */
@@ -311,14 +319,20 @@ export class S3filesConditions {
 	/** Condition keys applicable to the ClientMount action. */
 	static readonly ClientMountConditionKeys: string[] = [
 		"s3files:AccessPointArn",
+		"s3files:AccessedViaMountTarget",
+		"s3files:AccessedViaRegionalEndpoint",
 	];
 	/** Condition keys applicable to the ClientRootAccess action. */
 	static readonly ClientRootAccessConditionKeys: string[] = [
 		"s3files:AccessPointArn",
+		"s3files:AccessedViaMountTarget",
+		"s3files:AccessedViaRegionalEndpoint",
 	];
 	/** Condition keys applicable to the ClientWrite action. */
 	static readonly ClientWriteConditionKeys: string[] = [
 		"s3files:AccessPointArn",
+		"s3files:AccessedViaMountTarget",
+		"s3files:AccessedViaRegionalEndpoint",
 	];
 	/** Condition keys applicable to the CreateAccessPoint action. */
 	static readonly CreateAccessPointConditionKeys: string[] = [
@@ -347,6 +361,11 @@ export class S3filesConditions {
 	static readonly AWS_TAG_KEYS = "aws:TagKeys";
 	/** Condition key: s3files:AccessPointArn (ARN) */
 	static readonly ACCESS_POINT_ARN = "s3files:AccessPointArn";
+	/** Condition key: s3files:AccessedViaMountTarget (Bool) */
+	static readonly ACCESSED_VIA_MOUNT_TARGET = "s3files:AccessedViaMountTarget";
+	/** Condition key: s3files:AccessedViaRegionalEndpoint (Bool) */
+	static readonly ACCESSED_VIA_REGIONAL_ENDPOINT =
+		"s3files:AccessedViaRegionalEndpoint";
 	/** Condition key: s3files:CreateAction (String) */
 	static readonly CREATE_ACTION = "s3files:CreateAction";
 
@@ -376,6 +395,24 @@ export class S3filesConditions {
 	 */
 	static accessPointARN(value: string): Record<string, Record<string, string>> {
 		return { ArnEquals: { "s3files:AccessPointArn": value } };
+	}
+
+	/**
+	 * Generates a condition block for `s3files:AccessedViaMountTarget`.
+	 */
+	static accessedViaMountTarget(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "s3files:AccessedViaMountTarget": value } };
+	}
+
+	/**
+	 * Generates a condition block for `s3files:AccessedViaRegionalEndpoint`.
+	 */
+	static accessedViaRegionalEndpoint(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "s3files:AccessedViaRegionalEndpoint": value } };
 	}
 
 	/**

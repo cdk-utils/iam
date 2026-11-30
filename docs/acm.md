@@ -676,6 +676,8 @@ new acm.ACMActions()
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.actionGetAccountConfiguration">actionGetAccountConfiguration</a></code> | <code>string</code> | [Read] acm:GetAccountConfiguration. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.actionGetAcmeExternalAccountBindingCredentials">actionGetAcmeExternalAccountBindingCredentials</a></code> | <code>string</code> | [Read] acm:GetAcmeExternalAccountBindingCredentials. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.actionGetCertificate">actionGetCertificate</a></code> | <code>string</code> | [Read] acm:GetCertificate. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.actionGetInventoryConfiguration">actionGetInventoryConfiguration</a></code> | <code>string</code> | [Read] acm:GetInventoryConfiguration. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.actionGetInventoryInsights">actionGetInventoryInsights</a></code> | <code>string</code> | [Read] acm:GetInventoryInsights. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.AddTagsToCertificate">AddTagsToCertificate</a></code> | <code>string</code> | [Tagging] acm:AddTagsToCertificate. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
@@ -690,6 +692,8 @@ new acm.ACMActions()
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.DeleteAcmeEndpoint">DeleteAcmeEndpoint</a></code> | <code>string</code> | [Write] acm:DeleteAcmeEndpoint. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.DeleteAcmeExternalAccountBinding">DeleteAcmeExternalAccountBinding</a></code> | <code>string</code> | [Write] acm:DeleteAcmeExternalAccountBinding. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.DeleteCertificate">DeleteCertificate</a></code> | <code>string</code> | [Write] acm:DeleteCertificate. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.DeleteMemberCertificate">DeleteMemberCertificate</a></code> | <code>string</code> | [Write] acm:DeleteMemberCertificate. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.DeleteMemberCertificateAuthority">DeleteMemberCertificateAuthority</a></code> | <code>string</code> | [Write] acm:DeleteMemberCertificateAuthority. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.DescribeAcmeAccount">DescribeAcmeAccount</a></code> | <code>string</code> | [Read] acm:DescribeAcmeAccount. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.DescribeAcmeDomainValidation">DescribeAcmeDomainValidation</a></code> | <code>string</code> | [Read] acm:DescribeAcmeDomainValidation. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.DescribeAcmeEndpoint">DescribeAcmeEndpoint</a></code> | <code>string</code> | [Read] acm:DescribeAcmeEndpoint. |
@@ -703,17 +707,26 @@ new acm.ACMActions()
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ListAcmeExternalAccountBindings">ListAcmeExternalAccountBindings</a></code> | <code>string</code> | [List] acm:ListAcmeExternalAccountBindings. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ListCertificateDomainValidations">ListCertificateDomainValidations</a></code> | <code>string</code> | [List] acm:ListCertificateDomainValidations. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ListCertificates">ListCertificates</a></code> | <code>string</code> | [List] acm:ListCertificates. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ListInventoryFindings">ListInventoryFindings</a></code> | <code>string</code> | [Read] acm:ListInventoryFindings. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ListInventoryRelatedResources">ListInventoryRelatedResources</a></code> | <code>string</code> | [List] acm:ListInventoryRelatedResources. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ListInventoryUsages">ListInventoryUsages</a></code> | <code>string</code> | [List] acm:ListInventoryUsages. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ListTagsForCertificate">ListTagsForCertificate</a></code> | <code>string</code> | [Read] acm:ListTagsForCertificate. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] acm:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.PutAccountConfiguration">PutAccountConfiguration</a></code> | <code>string</code> | [Write] acm:PutAccountConfiguration. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.PutInventoryConfiguration">PutInventoryConfiguration</a></code> | <code>string</code> | [Write] acm:PutInventoryConfiguration. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RemoveTagsFromCertificate">RemoveTagsFromCertificate</a></code> | <code>string</code> | [Tagging] acm:RemoveTagsFromCertificate. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RenewCertificate">RenewCertificate</a></code> | <code>string</code> | [Write] acm:RenewCertificate. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RenewMemberCertificate">RenewMemberCertificate</a></code> | <code>string</code> | [Write] acm:RenewMemberCertificate. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RequestCertificate">RequestCertificate</a></code> | <code>string</code> | [Write] acm:RequestCertificate. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.ResendValidationEmail">ResendValidationEmail</a></code> | <code>string</code> | [Write] acm:ResendValidationEmail. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RestoreMemberCertificateAuthority">RestoreMemberCertificateAuthority</a></code> | <code>string</code> | [Write] acm:RestoreMemberCertificateAuthority. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RevokeAcmeAccount">RevokeAcmeAccount</a></code> | <code>string</code> | [Write] acm:RevokeAcmeAccount. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RevokeAcmeExternalAccountBinding">RevokeAcmeExternalAccountBinding</a></code> | <code>string</code> | [Write] acm:RevokeAcmeExternalAccountBinding. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RevokeCertificate">RevokeCertificate</a></code> | <code>string</code> | [Write] acm:RevokeCertificate. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RevokeMemberCertificate">RevokeMemberCertificate</a></code> | <code>string</code> | [Write] acm:RevokeMemberCertificate. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.RevokeMemberIssuedCertificate">RevokeMemberIssuedCertificate</a></code> | <code>string</code> | [Write] acm:RevokeMemberIssuedCertificate. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.SearchCertificates">SearchCertificates</a></code> | <code>string</code> | [List] acm:SearchCertificates. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.SearchInventory">SearchInventory</a></code> | <code>string</code> | [List] acm:SearchInventory. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] acm:TagResource. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] acm:UntagResource. |
@@ -721,6 +734,8 @@ new acm.ACMActions()
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.UpdateAcmeEndpoint">UpdateAcmeEndpoint</a></code> | <code>string</code> | [Write] acm:UpdateAcmeEndpoint. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.UpdateCertificate">UpdateCertificate</a></code> | <code>string</code> | [Write] acm:UpdateCertificate. |
 | <code><a href="#@cdk_utils/iam.acm.ACMActions.property.UpdateCertificateOptions">UpdateCertificateOptions</a></code> | <code>string</code> | [Write] acm:UpdateCertificateOptions. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.UpdateMemberCertificateAuthority">UpdateMemberCertificateAuthority</a></code> | <code>string</code> | [Write] acm:UpdateMemberCertificateAuthority. |
+| <code><a href="#@cdk_utils/iam.acm.ACMActions.property.UpdateMemberCertificateOptions">UpdateMemberCertificateOptions</a></code> | <code>string</code> | [Write] acm:UpdateMemberCertificateOptions. |
 
 ---
 
@@ -757,6 +772,30 @@ public readonly actionGetCertificate: string;
 - *Type:* string
 
 [Read] acm:GetCertificate.
+
+---
+
+##### `actionGetInventoryConfiguration`<sup>Required</sup> <a name="actionGetInventoryConfiguration" id="@cdk_utils/iam.acm.ACMActions.property.actionGetInventoryConfiguration"></a>
+
+```typescript
+public readonly actionGetInventoryConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] acm:GetInventoryConfiguration.
+
+---
+
+##### `actionGetInventoryInsights`<sup>Required</sup> <a name="actionGetInventoryInsights" id="@cdk_utils/iam.acm.ACMActions.property.actionGetInventoryInsights"></a>
+
+```typescript
+public readonly actionGetInventoryInsights: string;
+```
+
+- *Type:* string
+
+[Read] acm:GetInventoryInsights.
 
 ---
 
@@ -928,6 +967,30 @@ public readonly DeleteCertificate: string;
 
 ---
 
+##### `DeleteMemberCertificate`<sup>Required</sup> <a name="DeleteMemberCertificate" id="@cdk_utils/iam.acm.ACMActions.property.DeleteMemberCertificate"></a>
+
+```typescript
+public readonly DeleteMemberCertificate: string;
+```
+
+- *Type:* string
+
+[Write] acm:DeleteMemberCertificate.
+
+---
+
+##### `DeleteMemberCertificateAuthority`<sup>Required</sup> <a name="DeleteMemberCertificateAuthority" id="@cdk_utils/iam.acm.ACMActions.property.DeleteMemberCertificateAuthority"></a>
+
+```typescript
+public readonly DeleteMemberCertificateAuthority: string;
+```
+
+- *Type:* string
+
+[Write] acm:DeleteMemberCertificateAuthority.
+
+---
+
 ##### `DescribeAcmeAccount`<sup>Required</sup> <a name="DescribeAcmeAccount" id="@cdk_utils/iam.acm.ACMActions.property.DescribeAcmeAccount"></a>
 
 ```typescript
@@ -1084,6 +1147,42 @@ public readonly ListCertificates: string;
 
 ---
 
+##### `ListInventoryFindings`<sup>Required</sup> <a name="ListInventoryFindings" id="@cdk_utils/iam.acm.ACMActions.property.ListInventoryFindings"></a>
+
+```typescript
+public readonly ListInventoryFindings: string;
+```
+
+- *Type:* string
+
+[Read] acm:ListInventoryFindings.
+
+---
+
+##### `ListInventoryRelatedResources`<sup>Required</sup> <a name="ListInventoryRelatedResources" id="@cdk_utils/iam.acm.ACMActions.property.ListInventoryRelatedResources"></a>
+
+```typescript
+public readonly ListInventoryRelatedResources: string;
+```
+
+- *Type:* string
+
+[List] acm:ListInventoryRelatedResources.
+
+---
+
+##### `ListInventoryUsages`<sup>Required</sup> <a name="ListInventoryUsages" id="@cdk_utils/iam.acm.ACMActions.property.ListInventoryUsages"></a>
+
+```typescript
+public readonly ListInventoryUsages: string;
+```
+
+- *Type:* string
+
+[List] acm:ListInventoryUsages.
+
+---
+
 ##### `ListTagsForCertificate`<sup>Required</sup> <a name="ListTagsForCertificate" id="@cdk_utils/iam.acm.ACMActions.property.ListTagsForCertificate"></a>
 
 ```typescript
@@ -1120,6 +1219,18 @@ public readonly PutAccountConfiguration: string;
 
 ---
 
+##### `PutInventoryConfiguration`<sup>Required</sup> <a name="PutInventoryConfiguration" id="@cdk_utils/iam.acm.ACMActions.property.PutInventoryConfiguration"></a>
+
+```typescript
+public readonly PutInventoryConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] acm:PutInventoryConfiguration.
+
+---
+
 ##### `RemoveTagsFromCertificate`<sup>Required</sup> <a name="RemoveTagsFromCertificate" id="@cdk_utils/iam.acm.ACMActions.property.RemoveTagsFromCertificate"></a>
 
 ```typescript
@@ -1144,6 +1255,18 @@ public readonly RenewCertificate: string;
 
 ---
 
+##### `RenewMemberCertificate`<sup>Required</sup> <a name="RenewMemberCertificate" id="@cdk_utils/iam.acm.ACMActions.property.RenewMemberCertificate"></a>
+
+```typescript
+public readonly RenewMemberCertificate: string;
+```
+
+- *Type:* string
+
+[Write] acm:RenewMemberCertificate.
+
+---
+
 ##### `RequestCertificate`<sup>Required</sup> <a name="RequestCertificate" id="@cdk_utils/iam.acm.ACMActions.property.RequestCertificate"></a>
 
 ```typescript
@@ -1165,6 +1288,18 @@ public readonly ResendValidationEmail: string;
 - *Type:* string
 
 [Write] acm:ResendValidationEmail.
+
+---
+
+##### `RestoreMemberCertificateAuthority`<sup>Required</sup> <a name="RestoreMemberCertificateAuthority" id="@cdk_utils/iam.acm.ACMActions.property.RestoreMemberCertificateAuthority"></a>
+
+```typescript
+public readonly RestoreMemberCertificateAuthority: string;
+```
+
+- *Type:* string
+
+[Write] acm:RestoreMemberCertificateAuthority.
 
 ---
 
@@ -1204,6 +1339,30 @@ public readonly RevokeCertificate: string;
 
 ---
 
+##### `RevokeMemberCertificate`<sup>Required</sup> <a name="RevokeMemberCertificate" id="@cdk_utils/iam.acm.ACMActions.property.RevokeMemberCertificate"></a>
+
+```typescript
+public readonly RevokeMemberCertificate: string;
+```
+
+- *Type:* string
+
+[Write] acm:RevokeMemberCertificate.
+
+---
+
+##### `RevokeMemberIssuedCertificate`<sup>Required</sup> <a name="RevokeMemberIssuedCertificate" id="@cdk_utils/iam.acm.ACMActions.property.RevokeMemberIssuedCertificate"></a>
+
+```typescript
+public readonly RevokeMemberIssuedCertificate: string;
+```
+
+- *Type:* string
+
+[Write] acm:RevokeMemberIssuedCertificate.
+
+---
+
 ##### `SearchCertificates`<sup>Required</sup> <a name="SearchCertificates" id="@cdk_utils/iam.acm.ACMActions.property.SearchCertificates"></a>
 
 ```typescript
@@ -1213,6 +1372,18 @@ public readonly SearchCertificates: string;
 - *Type:* string
 
 [List] acm:SearchCertificates.
+
+---
+
+##### `SearchInventory`<sup>Required</sup> <a name="SearchInventory" id="@cdk_utils/iam.acm.ACMActions.property.SearchInventory"></a>
+
+```typescript
+public readonly SearchInventory: string;
+```
+
+- *Type:* string
+
+[List] acm:SearchInventory.
 
 ---
 
@@ -1300,6 +1471,30 @@ public readonly UpdateCertificateOptions: string;
 
 ---
 
+##### `UpdateMemberCertificateAuthority`<sup>Required</sup> <a name="UpdateMemberCertificateAuthority" id="@cdk_utils/iam.acm.ACMActions.property.UpdateMemberCertificateAuthority"></a>
+
+```typescript
+public readonly UpdateMemberCertificateAuthority: string;
+```
+
+- *Type:* string
+
+[Write] acm:UpdateMemberCertificateAuthority.
+
+---
+
+##### `UpdateMemberCertificateOptions`<sup>Required</sup> <a name="UpdateMemberCertificateOptions" id="@cdk_utils/iam.acm.ACMActions.property.UpdateMemberCertificateOptions"></a>
+
+```typescript
+public readonly UpdateMemberCertificateOptions: string;
+```
+
+- *Type:* string
+
+[Write] acm:UpdateMemberCertificateOptions.
+
+---
+
 ### ACMConditions <a name="ACMConditions" id="@cdk_utils/iam.acm.ACMConditions"></a>
 
 Condition key constants and builders for acm.
@@ -1328,6 +1523,9 @@ new acm.ACMConditions()
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.domainNames">domainNames</a></code> | Generates a condition block for `acm:DomainNames`. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.export">export</a></code> | Generates a condition block for `acm:Export`. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.keyAlgorithm">keyAlgorithm</a></code> | Generates a condition block for `acm:KeyAlgorithm`. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.memberAccountId">memberAccountId</a></code> | Generates a condition block for `acm:MemberAccountId`. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.memberRegion">memberRegion</a></code> | Generates a condition block for `acm:MemberRegion`. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.memberResourceARN">memberResourceARN</a></code> | Generates a condition block for `acm:MemberResourceArn`. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.resourceTag">resourceTag</a></code> | Generates a condition block for `aws:ResourceTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
@@ -1431,6 +1629,54 @@ Generates a condition block for `acm:KeyAlgorithm`.
 
 ---
 
+##### `memberAccountId` <a name="memberAccountId" id="@cdk_utils/iam.acm.ACMConditions.memberAccountId"></a>
+
+```typescript
+import { acm } from '@cdk_utils/iam'
+
+acm.ACMConditions.memberAccountId(value: string)
+```
+
+Generates a condition block for `acm:MemberAccountId`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.acm.ACMConditions.memberAccountId.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `memberRegion` <a name="memberRegion" id="@cdk_utils/iam.acm.ACMConditions.memberRegion"></a>
+
+```typescript
+import { acm } from '@cdk_utils/iam'
+
+acm.ACMConditions.memberRegion(value: string)
+```
+
+Generates a condition block for `acm:MemberRegion`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.acm.ACMConditions.memberRegion.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `memberResourceARN` <a name="memberResourceARN" id="@cdk_utils/iam.acm.ACMConditions.memberResourceARN"></a>
+
+```typescript
+import { acm } from '@cdk_utils/iam'
+
+acm.ACMConditions.memberResourceARN(value: string)
+```
+
+Generates a condition block for `acm:MemberResourceArn`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.acm.ACMConditions.memberResourceARN.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 ##### `requestTag` <a name="requestTag" id="@cdk_utils/iam.acm.ACMConditions.requestTag"></a>
 
 ```typescript
@@ -1511,18 +1757,29 @@ Generates a condition block for `acm:ValidationMethod`.
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.CreateAcmeEndpointConditionKeys">CreateAcmeEndpointConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAcmeEndpoint action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.CreateAcmeExternalAccountBindingConditionKeys">CreateAcmeExternalAccountBindingConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAcmeExternalAccountBinding action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.DeleteCertificateConditionKeys">DeleteCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteCertificate action. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.DeleteMemberCertificateAuthorityConditionKeys">DeleteMemberCertificateAuthorityConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteMemberCertificateAuthority action. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.DeleteMemberCertificateConditionKeys">DeleteMemberCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteMemberCertificate action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.DOMAIN_NAMES">DOMAIN_NAMES</a></code> | <code>string</code> | Condition key: acm:DomainNames (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.EXPORT">EXPORT</a></code> | <code>string</code> | Condition key: acm:Export (String). |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.ExportCertificateConditionKeys">ExportCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ExportCertificate action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.ImportCertificateConditionKeys">ImportCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ImportCertificate action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.KEY_ALGORITHM">KEY_ALGORITHM</a></code> | <code>string</code> | Condition key: acm:KeyAlgorithm (String). |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.MEMBER_ACCOUNT_ID">MEMBER_ACCOUNT_ID</a></code> | <code>string</code> | Condition key: acm:MemberAccountId (String). |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.MEMBER_REGION">MEMBER_REGION</a></code> | <code>string</code> | Condition key: acm:MemberRegion (String). |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.MEMBER_RESOURCE_ARN">MEMBER_RESOURCE_ARN</a></code> | <code>string</code> | Condition key: acm:MemberResourceArn (ARN). |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.RemoveTagsFromCertificateConditionKeys">RemoveTagsFromCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RemoveTagsFromCertificate action. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.RenewMemberCertificateConditionKeys">RenewMemberCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RenewMemberCertificate action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.RequestCertificateConditionKeys">RequestCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RequestCertificate action. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.RestoreMemberCertificateAuthorityConditionKeys">RestoreMemberCertificateAuthorityConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RestoreMemberCertificateAuthority action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.RevokeCertificateConditionKeys">RevokeCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RevokeCertificate action. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.RevokeMemberCertificateConditionKeys">RevokeMemberCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RevokeMemberCertificate action. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.RevokeMemberIssuedCertificateConditionKeys">RevokeMemberIssuedCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RevokeMemberIssuedCertificate action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.UpdateCertificateConditionKeys">UpdateCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateCertificate action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.UpdateCertificateOptionsConditionKeys">UpdateCertificateOptionsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateCertificateOptions action. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.UpdateMemberCertificateAuthorityConditionKeys">UpdateMemberCertificateAuthorityConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateMemberCertificateAuthority action. |
+| <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.UpdateMemberCertificateOptionsConditionKeys">UpdateMemberCertificateOptionsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateMemberCertificateOptions action. |
 | <code><a href="#@cdk_utils/iam.acm.ACMConditions.property.VALIDATION_METHOD">VALIDATION_METHOD</a></code> | <code>string</code> | Condition key: acm:ValidationMethod (String). |
 
 ---
@@ -1659,6 +1916,30 @@ Condition keys applicable to the DeleteCertificate action.
 
 ---
 
+##### `DeleteMemberCertificateAuthorityConditionKeys`<sup>Required</sup> <a name="DeleteMemberCertificateAuthorityConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.DeleteMemberCertificateAuthorityConditionKeys"></a>
+
+```typescript
+public readonly DeleteMemberCertificateAuthorityConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteMemberCertificateAuthority action.
+
+---
+
+##### `DeleteMemberCertificateConditionKeys`<sup>Required</sup> <a name="DeleteMemberCertificateConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.DeleteMemberCertificateConditionKeys"></a>
+
+```typescript
+public readonly DeleteMemberCertificateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteMemberCertificate action.
+
+---
+
 ##### `DOMAIN_NAMES`<sup>Required</sup> <a name="DOMAIN_NAMES" id="@cdk_utils/iam.acm.ACMConditions.property.DOMAIN_NAMES"></a>
 
 ```typescript
@@ -1719,6 +2000,42 @@ Condition key: acm:KeyAlgorithm (String).
 
 ---
 
+##### `MEMBER_ACCOUNT_ID`<sup>Required</sup> <a name="MEMBER_ACCOUNT_ID" id="@cdk_utils/iam.acm.ACMConditions.property.MEMBER_ACCOUNT_ID"></a>
+
+```typescript
+public readonly MEMBER_ACCOUNT_ID: string;
+```
+
+- *Type:* string
+
+Condition key: acm:MemberAccountId (String).
+
+---
+
+##### `MEMBER_REGION`<sup>Required</sup> <a name="MEMBER_REGION" id="@cdk_utils/iam.acm.ACMConditions.property.MEMBER_REGION"></a>
+
+```typescript
+public readonly MEMBER_REGION: string;
+```
+
+- *Type:* string
+
+Condition key: acm:MemberRegion (String).
+
+---
+
+##### `MEMBER_RESOURCE_ARN`<sup>Required</sup> <a name="MEMBER_RESOURCE_ARN" id="@cdk_utils/iam.acm.ACMConditions.property.MEMBER_RESOURCE_ARN"></a>
+
+```typescript
+public readonly MEMBER_RESOURCE_ARN: string;
+```
+
+- *Type:* string
+
+Condition key: acm:MemberResourceArn (ARN).
+
+---
+
 ##### `RemoveTagsFromCertificateConditionKeys`<sup>Required</sup> <a name="RemoveTagsFromCertificateConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.RemoveTagsFromCertificateConditionKeys"></a>
 
 ```typescript
@@ -1728,6 +2045,18 @@ public readonly RemoveTagsFromCertificateConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the RemoveTagsFromCertificate action.
+
+---
+
+##### `RenewMemberCertificateConditionKeys`<sup>Required</sup> <a name="RenewMemberCertificateConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.RenewMemberCertificateConditionKeys"></a>
+
+```typescript
+public readonly RenewMemberCertificateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the RenewMemberCertificate action.
 
 ---
 
@@ -1743,6 +2072,18 @@ Condition keys applicable to the RequestCertificate action.
 
 ---
 
+##### `RestoreMemberCertificateAuthorityConditionKeys`<sup>Required</sup> <a name="RestoreMemberCertificateAuthorityConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.RestoreMemberCertificateAuthorityConditionKeys"></a>
+
+```typescript
+public readonly RestoreMemberCertificateAuthorityConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the RestoreMemberCertificateAuthority action.
+
+---
+
 ##### `RevokeCertificateConditionKeys`<sup>Required</sup> <a name="RevokeCertificateConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.RevokeCertificateConditionKeys"></a>
 
 ```typescript
@@ -1752,6 +2093,30 @@ public readonly RevokeCertificateConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the RevokeCertificate action.
+
+---
+
+##### `RevokeMemberCertificateConditionKeys`<sup>Required</sup> <a name="RevokeMemberCertificateConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.RevokeMemberCertificateConditionKeys"></a>
+
+```typescript
+public readonly RevokeMemberCertificateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the RevokeMemberCertificate action.
+
+---
+
+##### `RevokeMemberIssuedCertificateConditionKeys`<sup>Required</sup> <a name="RevokeMemberIssuedCertificateConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.RevokeMemberIssuedCertificateConditionKeys"></a>
+
+```typescript
+public readonly RevokeMemberIssuedCertificateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the RevokeMemberIssuedCertificate action.
 
 ---
 
@@ -1803,6 +2168,30 @@ Condition keys applicable to the UpdateCertificateOptions action.
 
 ---
 
+##### `UpdateMemberCertificateAuthorityConditionKeys`<sup>Required</sup> <a name="UpdateMemberCertificateAuthorityConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.UpdateMemberCertificateAuthorityConditionKeys"></a>
+
+```typescript
+public readonly UpdateMemberCertificateAuthorityConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateMemberCertificateAuthority action.
+
+---
+
+##### `UpdateMemberCertificateOptionsConditionKeys`<sup>Required</sup> <a name="UpdateMemberCertificateOptionsConditionKeys" id="@cdk_utils/iam.acm.ACMConditions.property.UpdateMemberCertificateOptionsConditionKeys"></a>
+
+```typescript
+public readonly UpdateMemberCertificateOptionsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateMemberCertificateOptions action.
+
+---
+
 ##### `VALIDATION_METHOD`<sup>Required</sup> <a name="VALIDATION_METHOD" id="@cdk_utils/iam.acm.ACMConditions.property.VALIDATION_METHOD"></a>
 
 ```typescript
@@ -1847,6 +2236,8 @@ new acm.ACMOperations()
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.DeleteAcmeEndpoint">DeleteAcmeEndpoint</a></code> | <code>string[]</code> | IAM actions required for the DeleteAcmeEndpoint API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.DeleteAcmeExternalAccountBinding">DeleteAcmeExternalAccountBinding</a></code> | <code>string[]</code> | IAM actions required for the DeleteAcmeExternalAccountBinding API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.DeleteCertificate">DeleteCertificate</a></code> | <code>string[]</code> | IAM actions required for the DeleteCertificate API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.DeleteMemberCertificate">DeleteMemberCertificate</a></code> | <code>string[]</code> | IAM actions required for the DeleteMemberCertificate API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.DeleteMemberCertificateAuthority">DeleteMemberCertificateAuthority</a></code> | <code>string[]</code> | IAM actions required for the DeleteMemberCertificateAuthority API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.DescribeAcmeAccount">DescribeAcmeAccount</a></code> | <code>string[]</code> | IAM actions required for the DescribeAcmeAccount API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.DescribeAcmeDomainValidation">DescribeAcmeDomainValidation</a></code> | <code>string[]</code> | IAM actions required for the DescribeAcmeDomainValidation API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.DescribeAcmeEndpoint">DescribeAcmeEndpoint</a></code> | <code>string[]</code> | IAM actions required for the DescribeAcmeEndpoint API call. |
@@ -1860,25 +2251,38 @@ new acm.ACMOperations()
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ListAcmeExternalAccountBindings">ListAcmeExternalAccountBindings</a></code> | <code>string[]</code> | IAM actions required for the ListAcmeExternalAccountBindings API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ListCertificateDomainValidations">ListCertificateDomainValidations</a></code> | <code>string[]</code> | IAM actions required for the ListCertificateDomainValidations API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ListCertificates">ListCertificates</a></code> | <code>string[]</code> | IAM actions required for the ListCertificates API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ListInventoryFindings">ListInventoryFindings</a></code> | <code>string[]</code> | IAM actions required for the ListInventoryFindings API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ListInventoryRelatedResources">ListInventoryRelatedResources</a></code> | <code>string[]</code> | IAM actions required for the ListInventoryRelatedResources API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ListInventoryUsages">ListInventoryUsages</a></code> | <code>string[]</code> | IAM actions required for the ListInventoryUsages API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ListTagsForCertificate">ListTagsForCertificate</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForCertificate API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.opGetAccountConfiguration">opGetAccountConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetAccountConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.opGetAcmeExternalAccountBindingCredentials">opGetAcmeExternalAccountBindingCredentials</a></code> | <code>string[]</code> | IAM actions required for the GetAcmeExternalAccountBindingCredentials API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.opGetCertificate">opGetCertificate</a></code> | <code>string[]</code> | IAM actions required for the GetCertificate API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.opGetInventoryConfiguration">opGetInventoryConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetInventoryConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.opGetInventoryInsights">opGetInventoryInsights</a></code> | <code>string[]</code> | IAM actions required for the GetInventoryInsights API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.PutAccountConfiguration">PutAccountConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutAccountConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.PutInventoryConfiguration">PutInventoryConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutInventoryConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RemoveTagsFromCertificate">RemoveTagsFromCertificate</a></code> | <code>string[]</code> | IAM actions required for the RemoveTagsFromCertificate API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RenewCertificate">RenewCertificate</a></code> | <code>string[]</code> | IAM actions required for the RenewCertificate API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RenewMemberCertificate">RenewMemberCertificate</a></code> | <code>string[]</code> | IAM actions required for the RenewMemberCertificate API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RequestCertificate">RequestCertificate</a></code> | <code>string[]</code> | IAM actions required for the RequestCertificate API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.ResendValidationEmail">ResendValidationEmail</a></code> | <code>string[]</code> | IAM actions required for the ResendValidationEmail API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RestoreMemberCertificateAuthority">RestoreMemberCertificateAuthority</a></code> | <code>string[]</code> | IAM actions required for the RestoreMemberCertificateAuthority API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RevokeAcmeAccount">RevokeAcmeAccount</a></code> | <code>string[]</code> | IAM actions required for the RevokeAcmeAccount API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RevokeAcmeExternalAccountBinding">RevokeAcmeExternalAccountBinding</a></code> | <code>string[]</code> | IAM actions required for the RevokeAcmeExternalAccountBinding API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RevokeCertificate">RevokeCertificate</a></code> | <code>string[]</code> | IAM actions required for the RevokeCertificate API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RevokeMemberCertificate">RevokeMemberCertificate</a></code> | <code>string[]</code> | IAM actions required for the RevokeMemberCertificate API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.RevokeMemberIssuedCertificate">RevokeMemberIssuedCertificate</a></code> | <code>string[]</code> | IAM actions required for the RevokeMemberIssuedCertificate API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.SearchCertificates">SearchCertificates</a></code> | <code>string[]</code> | IAM actions required for the SearchCertificates API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.SearchInventory">SearchInventory</a></code> | <code>string[]</code> | IAM actions required for the SearchInventory API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.UpdateAcmeDomainValidation">UpdateAcmeDomainValidation</a></code> | <code>string[]</code> | IAM actions required for the UpdateAcmeDomainValidation API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.UpdateAcmeEndpoint">UpdateAcmeEndpoint</a></code> | <code>string[]</code> | IAM actions required for the UpdateAcmeEndpoint API call. |
 | <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.UpdateCertificateOptions">UpdateCertificateOptions</a></code> | <code>string[]</code> | IAM actions required for the UpdateCertificateOptions API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.UpdateMemberCertificateAuthority">UpdateMemberCertificateAuthority</a></code> | <code>string[]</code> | IAM actions required for the UpdateMemberCertificateAuthority API call. |
+| <code><a href="#@cdk_utils/iam.acm.ACMOperations.property.UpdateMemberCertificateOptions">UpdateMemberCertificateOptions</a></code> | <code>string[]</code> | IAM actions required for the UpdateMemberCertificateOptions API call. |
 
 ---
 
@@ -1975,6 +2379,30 @@ public readonly DeleteCertificate: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteCertificate API call.
+
+---
+
+##### `DeleteMemberCertificate`<sup>Required</sup> <a name="DeleteMemberCertificate" id="@cdk_utils/iam.acm.ACMOperations.property.DeleteMemberCertificate"></a>
+
+```typescript
+public readonly DeleteMemberCertificate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteMemberCertificate API call.
+
+---
+
+##### `DeleteMemberCertificateAuthority`<sup>Required</sup> <a name="DeleteMemberCertificateAuthority" id="@cdk_utils/iam.acm.ACMOperations.property.DeleteMemberCertificateAuthority"></a>
+
+```typescript
+public readonly DeleteMemberCertificateAuthority: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteMemberCertificateAuthority API call.
 
 ---
 
@@ -2134,6 +2562,42 @@ IAM actions required for the ListCertificates API call.
 
 ---
 
+##### `ListInventoryFindings`<sup>Required</sup> <a name="ListInventoryFindings" id="@cdk_utils/iam.acm.ACMOperations.property.ListInventoryFindings"></a>
+
+```typescript
+public readonly ListInventoryFindings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListInventoryFindings API call.
+
+---
+
+##### `ListInventoryRelatedResources`<sup>Required</sup> <a name="ListInventoryRelatedResources" id="@cdk_utils/iam.acm.ACMOperations.property.ListInventoryRelatedResources"></a>
+
+```typescript
+public readonly ListInventoryRelatedResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListInventoryRelatedResources API call.
+
+---
+
+##### `ListInventoryUsages`<sup>Required</sup> <a name="ListInventoryUsages" id="@cdk_utils/iam.acm.ACMOperations.property.ListInventoryUsages"></a>
+
+```typescript
+public readonly ListInventoryUsages: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListInventoryUsages API call.
+
+---
+
 ##### `ListTagsForCertificate`<sup>Required</sup> <a name="ListTagsForCertificate" id="@cdk_utils/iam.acm.ACMOperations.property.ListTagsForCertificate"></a>
 
 ```typescript
@@ -2194,6 +2658,30 @@ IAM actions required for the GetCertificate API call.
 
 ---
 
+##### `opGetInventoryConfiguration`<sup>Required</sup> <a name="opGetInventoryConfiguration" id="@cdk_utils/iam.acm.ACMOperations.property.opGetInventoryConfiguration"></a>
+
+```typescript
+public readonly opGetInventoryConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetInventoryConfiguration API call.
+
+---
+
+##### `opGetInventoryInsights`<sup>Required</sup> <a name="opGetInventoryInsights" id="@cdk_utils/iam.acm.ACMOperations.property.opGetInventoryInsights"></a>
+
+```typescript
+public readonly opGetInventoryInsights: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetInventoryInsights API call.
+
+---
+
 ##### `PutAccountConfiguration`<sup>Required</sup> <a name="PutAccountConfiguration" id="@cdk_utils/iam.acm.ACMOperations.property.PutAccountConfiguration"></a>
 
 ```typescript
@@ -2203,6 +2691,18 @@ public readonly PutAccountConfiguration: string[];
 - *Type:* string[]
 
 IAM actions required for the PutAccountConfiguration API call.
+
+---
+
+##### `PutInventoryConfiguration`<sup>Required</sup> <a name="PutInventoryConfiguration" id="@cdk_utils/iam.acm.ACMOperations.property.PutInventoryConfiguration"></a>
+
+```typescript
+public readonly PutInventoryConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutInventoryConfiguration API call.
 
 ---
 
@@ -2230,6 +2730,18 @@ IAM actions required for the RenewCertificate API call.
 
 ---
 
+##### `RenewMemberCertificate`<sup>Required</sup> <a name="RenewMemberCertificate" id="@cdk_utils/iam.acm.ACMOperations.property.RenewMemberCertificate"></a>
+
+```typescript
+public readonly RenewMemberCertificate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RenewMemberCertificate API call.
+
+---
+
 ##### `RequestCertificate`<sup>Required</sup> <a name="RequestCertificate" id="@cdk_utils/iam.acm.ACMOperations.property.RequestCertificate"></a>
 
 ```typescript
@@ -2251,6 +2763,18 @@ public readonly ResendValidationEmail: string[];
 - *Type:* string[]
 
 IAM actions required for the ResendValidationEmail API call.
+
+---
+
+##### `RestoreMemberCertificateAuthority`<sup>Required</sup> <a name="RestoreMemberCertificateAuthority" id="@cdk_utils/iam.acm.ACMOperations.property.RestoreMemberCertificateAuthority"></a>
+
+```typescript
+public readonly RestoreMemberCertificateAuthority: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RestoreMemberCertificateAuthority API call.
 
 ---
 
@@ -2290,6 +2814,30 @@ IAM actions required for the RevokeCertificate API call.
 
 ---
 
+##### `RevokeMemberCertificate`<sup>Required</sup> <a name="RevokeMemberCertificate" id="@cdk_utils/iam.acm.ACMOperations.property.RevokeMemberCertificate"></a>
+
+```typescript
+public readonly RevokeMemberCertificate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RevokeMemberCertificate API call.
+
+---
+
+##### `RevokeMemberIssuedCertificate`<sup>Required</sup> <a name="RevokeMemberIssuedCertificate" id="@cdk_utils/iam.acm.ACMOperations.property.RevokeMemberIssuedCertificate"></a>
+
+```typescript
+public readonly RevokeMemberIssuedCertificate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RevokeMemberIssuedCertificate API call.
+
+---
+
 ##### `SearchCertificates`<sup>Required</sup> <a name="SearchCertificates" id="@cdk_utils/iam.acm.ACMOperations.property.SearchCertificates"></a>
 
 ```typescript
@@ -2299,6 +2847,18 @@ public readonly SearchCertificates: string[];
 - *Type:* string[]
 
 IAM actions required for the SearchCertificates API call.
+
+---
+
+##### `SearchInventory`<sup>Required</sup> <a name="SearchInventory" id="@cdk_utils/iam.acm.ACMOperations.property.SearchInventory"></a>
+
+```typescript
+public readonly SearchInventory: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the SearchInventory API call.
 
 ---
 
@@ -2359,6 +2919,30 @@ public readonly UpdateCertificateOptions: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateCertificateOptions API call.
+
+---
+
+##### `UpdateMemberCertificateAuthority`<sup>Required</sup> <a name="UpdateMemberCertificateAuthority" id="@cdk_utils/iam.acm.ACMOperations.property.UpdateMemberCertificateAuthority"></a>
+
+```typescript
+public readonly UpdateMemberCertificateAuthority: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateMemberCertificateAuthority API call.
+
+---
+
+##### `UpdateMemberCertificateOptions`<sup>Required</sup> <a name="UpdateMemberCertificateOptions" id="@cdk_utils/iam.acm.ACMOperations.property.UpdateMemberCertificateOptions"></a>
+
+```typescript
+public readonly UpdateMemberCertificateOptions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateMemberCertificateOptions API call.
 
 ---
 

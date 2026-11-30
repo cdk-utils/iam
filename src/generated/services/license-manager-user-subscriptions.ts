@@ -370,7 +370,6 @@ export class LicenseManagerUserSubscriptionsOperations {
 	/** IAM actions required for the AssociateUser API call. */
 	static readonly AssociateUser: string[] = [
 		"license-manager-user-subscriptions:AssociateUser",
-		"license-manager-user-subscriptions:TagResource",
 	];
 	/** IAM actions required for the CreateLicenseServerEndpoint API call. */
 	static readonly CreateLicenseServerEndpoint: string[] = [

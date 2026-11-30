@@ -1,0 +1,1293 @@
+{
+  "Name": "backup-external",
+  "ServiceName": "Backup External",
+  "Actions": [
+    {
+      "Name": "AppliancePlatform",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AssociateDisk",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ApplianceNode"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateAppliance",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateResourceProvider",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ResourceProvider"
+        },
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteAppliance",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteNode",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ApplianceNode"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteResourceProvider",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceProvider"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteResourceTarget",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetActivationCredentials",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgentDownload",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgentUpgradeSettings",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAppliance",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetApplianceSizingRecommendation",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetNode",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ApplianceNode"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetResourceProvider",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceProvider"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetResourceTarget",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListAppliances",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListDisks",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ApplianceNode"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListNodes",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListResourceProviders",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListResourceTargets",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListTags",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ApplianceNode"
+        },
+        {
+          "Name": "ResourceProvider"
+        },
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutAgentUpgradeSettings",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartBackupJob",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartCopyJob",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartResourceProviderAgentUpgrade",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceProvider"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartResourceProviderMigration",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ResourceProvider"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartResourceProviderSync",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceProvider"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartRestoreJob",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "TagResource",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ApplianceNode"
+        },
+        {
+          "Name": "ResourceProvider"
+        },
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UntagResource",
+      "ActionConditionKeys": [
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ApplianceNode"
+        },
+        {
+          "Name": "ResourceProvider"
+        },
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateAppliance",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateResourceProvider",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceProvider"
+        },
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateResourceTarget",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ResourceTarget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "VerifyNodes",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Appliance"
+        },
+        {
+          "Name": "ApplianceNode"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    }
+  ],
+  "ConditionKeys": [
+    {
+      "Name": "aws:RequestTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "aws:ResourceTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "aws:TagKeys",
+      "Types": [
+        "ArrayOfString"
+      ]
+    }
+  ],
+  "Operations": [
+    {
+      "Name": "AssociateDisk",
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "associate_disk",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateAppliance",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAppliance",
+          "Service": "backup-external"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "backup-external.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "create_appliance",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateResourceProvider",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateResourceProvider",
+          "Service": "backup-external"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "create_resource_provider",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteAppliance",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAppliance",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "delete_appliance",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteNode",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteNode",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "delete_node",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteResourceProvider",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteResourceProvider",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "delete_resource_provider",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteResourceTarget",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteResourceTarget",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "delete_resource_target",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetActivationCredentials",
+      "AuthorizedActions": [
+        {
+          "Name": "GetActivationCredentials",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "get_activation_credentials",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAgentDownload",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAgentDownload",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "get_agent_download",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAgentUpgradeSettings",
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "get_agent_upgrade_settings",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAppliance",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAppliance",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "get_appliance",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetApplianceSizingRecommendation",
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "get_appliance_sizing_recommendation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetNode",
+      "AuthorizedActions": [
+        {
+          "Name": "GetNode",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "get_node",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetResourceProvider",
+      "AuthorizedActions": [
+        {
+          "Name": "GetResourceProvider",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "get_resource_provider",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetResourceTarget",
+      "AuthorizedActions": [
+        {
+          "Name": "GetResourceTarget",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "get_resource_target",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAppliances",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAppliances",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "list_appliances",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListDisks",
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "list_disks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListNodes",
+      "AuthorizedActions": [
+        {
+          "Name": "ListNodes",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "list_nodes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListResourceProviders",
+      "AuthorizedActions": [
+        {
+          "Name": "ListResourceProviders",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "list_resource_providers",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListResourceTargets",
+      "AuthorizedActions": [
+        {
+          "Name": "ListResourceTargets",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "list_resource_targets",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListTags",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTags",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "list_tags",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutAgentUpgradeSettings",
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "put_agent_upgrade_settings",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartResourceProviderAgentUpgrade",
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "start_resource_provider_agent_upgrade",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartResourceProviderMigration",
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "start_resource_provider_migration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartResourceProviderSync",
+      "AuthorizedActions": [
+        {
+          "Name": "StartResourceProviderSync",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "start_resource_provider_sync",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "TagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "TagResource",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "tag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UntagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "UntagResource",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "untag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateAppliance",
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "update_appliance",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateResourceProvider",
+      "AuthorizedActions": [
+        {
+          "Name": "TagResource",
+          "Service": "backup-external"
+        },
+        {
+          "Name": "UpdateResourceProvider",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "update_resource_provider",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateResourceTarget",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateResourceTarget",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "update_resource_target",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "VerifyNodes",
+      "AuthorizedActions": [
+        {
+          "Name": "VerifyNodes",
+          "Service": "backup-external"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "backup-external",
+          "Method": "verify_nodes",
+          "Package": "Boto3"
+        }
+      ]
+    }
+  ],
+  "Resources": [
+    {
+      "Name": "Appliance",
+      "ARNFormats": [
+        "arn:${Partition}:backup-external:${Region}:${Account}:appliance:${ApplianceId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "ApplianceNode",
+      "ARNFormats": [
+        "arn:${Partition}:backup-external:${Region}:${Account}:appliance-node:${ApplianceNodeId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "ResourceProvider",
+      "ARNFormats": [
+        "arn:${Partition}:backup-external:${Region}:${Account}:resource-provider:${ResourceProviderId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "ResourceTarget",
+      "ARNFormats": [
+        "arn:${Partition}:backup-external:${Region}:${Account}:resource-target:${ResourceTargetId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    }
+  ],
+  "Version": "v1.5"
+}

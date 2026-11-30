@@ -1549,6 +1549,7 @@ new backup.BackupActions()
 | <code><a href="#@cdk_utils/iam.backup.BackupActions.property.CreateBackupVault">CreateBackupVault</a></code> | <code>string</code> | [Write] backup:CreateBackupVault. |
 | <code><a href="#@cdk_utils/iam.backup.BackupActions.property.CreateFramework">CreateFramework</a></code> | <code>string</code> | [Write] backup:CreateFramework. |
 | <code><a href="#@cdk_utils/iam.backup.BackupActions.property.CreateLegalHold">CreateLegalHold</a></code> | <code>string</code> | [Write] backup:CreateLegalHold. |
+| <code><a href="#@cdk_utils/iam.backup.BackupActions.property.CreateLocalBackupVault">CreateLocalBackupVault</a></code> | <code>string</code> | [Write] backup:CreateLocalBackupVault. |
 | <code><a href="#@cdk_utils/iam.backup.BackupActions.property.CreateLogicallyAirGappedBackupVault">CreateLogicallyAirGappedBackupVault</a></code> | <code>string</code> | [Write] backup:CreateLogicallyAirGappedBackupVault. |
 | <code><a href="#@cdk_utils/iam.backup.BackupActions.property.CreateReportPlan">CreateReportPlan</a></code> | <code>string</code> | [Write] backup:CreateReportPlan. |
 | <code><a href="#@cdk_utils/iam.backup.BackupActions.property.CreateRestoreAccessBackupVault">CreateRestoreAccessBackupVault</a></code> | <code>string</code> | [Write] backup:CreateRestoreAccessBackupVault. |
@@ -2029,6 +2030,18 @@ public readonly CreateLegalHold: string;
 - *Type:* string
 
 [Write] backup:CreateLegalHold.
+
+---
+
+##### `CreateLocalBackupVault`<sup>Required</sup> <a name="CreateLocalBackupVault" id="@cdk_utils/iam.backup.BackupActions.property.CreateLocalBackupVault"></a>
+
+```typescript
+public readonly CreateLocalBackupVault: string;
+```
+
+- *Type:* string
+
+[Write] backup:CreateLocalBackupVault.
 
 ---
 
@@ -3415,6 +3428,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.backup.BackupConditions.property.CreateBackupVaultConditionKeys">CreateBackupVaultConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateBackupVault action. |
 | <code><a href="#@cdk_utils/iam.backup.BackupConditions.property.CreateFrameworkConditionKeys">CreateFrameworkConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateFramework action. |
 | <code><a href="#@cdk_utils/iam.backup.BackupConditions.property.CreateLegalHoldConditionKeys">CreateLegalHoldConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLegalHold action. |
+| <code><a href="#@cdk_utils/iam.backup.BackupConditions.property.CreateLocalBackupVaultConditionKeys">CreateLocalBackupVaultConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLocalBackupVault action. |
 | <code><a href="#@cdk_utils/iam.backup.BackupConditions.property.CreateLogicallyAirGappedBackupVaultConditionKeys">CreateLogicallyAirGappedBackupVaultConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLogicallyAirGappedBackupVault action. |
 | <code><a href="#@cdk_utils/iam.backup.BackupConditions.property.CreateReportPlanConditionKeys">CreateReportPlanConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateReportPlan action. |
 | <code><a href="#@cdk_utils/iam.backup.BackupConditions.property.CreateRestoreAccessBackupVaultConditionKeys">CreateRestoreAccessBackupVaultConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRestoreAccessBackupVault action. |
@@ -3598,6 +3612,18 @@ public readonly CreateLegalHoldConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateLegalHold action.
+
+---
+
+##### `CreateLocalBackupVaultConditionKeys`<sup>Required</sup> <a name="CreateLocalBackupVaultConditionKeys" id="@cdk_utils/iam.backup.BackupConditions.property.CreateLocalBackupVaultConditionKeys"></a>
+
+```typescript
+public readonly CreateLocalBackupVaultConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateLocalBackupVault action.
 
 ---
 
@@ -3813,6 +3839,7 @@ new backup.BackupOperations()
 | <code><a href="#@cdk_utils/iam.backup.BackupOperations.property.CreateBackupVault">CreateBackupVault</a></code> | <code>string[]</code> | IAM actions required for the CreateBackupVault API call. |
 | <code><a href="#@cdk_utils/iam.backup.BackupOperations.property.CreateFramework">CreateFramework</a></code> | <code>string[]</code> | IAM actions required for the CreateFramework API call. |
 | <code><a href="#@cdk_utils/iam.backup.BackupOperations.property.CreateLegalHold">CreateLegalHold</a></code> | <code>string[]</code> | IAM actions required for the CreateLegalHold API call. |
+| <code><a href="#@cdk_utils/iam.backup.BackupOperations.property.CreateLocalBackupVault">CreateLocalBackupVault</a></code> | <code>string[]</code> | IAM actions required for the CreateLocalBackupVault API call. |
 | <code><a href="#@cdk_utils/iam.backup.BackupOperations.property.CreateLogicallyAirGappedBackupVault">CreateLogicallyAirGappedBackupVault</a></code> | <code>string[]</code> | IAM actions required for the CreateLogicallyAirGappedBackupVault API call. |
 | <code><a href="#@cdk_utils/iam.backup.BackupOperations.property.CreateReportPlan">CreateReportPlan</a></code> | <code>string[]</code> | IAM actions required for the CreateReportPlan API call. |
 | <code><a href="#@cdk_utils/iam.backup.BackupOperations.property.CreateRestoreAccessBackupVault">CreateRestoreAccessBackupVault</a></code> | <code>string[]</code> | IAM actions required for the CreateRestoreAccessBackupVault API call. |
@@ -4016,6 +4043,18 @@ public readonly CreateLegalHold: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateLegalHold API call.
+
+---
+
+##### `CreateLocalBackupVault`<sup>Required</sup> <a name="CreateLocalBackupVault" id="@cdk_utils/iam.backup.BackupOperations.property.CreateLocalBackupVault"></a>
+
+```typescript
+public readonly CreateLocalBackupVault: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateLocalBackupVault API call.
 
 ---
 

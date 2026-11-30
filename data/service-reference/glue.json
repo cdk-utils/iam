@@ -18,6 +18,22 @@
       }
     },
     {
+      "Name": "AssociateGlossaryTerms",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AuthorizeInboundIntegration",
       "Annotations": {
         "Properties": {
@@ -267,6 +283,22 @@
           "Name": "devendpoint"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "BatchGetIterableForms",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -831,6 +863,38 @@
       }
     },
     {
+      "Name": "CreateGlossary",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateGlossaryTerm",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateGlueIdentityCenterConfiguration",
       "Annotations": {
         "Properties": {
@@ -1349,6 +1413,38 @@
       }
     },
     {
+      "Name": "DeleteAsset",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteAttachment",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteBlueprint",
       "Annotations": {
         "Properties": {
@@ -1684,6 +1780,54 @@
           "Name": "devendpoint"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteFormType",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteGlossary",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteGlossaryTerm",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -2322,6 +2466,22 @@
       }
     },
     {
+      "Name": "DisassociateGlossaryTerms",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "FederateAuthorization",
       "ActionConditionKeys": [
         "glue:EnabledForRedshiftAutoDiscovery",
@@ -2343,6 +2503,38 @@
           "Name": "rootcatalog"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAsset",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAssetType",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -2823,6 +3015,22 @@
       }
     },
     {
+      "Name": "GetDataCatalogExportConfiguration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetDataPreviewStatement",
       "Annotations": {
         "Properties": {
@@ -3178,9 +3386,57 @@
       }
     },
     {
+      "Name": "GetFormType",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetGeneratedCode",
       "Annotations": {
         "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetGlossary",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetGlossaryTerm",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3382,6 +3638,22 @@
       }
     },
     {
+      "Name": "GetLineageNode",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetLogParsingStatus",
       "Annotations": {
         "Properties": {
@@ -3482,6 +3754,22 @@
     },
     {
       "Name": "GetMapping",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetMaterializedViewRefreshTaskRun",
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -4094,6 +4382,22 @@
       }
     },
     {
+      "Name": "GetSystemTable",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetTable",
       "ActionConditionKeys": [
         "glue:FederatedAuthorizationSource",
@@ -4575,6 +4879,22 @@
       }
     },
     {
+      "Name": "ListAssetTypes",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListBlueprints",
       "Annotations": {
         "Properties": {
@@ -4824,6 +5144,54 @@
       }
     },
     {
+      "Name": "ListFormTypes",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListGlossaries",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListGlossaryTerms",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListIntegrationResourceProperties",
       "Annotations": {
         "Properties": {
@@ -4855,6 +5223,22 @@
     },
     {
       "Name": "ListIntegrationTableProperties",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListIterableForms",
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -4921,6 +5305,22 @@
           "Name": "mlTransform"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListMaterializedViewRefreshTaskRuns",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -5180,6 +5580,22 @@
       }
     },
     {
+      "Name": "PostLineageEvent",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "PublishDataQuality",
       "Annotations": {
         "Properties": {
@@ -5201,6 +5617,38 @@
       }
     },
     {
+      "Name": "PutAsset",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutAttachment",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "PutDataCatalogEncryptionSettings",
       "Annotations": {
         "Properties": {
@@ -5216,6 +5664,22 @@
           "Name": "rootcatalog"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutDataCatalogExportConfiguration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -5264,6 +5728,22 @@
           "Name": "job"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutFormType",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -5583,6 +6063,22 @@
           "Name": "session"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "SearchAssets",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -5947,6 +6443,22 @@
       }
     },
     {
+      "Name": "StartMaterializedViewRefreshTaskRun",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "StartNotebook",
       "Annotations": {
         "Properties": {
@@ -6110,6 +6622,22 @@
           "Name": "job"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StopMaterializedViewRefreshTaskRun",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -6377,6 +6905,22 @@
           "Name": "workflow"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateAsset",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -6703,6 +7247,38 @@
       }
     },
     {
+      "Name": "UpdateGlossary",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateGlossaryTerm",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "UpdateGlueIdentityCenterConfiguration",
       "Annotations": {
         "Properties": {
@@ -6937,6 +7513,22 @@
           "Name": "job"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateSystemTable",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -7244,6 +7836,12 @@
   "Operations": [
     {
       "Name": "AssociateGlossaryTerms",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateGlossaryTerms",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -7448,6 +8046,12 @@
     },
     {
       "Name": "BatchGetIterableForms",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetIterableForms",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -7944,6 +8548,12 @@
     },
     {
       "Name": "CreateGlossary",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateGlossary",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -7954,6 +8564,12 @@
     },
     {
       "Name": "CreateGlossaryTerm",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateGlossaryTerm",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -8378,6 +8994,12 @@
     },
     {
       "Name": "DeleteAsset",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAsset",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -8388,6 +9010,12 @@
     },
     {
       "Name": "DeleteAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAttachment",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -8622,6 +9250,12 @@
     },
     {
       "Name": "DeleteFormType",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteFormType",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -8632,6 +9266,12 @@
     },
     {
       "Name": "DeleteGlossary",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteGlossary",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -8642,6 +9282,12 @@
     },
     {
       "Name": "DeleteGlossaryTerm",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteGlossaryTerm",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -9046,6 +9692,12 @@
     },
     {
       "Name": "DisassociateGlossaryTerms",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateGlossaryTerms",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -9056,6 +9708,12 @@
     },
     {
       "Name": "GetAsset",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAsset",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -9066,6 +9724,12 @@
     },
     {
       "Name": "GetAssetType",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAssetType",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -9134,6 +9798,22 @@
         {
           "Name": "glue",
           "Method": "get_catalog",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetCatalogDiscovery",
+      "AuthorizedActions": [
+        {
+          "Name": "GetCatalogDiscovery",
+          "Service": "aws-catalog"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "glue",
+          "Method": "get_catalog_discovery",
           "Package": "Boto3"
         }
       ]
@@ -9416,6 +10096,12 @@
     },
     {
       "Name": "GetDataCatalogExportConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "GetDataCatalogExportConfiguration",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -9650,6 +10336,12 @@
     },
     {
       "Name": "GetFormType",
+      "AuthorizedActions": [
+        {
+          "Name": "GetFormType",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -9660,6 +10352,12 @@
     },
     {
       "Name": "GetGlossary",
+      "AuthorizedActions": [
+        {
+          "Name": "GetGlossary",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -9670,6 +10368,12 @@
     },
     {
       "Name": "GetGlossaryTerm",
+      "AuthorizedActions": [
+        {
+          "Name": "GetGlossaryTerm",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -9841,6 +10545,22 @@
       ]
     },
     {
+      "Name": "GetLineageNode",
+      "AuthorizedActions": [
+        {
+          "Name": "GetLineageNode",
+          "Service": "glue"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "glue",
+          "Method": "get_lineage_node",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetMLTaskRun",
       "AuthorizedActions": [
         {
@@ -9922,6 +10642,12 @@
     },
     {
       "Name": "GetMaterializedViewRefreshTaskRun",
+      "AuthorizedActions": [
+        {
+          "Name": "GetMaterializedViewRefreshTaskRun",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -10212,6 +10938,22 @@
         {
           "Name": "glue",
           "Method": "get_system_logs_for_session",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSystemTable",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSystemTable",
+          "Service": "glue"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "glue",
+          "Method": "get_system_table",
           "Package": "Boto3"
         }
       ]
@@ -10512,6 +11254,12 @@
     },
     {
       "Name": "ListAssetTypes",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAssetTypes",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -10778,6 +11526,12 @@
     },
     {
       "Name": "ListFormTypes",
+      "AuthorizedActions": [
+        {
+          "Name": "ListFormTypes",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -10788,6 +11542,12 @@
     },
     {
       "Name": "ListGlossaries",
+      "AuthorizedActions": [
+        {
+          "Name": "ListGlossaries",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -10798,6 +11558,12 @@
     },
     {
       "Name": "ListGlossaryTerms",
+      "AuthorizedActions": [
+        {
+          "Name": "ListGlossaryTerms",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -10840,6 +11606,12 @@
     },
     {
       "Name": "ListIterableForms",
+      "AuthorizedActions": [
+        {
+          "Name": "ListIterableForms",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -10882,6 +11654,12 @@
     },
     {
       "Name": "ListMaterializedViewRefreshTaskRuns",
+      "AuthorizedActions": [
+        {
+          "Name": "ListMaterializedViewRefreshTaskRuns",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -11051,6 +11829,22 @@
       ]
     },
     {
+      "Name": "PostLineageEvent",
+      "AuthorizedActions": [
+        {
+          "Name": "PostLineageEvent",
+          "Service": "glue"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "glue",
+          "Method": "post_lineage_event",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "PublishDataQualityResultV2",
       "AuthorizedActions": [
         {
@@ -11068,6 +11862,12 @@
     },
     {
       "Name": "PutAsset",
+      "AuthorizedActions": [
+        {
+          "Name": "PutAsset",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -11078,10 +11878,32 @@
     },
     {
       "Name": "PutAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "PutAttachment",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
           "Method": "put_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutCatalogDiscovery",
+      "AuthorizedActions": [
+        {
+          "Name": "PutCatalogDiscovery",
+          "Service": "aws-catalog"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "glue",
+          "Method": "put_catalog_discovery",
           "Package": "Boto3"
         }
       ]
@@ -11113,6 +11935,12 @@
     },
     {
       "Name": "PutDataCatalogExportConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "PutDataCatalogExportConfiguration",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -11139,6 +11967,12 @@
     },
     {
       "Name": "PutFormType",
+      "AuthorizedActions": [
+        {
+          "Name": "PutFormType",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -11307,6 +12141,12 @@
     },
     {
       "Name": "SearchAssets",
+      "AuthorizedActions": [
+        {
+          "Name": "SearchAssets",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -11581,6 +12421,12 @@
     },
     {
       "Name": "StartMaterializedViewRefreshTaskRun",
+      "AuthorizedActions": [
+        {
+          "Name": "StartMaterializedViewRefreshTaskRun",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -11703,6 +12549,12 @@
     },
     {
       "Name": "StopMaterializedViewRefreshTaskRun",
+      "AuthorizedActions": [
+        {
+          "Name": "StopMaterializedViewRefreshTaskRun",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -11818,6 +12670,12 @@
     },
     {
       "Name": "UpdateAsset",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAsset",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -12085,6 +12943,12 @@
     },
     {
       "Name": "UpdateGlossary",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateGlossary",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -12095,6 +12959,12 @@
     },
     {
       "Name": "UpdateGlossaryTerm",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateGlossaryTerm",
+          "Service": "glue"
+        }
+      ],
       "SDK": [
         {
           "Name": "glue",
@@ -12290,6 +13160,22 @@
         {
           "Name": "glue",
           "Method": "update_source_control_from_job",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateSystemTable",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateSystemTable",
+          "Service": "glue"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "glue",
+          "Method": "update_system_table",
           "Package": "Boto3"
         }
       ]

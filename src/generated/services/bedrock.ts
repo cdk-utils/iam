@@ -3799,7 +3799,6 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the CreateAutomatedReasoningPolicyTestCase API call. */
 	static readonly CreateAutomatedReasoningPolicyTestCase: string[] = [
-		"bedrock:CallWithBearerToken",
 		"bedrock:CreateAutomatedReasoningPolicyTestCase",
 	];
 	/** IAM actions required for the CreateAutomatedReasoningPolicyVersion API call. */
@@ -4473,7 +4472,6 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the ListAutomatedReasoningPolicyTestResults API call. */
 	static readonly ListAutomatedReasoningPolicyTestResults: string[] = [
-		"bedrock:CallWithBearerToken",
 		"bedrock:ListAutomatedReasoningPolicyTestResults",
 	];
 	/** IAM actions required for the ListBlueprints API call. */
@@ -4703,7 +4701,6 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the StartAutomatedReasoningPolicyTestWorkflow API call. */
 	static readonly StartAutomatedReasoningPolicyTestWorkflow: string[] = [
-		"bedrock:CallWithBearerToken",
 		"bedrock:InvokeAutomatedReasoningPolicy",
 		"bedrock:StartAutomatedReasoningPolicyTestWorkflow",
 	];

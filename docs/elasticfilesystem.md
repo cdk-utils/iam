@@ -336,6 +336,7 @@ new elasticfilesystem.ElasticfilesystemActions()
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemActions.property.ClientWrite">ClientWrite</a></code> | <code>string</code> | [Write] elasticfilesystem:ClientWrite. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemActions.property.CreateAccessPoint">CreateAccessPoint</a></code> | <code>string</code> | [Write] elasticfilesystem:CreateAccessPoint. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemActions.property.CreateFileSystem">CreateFileSystem</a></code> | <code>string</code> | [Write] elasticfilesystem:CreateFileSystem. |
+| <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemActions.property.CreateMountSession">CreateMountSession</a></code> | <code>string</code> | [Read] elasticfilesystem:CreateMountSession. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemActions.property.CreateMountTarget">CreateMountTarget</a></code> | <code>string</code> | [Write] elasticfilesystem:CreateMountTarget. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemActions.property.CreateReplicationConfiguration">CreateReplicationConfiguration</a></code> | <code>string</code> | [Write] elasticfilesystem:CreateReplicationConfiguration. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemActions.property.CreateTags">CreateTags</a></code> | <code>string</code> | [Tagging] elasticfilesystem:CreateTags. |
@@ -501,6 +502,18 @@ public readonly CreateFileSystem: string;
 - *Type:* string
 
 [Write] elasticfilesystem:CreateFileSystem.
+
+---
+
+##### `CreateMountSession`<sup>Required</sup> <a name="CreateMountSession" id="@cdk_utils/iam.elasticfilesystem.ElasticfilesystemActions.property.CreateMountSession"></a>
+
+```typescript
+public readonly CreateMountSession: string;
+```
+
+- *Type:* string
+
+[Read] elasticfilesystem:CreateMountSession.
 
 ---
 
@@ -923,6 +936,7 @@ new elasticfilesystem.ElasticfilesystemConditions()
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.accessedViaMountTarget">accessedViaMountTarget</a></code> | Generates a condition block for `elasticfilesystem:AccessedViaMountTarget`. |
+| <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.accessedViaRegionalEndpoint">accessedViaRegionalEndpoint</a></code> | Generates a condition block for `elasticfilesystem:AccessedViaRegionalEndpoint`. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.accessPointARN">accessPointARN</a></code> | Generates a condition block for `elasticfilesystem:AccessPointArn`. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.createAction">createAction</a></code> | Generates a condition block for `elasticfilesystem:CreateAction`. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.encrypted">encrypted</a></code> | Generates a condition block for `elasticfilesystem:Encrypted`. |
@@ -943,6 +957,22 @@ elasticfilesystem.ElasticfilesystemConditions.accessedViaMountTarget(value: bool
 Generates a condition block for `elasticfilesystem:AccessedViaMountTarget`.
 
 ###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.accessedViaMountTarget.parameter.value"></a>
+
+- *Type:* boolean
+
+---
+
+##### `accessedViaRegionalEndpoint` <a name="accessedViaRegionalEndpoint" id="@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.accessedViaRegionalEndpoint"></a>
+
+```typescript
+import { elasticfilesystem } from '@cdk_utils/iam'
+
+elasticfilesystem.ElasticfilesystemConditions.accessedViaRegionalEndpoint(value: boolean)
+```
+
+Generates a condition block for `elasticfilesystem:AccessedViaRegionalEndpoint`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.accessedViaRegionalEndpoint.parameter.value"></a>
 
 - *Type:* boolean
 
@@ -1051,6 +1081,7 @@ Generates a condition block for `aws:TagKeys`.
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.property.ACCESS_POINT_ARN">ACCESS_POINT_ARN</a></code> | <code>string</code> | Condition key: elasticfilesystem:AccessPointArn (ARN). |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.property.ACCESSED_VIA_MOUNT_TARGET">ACCESSED_VIA_MOUNT_TARGET</a></code> | <code>string</code> | Condition key: elasticfilesystem:AccessedViaMountTarget (Bool). |
+| <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.property.ACCESSED_VIA_REGIONAL_ENDPOINT">ACCESSED_VIA_REGIONAL_ENDPOINT</a></code> | <code>string</code> | Condition key: elasticfilesystem:AccessedViaRegionalEndpoint (Bool). |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
@@ -1089,6 +1120,18 @@ public readonly ACCESSED_VIA_MOUNT_TARGET: string;
 - *Type:* string
 
 Condition key: elasticfilesystem:AccessedViaMountTarget (Bool).
+
+---
+
+##### `ACCESSED_VIA_REGIONAL_ENDPOINT`<sup>Required</sup> <a name="ACCESSED_VIA_REGIONAL_ENDPOINT" id="@cdk_utils/iam.elasticfilesystem.ElasticfilesystemConditions.property.ACCESSED_VIA_REGIONAL_ENDPOINT"></a>
+
+```typescript
+public readonly ACCESSED_VIA_REGIONAL_ENDPOINT: string;
+```
+
+- *Type:* string
+
+Condition key: elasticfilesystem:AccessedViaRegionalEndpoint (Bool).
 
 ---
 
@@ -1286,6 +1329,7 @@ new elasticfilesystem.ElasticfilesystemOperations()
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemOperations.property.CreateAccessPoint">CreateAccessPoint</a></code> | <code>string[]</code> | IAM actions required for the CreateAccessPoint API call. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemOperations.property.CreateFileSystem">CreateFileSystem</a></code> | <code>string[]</code> | IAM actions required for the CreateFileSystem API call. |
+| <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemOperations.property.CreateMountSession">CreateMountSession</a></code> | <code>string[]</code> | IAM actions required for the CreateMountSession API call. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemOperations.property.CreateMountTarget">CreateMountTarget</a></code> | <code>string[]</code> | IAM actions required for the CreateMountTarget API call. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemOperations.property.CreateReplicationConfiguration">CreateReplicationConfiguration</a></code> | <code>string[]</code> | IAM actions required for the CreateReplicationConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.elasticfilesystem.ElasticfilesystemOperations.property.CreateTags">CreateTags</a></code> | <code>string[]</code> | IAM actions required for the CreateTags API call. |
@@ -1339,6 +1383,18 @@ public readonly CreateFileSystem: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateFileSystem API call.
+
+---
+
+##### `CreateMountSession`<sup>Required</sup> <a name="CreateMountSession" id="@cdk_utils/iam.elasticfilesystem.ElasticfilesystemOperations.property.CreateMountSession"></a>
+
+```typescript
+public readonly CreateMountSession: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateMountSession API call.
 
 ---
 

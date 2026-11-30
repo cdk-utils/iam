@@ -893,7 +893,9 @@ export class AppstreamOperations {
 	/** IAM actions required for the DeleteStack API call. */
 	static readonly DeleteStack: string[] = ["appstream:DeleteStack"];
 	/** IAM actions required for the DeleteThemeForStack API call. */
-	static readonly DeleteThemeForStack: string[] = [];
+	static readonly DeleteThemeForStack: string[] = [
+		"appstream:DeleteThemeForStack",
+	];
 	/** IAM actions required for the DeleteUsageReportSubscription API call. */
 	static readonly DeleteUsageReportSubscription: string[] = [
 		"appstream:DeleteUsageReportSubscription",

@@ -33,6 +33,8 @@ export class BackupActions {
 	static readonly CreateFramework = "backup:CreateFramework";
 	/** [Write] backup:CreateLegalHold */
 	static readonly CreateLegalHold = "backup:CreateLegalHold";
+	/** [Write] backup:CreateLocalBackupVault */
+	static readonly CreateLocalBackupVault = "backup:CreateLocalBackupVault";
 	/** [Write] backup:CreateLogicallyAirGappedBackupVault */
 	static readonly CreateLogicallyAirGappedBackupVault =
 		"backup:CreateLogicallyAirGappedBackupVault";
@@ -353,6 +355,7 @@ export class BackupActions {
 		BackupActions.CreateBackupVault,
 		BackupActions.CreateFramework,
 		BackupActions.CreateLegalHold,
+		BackupActions.CreateLocalBackupVault,
 		BackupActions.CreateLogicallyAirGappedBackupVault,
 		BackupActions.CreateReportPlan,
 		BackupActions.CreateRestoreAccessBackupVault,
@@ -1079,6 +1082,8 @@ export class BackupOperations {
 		"backup:CreateLegalHold",
 		"backup:TagResource",
 	];
+	/** IAM actions required for the CreateLocalBackupVault API call. */
+	static readonly CreateLocalBackupVault: string[] = [];
 	/** IAM actions required for the CreateLogicallyAirGappedBackupVault API call. */
 	static readonly CreateLogicallyAirGappedBackupVault: string[] = [
 		"backup:CreateLogicallyAirGappedBackupVault",
@@ -1501,6 +1506,11 @@ export class BackupConditions {
 	];
 	/** Condition keys applicable to the CreateLegalHold action. */
 	static readonly CreateLegalHoldConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateLocalBackupVault action. */
+	static readonly CreateLocalBackupVaultConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];

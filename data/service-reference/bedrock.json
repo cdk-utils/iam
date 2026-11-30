@@ -7048,10 +7048,6 @@
       "Name": "CreateAutomatedReasoningPolicyTestCase",
       "AuthorizedActions": [
         {
-          "Name": "CallWithBearerToken",
-          "Service": "bedrock"
-        },
-        {
           "Name": "CreateAutomatedReasoningPolicyTestCase",
           "Service": "bedrock"
         }
@@ -10108,10 +10104,6 @@
       "Name": "ListAutomatedReasoningPolicyTestResults",
       "AuthorizedActions": [
         {
-          "Name": "CallWithBearerToken",
-          "Service": "bedrock"
-        },
-        {
           "Name": "ListAutomatedReasoningPolicyTestResults",
           "Service": "bedrock"
         }
@@ -11227,10 +11219,6 @@
     {
       "Name": "StartAutomatedReasoningPolicyTestWorkflow",
       "AuthorizedActions": [
-        {
-          "Name": "CallWithBearerToken",
-          "Service": "bedrock"
-        },
         {
           "Name": "InvokeAutomatedReasoningPolicy",
           "Service": "bedrock"

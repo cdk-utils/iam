@@ -3,6 +3,30 @@
   "ServiceName": "Elastic Container Registry Public",
   "Actions": [
     {
+      "Name": "AssociateRepositories",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        },
+        {
+          "Name": "repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "BatchCheckLayerAvailability",
       "Annotations": {
         "Properties": {
@@ -14,6 +38,9 @@
         }
       },
       "Resources": [
+        {
+          "Name": "premium-repository"
+        },
         {
           "Name": "repository"
         }
@@ -36,6 +63,9 @@
       },
       "Resources": [
         {
+          "Name": "premium-repository"
+        },
+        {
           "Name": "repository"
         }
       ],
@@ -57,12 +87,40 @@
       },
       "Resources": [
         {
+          "Name": "premium-repository"
+        },
+        {
           "Name": "repository"
         }
       ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "CreatePremiumRepository",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -88,6 +146,48 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DeletePremiumRepository",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeletePremiumRepositoryPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -133,6 +233,89 @@
       }
     },
     {
+      "Name": "DescribeEntitledImageTags",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "entitled-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeEntitledImages",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "entitled-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeEntitledRepositories",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "entitled-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeImageScanFindings",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DescribeImageTags",
       "Annotations": {
         "Properties": {
@@ -144,6 +327,9 @@
         }
       },
       "Resources": [
+        {
+          "Name": "premium-repository"
+        },
         {
           "Name": "repository"
         }
@@ -166,12 +352,36 @@
       },
       "Resources": [
         {
+          "Name": "premium-repository"
+        },
+        {
           "Name": "repository"
         }
       ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DescribePremiumRepositories",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -217,6 +427,30 @@
       }
     },
     {
+      "Name": "DisassociateRepositories",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        },
+        {
+          "Name": "repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetAuthorizationToken",
       "Annotations": {
         "Properties": {
@@ -230,6 +464,92 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "GetDownloadUrlForPublisherReport",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "registry"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetPremiumImage",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "entitled-repository"
+        },
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetPremiumRepositoryCatalogData",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetPremiumRepositoryPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -308,12 +628,36 @@
       },
       "Resources": [
         {
+          "Name": "premium-repository"
+        },
+        {
           "Name": "repository"
         }
       ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "ListPublisherReports",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "registry"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -328,6 +672,9 @@
         }
       },
       "Resources": [
+        {
+          "Name": "premium-repository"
+        },
         {
           "Name": "repository"
         }
@@ -350,12 +697,57 @@
       },
       "Resources": [
         {
+          "Name": "premium-repository"
+        },
+        {
           "Name": "repository"
         }
       ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "PutPremiumRepositoryCatalogData",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutPremiumRepositoryProducts",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -401,6 +793,51 @@
       }
     },
     {
+      "Name": "SetImageStatus",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        },
+        {
+          "Name": "repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "SetPremiumRepositoryPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": true,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "SetRepositoryPolicy",
       "Annotations": {
         "Properties": {
@@ -422,6 +859,30 @@
       }
     },
     {
+      "Name": "SetRepositoryState",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "premium-repository"
+        },
+        {
+          "Name": "repository"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "TagResource",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -437,6 +898,9 @@
         }
       },
       "Resources": [
+        {
+          "Name": "premium-repository"
+        },
         {
           "Name": "repository"
         }
@@ -462,6 +926,9 @@
       },
       "Resources": [
         {
+          "Name": "premium-repository"
+        },
+        {
           "Name": "repository"
         }
       ],
@@ -482,6 +949,9 @@
         }
       },
       "Resources": [
+        {
+          "Name": "premium-repository"
+        },
         {
           "Name": "repository"
         }
@@ -519,6 +989,22 @@
     }
   ],
   "Operations": [
+    {
+      "Name": "AssociateRepositories",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateRepositories",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "associate_repositories",
+          "Package": "Boto3"
+        }
+      ]
+    },
     {
       "Name": "BatchCheckLayerAvailability",
       "AuthorizedActions": [
@@ -568,6 +1054,26 @@
       ]
     },
     {
+      "Name": "CreatePremiumRepository",
+      "AuthorizedActions": [
+        {
+          "Name": "CreatePremiumRepository",
+          "Service": "ecr-public"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "create_premium_repository",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateRepository",
       "AuthorizedActions": [
         {
@@ -583,6 +1089,38 @@
         {
           "Name": "ecr-public",
           "Method": "create_repository",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeletePremiumRepository",
+      "AuthorizedActions": [
+        {
+          "Name": "DeletePremiumRepository",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "delete_premium_repository",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeletePremiumRepositoryPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "DeletePremiumRepositoryPolicy",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "delete_premium_repository_policy",
           "Package": "Boto3"
         }
       ]
@@ -620,6 +1158,64 @@
       ]
     },
     {
+      "Name": "DescribeEntitledImageTags",
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "describe_entitled_image_tags",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeEntitledImages",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeEntitledImages",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "describe_entitled_images",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeEntitledRepositories",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeEntitledRepositories",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "describe_entitled_repositories",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeImageScanFindings",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeImageScanFindings",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "describe_image_scan_findings",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DescribeImageTags",
       "AuthorizedActions": [
         {
@@ -647,6 +1243,22 @@
         {
           "Name": "ecr-public",
           "Method": "describe_images",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribePremiumRepositories",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribePremiumRepositories",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "describe_premium_repositories",
           "Package": "Boto3"
         }
       ]
@@ -684,6 +1296,22 @@
       ]
     },
     {
+      "Name": "DisassociateRepositories",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateRepositories",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "disassociate_repositories",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetAuthorizationToken",
       "AuthorizedActions": [
         {
@@ -699,6 +1327,54 @@
         {
           "Name": "ecr-public",
           "Method": "get_authorization_token",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetDownloadUrlForPublisherReport",
+      "AuthorizedActions": [
+        {
+          "Name": "GetDownloadUrlForPublisherReport",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "get_download_url_for_publisher_report",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetPremiumRepositoryCatalogData",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPremiumRepositoryCatalogData",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "get_premium_repository_catalog_data",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetPremiumRepositoryPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPremiumRepositoryPolicy",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "get_premium_repository_policy",
           "Package": "Boto3"
         }
       ]
@@ -768,6 +1444,22 @@
       ]
     },
     {
+      "Name": "ListPublisherReports",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPublisherReports",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "list_publisher_reports",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListTagsForResource",
       "AuthorizedActions": [
         {
@@ -795,6 +1487,38 @@
         {
           "Name": "ecr-public",
           "Method": "put_image",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutPremiumRepositoryCatalogData",
+      "AuthorizedActions": [
+        {
+          "Name": "PutPremiumRepositoryCatalogData",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "put_premium_repository_catalog_data",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutPremiumRepositoryProducts",
+      "AuthorizedActions": [
+        {
+          "Name": "PutPremiumRepositoryProducts",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "put_premium_repository_products",
           "Package": "Boto3"
         }
       ]
@@ -832,6 +1556,38 @@
       ]
     },
     {
+      "Name": "SetImageStatus",
+      "AuthorizedActions": [
+        {
+          "Name": "SetImageStatus",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "set_image_status",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "SetPremiumRepositoryPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "SetPremiumRepositoryPolicy",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "set_premium_repository_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "SetRepositoryPolicy",
       "AuthorizedActions": [
         {
@@ -843,6 +1599,22 @@
         {
           "Name": "ecr-public",
           "Method": "set_repository_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "SetRepositoryState",
+      "AuthorizedActions": [
+        {
+          "Name": "SetRepositoryState",
+          "Service": "ecr-public"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "ecr-public",
+          "Method": "set_repository_state",
           "Package": "Boto3"
         }
       ]
@@ -897,6 +1669,22 @@
     }
   ],
   "Resources": [
+    {
+      "Name": "entitled-repository",
+      "ARNFormats": [
+        "arn:${Partition}:ecr-public:::entitled-repository/${RegistryAlias}/${RepositoryName}"
+      ]
+    },
+    {
+      "Name": "premium-repository",
+      "ARNFormats": [
+        "arn:${Partition}:ecr-public::${Account}:premium-repository/${RepositoryName}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "ecr-public:ResourceTag/${TagKey}"
+      ]
+    },
     {
       "Name": "registry",
       "ARNFormats": [
