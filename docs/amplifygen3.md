@@ -2886,6 +2886,1112 @@ Condition keys applicable to the UntagResource action.
 
 ---
 
+### Amplifygen3Operations <a name="Amplifygen3Operations" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations"></a>
+
+API operation to required IAM actions mapping for amplifygen3.
+
+#### Initializers <a name="Initializers" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.Initializer"></a>
+
+```typescript
+import { amplifygen3 } from '@cdk_utils/iam'
+
+new amplifygen3.Amplifygen3Operations()
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+
+---
+
+
+
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.AcceptForkPullRequestDeployment">AcceptForkPullRequestDeployment</a></code> | <code>string[]</code> | IAM actions required for the AcceptForkPullRequestDeployment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CancelGradualRollout">CancelGradualRollout</a></code> | <code>string[]</code> | IAM actions required for the CancelGradualRollout API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateApp">CreateApp</a></code> | <code>string[]</code> | IAM actions required for the CreateApp API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateDeployment">CreateDeployment</a></code> | <code>string[]</code> | IAM actions required for the CreateDeployment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateDomainAssociation">CreateDomainAssociation</a></code> | <code>string[]</code> | IAM actions required for the CreateDomainAssociation API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateEnvironment">CreateEnvironment</a></code> | <code>string[]</code> | IAM actions required for the CreateEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateIntegrationConfiguration">CreateIntegrationConfiguration</a></code> | <code>string[]</code> | IAM actions required for the CreateIntegrationConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateIntegrationConnection">CreateIntegrationConnection</a></code> | <code>string[]</code> | IAM actions required for the CreateIntegrationConnection API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateNetworkConnector">CreateNetworkConnector</a></code> | <code>string[]</code> | IAM actions required for the CreateNetworkConnector API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateSourceUpload">CreateSourceUpload</a></code> | <code>string[]</code> | IAM actions required for the CreateSourceUpload API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteAlias">DeleteAlias</a></code> | <code>string[]</code> | IAM actions required for the DeleteAlias API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteApp">DeleteApp</a></code> | <code>string[]</code> | IAM actions required for the DeleteApp API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteBackendFromApp">DeleteBackendFromApp</a></code> | <code>string[]</code> | IAM actions required for the DeleteBackendFromApp API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteBranch">DeleteBranch</a></code> | <code>string[]</code> | IAM actions required for the DeleteBranch API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteDeployment">DeleteDeployment</a></code> | <code>string[]</code> | IAM actions required for the DeleteDeployment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteDomainAssociation">DeleteDomainAssociation</a></code> | <code>string[]</code> | IAM actions required for the DeleteDomainAssociation API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteEnvironment">DeleteEnvironment</a></code> | <code>string[]</code> | IAM actions required for the DeleteEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteEnvironmentVariables">DeleteEnvironmentVariables</a></code> | <code>string[]</code> | IAM actions required for the DeleteEnvironmentVariables API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteGitConnection">DeleteGitConnection</a></code> | <code>string[]</code> | IAM actions required for the DeleteGitConnection API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteIdentityProviderConfig">DeleteIdentityProviderConfig</a></code> | <code>string[]</code> | IAM actions required for the DeleteIdentityProviderConfig API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteIntegrationConfiguration">DeleteIntegrationConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DeleteIntegrationConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteIntegrationConnection">DeleteIntegrationConnection</a></code> | <code>string[]</code> | IAM actions required for the DeleteIntegrationConnection API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteNetworkConnector">DeleteNetworkConnector</a></code> | <code>string[]</code> | IAM actions required for the DeleteNetworkConnector API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteSourceUpload">DeleteSourceUpload</a></code> | <code>string[]</code> | IAM actions required for the DeleteSourceUpload API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DisableAccessControl">DisableAccessControl</a></code> | <code>string[]</code> | IAM actions required for the DisableAccessControl API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.EnableAccessControl">EnableAccessControl</a></code> | <code>string[]</code> | IAM actions required for the EnableAccessControl API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListAccessControls">ListAccessControls</a></code> | <code>string[]</code> | IAM actions required for the ListAccessControls API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListAliases">ListAliases</a></code> | <code>string[]</code> | IAM actions required for the ListAliases API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListApiKeys">ListApiKeys</a></code> | <code>string[]</code> | IAM actions required for the ListApiKeys API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListApps">ListApps</a></code> | <code>string[]</code> | IAM actions required for the ListApps API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListBranches">ListBranches</a></code> | <code>string[]</code> | IAM actions required for the ListBranches API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListDeploymentsForApp">ListDeploymentsForApp</a></code> | <code>string[]</code> | IAM actions required for the ListDeploymentsForApp API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListDeploymentsForEnvironment">ListDeploymentsForEnvironment</a></code> | <code>string[]</code> | IAM actions required for the ListDeploymentsForEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListDomainAssociationsForAccount">ListDomainAssociationsForAccount</a></code> | <code>string[]</code> | IAM actions required for the ListDomainAssociationsForAccount API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListDomainAssociationsForApp">ListDomainAssociationsForApp</a></code> | <code>string[]</code> | IAM actions required for the ListDomainAssociationsForApp API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListEnvironments">ListEnvironments</a></code> | <code>string[]</code> | IAM actions required for the ListEnvironments API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListEnvironmentVariables">ListEnvironmentVariables</a></code> | <code>string[]</code> | IAM actions required for the ListEnvironmentVariables API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListGitBranches">ListGitBranches</a></code> | <code>string[]</code> | IAM actions required for the ListGitBranches API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListGitConnections">ListGitConnections</a></code> | <code>string[]</code> | IAM actions required for the ListGitConnections API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListIntegrationConfigurations">ListIntegrationConfigurations</a></code> | <code>string[]</code> | IAM actions required for the ListIntegrationConfigurations API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListIntegrationConnections">ListIntegrationConnections</a></code> | <code>string[]</code> | IAM actions required for the ListIntegrationConnections API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListIntegrationTypes">ListIntegrationTypes</a></code> | <code>string[]</code> | IAM actions required for the ListIntegrationTypes API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListNetworkConnectors">ListNetworkConnectors</a></code> | <code>string[]</code> | IAM actions required for the ListNetworkConnectors API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListPlanViolations">ListPlanViolations</a></code> | <code>string[]</code> | IAM actions required for the ListPlanViolations API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListRepositories">ListRepositories</a></code> | <code>string[]</code> | IAM actions required for the ListRepositories API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListSourceUploads">ListSourceUploads</a></code> | <code>string[]</code> | IAM actions required for the ListSourceUploads API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetAccessControl">opGetAccessControl</a></code> | <code>string[]</code> | IAM actions required for the GetAccessControl API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetAlias">opGetAlias</a></code> | <code>string[]</code> | IAM actions required for the GetAlias API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetApiKey">opGetApiKey</a></code> | <code>string[]</code> | IAM actions required for the GetApiKey API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetApp">opGetApp</a></code> | <code>string[]</code> | IAM actions required for the GetApp API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetBranch">opGetBranch</a></code> | <code>string[]</code> | IAM actions required for the GetBranch API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetDeployment">opGetDeployment</a></code> | <code>string[]</code> | IAM actions required for the GetDeployment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetDomainAssociation">opGetDomainAssociation</a></code> | <code>string[]</code> | IAM actions required for the GetDomainAssociation API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetDomainConnectUrl">opGetDomainConnectUrl</a></code> | <code>string[]</code> | IAM actions required for the GetDomainConnectUrl API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetEnvironment">opGetEnvironment</a></code> | <code>string[]</code> | IAM actions required for the GetEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetEnvironmentsForNetworkConnector">opGetEnvironmentsForNetworkConnector</a></code> | <code>string[]</code> | IAM actions required for the GetEnvironmentsForNetworkConnector API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetFile">opGetFile</a></code> | <code>string[]</code> | IAM actions required for the GetFile API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetFolder">opGetFolder</a></code> | <code>string[]</code> | IAM actions required for the GetFolder API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetIdentityProviderConfig">opGetIdentityProviderConfig</a></code> | <code>string[]</code> | IAM actions required for the GetIdentityProviderConfig API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetIntegrationConfiguration">opGetIntegrationConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetIntegrationConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetIntegrationConnection">opGetIntegrationConnection</a></code> | <code>string[]</code> | IAM actions required for the GetIntegrationConnection API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetNetworkConnector">opGetNetworkConnector</a></code> | <code>string[]</code> | IAM actions required for the GetNetworkConnector API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetRestoreWindow">opGetRestoreWindow</a></code> | <code>string[]</code> | IAM actions required for the GetRestoreWindow API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetSourceUpload">opGetSourceUpload</a></code> | <code>string[]</code> | IAM actions required for the GetSourceUpload API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.PutEnvironmentVariables">PutEnvironmentVariables</a></code> | <code>string[]</code> | IAM actions required for the PutEnvironmentVariables API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.PutIdentityProviderConfig">PutIdentityProviderConfig</a></code> | <code>string[]</code> | IAM actions required for the PutIdentityProviderConfig API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ResetCache">ResetCache</a></code> | <code>string[]</code> | IAM actions required for the ResetCache API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.RestoreBranch">RestoreBranch</a></code> | <code>string[]</code> | IAM actions required for the RestoreBranch API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ResumeBackend">ResumeBackend</a></code> | <code>string[]</code> | IAM actions required for the ResumeBackend API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.RevokeApiKey">RevokeApiKey</a></code> | <code>string[]</code> | IAM actions required for the RevokeApiKey API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.RotateIdentityProviderSecret">RotateIdentityProviderSecret</a></code> | <code>string[]</code> | IAM actions required for the RotateIdentityProviderSecret API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.StartAuthorizationFlow">StartAuthorizationFlow</a></code> | <code>string[]</code> | IAM actions required for the StartAuthorizationFlow API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.StartCacheRevalidation">StartCacheRevalidation</a></code> | <code>string[]</code> | IAM actions required for the StartCacheRevalidation API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateAccessControl">UpdateAccessControl</a></code> | <code>string[]</code> | IAM actions required for the UpdateAccessControl API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateAliasRouting">UpdateAliasRouting</a></code> | <code>string[]</code> | IAM actions required for the UpdateAliasRouting API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateApp">UpdateApp</a></code> | <code>string[]</code> | IAM actions required for the UpdateApp API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateDomainAssociation">UpdateDomainAssociation</a></code> | <code>string[]</code> | IAM actions required for the UpdateDomainAssociation API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateEnvironment">UpdateEnvironment</a></code> | <code>string[]</code> | IAM actions required for the UpdateEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateIntegrationConfiguration">UpdateIntegrationConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateIntegrationConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateNetworkConnector">UpdateNetworkConnector</a></code> | <code>string[]</code> | IAM actions required for the UpdateNetworkConnector API call. |
+
+---
+
+##### `AcceptForkPullRequestDeployment`<sup>Required</sup> <a name="AcceptForkPullRequestDeployment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.AcceptForkPullRequestDeployment"></a>
+
+```typescript
+public readonly AcceptForkPullRequestDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AcceptForkPullRequestDeployment API call.
+
+---
+
+##### `CancelGradualRollout`<sup>Required</sup> <a name="CancelGradualRollout" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CancelGradualRollout"></a>
+
+```typescript
+public readonly CancelGradualRollout: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CancelGradualRollout API call.
+
+---
+
+##### `CreateApp`<sup>Required</sup> <a name="CreateApp" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateApp"></a>
+
+```typescript
+public readonly CreateApp: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateApp API call.
+
+---
+
+##### `CreateDeployment`<sup>Required</sup> <a name="CreateDeployment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateDeployment"></a>
+
+```typescript
+public readonly CreateDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDeployment API call.
+
+---
+
+##### `CreateDomainAssociation`<sup>Required</sup> <a name="CreateDomainAssociation" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateDomainAssociation"></a>
+
+```typescript
+public readonly CreateDomainAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDomainAssociation API call.
+
+---
+
+##### `CreateEnvironment`<sup>Required</sup> <a name="CreateEnvironment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateEnvironment"></a>
+
+```typescript
+public readonly CreateEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateEnvironment API call.
+
+---
+
+##### `CreateIntegrationConfiguration`<sup>Required</sup> <a name="CreateIntegrationConfiguration" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateIntegrationConfiguration"></a>
+
+```typescript
+public readonly CreateIntegrationConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateIntegrationConfiguration API call.
+
+---
+
+##### `CreateIntegrationConnection`<sup>Required</sup> <a name="CreateIntegrationConnection" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateIntegrationConnection"></a>
+
+```typescript
+public readonly CreateIntegrationConnection: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateIntegrationConnection API call.
+
+---
+
+##### `CreateNetworkConnector`<sup>Required</sup> <a name="CreateNetworkConnector" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateNetworkConnector"></a>
+
+```typescript
+public readonly CreateNetworkConnector: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateNetworkConnector API call.
+
+---
+
+##### `CreateSourceUpload`<sup>Required</sup> <a name="CreateSourceUpload" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.CreateSourceUpload"></a>
+
+```typescript
+public readonly CreateSourceUpload: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSourceUpload API call.
+
+---
+
+##### `DeleteAlias`<sup>Required</sup> <a name="DeleteAlias" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteAlias"></a>
+
+```typescript
+public readonly DeleteAlias: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAlias API call.
+
+---
+
+##### `DeleteApp`<sup>Required</sup> <a name="DeleteApp" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteApp"></a>
+
+```typescript
+public readonly DeleteApp: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteApp API call.
+
+---
+
+##### `DeleteBackendFromApp`<sup>Required</sup> <a name="DeleteBackendFromApp" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteBackendFromApp"></a>
+
+```typescript
+public readonly DeleteBackendFromApp: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteBackendFromApp API call.
+
+---
+
+##### `DeleteBranch`<sup>Required</sup> <a name="DeleteBranch" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteBranch"></a>
+
+```typescript
+public readonly DeleteBranch: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteBranch API call.
+
+---
+
+##### `DeleteDeployment`<sup>Required</sup> <a name="DeleteDeployment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteDeployment"></a>
+
+```typescript
+public readonly DeleteDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteDeployment API call.
+
+---
+
+##### `DeleteDomainAssociation`<sup>Required</sup> <a name="DeleteDomainAssociation" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteDomainAssociation"></a>
+
+```typescript
+public readonly DeleteDomainAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteDomainAssociation API call.
+
+---
+
+##### `DeleteEnvironment`<sup>Required</sup> <a name="DeleteEnvironment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteEnvironment"></a>
+
+```typescript
+public readonly DeleteEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteEnvironment API call.
+
+---
+
+##### `DeleteEnvironmentVariables`<sup>Required</sup> <a name="DeleteEnvironmentVariables" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteEnvironmentVariables"></a>
+
+```typescript
+public readonly DeleteEnvironmentVariables: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteEnvironmentVariables API call.
+
+---
+
+##### `DeleteGitConnection`<sup>Required</sup> <a name="DeleteGitConnection" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteGitConnection"></a>
+
+```typescript
+public readonly DeleteGitConnection: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteGitConnection API call.
+
+---
+
+##### `DeleteIdentityProviderConfig`<sup>Required</sup> <a name="DeleteIdentityProviderConfig" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteIdentityProviderConfig"></a>
+
+```typescript
+public readonly DeleteIdentityProviderConfig: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteIdentityProviderConfig API call.
+
+---
+
+##### `DeleteIntegrationConfiguration`<sup>Required</sup> <a name="DeleteIntegrationConfiguration" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteIntegrationConfiguration"></a>
+
+```typescript
+public readonly DeleteIntegrationConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteIntegrationConfiguration API call.
+
+---
+
+##### `DeleteIntegrationConnection`<sup>Required</sup> <a name="DeleteIntegrationConnection" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteIntegrationConnection"></a>
+
+```typescript
+public readonly DeleteIntegrationConnection: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteIntegrationConnection API call.
+
+---
+
+##### `DeleteNetworkConnector`<sup>Required</sup> <a name="DeleteNetworkConnector" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteNetworkConnector"></a>
+
+```typescript
+public readonly DeleteNetworkConnector: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteNetworkConnector API call.
+
+---
+
+##### `DeleteSourceUpload`<sup>Required</sup> <a name="DeleteSourceUpload" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DeleteSourceUpload"></a>
+
+```typescript
+public readonly DeleteSourceUpload: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteSourceUpload API call.
+
+---
+
+##### `DisableAccessControl`<sup>Required</sup> <a name="DisableAccessControl" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.DisableAccessControl"></a>
+
+```typescript
+public readonly DisableAccessControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisableAccessControl API call.
+
+---
+
+##### `EnableAccessControl`<sup>Required</sup> <a name="EnableAccessControl" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.EnableAccessControl"></a>
+
+```typescript
+public readonly EnableAccessControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the EnableAccessControl API call.
+
+---
+
+##### `ListAccessControls`<sup>Required</sup> <a name="ListAccessControls" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListAccessControls"></a>
+
+```typescript
+public readonly ListAccessControls: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAccessControls API call.
+
+---
+
+##### `ListAliases`<sup>Required</sup> <a name="ListAliases" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListAliases"></a>
+
+```typescript
+public readonly ListAliases: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAliases API call.
+
+---
+
+##### `ListApiKeys`<sup>Required</sup> <a name="ListApiKeys" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListApiKeys"></a>
+
+```typescript
+public readonly ListApiKeys: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListApiKeys API call.
+
+---
+
+##### `ListApps`<sup>Required</sup> <a name="ListApps" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListApps"></a>
+
+```typescript
+public readonly ListApps: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListApps API call.
+
+---
+
+##### `ListBranches`<sup>Required</sup> <a name="ListBranches" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListBranches"></a>
+
+```typescript
+public readonly ListBranches: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListBranches API call.
+
+---
+
+##### `ListDeploymentsForApp`<sup>Required</sup> <a name="ListDeploymentsForApp" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListDeploymentsForApp"></a>
+
+```typescript
+public readonly ListDeploymentsForApp: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDeploymentsForApp API call.
+
+---
+
+##### `ListDeploymentsForEnvironment`<sup>Required</sup> <a name="ListDeploymentsForEnvironment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListDeploymentsForEnvironment"></a>
+
+```typescript
+public readonly ListDeploymentsForEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDeploymentsForEnvironment API call.
+
+---
+
+##### `ListDomainAssociationsForAccount`<sup>Required</sup> <a name="ListDomainAssociationsForAccount" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListDomainAssociationsForAccount"></a>
+
+```typescript
+public readonly ListDomainAssociationsForAccount: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDomainAssociationsForAccount API call.
+
+---
+
+##### `ListDomainAssociationsForApp`<sup>Required</sup> <a name="ListDomainAssociationsForApp" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListDomainAssociationsForApp"></a>
+
+```typescript
+public readonly ListDomainAssociationsForApp: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDomainAssociationsForApp API call.
+
+---
+
+##### `ListEnvironments`<sup>Required</sup> <a name="ListEnvironments" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListEnvironments"></a>
+
+```typescript
+public readonly ListEnvironments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListEnvironments API call.
+
+---
+
+##### `ListEnvironmentVariables`<sup>Required</sup> <a name="ListEnvironmentVariables" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListEnvironmentVariables"></a>
+
+```typescript
+public readonly ListEnvironmentVariables: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListEnvironmentVariables API call.
+
+---
+
+##### `ListGitBranches`<sup>Required</sup> <a name="ListGitBranches" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListGitBranches"></a>
+
+```typescript
+public readonly ListGitBranches: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListGitBranches API call.
+
+---
+
+##### `ListGitConnections`<sup>Required</sup> <a name="ListGitConnections" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListGitConnections"></a>
+
+```typescript
+public readonly ListGitConnections: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListGitConnections API call.
+
+---
+
+##### `ListIntegrationConfigurations`<sup>Required</sup> <a name="ListIntegrationConfigurations" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListIntegrationConfigurations"></a>
+
+```typescript
+public readonly ListIntegrationConfigurations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListIntegrationConfigurations API call.
+
+---
+
+##### `ListIntegrationConnections`<sup>Required</sup> <a name="ListIntegrationConnections" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListIntegrationConnections"></a>
+
+```typescript
+public readonly ListIntegrationConnections: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListIntegrationConnections API call.
+
+---
+
+##### `ListIntegrationTypes`<sup>Required</sup> <a name="ListIntegrationTypes" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListIntegrationTypes"></a>
+
+```typescript
+public readonly ListIntegrationTypes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListIntegrationTypes API call.
+
+---
+
+##### `ListNetworkConnectors`<sup>Required</sup> <a name="ListNetworkConnectors" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListNetworkConnectors"></a>
+
+```typescript
+public readonly ListNetworkConnectors: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListNetworkConnectors API call.
+
+---
+
+##### `ListPlanViolations`<sup>Required</sup> <a name="ListPlanViolations" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListPlanViolations"></a>
+
+```typescript
+public readonly ListPlanViolations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPlanViolations API call.
+
+---
+
+##### `ListRepositories`<sup>Required</sup> <a name="ListRepositories" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListRepositories"></a>
+
+```typescript
+public readonly ListRepositories: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListRepositories API call.
+
+---
+
+##### `ListSourceUploads`<sup>Required</sup> <a name="ListSourceUploads" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListSourceUploads"></a>
+
+```typescript
+public readonly ListSourceUploads: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListSourceUploads API call.
+
+---
+
+##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ListTagsForResource"></a>
+
+```typescript
+public readonly ListTagsForResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTagsForResource API call.
+
+---
+
+##### `opGetAccessControl`<sup>Required</sup> <a name="opGetAccessControl" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetAccessControl"></a>
+
+```typescript
+public readonly opGetAccessControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAccessControl API call.
+
+---
+
+##### `opGetAlias`<sup>Required</sup> <a name="opGetAlias" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetAlias"></a>
+
+```typescript
+public readonly opGetAlias: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAlias API call.
+
+---
+
+##### `opGetApiKey`<sup>Required</sup> <a name="opGetApiKey" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetApiKey"></a>
+
+```typescript
+public readonly opGetApiKey: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetApiKey API call.
+
+---
+
+##### `opGetApp`<sup>Required</sup> <a name="opGetApp" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetApp"></a>
+
+```typescript
+public readonly opGetApp: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetApp API call.
+
+---
+
+##### `opGetBranch`<sup>Required</sup> <a name="opGetBranch" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetBranch"></a>
+
+```typescript
+public readonly opGetBranch: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetBranch API call.
+
+---
+
+##### `opGetDeployment`<sup>Required</sup> <a name="opGetDeployment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetDeployment"></a>
+
+```typescript
+public readonly opGetDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetDeployment API call.
+
+---
+
+##### `opGetDomainAssociation`<sup>Required</sup> <a name="opGetDomainAssociation" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetDomainAssociation"></a>
+
+```typescript
+public readonly opGetDomainAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetDomainAssociation API call.
+
+---
+
+##### `opGetDomainConnectUrl`<sup>Required</sup> <a name="opGetDomainConnectUrl" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetDomainConnectUrl"></a>
+
+```typescript
+public readonly opGetDomainConnectUrl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetDomainConnectUrl API call.
+
+---
+
+##### `opGetEnvironment`<sup>Required</sup> <a name="opGetEnvironment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetEnvironment"></a>
+
+```typescript
+public readonly opGetEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetEnvironment API call.
+
+---
+
+##### `opGetEnvironmentsForNetworkConnector`<sup>Required</sup> <a name="opGetEnvironmentsForNetworkConnector" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetEnvironmentsForNetworkConnector"></a>
+
+```typescript
+public readonly opGetEnvironmentsForNetworkConnector: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetEnvironmentsForNetworkConnector API call.
+
+---
+
+##### `opGetFile`<sup>Required</sup> <a name="opGetFile" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetFile"></a>
+
+```typescript
+public readonly opGetFile: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetFile API call.
+
+---
+
+##### `opGetFolder`<sup>Required</sup> <a name="opGetFolder" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetFolder"></a>
+
+```typescript
+public readonly opGetFolder: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetFolder API call.
+
+---
+
+##### `opGetIdentityProviderConfig`<sup>Required</sup> <a name="opGetIdentityProviderConfig" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetIdentityProviderConfig"></a>
+
+```typescript
+public readonly opGetIdentityProviderConfig: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetIdentityProviderConfig API call.
+
+---
+
+##### `opGetIntegrationConfiguration`<sup>Required</sup> <a name="opGetIntegrationConfiguration" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetIntegrationConfiguration"></a>
+
+```typescript
+public readonly opGetIntegrationConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetIntegrationConfiguration API call.
+
+---
+
+##### `opGetIntegrationConnection`<sup>Required</sup> <a name="opGetIntegrationConnection" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetIntegrationConnection"></a>
+
+```typescript
+public readonly opGetIntegrationConnection: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetIntegrationConnection API call.
+
+---
+
+##### `opGetNetworkConnector`<sup>Required</sup> <a name="opGetNetworkConnector" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetNetworkConnector"></a>
+
+```typescript
+public readonly opGetNetworkConnector: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetNetworkConnector API call.
+
+---
+
+##### `opGetRestoreWindow`<sup>Required</sup> <a name="opGetRestoreWindow" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetRestoreWindow"></a>
+
+```typescript
+public readonly opGetRestoreWindow: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetRestoreWindow API call.
+
+---
+
+##### `opGetSourceUpload`<sup>Required</sup> <a name="opGetSourceUpload" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.opGetSourceUpload"></a>
+
+```typescript
+public readonly opGetSourceUpload: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSourceUpload API call.
+
+---
+
+##### `PutEnvironmentVariables`<sup>Required</sup> <a name="PutEnvironmentVariables" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.PutEnvironmentVariables"></a>
+
+```typescript
+public readonly PutEnvironmentVariables: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutEnvironmentVariables API call.
+
+---
+
+##### `PutIdentityProviderConfig`<sup>Required</sup> <a name="PutIdentityProviderConfig" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.PutIdentityProviderConfig"></a>
+
+```typescript
+public readonly PutIdentityProviderConfig: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutIdentityProviderConfig API call.
+
+---
+
+##### `ResetCache`<sup>Required</sup> <a name="ResetCache" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ResetCache"></a>
+
+```typescript
+public readonly ResetCache: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ResetCache API call.
+
+---
+
+##### `RestoreBranch`<sup>Required</sup> <a name="RestoreBranch" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.RestoreBranch"></a>
+
+```typescript
+public readonly RestoreBranch: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RestoreBranch API call.
+
+---
+
+##### `ResumeBackend`<sup>Required</sup> <a name="ResumeBackend" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.ResumeBackend"></a>
+
+```typescript
+public readonly ResumeBackend: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ResumeBackend API call.
+
+---
+
+##### `RevokeApiKey`<sup>Required</sup> <a name="RevokeApiKey" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.RevokeApiKey"></a>
+
+```typescript
+public readonly RevokeApiKey: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RevokeApiKey API call.
+
+---
+
+##### `RotateIdentityProviderSecret`<sup>Required</sup> <a name="RotateIdentityProviderSecret" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.RotateIdentityProviderSecret"></a>
+
+```typescript
+public readonly RotateIdentityProviderSecret: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RotateIdentityProviderSecret API call.
+
+---
+
+##### `StartAuthorizationFlow`<sup>Required</sup> <a name="StartAuthorizationFlow" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.StartAuthorizationFlow"></a>
+
+```typescript
+public readonly StartAuthorizationFlow: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartAuthorizationFlow API call.
+
+---
+
+##### `StartCacheRevalidation`<sup>Required</sup> <a name="StartCacheRevalidation" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.StartCacheRevalidation"></a>
+
+```typescript
+public readonly StartCacheRevalidation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartCacheRevalidation API call.
+
+---
+
+##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.TagResource"></a>
+
+```typescript
+public readonly TagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the TagResource API call.
+
+---
+
+##### `UntagResource`<sup>Required</sup> <a name="UntagResource" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UntagResource"></a>
+
+```typescript
+public readonly UntagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UntagResource API call.
+
+---
+
+##### `UpdateAccessControl`<sup>Required</sup> <a name="UpdateAccessControl" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateAccessControl"></a>
+
+```typescript
+public readonly UpdateAccessControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAccessControl API call.
+
+---
+
+##### `UpdateAliasRouting`<sup>Required</sup> <a name="UpdateAliasRouting" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateAliasRouting"></a>
+
+```typescript
+public readonly UpdateAliasRouting: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAliasRouting API call.
+
+---
+
+##### `UpdateApp`<sup>Required</sup> <a name="UpdateApp" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateApp"></a>
+
+```typescript
+public readonly UpdateApp: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateApp API call.
+
+---
+
+##### `UpdateDomainAssociation`<sup>Required</sup> <a name="UpdateDomainAssociation" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateDomainAssociation"></a>
+
+```typescript
+public readonly UpdateDomainAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateDomainAssociation API call.
+
+---
+
+##### `UpdateEnvironment`<sup>Required</sup> <a name="UpdateEnvironment" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateEnvironment"></a>
+
+```typescript
+public readonly UpdateEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateEnvironment API call.
+
+---
+
+##### `UpdateIntegrationConfiguration`<sup>Required</sup> <a name="UpdateIntegrationConfiguration" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateIntegrationConfiguration"></a>
+
+```typescript
+public readonly UpdateIntegrationConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateIntegrationConfiguration API call.
+
+---
+
+##### `UpdateNetworkConnector`<sup>Required</sup> <a name="UpdateNetworkConnector" id="@cdk_utils/iam.amplifygen3.Amplifygen3Operations.property.UpdateNetworkConnector"></a>
+
+```typescript
+public readonly UpdateNetworkConnector: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateNetworkConnector API call.
+
+---
+
 ### Amplifygen3Resources <a name="Amplifygen3Resources" id="@cdk_utils/iam.amplifygen3.Amplifygen3Resources"></a>
 
 ARN builders, validators, and parsers for amplifygen3 resources.

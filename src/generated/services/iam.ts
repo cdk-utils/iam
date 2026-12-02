@@ -23,6 +23,9 @@ export class IAMActions {
 	static readonly AddUserToGroup = "iam:AddUserToGroup";
 	/** [Write] iam:AssociateDelegationRequest */
 	static readonly AssociateDelegationRequest = "iam:AssociateDelegationRequest";
+	/** [Write] iam:AssociateWorkloadIdentityTemplate */
+	static readonly AssociateWorkloadIdentityTemplate =
+		"iam:AssociateWorkloadIdentityTemplate";
 	/** [PermissionManagement] iam:AttachGroupPolicy */
 	static readonly AttachGroupPolicy = "iam:AttachGroupPolicy";
 	/** [PermissionManagement] iam:AttachRolePolicy */
@@ -63,6 +66,15 @@ export class IAMActions {
 	static readonly CreateUser = "iam:CreateUser";
 	/** [Write] iam:CreateVirtualMFADevice */
 	static readonly CreateVirtualMFADevice = "iam:CreateVirtualMFADevice";
+	/** [Write] iam:CreateWorkloadIdentityProvider */
+	static readonly CreateWorkloadIdentityProvider =
+		"iam:CreateWorkloadIdentityProvider";
+	/** [Write] iam:CreateWorkloadIdentityProviderOutboundSigner */
+	static readonly CreateWorkloadIdentityProviderOutboundSigner =
+		"iam:CreateWorkloadIdentityProviderOutboundSigner";
+	/** [Write] iam:CreateWorkloadIdentityTemplate */
+	static readonly CreateWorkloadIdentityTemplate =
+		"iam:CreateWorkloadIdentityTemplate";
 	/** [Write] iam:DeactivateMFADevice */
 	static readonly DeactivateMFADevice = "iam:DeactivateMFADevice";
 	/** [Write] iam:DeleteAccessKey */
@@ -118,12 +130,30 @@ export class IAMActions {
 	static readonly DeleteUserPolicy = "iam:DeleteUserPolicy";
 	/** [Write] iam:DeleteVirtualMFADevice */
 	static readonly DeleteVirtualMFADevice = "iam:DeleteVirtualMFADevice";
+	/** [Write] iam:DeleteWorkloadIdentityProvider */
+	static readonly DeleteWorkloadIdentityProvider =
+		"iam:DeleteWorkloadIdentityProvider";
+	/** [Write] iam:DeleteWorkloadIdentityProviderOutboundSigner */
+	static readonly DeleteWorkloadIdentityProviderOutboundSigner =
+		"iam:DeleteWorkloadIdentityProviderOutboundSigner";
+	/** [PermissionManagement] iam:DeleteWorkloadIdentityProviderResourcePolicy */
+	static readonly DeleteWorkloadIdentityProviderResourcePolicy =
+		"iam:DeleteWorkloadIdentityProviderResourcePolicy";
+	/** [Write] iam:DeleteWorkloadIdentityTemplate */
+	static readonly DeleteWorkloadIdentityTemplate =
+		"iam:DeleteWorkloadIdentityTemplate";
+	/** [PermissionManagement] iam:DeleteWorkloadIdentityTemplateAttestationPolicy */
+	static readonly DeleteWorkloadIdentityTemplateAttestationPolicy =
+		"iam:DeleteWorkloadIdentityTemplateAttestationPolicy";
 	/** [PermissionManagement] iam:DetachGroupPolicy */
 	static readonly DetachGroupPolicy = "iam:DetachGroupPolicy";
 	/** [PermissionManagement] iam:DetachRolePolicy */
 	static readonly DetachRolePolicy = "iam:DetachRolePolicy";
 	/** [PermissionManagement] iam:DetachUserPolicy */
 	static readonly DetachUserPolicy = "iam:DetachUserPolicy";
+	/** [Write] iam:DisableOrganizationLevelResources */
+	static readonly DisableOrganizationLevelResources =
+		"iam:DisableOrganizationLevelResources";
 	/** [Write] iam:DisableOrganizationsRootCredentialsManagement */
 	static readonly DisableOrganizationsRootCredentialsManagement =
 		"iam:DisableOrganizationsRootCredentialsManagement";
@@ -133,8 +163,17 @@ export class IAMActions {
 	/** [Write] iam:DisableOutboundWebIdentityFederation */
 	static readonly DisableOutboundWebIdentityFederation =
 		"iam:DisableOutboundWebIdentityFederation";
+	/** [Write] iam:DisableWorkloadIdentityProviderOutboundSigner */
+	static readonly DisableWorkloadIdentityProviderOutboundSigner =
+		"iam:DisableWorkloadIdentityProviderOutboundSigner";
+	/** [Write] iam:DisassociateWorkloadIdentityTemplate */
+	static readonly DisassociateWorkloadIdentityTemplate =
+		"iam:DisassociateWorkloadIdentityTemplate";
 	/** [Write] iam:EnableMFADevice */
 	static readonly EnableMFADevice = "iam:EnableMFADevice";
+	/** [Write] iam:EnableOrganizationLevelResources */
+	static readonly EnableOrganizationLevelResources =
+		"iam:EnableOrganizationLevelResources";
 	/** [Write] iam:EnableOrganizationsRootCredentialsManagement */
 	static readonly EnableOrganizationsRootCredentialsManagement =
 		"iam:EnableOrganizationsRootCredentialsManagement";
@@ -144,6 +183,9 @@ export class IAMActions {
 	/** [Write] iam:EnableOutboundWebIdentityFederation */
 	static readonly EnableOutboundWebIdentityFederation =
 		"iam:EnableOutboundWebIdentityFederation";
+	/** [Write] iam:EnableWorkloadIdentityProviderOutboundSigner */
+	static readonly EnableWorkloadIdentityProviderOutboundSigner =
+		"iam:EnableWorkloadIdentityProviderOutboundSigner";
 	/** [Read] iam:GenerateCredentialReport */
 	static readonly GenerateCredentialReport = "iam:GenerateCredentialReport";
 	/** [Read] iam:GenerateOrganizationsAccessReport */
@@ -236,6 +278,21 @@ export class IAMActions {
 	static readonly actionGetUser = "iam:GetUser";
 	/** [Read] iam:GetUserPolicy */
 	static readonly actionGetUserPolicy = "iam:GetUserPolicy";
+	/** [Read] iam:GetWorkloadIdentityProvider */
+	static readonly actionGetWorkloadIdentityProvider =
+		"iam:GetWorkloadIdentityProvider";
+	/** [Read] iam:GetWorkloadIdentityProviderDeletionStatus */
+	static readonly actionGetWorkloadIdentityProviderDeletionStatus =
+		"iam:GetWorkloadIdentityProviderDeletionStatus";
+	/** [Read] iam:GetWorkloadIdentityProviderResourcePolicy */
+	static readonly actionGetWorkloadIdentityProviderResourcePolicy =
+		"iam:GetWorkloadIdentityProviderResourcePolicy";
+	/** [Read] iam:GetWorkloadIdentityTemplate */
+	static readonly actionGetWorkloadIdentityTemplate =
+		"iam:GetWorkloadIdentityTemplate";
+	/** [Read] iam:GetWorkloadIdentityTemplateAttestationPolicy */
+	static readonly actionGetWorkloadIdentityTemplateAttestationPolicy =
+		"iam:GetWorkloadIdentityTemplateAttestationPolicy";
 	/** [List] iam:ListAccessKeys */
 	static readonly ListAccessKeys = "iam:ListAccessKeys";
 	/** [List] iam:ListAccountAliases */
@@ -317,8 +374,26 @@ export class IAMActions {
 	static readonly ListUsers = "iam:ListUsers";
 	/** [List] iam:ListVirtualMFADevices */
 	static readonly ListVirtualMFADevices = "iam:ListVirtualMFADevices";
+	/** [List] iam:ListWorkloadIdentityProviderOutboundSigners */
+	static readonly ListWorkloadIdentityProviderOutboundSigners =
+		"iam:ListWorkloadIdentityProviderOutboundSigners";
+	/** [List] iam:ListWorkloadIdentityProviderTags */
+	static readonly ListWorkloadIdentityProviderTags =
+		"iam:ListWorkloadIdentityProviderTags";
+	/** [List] iam:ListWorkloadIdentityProviders */
+	static readonly ListWorkloadIdentityProviders =
+		"iam:ListWorkloadIdentityProviders";
+	/** [List] iam:ListWorkloadIdentityTemplateTags */
+	static readonly ListWorkloadIdentityTemplateTags =
+		"iam:ListWorkloadIdentityTemplateTags";
+	/** [List] iam:ListWorkloadIdentityTemplates */
+	static readonly ListWorkloadIdentityTemplates =
+		"iam:ListWorkloadIdentityTemplates";
 	/** [Write] iam:PassRole */
 	static readonly PassRole = "iam:PassRole";
+	/** [Write] iam:PassWorkloadIdentityTemplate */
+	static readonly PassWorkloadIdentityTemplate =
+		"iam:PassWorkloadIdentityTemplate";
 	/** [Write] iam:PutAccountProperties */
 	static readonly PutAccountProperties = "iam:PutAccountProperties";
 	/** [PermissionManagement] iam:PutGroupPolicy */
@@ -331,6 +406,12 @@ export class IAMActions {
 	static readonly PutUserPermissionsBoundary = "iam:PutUserPermissionsBoundary";
 	/** [PermissionManagement] iam:PutUserPolicy */
 	static readonly PutUserPolicy = "iam:PutUserPolicy";
+	/** [PermissionManagement] iam:PutWorkloadIdentityProviderResourcePolicy */
+	static readonly PutWorkloadIdentityProviderResourcePolicy =
+		"iam:PutWorkloadIdentityProviderResourcePolicy";
+	/** [PermissionManagement] iam:PutWorkloadIdentityTemplateAttestationPolicy */
+	static readonly PutWorkloadIdentityTemplateAttestationPolicy =
+		"iam:PutWorkloadIdentityTemplateAttestationPolicy";
 	/** [Write] iam:RejectDelegationRequest */
 	static readonly RejectDelegationRequest = "iam:RejectDelegationRequest";
 	/** [Write] iam:RemoveClientIDFromOpenIDConnectProvider */
@@ -376,6 +457,12 @@ export class IAMActions {
 	static readonly TagServerCertificate = "iam:TagServerCertificate";
 	/** [Tagging] iam:TagUser */
 	static readonly TagUser = "iam:TagUser";
+	/** [Tagging] iam:TagWorkloadIdentityProvider */
+	static readonly TagWorkloadIdentityProvider =
+		"iam:TagWorkloadIdentityProvider";
+	/** [Tagging] iam:TagWorkloadIdentityTemplate */
+	static readonly TagWorkloadIdentityTemplate =
+		"iam:TagWorkloadIdentityTemplate";
 	/** [Tagging] iam:UntagInstanceProfile */
 	static readonly UntagInstanceProfile = "iam:UntagInstanceProfile";
 	/** [Tagging] iam:UntagMFADevice */
@@ -392,6 +479,12 @@ export class IAMActions {
 	static readonly UntagServerCertificate = "iam:UntagServerCertificate";
 	/** [Tagging] iam:UntagUser */
 	static readonly UntagUser = "iam:UntagUser";
+	/** [Tagging] iam:UntagWorkloadIdentityProvider */
+	static readonly UntagWorkloadIdentityProvider =
+		"iam:UntagWorkloadIdentityProvider";
+	/** [Tagging] iam:UntagWorkloadIdentityTemplate */
+	static readonly UntagWorkloadIdentityTemplate =
+		"iam:UntagWorkloadIdentityTemplate";
 	/** [Write] iam:UpdateAccessKey */
 	static readonly UpdateAccessKey = "iam:UpdateAccessKey";
 	/** [Write] iam:UpdateAccountEmailAddress */
@@ -432,6 +525,9 @@ export class IAMActions {
 	static readonly UpdateSigningCertificate = "iam:UpdateSigningCertificate";
 	/** [Write] iam:UpdateUser */
 	static readonly UpdateUser = "iam:UpdateUser";
+	/** [Write] iam:UpdateWorkloadIdentityProviderOutboundSigner */
+	static readonly UpdateWorkloadIdentityProviderOutboundSigner =
+		"iam:UpdateWorkloadIdentityProviderOutboundSigner";
 	/** [Write] iam:UploadCloudFrontPublicKey */
 	static readonly UploadCloudFrontPublicKey = "iam:UploadCloudFrontPublicKey";
 	/** [Write] iam:UploadSSHPublicKey */
@@ -480,6 +576,11 @@ export class IAMActions {
 		IAMActions.actionGetServiceLinkedRoleDeletionStatus,
 		IAMActions.actionGetUser,
 		IAMActions.actionGetUserPolicy,
+		IAMActions.actionGetWorkloadIdentityProvider,
+		IAMActions.actionGetWorkloadIdentityProviderDeletionStatus,
+		IAMActions.actionGetWorkloadIdentityProviderResourcePolicy,
+		IAMActions.actionGetWorkloadIdentityTemplate,
+		IAMActions.actionGetWorkloadIdentityTemplateAttestationPolicy,
 		IAMActions.SimulateCustomPolicy,
 		IAMActions.SimulatePrincipalPolicy,
 	];
@@ -490,6 +591,7 @@ export class IAMActions {
 		IAMActions.AddRoleToInstanceProfile,
 		IAMActions.AddUserToGroup,
 		IAMActions.AssociateDelegationRequest,
+		IAMActions.AssociateWorkloadIdentityTemplate,
 		IAMActions.ChangePassword,
 		IAMActions.CreateAccessKey,
 		IAMActions.CreateAccountAlias,
@@ -504,6 +606,9 @@ export class IAMActions {
 		IAMActions.CreateServiceSpecificCredential,
 		IAMActions.CreateUser,
 		IAMActions.CreateVirtualMFADevice,
+		IAMActions.CreateWorkloadIdentityProvider,
+		IAMActions.CreateWorkloadIdentityProviderOutboundSigner,
+		IAMActions.CreateWorkloadIdentityTemplate,
 		IAMActions.DeactivateMFADevice,
 		IAMActions.DeleteAccessKey,
 		IAMActions.DeleteAccountAlias,
@@ -521,14 +626,23 @@ export class IAMActions {
 		IAMActions.DeleteSigningCertificate,
 		IAMActions.DeleteUser,
 		IAMActions.DeleteVirtualMFADevice,
+		IAMActions.DeleteWorkloadIdentityProvider,
+		IAMActions.DeleteWorkloadIdentityProviderOutboundSigner,
+		IAMActions.DeleteWorkloadIdentityTemplate,
+		IAMActions.DisableOrganizationLevelResources,
 		IAMActions.DisableOrganizationsRootCredentialsManagement,
 		IAMActions.DisableOrganizationsRootSessions,
 		IAMActions.DisableOutboundWebIdentityFederation,
+		IAMActions.DisableWorkloadIdentityProviderOutboundSigner,
+		IAMActions.DisassociateWorkloadIdentityTemplate,
 		IAMActions.EnableMFADevice,
+		IAMActions.EnableOrganizationLevelResources,
 		IAMActions.EnableOrganizationsRootCredentialsManagement,
 		IAMActions.EnableOrganizationsRootSessions,
 		IAMActions.EnableOutboundWebIdentityFederation,
+		IAMActions.EnableWorkloadIdentityProviderOutboundSigner,
 		IAMActions.PassRole,
+		IAMActions.PassWorkloadIdentityTemplate,
 		IAMActions.PutAccountProperties,
 		IAMActions.RejectDelegationRequest,
 		IAMActions.RemoveClientIDFromOpenIDConnectProvider,
@@ -556,6 +670,7 @@ export class IAMActions {
 		IAMActions.UpdateServiceSpecificCredential,
 		IAMActions.UpdateSigningCertificate,
 		IAMActions.UpdateUser,
+		IAMActions.UpdateWorkloadIdentityProviderOutboundSigner,
 		IAMActions.UploadCloudFrontPublicKey,
 		IAMActions.UploadSSHPublicKey,
 		IAMActions.UploadServerCertificate,
@@ -603,6 +718,11 @@ export class IAMActions {
 		IAMActions.ListUserTags,
 		IAMActions.ListUsers,
 		IAMActions.ListVirtualMFADevices,
+		IAMActions.ListWorkloadIdentityProviderOutboundSigners,
+		IAMActions.ListWorkloadIdentityProviderTags,
+		IAMActions.ListWorkloadIdentityProviders,
+		IAMActions.ListWorkloadIdentityTemplateTags,
+		IAMActions.ListWorkloadIdentityTemplates,
 	];
 	/** All permission-management-level actions. */
 	static readonly AllPermissionManagementActions: string[] = [
@@ -619,6 +739,8 @@ export class IAMActions {
 		IAMActions.DeleteRolePolicy,
 		IAMActions.DeleteUserPermissionsBoundary,
 		IAMActions.DeleteUserPolicy,
+		IAMActions.DeleteWorkloadIdentityProviderResourcePolicy,
+		IAMActions.DeleteWorkloadIdentityTemplateAttestationPolicy,
 		IAMActions.DetachGroupPolicy,
 		IAMActions.DetachRolePolicy,
 		IAMActions.DetachUserPolicy,
@@ -627,6 +749,8 @@ export class IAMActions {
 		IAMActions.PutRolePolicy,
 		IAMActions.PutUserPermissionsBoundary,
 		IAMActions.PutUserPolicy,
+		IAMActions.PutWorkloadIdentityProviderResourcePolicy,
+		IAMActions.PutWorkloadIdentityTemplateAttestationPolicy,
 		IAMActions.actionSetDefaultPolicyVersion,
 		IAMActions.UpdateAssumeRolePolicy,
 	];
@@ -640,6 +764,8 @@ export class IAMActions {
 		IAMActions.TagSAMLProvider,
 		IAMActions.TagServerCertificate,
 		IAMActions.TagUser,
+		IAMActions.TagWorkloadIdentityProvider,
+		IAMActions.TagWorkloadIdentityTemplate,
 		IAMActions.UntagInstanceProfile,
 		IAMActions.UntagMFADevice,
 		IAMActions.UntagOpenIDConnectProvider,
@@ -648,6 +774,8 @@ export class IAMActions {
 		IAMActions.UntagSAMLProvider,
 		IAMActions.UntagServerCertificate,
 		IAMActions.UntagUser,
+		IAMActions.UntagWorkloadIdentityProvider,
+		IAMActions.UntagWorkloadIdentityTemplate,
 	];
 }
 
@@ -1027,6 +1155,70 @@ export interface IAMUserArnComponents {
 	readonly userNameWithPath: string;
 }
 
+/**
+ * Properties for building a workload-identity-provider ARN.
+ */
+export interface IAMWorkloadIdentityProviderArnProps {
+	/** The AccountOrOrganizationId component of the ARN. */
+	readonly accountOrOrganizationId: string;
+	/** The WorkloadIdentityProviderName component of the ARN. */
+	readonly workloadIdentityProviderName: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a workload-identity-provider ARN.
+ */
+export interface IAMWorkloadIdentityProviderArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The AccountOrOrganizationId component. */
+	readonly accountOrOrganizationId: string;
+	/** The WorkloadIdentityProviderName component. */
+	readonly workloadIdentityProviderName: string;
+}
+
+/**
+ * Properties for building a workload-identity-template ARN.
+ */
+export interface IAMWorkloadIdentityTemplateArnProps {
+	/** The AccountOrOrganizationId component of the ARN. */
+	readonly accountOrOrganizationId: string;
+	/** The WorkloadIdentityTemplateName component of the ARN. */
+	readonly workloadIdentityTemplateName: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a workload-identity-template ARN.
+ */
+export interface IAMWorkloadIdentityTemplateArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The AccountOrOrganizationId component. */
+	readonly accountOrOrganizationId: string;
+	/** The WorkloadIdentityTemplateName component. */
+	readonly workloadIdentityTemplateName: string;
+}
+
 const AccessReportArnRegex =
 	/^arn:(?<partition>[^:]+):iam::(?<account>[^:]*):access-report\/(?<entityPath>[^:/?]+)$/;
 const AssumedRoleArnRegex =
@@ -1057,6 +1249,10 @@ const SMSMFAArnRegex =
 	/^arn:(?<partition>[^:]+):iam::(?<account>[^:]*):sms-mfa\/(?<mfaTokenIdWithPath>[^:/?]+)$/;
 const UserArnRegex =
 	/^arn:(?<partition>[^:]+):iam::(?<account>[^:]*):user\/(?<userNameWithPath>[^:/?]+)$/;
+const WorkloadIdentityProviderArnRegex =
+	/^arn:(?<partition>[^:]+):iam::(?<accountOrOrganizationId>[^:/?]+):workload-identity-provider\/(?<workloadIdentityProviderName>[^:/?]+)$/;
+const WorkloadIdentityTemplateArnRegex =
+	/^arn:(?<partition>[^:]+):iam::(?<accountOrOrganizationId>[^:/?]+):workload-identity-template\/(?<workloadIdentityTemplateName>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for iam resources.
@@ -1519,6 +1715,78 @@ export class IAMResources {
 			userNameWithPath: match.groups!.userNameWithPath,
 		};
 	}
+
+	/**
+	 * Builds an ARN for the workload-identity-provider resource.
+	 */
+	static workloadIdentityProvider(
+		props: IAMWorkloadIdentityProviderArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:iam::${props.accountOrOrganizationId}:workload-identity-provider/${props.workloadIdentityProviderName}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the workload-identity-provider resource.
+	 */
+	static isValidWorkloadIdentityProviderArn(arn: string): boolean {
+		return WorkloadIdentityProviderArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a workload-identity-provider ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseWorkloadIdentityProviderArn(
+		arn: string,
+	): IAMWorkloadIdentityProviderArnComponents {
+		const match = WorkloadIdentityProviderArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid workload-identity-provider ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			accountOrOrganizationId: match.groups!.accountOrOrganizationId,
+			workloadIdentityProviderName: match.groups!.workloadIdentityProviderName,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the workload-identity-template resource.
+	 */
+	static workloadIdentityTemplate(
+		props: IAMWorkloadIdentityTemplateArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:iam::${props.accountOrOrganizationId}:workload-identity-template/${props.workloadIdentityTemplateName}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the workload-identity-template resource.
+	 */
+	static isValidWorkloadIdentityTemplateArn(arn: string): boolean {
+		return WorkloadIdentityTemplateArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a workload-identity-template ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseWorkloadIdentityTemplateArn(
+		arn: string,
+	): IAMWorkloadIdentityTemplateArnComponents {
+		const match = WorkloadIdentityTemplateArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid workload-identity-template ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			accountOrOrganizationId: match.groups!.accountOrOrganizationId,
+			workloadIdentityTemplateName: match.groups!.workloadIdentityTemplateName,
+		};
+	}
 }
 
 /**
@@ -1614,6 +1882,22 @@ export class IAMOperations {
 		"iam:CreateVirtualMFADevice",
 		"iam:TagMFADevice",
 	];
+	/** IAM actions required for the CreateWorkloadIdentityProvider API call. */
+	static readonly CreateWorkloadIdentityProvider: string[] = [
+		"iam:CreateWorkloadIdentityProvider",
+		"iam:TagWorkloadIdentityProvider",
+	];
+	/** IAM actions required for the CreateWorkloadIdentityProviderOutboundSigner API call. */
+	static readonly CreateWorkloadIdentityProviderOutboundSigner: string[] = [
+		"iam:CreateWorkloadIdentityProviderOutboundSigner",
+	];
+	/** IAM actions required for the CreateWorkloadIdentityTemplate API call. */
+	static readonly CreateWorkloadIdentityTemplate: string[] = [
+		"iam:AssociateWorkloadIdentityTemplate",
+		"iam:CreateWorkloadIdentityTemplate",
+		"iam:PutWorkloadIdentityTemplateAttestationPolicy",
+		"iam:TagWorkloadIdentityTemplate",
+	];
 	/** IAM actions required for the DeactivateMFADevice API call. */
 	static readonly DeactivateMFADevice: string[] = ["iam:DeactivateMFADevice"];
 	/** IAM actions required for the DeleteAccessKey API call. */
@@ -1682,12 +1966,37 @@ export class IAMOperations {
 	static readonly DeleteVirtualMFADevice: string[] = [
 		"iam:DeleteVirtualMFADevice",
 	];
+	/** IAM actions required for the DeleteWorkloadIdentityProvider API call. */
+	static readonly DeleteWorkloadIdentityProvider: string[] = [
+		"iam:DeleteWorkloadIdentityProvider",
+	];
+	/** IAM actions required for the DeleteWorkloadIdentityProviderOutboundSigner API call. */
+	static readonly DeleteWorkloadIdentityProviderOutboundSigner: string[] = [
+		"iam:DeleteWorkloadIdentityProviderOutboundSigner",
+	];
+	/** IAM actions required for the DeleteWorkloadIdentityProviderResourcePolicy API call. */
+	static readonly DeleteWorkloadIdentityProviderResourcePolicy: string[] = [
+		"iam:DeleteWorkloadIdentityProviderResourcePolicy",
+	];
+	/** IAM actions required for the DeleteWorkloadIdentityTemplate API call. */
+	static readonly DeleteWorkloadIdentityTemplate: string[] = [
+		"iam:DeleteWorkloadIdentityTemplate",
+		"iam:DisassociateWorkloadIdentityTemplate",
+	];
+	/** IAM actions required for the DeleteWorkloadIdentityTemplateAttestationPolicy API call. */
+	static readonly DeleteWorkloadIdentityTemplateAttestationPolicy: string[] = [
+		"iam:DeleteWorkloadIdentityTemplateAttestationPolicy",
+	];
 	/** IAM actions required for the DetachGroupPolicy API call. */
 	static readonly DetachGroupPolicy: string[] = ["iam:DetachGroupPolicy"];
 	/** IAM actions required for the DetachRolePolicy API call. */
 	static readonly DetachRolePolicy: string[] = ["iam:DetachRolePolicy"];
 	/** IAM actions required for the DetachUserPolicy API call. */
 	static readonly DetachUserPolicy: string[] = ["iam:DetachUserPolicy"];
+	/** IAM actions required for the DisableOrganizationLevelResources API call. */
+	static readonly DisableOrganizationLevelResources: string[] = [
+		"iam:DisableOrganizationLevelResources",
+	];
 	/** IAM actions required for the DisableOrganizationsRootCredentialsManagement API call. */
 	static readonly DisableOrganizationsRootCredentialsManagement: string[] = [];
 	/** IAM actions required for the DisableOrganizationsRootSessions API call. */
@@ -1696,8 +2005,16 @@ export class IAMOperations {
 	static readonly DisableOutboundWebIdentityFederation: string[] = [
 		"iam:DisableOutboundWebIdentityFederation",
 	];
+	/** IAM actions required for the DisableWorkloadIdentityProviderOutboundSigner API call. */
+	static readonly DisableWorkloadIdentityProviderOutboundSigner: string[] = [
+		"iam:DisableWorkloadIdentityProviderOutboundSigner",
+	];
 	/** IAM actions required for the EnableMFADevice API call. */
 	static readonly EnableMFADevice: string[] = ["iam:EnableMFADevice"];
+	/** IAM actions required for the EnableOrganizationLevelResources API call. */
+	static readonly EnableOrganizationLevelResources: string[] = [
+		"iam:EnableOrganizationLevelResources",
+	];
 	/** IAM actions required for the EnableOrganizationsRootCredentialsManagement API call. */
 	static readonly EnableOrganizationsRootCredentialsManagement: string[] = [];
 	/** IAM actions required for the EnableOrganizationsRootSessions API call. */
@@ -1705,6 +2022,10 @@ export class IAMOperations {
 	/** IAM actions required for the EnableOutboundWebIdentityFederation API call. */
 	static readonly EnableOutboundWebIdentityFederation: string[] = [
 		"iam:EnableOutboundWebIdentityFederation",
+	];
+	/** IAM actions required for the EnableWorkloadIdentityProviderOutboundSigner API call. */
+	static readonly EnableWorkloadIdentityProviderOutboundSigner: string[] = [
+		"iam:EnableWorkloadIdentityProviderOutboundSigner",
 	];
 	/** IAM actions required for the GenerateCredentialReport API call. */
 	static readonly GenerateCredentialReport: string[] = [
@@ -1820,6 +2141,26 @@ export class IAMOperations {
 	static readonly opGetUser: string[] = ["iam:GetUser"];
 	/** IAM actions required for the GetUserPolicy API call. */
 	static readonly opGetUserPolicy: string[] = ["iam:GetUserPolicy"];
+	/** IAM actions required for the GetWorkloadIdentityProvider API call. */
+	static readonly opGetWorkloadIdentityProvider: string[] = [
+		"iam:GetWorkloadIdentityProvider",
+	];
+	/** IAM actions required for the GetWorkloadIdentityProviderDeletionStatus API call. */
+	static readonly opGetWorkloadIdentityProviderDeletionStatus: string[] = [
+		"iam:GetWorkloadIdentityProviderDeletionStatus",
+	];
+	/** IAM actions required for the GetWorkloadIdentityProviderResourcePolicy API call. */
+	static readonly opGetWorkloadIdentityProviderResourcePolicy: string[] = [
+		"iam:GetWorkloadIdentityProviderResourcePolicy",
+	];
+	/** IAM actions required for the GetWorkloadIdentityTemplate API call. */
+	static readonly opGetWorkloadIdentityTemplate: string[] = [
+		"iam:GetWorkloadIdentityTemplate",
+	];
+	/** IAM actions required for the GetWorkloadIdentityTemplateAttestationPolicy API call. */
+	static readonly opGetWorkloadIdentityTemplateAttestationPolicy: string[] = [
+		"iam:GetWorkloadIdentityTemplateAttestationPolicy",
+	];
 	/** IAM actions required for the ListAccessKeys API call. */
 	static readonly ListAccessKeys: string[] = ["iam:ListAccessKeys"];
 	/** IAM actions required for the ListAccountAliases API call. */
@@ -1922,6 +2263,26 @@ export class IAMOperations {
 	static readonly ListVirtualMFADevices: string[] = [
 		"iam:ListVirtualMFADevices",
 	];
+	/** IAM actions required for the ListWorkloadIdentityProviderOutboundSigners API call. */
+	static readonly ListWorkloadIdentityProviderOutboundSigners: string[] = [
+		"iam:ListWorkloadIdentityProviderOutboundSigners",
+	];
+	/** IAM actions required for the ListWorkloadIdentityProviderTags API call. */
+	static readonly ListWorkloadIdentityProviderTags: string[] = [
+		"iam:ListWorkloadIdentityProviderTags",
+	];
+	/** IAM actions required for the ListWorkloadIdentityProviders API call. */
+	static readonly ListWorkloadIdentityProviders: string[] = [
+		"iam:ListWorkloadIdentityProviders",
+	];
+	/** IAM actions required for the ListWorkloadIdentityTemplateTags API call. */
+	static readonly ListWorkloadIdentityTemplateTags: string[] = [
+		"iam:ListWorkloadIdentityTemplateTags",
+	];
+	/** IAM actions required for the ListWorkloadIdentityTemplates API call. */
+	static readonly ListWorkloadIdentityTemplates: string[] = [
+		"iam:ListWorkloadIdentityTemplates",
+	];
 	/** IAM actions required for the PutAccountProperties API call. */
 	static readonly PutAccountProperties: string[] = [
 		"iam:CreateServiceLinkedRole",
@@ -1941,6 +2302,14 @@ export class IAMOperations {
 	];
 	/** IAM actions required for the PutUserPolicy API call. */
 	static readonly PutUserPolicy: string[] = ["iam:PutUserPolicy"];
+	/** IAM actions required for the PutWorkloadIdentityProviderResourcePolicy API call. */
+	static readonly PutWorkloadIdentityProviderResourcePolicy: string[] = [
+		"iam:PutWorkloadIdentityProviderResourcePolicy",
+	];
+	/** IAM actions required for the PutWorkloadIdentityTemplateAttestationPolicy API call. */
+	static readonly PutWorkloadIdentityTemplateAttestationPolicy: string[] = [
+		"iam:PutWorkloadIdentityTemplateAttestationPolicy",
+	];
 	/** IAM actions required for the RejectDelegationRequest API call. */
 	static readonly RejectDelegationRequest: string[] = [
 		"iam:RejectDelegationRequest",
@@ -1995,6 +2364,14 @@ export class IAMOperations {
 	static readonly TagServerCertificate: string[] = ["iam:TagServerCertificate"];
 	/** IAM actions required for the TagUser API call. */
 	static readonly TagUser: string[] = ["iam:TagUser"];
+	/** IAM actions required for the TagWorkloadIdentityProvider API call. */
+	static readonly TagWorkloadIdentityProvider: string[] = [
+		"iam:TagWorkloadIdentityProvider",
+	];
+	/** IAM actions required for the TagWorkloadIdentityTemplate API call. */
+	static readonly TagWorkloadIdentityTemplate: string[] = [
+		"iam:TagWorkloadIdentityTemplate",
+	];
 	/** IAM actions required for the UntagInstanceProfile API call. */
 	static readonly UntagInstanceProfile: string[] = ["iam:UntagInstanceProfile"];
 	/** IAM actions required for the UntagMFADevice API call. */
@@ -2015,6 +2392,14 @@ export class IAMOperations {
 	];
 	/** IAM actions required for the UntagUser API call. */
 	static readonly UntagUser: string[] = ["iam:UntagUser"];
+	/** IAM actions required for the UntagWorkloadIdentityProvider API call. */
+	static readonly UntagWorkloadIdentityProvider: string[] = [
+		"iam:UntagWorkloadIdentityProvider",
+	];
+	/** IAM actions required for the UntagWorkloadIdentityTemplate API call. */
+	static readonly UntagWorkloadIdentityTemplate: string[] = [
+		"iam:UntagWorkloadIdentityTemplate",
+	];
 	/** IAM actions required for the UpdateAccessKey API call. */
 	static readonly UpdateAccessKey: string[] = ["iam:UpdateAccessKey"];
 	/** IAM actions required for the UpdateAccountPasswordPolicy API call. */
@@ -2063,6 +2448,10 @@ export class IAMOperations {
 	];
 	/** IAM actions required for the UpdateUser API call. */
 	static readonly UpdateUser: string[] = ["iam:UpdateUser"];
+	/** IAM actions required for the UpdateWorkloadIdentityProviderOutboundSigner API call. */
+	static readonly UpdateWorkloadIdentityProviderOutboundSigner: string[] = [
+		"iam:UpdateWorkloadIdentityProviderOutboundSigner",
+	];
 	/** IAM actions required for the UploadSSHPublicKey API call. */
 	static readonly UploadSSHPublicKey: string[] = ["iam:UploadSSHPublicKey"];
 	/** IAM actions required for the UploadServerCertificate API call. */
@@ -2080,6 +2469,13 @@ export class IAMOperations {
  * Condition key constants and builders for iam.
  */
 export class IAMConditions {
+	/** Condition keys applicable to the AssociateWorkloadIdentityTemplate action. */
+	static readonly AssociateWorkloadIdentityTemplateConditionKeys: string[] = [
+		"iam:WorkloadIdentityPathPattern",
+		"iam:WorkloadIdentityPathPrefix",
+		"iam:WorkloadIdentityProviderScope",
+		"iam:WorkloadIdentityResourceScope",
+	];
 	/** Condition keys applicable to the AttachGroupPolicy action. */
 	static readonly AttachGroupPolicyConditionKeys: string[] = ["iam:PolicyARN"];
 	/** Condition keys applicable to the AttachRolePolicy action. */
@@ -2104,6 +2500,10 @@ export class IAMConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the CreateLoginProfile action. */
+	static readonly CreateLoginProfileConditionKeys: string[] = [
+		"iam:RequestSigninSessionDuration",
+	];
 	/** Condition keys applicable to the CreateOpenIDConnectProvider action. */
 	static readonly CreateOpenIDConnectProviderConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -2125,6 +2525,7 @@ export class IAMConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 		"iam:PermissionsBoundary",
+		"iam:RequestSigninSessionDuration",
 		"iam:RoleTemplateARN",
 	];
 	/** Condition keys applicable to the CreateSAMLProvider action. */
@@ -2158,6 +2559,28 @@ export class IAMConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the CreateWorkloadIdentityProvider action. */
+	static readonly CreateWorkloadIdentityProviderConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"iam:WorkloadIdentityProviderDomain",
+		"iam:WorkloadIdentityProviderScope",
+	];
+	/** Condition keys applicable to the CreateWorkloadIdentityProviderOutboundSigner action. */
+	static readonly CreateWorkloadIdentityProviderOutboundSignerConditionKeys: string[] =
+		[
+			"iam:CertificateAuthorityAccount",
+			"iam:WorkloadIdentityProviderDomain",
+			"iam:WorkloadIdentityProviderScope",
+		];
+	/** Condition keys applicable to the CreateWorkloadIdentityTemplate action. */
+	static readonly CreateWorkloadIdentityTemplateConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"iam:WorkloadIdentityPathPattern",
+		"iam:WorkloadIdentityPathPrefix",
+		"iam:WorkloadIdentityResourceScope",
+	];
 	/** Condition keys applicable to the DeleteRole action. */
 	static readonly DeleteRoleConditionKeys: string[] = [
 		"iam:PermissionsBoundary",
@@ -2182,6 +2605,29 @@ export class IAMConditions {
 	static readonly DeleteUserPolicyConditionKeys: string[] = [
 		"iam:PermissionsBoundary",
 	];
+	/** Condition keys applicable to the DeleteWorkloadIdentityProvider action. */
+	static readonly DeleteWorkloadIdentityProviderConditionKeys: string[] = [
+		"iam:WorkloadIdentityProviderDomain",
+		"iam:WorkloadIdentityProviderScope",
+	];
+	/** Condition keys applicable to the DeleteWorkloadIdentityProviderOutboundSigner action. */
+	static readonly DeleteWorkloadIdentityProviderOutboundSignerConditionKeys: string[] =
+		[
+			"iam:CertificateAuthorityAccount",
+			"iam:WorkloadIdentityProviderDomain",
+			"iam:WorkloadIdentityProviderScope",
+		];
+	/** Condition keys applicable to the DeleteWorkloadIdentityProviderResourcePolicy action. */
+	static readonly DeleteWorkloadIdentityProviderResourcePolicyConditionKeys: string[] =
+		["iam:WorkloadIdentityProviderDomain", "iam:WorkloadIdentityProviderScope"];
+	/** Condition keys applicable to the DeleteWorkloadIdentityTemplate action. */
+	static readonly DeleteWorkloadIdentityTemplateConditionKeys: string[] = [
+		"iam:WorkloadIdentityPathPrefix",
+		"iam:WorkloadIdentityResourceScope",
+	];
+	/** Condition keys applicable to the DeleteWorkloadIdentityTemplateAttestationPolicy action. */
+	static readonly DeleteWorkloadIdentityTemplateAttestationPolicyConditionKeys: string[] =
+		["iam:WorkloadIdentityPathPrefix", "iam:WorkloadIdentityResourceScope"];
 	/** Condition keys applicable to the DetachGroupPolicy action. */
 	static readonly DetachGroupPolicyConditionKeys: string[] = ["iam:PolicyARN"];
 	/** Condition keys applicable to the DetachRolePolicy action. */
@@ -2194,6 +2640,17 @@ export class IAMConditions {
 		"iam:PermissionsBoundary",
 		"iam:PolicyARN",
 	];
+	/** Condition keys applicable to the DisableWorkloadIdentityProviderOutboundSigner action. */
+	static readonly DisableWorkloadIdentityProviderOutboundSignerConditionKeys: string[] =
+		["iam:WorkloadIdentityProviderDomain", "iam:WorkloadIdentityProviderScope"];
+	/** Condition keys applicable to the DisassociateWorkloadIdentityTemplate action. */
+	static readonly DisassociateWorkloadIdentityTemplateConditionKeys: string[] =
+		[
+			"iam:WorkloadIdentityPathPattern",
+			"iam:WorkloadIdentityPathPrefix",
+			"iam:WorkloadIdentityProviderScope",
+			"iam:WorkloadIdentityResourceScope",
+		];
 	/** Condition keys applicable to the EnableMFADevice action. */
 	static readonly EnableMFADeviceConditionKeys: string[] = [
 		"iam:FIDO-FIPS-140-2-certification",
@@ -2201,6 +2658,9 @@ export class IAMConditions {
 		"iam:FIDO-certification",
 		"iam:RegisterSecurityKey",
 	];
+	/** Condition keys applicable to the EnableWorkloadIdentityProviderOutboundSigner action. */
+	static readonly EnableWorkloadIdentityProviderOutboundSignerConditionKeys: string[] =
+		["iam:WorkloadIdentityProviderDomain", "iam:WorkloadIdentityProviderScope"];
 	/** Condition keys applicable to the GenerateOrganizationsAccessReport action. */
 	static readonly GenerateOrganizationsAccessReportConditionKeys: string[] = [
 		"iam:OrganizationsPolicyId",
@@ -2214,13 +2674,58 @@ export class IAMConditions {
 		"iam:PermissionsBoundary",
 		"iam:RoleTemplateARN",
 	];
+	/** Condition keys applicable to the GetWorkloadIdentityProvider action. */
+	static readonly actionGetWorkloadIdentityProviderConditionKeys: string[] = [
+		"iam:WorkloadIdentityProviderDomain",
+		"iam:WorkloadIdentityProviderScope",
+	];
+	/** Condition keys applicable to the GetWorkloadIdentityProviderDeletionStatus action. */
+	static readonly actionGetWorkloadIdentityProviderDeletionStatusConditionKeys: string[] =
+		["iam:WorkloadIdentityProviderScope"];
+	/** Condition keys applicable to the GetWorkloadIdentityProviderResourcePolicy action. */
+	static readonly actionGetWorkloadIdentityProviderResourcePolicyConditionKeys: string[] =
+		["iam:WorkloadIdentityProviderDomain", "iam:WorkloadIdentityProviderScope"];
+	/** Condition keys applicable to the GetWorkloadIdentityTemplate action. */
+	static readonly actionGetWorkloadIdentityTemplateConditionKeys: string[] = [
+		"iam:WorkloadIdentityPathPrefix",
+		"iam:WorkloadIdentityResourceScope",
+	];
+	/** Condition keys applicable to the GetWorkloadIdentityTemplateAttestationPolicy action. */
+	static readonly actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys: string[] =
+		["iam:WorkloadIdentityPathPrefix", "iam:WorkloadIdentityResourceScope"];
 	/** Condition keys applicable to the ListDelegationRequests action. */
 	static readonly ListDelegationRequestsConditionKeys: string[] = [
 		"iam:DelegationRequestOwner",
 	];
+	/** Condition keys applicable to the ListWorkloadIdentityProviderOutboundSigners action. */
+	static readonly ListWorkloadIdentityProviderOutboundSignersConditionKeys: string[] =
+		["iam:WorkloadIdentityProviderDomain", "iam:WorkloadIdentityProviderScope"];
+	/** Condition keys applicable to the ListWorkloadIdentityProviderTags action. */
+	static readonly ListWorkloadIdentityProviderTagsConditionKeys: string[] = [
+		"iam:WorkloadIdentityProviderDomain",
+		"iam:WorkloadIdentityProviderScope",
+	];
+	/** Condition keys applicable to the ListWorkloadIdentityProviders action. */
+	static readonly ListWorkloadIdentityProvidersConditionKeys: string[] = [
+		"iam:WorkloadIdentityProviderScope",
+	];
+	/** Condition keys applicable to the ListWorkloadIdentityTemplateTags action. */
+	static readonly ListWorkloadIdentityTemplateTagsConditionKeys: string[] = [
+		"iam:WorkloadIdentityPathPrefix",
+		"iam:WorkloadIdentityResourceScope",
+	];
+	/** Condition keys applicable to the ListWorkloadIdentityTemplates action. */
+	static readonly ListWorkloadIdentityTemplatesConditionKeys: string[] = [
+		"iam:WorkloadIdentityProviderScope",
+		"iam:WorkloadIdentityResourceScope",
+	];
 	/** Condition keys applicable to the PassRole action. */
 	static readonly PassRoleConditionKeys: string[] = [
 		"iam:AssociatedResourceArn",
+		"iam:PassedToService",
+	];
+	/** Condition keys applicable to the PassWorkloadIdentityTemplate action. */
+	static readonly PassWorkloadIdentityTemplateConditionKeys: string[] = [
 		"iam:PassedToService",
 	];
 	/** Condition keys applicable to the PutAccountProperties action. */
@@ -2245,6 +2750,12 @@ export class IAMConditions {
 	static readonly PutUserPolicyConditionKeys: string[] = [
 		"iam:PermissionsBoundary",
 	];
+	/** Condition keys applicable to the PutWorkloadIdentityProviderResourcePolicy action. */
+	static readonly PutWorkloadIdentityProviderResourcePolicyConditionKeys: string[] =
+		["iam:WorkloadIdentityProviderDomain", "iam:WorkloadIdentityProviderScope"];
+	/** Condition keys applicable to the PutWorkloadIdentityTemplateAttestationPolicy action. */
+	static readonly PutWorkloadIdentityTemplateAttestationPolicyConditionKeys: string[] =
+		["iam:WorkloadIdentityPathPrefix", "iam:WorkloadIdentityResourceScope"];
 	/** Condition keys applicable to the ResetServiceSpecificCredential action. */
 	static readonly ResetServiceSpecificCredentialConditionKeys: string[] = [
 		"iam:ServiceSpecificCredentialServiceName",
@@ -2290,6 +2801,20 @@ export class IAMConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the TagWorkloadIdentityProvider action. */
+	static readonly TagWorkloadIdentityProviderConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"iam:WorkloadIdentityProviderDomain",
+		"iam:WorkloadIdentityProviderScope",
+	];
+	/** Condition keys applicable to the TagWorkloadIdentityTemplate action. */
+	static readonly TagWorkloadIdentityTemplateConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"iam:WorkloadIdentityPathPrefix",
+		"iam:WorkloadIdentityResourceScope",
+	];
 	/** Condition keys applicable to the UntagInstanceProfile action. */
 	static readonly UntagInstanceProfileConditionKeys: string[] = ["aws:TagKeys"];
 	/** Condition keys applicable to the UntagMFADevice action. */
@@ -2310,9 +2835,25 @@ export class IAMConditions {
 	];
 	/** Condition keys applicable to the UntagUser action. */
 	static readonly UntagUserConditionKeys: string[] = ["aws:TagKeys"];
+	/** Condition keys applicable to the UntagWorkloadIdentityProvider action. */
+	static readonly UntagWorkloadIdentityProviderConditionKeys: string[] = [
+		"aws:TagKeys",
+		"iam:WorkloadIdentityProviderDomain",
+		"iam:WorkloadIdentityProviderScope",
+	];
+	/** Condition keys applicable to the UntagWorkloadIdentityTemplate action. */
+	static readonly UntagWorkloadIdentityTemplateConditionKeys: string[] = [
+		"aws:TagKeys",
+		"iam:WorkloadIdentityPathPrefix",
+		"iam:WorkloadIdentityResourceScope",
+	];
 	/** Condition keys applicable to the UpdateAssumeRolePolicy action. */
 	static readonly UpdateAssumeRolePolicyConditionKeys: string[] = [
 		"iam:PermissionsBoundary",
+	];
+	/** Condition keys applicable to the UpdateLoginProfile action. */
+	static readonly UpdateLoginProfileConditionKeys: string[] = [
+		"iam:RequestSigninSessionDuration",
 	];
 	/** Condition keys applicable to the UpdateOpenIDConnectProvider action. */
 	static readonly UpdateOpenIDConnectProviderConditionKeys: string[] = [
@@ -2325,6 +2866,7 @@ export class IAMConditions {
 	/** Condition keys applicable to the UpdateRole action. */
 	static readonly UpdateRoleConditionKeys: string[] = [
 		"iam:PermissionsBoundary",
+		"iam:RequestSigninSessionDuration",
 	];
 	/** Condition keys applicable to the UpdateRoleDescription action. */
 	static readonly UpdateRoleDescriptionConditionKeys: string[] = [
@@ -2343,6 +2885,13 @@ export class IAMConditions {
 	static readonly UpdateServiceSpecificCredentialConditionKeys: string[] = [
 		"iam:ServiceSpecificCredentialServiceName",
 	];
+	/** Condition keys applicable to the UpdateWorkloadIdentityProviderOutboundSigner action. */
+	static readonly UpdateWorkloadIdentityProviderOutboundSignerConditionKeys: string[] =
+		[
+			"iam:CertificateAuthorityAccount",
+			"iam:WorkloadIdentityProviderDomain",
+			"iam:WorkloadIdentityProviderScope",
+		];
 	/** Condition keys applicable to the UploadServerCertificate action. */
 	static readonly UploadServerCertificateConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -2361,6 +2910,9 @@ export class IAMConditions {
 	static readonly ACCOUNT_PROPERTY_NAMESPACES = "iam:AccountPropertyNamespaces";
 	/** Condition key: iam:AssociatedResourceArn (ARN) */
 	static readonly ASSOCIATED_RESOURCE_ARN = "iam:AssociatedResourceArn";
+	/** Condition key: iam:CertificateAuthorityAccount (String) */
+	static readonly CERTIFICATE_AUTHORITY_ACCOUNT =
+		"iam:CertificateAuthorityAccount";
 	/** Condition key: iam:DelegationDuration (String) */
 	static readonly DELEGATION_DURATION = "iam:DelegationDuration";
 	/** Condition key: iam:DelegationRequestOwner (ARN) */
@@ -2396,6 +2948,9 @@ export class IAMConditions {
 	/** Condition key: iam:RequestIdentityProviderIssuers (ArrayOfString) */
 	static readonly REQUEST_IDENTITY_PROVIDER_ISSUERS =
 		"iam:RequestIdentityProviderIssuers";
+	/** Condition key: iam:RequestSigninSessionDuration (Numeric) */
+	static readonly REQUEST_SIGNIN_SESSION_DURATION =
+		"iam:RequestSigninSessionDuration";
 	/** Condition key: iam:ResourceIdentityCenterInstanceArn (ARN) */
 	static readonly RESOURCE_IDENTITY_CENTER_INSTANCE_ARN =
 		"iam:ResourceIdentityCenterInstanceArn";
@@ -2414,6 +2969,21 @@ export class IAMConditions {
 		"iam:ServiceSpecificCredentialServiceName";
 	/** Condition key: iam:TemplateArn (ARN) */
 	static readonly TEMPLATE_ARN = "iam:TemplateArn";
+	/** Condition key: iam:WorkloadIdentityPathPattern (String) */
+	static readonly WORKLOAD_IDENTITY_PATH_PATTERN =
+		"iam:WorkloadIdentityPathPattern";
+	/** Condition key: iam:WorkloadIdentityPathPrefix (String) */
+	static readonly WORKLOAD_IDENTITY_PATH_PREFIX =
+		"iam:WorkloadIdentityPathPrefix";
+	/** Condition key: iam:WorkloadIdentityProviderDomain (String) */
+	static readonly WORKLOAD_IDENTITY_PROVIDER_DOMAIN =
+		"iam:WorkloadIdentityProviderDomain";
+	/** Condition key: iam:WorkloadIdentityProviderScope (String) */
+	static readonly WORKLOAD_IDENTITY_PROVIDER_SCOPE =
+		"iam:WorkloadIdentityProviderScope";
+	/** Condition key: iam:WorkloadIdentityResourceScope (String) */
+	static readonly WORKLOAD_IDENTITY_RESOURCE_SCOPE =
+		"iam:WorkloadIdentityResourceScope";
 
 	/**
 	 * Generates a condition block for `aws:RequestTag/${TagKey}`.
@@ -2461,6 +3031,15 @@ export class IAMConditions {
 		value: string,
 	): Record<string, Record<string, string>> {
 		return { ArnEquals: { "iam:AssociatedResourceArn": value } };
+	}
+
+	/**
+	 * Generates a condition block for `iam:CertificateAuthorityAccount`.
+	 */
+	static certificateAuthorityAccount(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { StringEquals: { "iam:CertificateAuthorityAccount": value } };
 	}
 
 	/**
@@ -2601,6 +3180,15 @@ export class IAMConditions {
 	}
 
 	/**
+	 * Generates a condition block for `iam:RequestSigninSessionDuration`.
+	 */
+	static requestSigninSessionDuration(
+		value: number,
+	): Record<string, Record<string, number>> {
+		return { NumericEquals: { "iam:RequestSigninSessionDuration": value } };
+	}
+
+	/**
 	 * Generates a condition block for `iam:ResourceIdentityCenterInstanceArn`.
 	 */
 	static resourceIdentityCenterInstanceARN(
@@ -2656,5 +3244,50 @@ export class IAMConditions {
 	 */
 	static templateARN(value: string): Record<string, Record<string, string>> {
 		return { ArnEquals: { "iam:TemplateArn": value } };
+	}
+
+	/**
+	 * Generates a condition block for `iam:WorkloadIdentityPathPattern`.
+	 */
+	static workloadIdentityPathPattern(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { StringEquals: { "iam:WorkloadIdentityPathPattern": value } };
+	}
+
+	/**
+	 * Generates a condition block for `iam:WorkloadIdentityPathPrefix`.
+	 */
+	static workloadIdentityPathPrefix(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { StringEquals: { "iam:WorkloadIdentityPathPrefix": value } };
+	}
+
+	/**
+	 * Generates a condition block for `iam:WorkloadIdentityProviderDomain`.
+	 */
+	static workloadIdentityProviderDomain(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { StringEquals: { "iam:WorkloadIdentityProviderDomain": value } };
+	}
+
+	/**
+	 * Generates a condition block for `iam:WorkloadIdentityProviderScope`.
+	 */
+	static workloadIdentityProviderScope(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { StringEquals: { "iam:WorkloadIdentityProviderScope": value } };
+	}
+
+	/**
+	 * Generates a condition block for `iam:WorkloadIdentityResourceScope`.
+	 */
+	static workloadIdentityResourceScope(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { StringEquals: { "iam:WorkloadIdentityResourceScope": value } };
 	}
 }

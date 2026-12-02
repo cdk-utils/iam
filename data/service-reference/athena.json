@@ -780,6 +780,27 @@
       }
     },
     {
+      "Name": "GetQueryResultStream",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "workgroup"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetQueryResults",
       "Annotations": {
         "Properties": {
@@ -2340,6 +2361,22 @@
         {
           "Name": "athena",
           "Method": "get_query_execution",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetQueryResultStream",
+      "AuthorizedActions": [
+        {
+          "Name": "GetQueryResultStream",
+          "Service": "athena"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "athena",
+          "Method": "get_query_result_stream",
           "Package": "Boto3"
         }
       ]

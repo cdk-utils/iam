@@ -40,6 +40,7 @@ new lakeformation.LakeFormationActions()
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetResourceLFTags">actionGetResourceLFTags</a></code> | <code>string</code> | [Read] lakeformation:GetResourceLFTags. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetRLSPolicy">actionGetRLSPolicy</a></code> | <code>string</code> | [Read] lakeformation:GetRLSPolicy. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetTableObjects">actionGetTableObjects</a></code> | <code>string</code> | [Read] lakeformation:GetTableObjects. |
+| <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetTemporaryGlueFunctionCredentials">actionGetTemporaryGlueFunctionCredentials</a></code> | <code>string</code> | [Read] lakeformation:GetTemporaryGlueFunctionCredentials. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetTemporaryGluePartitionCredentials">actionGetTemporaryGluePartitionCredentials</a></code> | <code>string</code> | [Read] lakeformation:GetTemporaryGluePartitionCredentials. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetTemporaryGlueTableCredentials">actionGetTemporaryGlueTableCredentials</a></code> | <code>string</code> | [Read] lakeformation:GetTemporaryGlueTableCredentials. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetWorkUnitResults">actionGetWorkUnitResults</a></code> | <code>string</code> | [Read] lakeformation:GetWorkUnitResults. |
@@ -50,6 +51,7 @@ new lakeformation.LakeFormationActions()
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.AllReadActions">AllReadActions</a></code> | <code>string[]</code> | All read-level actions. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
+| <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.AnalyzeAccess">AnalyzeAccess</a></code> | <code>string</code> | [Read] lakeformation:AnalyzeAccess. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.AttachRLSPolicy">AttachRLSPolicy</a></code> | <code>string</code> | [PermissionManagement] lakeformation:AttachRLSPolicy. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.BatchGrantPermissions">BatchGrantPermissions</a></code> | <code>string</code> | [PermissionManagement] lakeformation:BatchGrantPermissions. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationActions.property.BatchRevokePermissions">BatchRevokePermissions</a></code> | <code>string</code> | [PermissionManagement] lakeformation:BatchRevokePermissions. |
@@ -250,6 +252,18 @@ public readonly actionGetTableObjects: string;
 
 ---
 
+##### `actionGetTemporaryGlueFunctionCredentials`<sup>Required</sup> <a name="actionGetTemporaryGlueFunctionCredentials" id="@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetTemporaryGlueFunctionCredentials"></a>
+
+```typescript
+public readonly actionGetTemporaryGlueFunctionCredentials: string;
+```
+
+- *Type:* string
+
+[Read] lakeformation:GetTemporaryGlueFunctionCredentials.
+
+---
+
 ##### `actionGetTemporaryGluePartitionCredentials`<sup>Required</sup> <a name="actionGetTemporaryGluePartitionCredentials" id="@cdk_utils/iam.lakeformation.LakeFormationActions.property.actionGetTemporaryGluePartitionCredentials"></a>
 
 ```typescript
@@ -367,6 +381,18 @@ public readonly AllWriteActions: string[];
 - *Type:* string[]
 
 All write-level actions.
+
+---
+
+##### `AnalyzeAccess`<sup>Required</sup> <a name="AnalyzeAccess" id="@cdk_utils/iam.lakeformation.LakeFormationActions.property.AnalyzeAccess"></a>
+
+```typescript
+public readonly AnalyzeAccess: string;
+```
+
+- *Type:* string
+
+[Read] lakeformation:AnalyzeAccess.
 
 ---
 
@@ -1107,6 +1133,7 @@ new lakeformation.LakeFormationOperations()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationOperations.property.AddLFTagsToResource">AddLFTagsToResource</a></code> | <code>string[]</code> | IAM actions required for the AddLFTagsToResource API call. |
+| <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationOperations.property.AnalyzeAccess">AnalyzeAccess</a></code> | <code>string[]</code> | IAM actions required for the AnalyzeAccess API call. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationOperations.property.AssumeDecoratedRoleWithSAML">AssumeDecoratedRoleWithSAML</a></code> | <code>string[]</code> | IAM actions required for the AssumeDecoratedRoleWithSAML API call. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationOperations.property.AttachRLSPolicy">AttachRLSPolicy</a></code> | <code>string[]</code> | IAM actions required for the AttachRLSPolicy API call. |
 | <code><a href="#@cdk_utils/iam.lakeformation.LakeFormationOperations.property.BatchGrantPermissions">BatchGrantPermissions</a></code> | <code>string[]</code> | IAM actions required for the BatchGrantPermissions API call. |
@@ -1189,6 +1216,18 @@ public readonly AddLFTagsToResource: string[];
 - *Type:* string[]
 
 IAM actions required for the AddLFTagsToResource API call.
+
+---
+
+##### `AnalyzeAccess`<sup>Required</sup> <a name="AnalyzeAccess" id="@cdk_utils/iam.lakeformation.LakeFormationOperations.property.AnalyzeAccess"></a>
+
+```typescript
+public readonly AnalyzeAccess: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AnalyzeAccess API call.
 
 ---
 

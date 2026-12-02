@@ -24,7 +24,53 @@
       }
     },
     {
+      "Name": "CreateCertificateAuthorityAssociation",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "certificate-authority"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateCertificateAuthorityAuditReport",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "certificate-authority"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateCertificateAuthorityReplica",
+      "ActionConditionKeys": [
+        "acm-pca:ReplicaRegion",
+        "aws:ResourceTag/${TagKey}"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -67,6 +113,27 @@
     },
     {
       "Name": "DeleteCertificateAuthority",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "certificate-authority"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteCertificateAuthorityAssociation",
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -278,7 +345,41 @@
     {
       "Name": "IssueCertificate",
       "ActionConditionKeys": [
-        "acm-pca:TemplateArn"
+        "acm-pca:TemplateArn",
+        "acm-pca:x509Ext/BasicConstraints/CA",
+        "acm-pca:x509Ext/BasicConstraints/critical",
+        "acm-pca:x509Ext/BasicConstraints/pathLen",
+        "acm-pca:x509Ext/BasicConstraints/present",
+        "acm-pca:x509Ext/ExtendedKeyUsage",
+        "acm-pca:x509Ext/ExtendedKeyUsage/count",
+        "acm-pca:x509Ext/ExtendedKeyUsage/critical",
+        "acm-pca:x509Ext/ExtendedKeyUsage/present",
+        "acm-pca:x509Ext/KeyUsage",
+        "acm-pca:x509Ext/KeyUsage/critical",
+        "acm-pca:x509Ext/KeyUsage/present",
+        "acm-pca:x509Key/algorithm",
+        "acm-pca:x509Key/curve",
+        "acm-pca:x509Key/namedCurve",
+        "acm-pca:x509Key/size",
+        "acm-pca:x509SAN/DNS",
+        "acm-pca:x509SAN/IP",
+        "acm-pca:x509SAN/Name/CN",
+        "acm-pca:x509SAN/OtherName/${OID}",
+        "acm-pca:x509SAN/RFC822",
+        "acm-pca:x509SAN/URI",
+        "acm-pca:x509SAN/count",
+        "acm-pca:x509SAN/critical",
+        "acm-pca:x509SAN/present",
+        "acm-pca:x509Signature/algorithm",
+        "acm-pca:x509Subject/C",
+        "acm-pca:x509Subject/CN",
+        "acm-pca:x509Subject/O",
+        "acm-pca:x509Subject/OU",
+        "acm-pca:x509Subject/empty",
+        "acm-pca:x509Validity/durationDays",
+        "acm-pca:x509Validity/durationHours",
+        "acm-pca:x509Validity/notAfter",
+        "acm-pca:x509Validity/notBefore"
       ],
       "Annotations": {
         "Properties": {
@@ -310,6 +411,48 @@
           "IsWrite": false
         }
       },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListCertificateAuthorityAssociations",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "certificate-authority"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListCertificateAuthorityReplicas",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "certificate-authority"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -496,9 +639,219 @@
   ],
   "ConditionKeys": [
     {
+      "Name": "acm-pca:ReplicaRegion",
+      "Types": [
+        "String"
+      ]
+    },
+    {
       "Name": "acm-pca:TemplateArn",
       "Types": [
         "ARN"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/BasicConstraints/CA",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/BasicConstraints/critical",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/BasicConstraints/pathLen",
+      "Types": [
+        "Numeric"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/BasicConstraints/present",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/ExtendedKeyUsage",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/ExtendedKeyUsage/count",
+      "Types": [
+        "Numeric"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/ExtendedKeyUsage/critical",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/ExtendedKeyUsage/present",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/KeyUsage",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/KeyUsage/critical",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Ext/KeyUsage/present",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Key/algorithm",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Key/curve",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Key/namedCurve",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Key/size",
+      "Types": [
+        "Numeric"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/DNS",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/IP",
+      "Types": [
+        "ArrayOfIPAddress"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/Name/CN",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/OtherName/${OID}",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/RFC822",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/URI",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/count",
+      "Types": [
+        "Numeric"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/critical",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509SAN/present",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Signature/algorithm",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Subject/C",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Subject/CN",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Subject/O",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Subject/OU",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Subject/empty",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Validity/durationDays",
+      "Types": [
+        "Numeric"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Validity/durationHours",
+      "Types": [
+        "Numeric"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Validity/notAfter",
+      "Types": [
+        "Date"
+      ]
+    },
+    {
+      "Name": "acm-pca:x509Validity/notBefore",
+      "Types": [
+        "Date"
       ]
     },
     {
@@ -522,6 +875,22 @@
   ],
   "Operations": [
     {
+      "Name": "BatchCreateCertificateAuthorityReplica",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateCertificateAuthorityReplica",
+          "Service": "acm-pca"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "acm-pca",
+          "Method": "batch_create_certificate_authority_replica",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateCertificateAuthority",
       "AuthorizedActions": [
         {
@@ -542,6 +911,22 @@
       ]
     },
     {
+      "Name": "CreateCertificateAuthorityAssociation",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateCertificateAuthorityAssociation",
+          "Service": "acm-pca"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "acm-pca",
+          "Method": "create_certificate_authority_association",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateCertificateAuthorityAuditReport",
       "AuthorizedActions": [
         {
@@ -553,6 +938,22 @@
         {
           "Name": "acm-pca",
           "Method": "create_certificate_authority_audit_report",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateCertificateAuthorityReplica",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateCertificateAuthorityReplica",
+          "Service": "acm-pca"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "acm-pca",
+          "Method": "create_certificate_authority_replica",
           "Package": "Boto3"
         }
       ]
@@ -585,6 +986,22 @@
         {
           "Name": "acm-pca",
           "Method": "delete_certificate_authority",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteCertificateAuthorityAssociation",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteCertificateAuthorityAssociation",
+          "Service": "acm-pca"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "acm-pca",
+          "Method": "delete_certificate_authority_association",
           "Package": "Boto3"
         }
       ]
@@ -765,6 +1182,38 @@
         {
           "Name": "acm-pca",
           "Method": "list_certificate_authorities",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListCertificateAuthorityAssociations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListCertificateAuthorityAssociations",
+          "Service": "acm-pca"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "acm-pca",
+          "Method": "list_certificate_authority_associations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListCertificateAuthorityReplicas",
+      "AuthorizedActions": [
+        {
+          "Name": "ListCertificateAuthorityReplicas",
+          "Service": "acm-pca"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "acm-pca",
+          "Method": "list_certificate_authority_replicas",
           "Package": "Boto3"
         }
       ]

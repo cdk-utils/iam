@@ -38496,6 +38496,16 @@
       ]
     },
     {
+      "Name": "FailoverVolumes",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "failover_volumes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetActiveVpnTunnelStatus",
       "AuthorizedActions": [
         {

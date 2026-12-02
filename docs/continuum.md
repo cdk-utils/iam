@@ -969,6 +969,450 @@ Defaults to "*".
 
 ---
 
+### ContinuumSupplyChainManagedPolicyArnComponents <a name="ContinuumSupplyChainManagedPolicyArnComponents" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents"></a>
+
+Parsed components of a supply-chain-managed-policy ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumSupplyChainManagedPolicyArnComponents: continuum.ContinuumSupplyChainManagedPolicyArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.property.managedPolicyId">managedPolicyId</a></code> | <code>string</code> | The ManagedPolicyId component. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `managedPolicyId`<sup>Required</sup> <a name="managedPolicyId" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.property.managedPolicyId"></a>
+
+```typescript
+public readonly managedPolicyId: string;
+```
+
+- *Type:* string
+
+The ManagedPolicyId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ContinuumSupplyChainManagedPolicyArnProps <a name="ContinuumSupplyChainManagedPolicyArnProps" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps"></a>
+
+Properties for building a supply-chain-managed-policy ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumSupplyChainManagedPolicyArnProps: continuum.ContinuumSupplyChainManagedPolicyArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.property.managedPolicyId">managedPolicyId</a></code> | <code>string</code> | The ManagedPolicyId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `managedPolicyId`<sup>Required</sup> <a name="managedPolicyId" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.property.managedPolicyId"></a>
+
+```typescript
+public readonly managedPolicyId: string;
+```
+
+- *Type:* string
+
+The ManagedPolicyId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### ContinuumSupplyChainPolicyArnComponents <a name="ContinuumSupplyChainPolicyArnComponents" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents"></a>
+
+Parsed components of a supply-chain-policy ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumSupplyChainPolicyArnComponents: continuum.ContinuumSupplyChainPolicyArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.property.policyId">policyId</a></code> | <code>string</code> | The PolicyId component. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `policyId`<sup>Required</sup> <a name="policyId" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.property.policyId"></a>
+
+```typescript
+public readonly policyId: string;
+```
+
+- *Type:* string
+
+The PolicyId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ContinuumSupplyChainPolicyArnProps <a name="ContinuumSupplyChainPolicyArnProps" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps"></a>
+
+Properties for building a supply-chain-policy ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumSupplyChainPolicyArnProps: continuum.ContinuumSupplyChainPolicyArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.property.policyId">policyId</a></code> | <code>string</code> | The PolicyId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `policyId`<sup>Required</sup> <a name="policyId" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.property.policyId"></a>
+
+```typescript
+public readonly policyId: string;
+```
+
+- *Type:* string
+
+The PolicyId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### ContinuumSupplyChainPolicyExceptionArnComponents <a name="ContinuumSupplyChainPolicyExceptionArnComponents" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents"></a>
+
+Parsed components of a supply-chain-policy-exception ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumSupplyChainPolicyExceptionArnComponents: continuum.ContinuumSupplyChainPolicyExceptionArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.property.policyExceptionId">policyExceptionId</a></code> | <code>string</code> | The PolicyExceptionId component. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `policyExceptionId`<sup>Required</sup> <a name="policyExceptionId" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.property.policyExceptionId"></a>
+
+```typescript
+public readonly policyExceptionId: string;
+```
+
+- *Type:* string
+
+The PolicyExceptionId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ContinuumSupplyChainPolicyExceptionArnProps <a name="ContinuumSupplyChainPolicyExceptionArnProps" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps"></a>
+
+Properties for building a supply-chain-policy-exception ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumSupplyChainPolicyExceptionArnProps: continuum.ContinuumSupplyChainPolicyExceptionArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.property.policyExceptionId">policyExceptionId</a></code> | <code>string</code> | The PolicyExceptionId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `policyExceptionId`<sup>Required</sup> <a name="policyExceptionId" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.property.policyExceptionId"></a>
+
+```typescript
+public readonly policyExceptionId: string;
+```
+
+- *Type:* string
+
+The PolicyExceptionId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ContinuumActions <a name="ContinuumActions" id="@cdk_utils/iam.continuum.ContinuumActions"></a>
@@ -1003,7 +1447,12 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetCollectorDataAccessAuthorization">actionGetCollectorDataAccessAuthorization</a></code> | <code>string</code> | [Read] continuum:GetCollectorDataAccessAuthorization. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetEnvironment">actionGetEnvironment</a></code> | <code>string</code> | [Read] continuum:GetEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetIntegration">actionGetIntegration</a></code> | <code>string</code> | [Read] continuum:GetIntegration. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetPackageDecision">actionGetPackageDecision</a></code> | <code>string</code> | [Read] continuum:GetPackageDecision. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetResourcePolicy">actionGetResourcePolicy</a></code> | <code>string</code> | [Read] continuum:GetResourcePolicy. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetSupplyChainManagedPolicy">actionGetSupplyChainManagedPolicy</a></code> | <code>string</code> | [Read] continuum:GetSupplyChainManagedPolicy. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetSupplyChainPolicy">actionGetSupplyChainPolicy</a></code> | <code>string</code> | [Read] continuum:GetSupplyChainPolicy. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetSupplyChainPolicyException">actionGetSupplyChainPolicyException</a></code> | <code>string</code> | [Read] continuum:GetSupplyChainPolicyException. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetVulnerability">actionGetVulnerability</a></code> | <code>string</code> | [Read] continuum:GetVulnerability. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.AllReadActions">AllReadActions</a></code> | <code>string[]</code> | All read-level actions. |
@@ -1015,9 +1464,14 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateCollector">CreateCollector</a></code> | <code>string</code> | [Write] continuum:CreateCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateEnvironment">CreateEnvironment</a></code> | <code>string</code> | [Write] continuum:CreateEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateIntegration">CreateIntegration</a></code> | <code>string</code> | [Write] continuum:CreateIntegration. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreatePackageDecision">CreatePackageDecision</a></code> | <code>string</code> | [Write] continuum:CreatePackageDecision. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicy">CreateSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:CreateSupplyChainPolicy. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicyException">CreateSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:CreateSupplyChainPolicyException. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteCollector">DeleteCollector</a></code> | <code>string</code> | [Write] continuum:DeleteCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteEnvironment">DeleteEnvironment</a></code> | <code>string</code> | [Write] continuum:DeleteEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string</code> | [Write] continuum:DeleteIntegration. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteSupplyChainPolicy">DeleteSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:DeleteSupplyChainPolicy. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteSupplyChainPolicyException">DeleteSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:DeleteSupplyChainPolicyException. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DisassociateCollector">DisassociateCollector</a></code> | <code>string</code> | [Write] continuum:DisassociateCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListAssociatedCollectors">ListAssociatedCollectors</a></code> | <code>string</code> | [List] continuum:ListAssociatedCollectors. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListAssociatedEnvironments">ListAssociatedEnvironments</a></code> | <code>string</code> | [List] continuum:ListAssociatedEnvironments. |
@@ -1026,14 +1480,23 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListCodeIssues">ListCodeIssues</a></code> | <code>string</code> | [List] continuum:ListCodeIssues. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListCodeScans">ListCodeScans</a></code> | <code>string</code> | [List] continuum:ListCodeScans. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListCollectors">ListCollectors</a></code> | <code>string</code> | [List] continuum:ListCollectors. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListDecisionEvidence">ListDecisionEvidence</a></code> | <code>string</code> | [Read] continuum:ListDecisionEvidence. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListEnvironments">ListEnvironments</a></code> | <code>string</code> | [List] continuum:ListEnvironments. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListIntegrations">ListIntegrations</a></code> | <code>string</code> | [List] continuum:ListIntegrations. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPackageDecisions">ListPackageDecisions</a></code> | <code>string</code> | [Read] continuum:ListPackageDecisions. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicies">ListSupplyChainPolicies</a></code> | <code>string</code> | [List] continuum:ListSupplyChainPolicies. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicyExceptions">ListSupplyChainPolicyExceptions</a></code> | <code>string</code> | [List] continuum:ListSupplyChainPolicyExceptions. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] continuum:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [Write] continuum:PutResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartIntegrationAuthorization">StartIntegrationAuthorization</a></code> | <code>string</code> | [Write] continuum:StartIntegrationAuthorization. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] continuum:TagResource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] continuum:UntagResource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateCollector">UpdateCollector</a></code> | <code>string</code> | [Write] continuum:UpdateCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateEnvironment">UpdateEnvironment</a></code> | <code>string</code> | [Write] continuum:UpdateEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateIntegration">UpdateIntegration</a></code> | <code>string</code> | [Write] continuum:UpdateIntegration. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicy">UpdateSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:UpdateSupplyChainPolicy. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicyException">UpdateSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:UpdateSupplyChainPolicyException. |
 
 ---
 
@@ -1133,6 +1596,18 @@ public readonly actionGetIntegration: string;
 
 ---
 
+##### `actionGetPackageDecision`<sup>Required</sup> <a name="actionGetPackageDecision" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetPackageDecision"></a>
+
+```typescript
+public readonly actionGetPackageDecision: string;
+```
+
+- *Type:* string
+
+[Read] continuum:GetPackageDecision.
+
+---
+
 ##### `actionGetResourcePolicy`<sup>Required</sup> <a name="actionGetResourcePolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetResourcePolicy"></a>
 
 ```typescript
@@ -1142,6 +1617,54 @@ public readonly actionGetResourcePolicy: string;
 - *Type:* string
 
 [Read] continuum:GetResourcePolicy.
+
+---
+
+##### `actionGetSupplyChainManagedPolicy`<sup>Required</sup> <a name="actionGetSupplyChainManagedPolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetSupplyChainManagedPolicy"></a>
+
+```typescript
+public readonly actionGetSupplyChainManagedPolicy: string;
+```
+
+- *Type:* string
+
+[Read] continuum:GetSupplyChainManagedPolicy.
+
+---
+
+##### `actionGetSupplyChainPolicy`<sup>Required</sup> <a name="actionGetSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetSupplyChainPolicy"></a>
+
+```typescript
+public readonly actionGetSupplyChainPolicy: string;
+```
+
+- *Type:* string
+
+[Read] continuum:GetSupplyChainPolicy.
+
+---
+
+##### `actionGetSupplyChainPolicyException`<sup>Required</sup> <a name="actionGetSupplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetSupplyChainPolicyException"></a>
+
+```typescript
+public readonly actionGetSupplyChainPolicyException: string;
+```
+
+- *Type:* string
+
+[Read] continuum:GetSupplyChainPolicyException.
+
+---
+
+##### `actionGetVulnerability`<sup>Required</sup> <a name="actionGetVulnerability" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetVulnerability"></a>
+
+```typescript
+public readonly actionGetVulnerability: string;
+```
+
+- *Type:* string
+
+[Read] continuum:GetVulnerability.
 
 ---
 
@@ -1277,6 +1800,42 @@ public readonly CreateIntegration: string;
 
 ---
 
+##### `CreatePackageDecision`<sup>Required</sup> <a name="CreatePackageDecision" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreatePackageDecision"></a>
+
+```typescript
+public readonly CreatePackageDecision: string;
+```
+
+- *Type:* string
+
+[Write] continuum:CreatePackageDecision.
+
+---
+
+##### `CreateSupplyChainPolicy`<sup>Required</sup> <a name="CreateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicy"></a>
+
+```typescript
+public readonly CreateSupplyChainPolicy: string;
+```
+
+- *Type:* string
+
+[Write] continuum:CreateSupplyChainPolicy.
+
+---
+
+##### `CreateSupplyChainPolicyException`<sup>Required</sup> <a name="CreateSupplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicyException"></a>
+
+```typescript
+public readonly CreateSupplyChainPolicyException: string;
+```
+
+- *Type:* string
+
+[Write] continuum:CreateSupplyChainPolicyException.
+
+---
+
 ##### `DeleteCollector`<sup>Required</sup> <a name="DeleteCollector" id="@cdk_utils/iam.continuum.ContinuumActions.property.DeleteCollector"></a>
 
 ```typescript
@@ -1310,6 +1869,30 @@ public readonly DeleteIntegration: string;
 - *Type:* string
 
 [Write] continuum:DeleteIntegration.
+
+---
+
+##### `DeleteSupplyChainPolicy`<sup>Required</sup> <a name="DeleteSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.DeleteSupplyChainPolicy"></a>
+
+```typescript
+public readonly DeleteSupplyChainPolicy: string;
+```
+
+- *Type:* string
+
+[Write] continuum:DeleteSupplyChainPolicy.
+
+---
+
+##### `DeleteSupplyChainPolicyException`<sup>Required</sup> <a name="DeleteSupplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumActions.property.DeleteSupplyChainPolicyException"></a>
+
+```typescript
+public readonly DeleteSupplyChainPolicyException: string;
+```
+
+- *Type:* string
+
+[Write] continuum:DeleteSupplyChainPolicyException.
 
 ---
 
@@ -1409,6 +1992,18 @@ public readonly ListCollectors: string;
 
 ---
 
+##### `ListDecisionEvidence`<sup>Required</sup> <a name="ListDecisionEvidence" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListDecisionEvidence"></a>
+
+```typescript
+public readonly ListDecisionEvidence: string;
+```
+
+- *Type:* string
+
+[Read] continuum:ListDecisionEvidence.
+
+---
+
 ##### `ListEnvironments`<sup>Required</sup> <a name="ListEnvironments" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListEnvironments"></a>
 
 ```typescript
@@ -1430,6 +2025,54 @@ public readonly ListIntegrations: string;
 - *Type:* string
 
 [List] continuum:ListIntegrations.
+
+---
+
+##### `ListPackageDecisions`<sup>Required</sup> <a name="ListPackageDecisions" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPackageDecisions"></a>
+
+```typescript
+public readonly ListPackageDecisions: string;
+```
+
+- *Type:* string
+
+[Read] continuum:ListPackageDecisions.
+
+---
+
+##### `ListSupplyChainPolicies`<sup>Required</sup> <a name="ListSupplyChainPolicies" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicies"></a>
+
+```typescript
+public readonly ListSupplyChainPolicies: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListSupplyChainPolicies.
+
+---
+
+##### `ListSupplyChainPolicyExceptions`<sup>Required</sup> <a name="ListSupplyChainPolicyExceptions" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicyExceptions"></a>
+
+```typescript
+public readonly ListSupplyChainPolicyExceptions: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListSupplyChainPolicyExceptions.
+
+---
+
+##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListTagsForResource"></a>
+
+```typescript
+public readonly ListTagsForResource: string;
+```
+
+- *Type:* string
+
+[Read] continuum:ListTagsForResource.
 
 ---
 
@@ -1469,6 +2112,30 @@ public readonly StartIntegrationAuthorization: string;
 
 ---
 
+##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.continuum.ContinuumActions.property.TagResource"></a>
+
+```typescript
+public readonly TagResource: string;
+```
+
+- *Type:* string
+
+[Tagging] continuum:TagResource.
+
+---
+
+##### `UntagResource`<sup>Required</sup> <a name="UntagResource" id="@cdk_utils/iam.continuum.ContinuumActions.property.UntagResource"></a>
+
+```typescript
+public readonly UntagResource: string;
+```
+
+- *Type:* string
+
+[Tagging] continuum:UntagResource.
+
+---
+
 ##### `UpdateCollector`<sup>Required</sup> <a name="UpdateCollector" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdateCollector"></a>
 
 ```typescript
@@ -1505,6 +2172,30 @@ public readonly UpdateIntegration: string;
 
 ---
 
+##### `UpdateSupplyChainPolicy`<sup>Required</sup> <a name="UpdateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicy"></a>
+
+```typescript
+public readonly UpdateSupplyChainPolicy: string;
+```
+
+- *Type:* string
+
+[Write] continuum:UpdateSupplyChainPolicy.
+
+---
+
+##### `UpdateSupplyChainPolicyException`<sup>Required</sup> <a name="UpdateSupplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicyException"></a>
+
+```typescript
+public readonly UpdateSupplyChainPolicyException: string;
+```
+
+- *Type:* string
+
+[Write] continuum:UpdateSupplyChainPolicyException.
+
+---
+
 ### ContinuumConditions <a name="ContinuumConditions" id="@cdk_utils/iam.continuum.ContinuumConditions"></a>
 
 Condition key constants and builders for continuum.
@@ -1530,7 +2221,10 @@ new continuum.ContinuumConditions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.collectorARN">collectorARN</a></code> | Generates a condition block for `continuum:CollectorArn`. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.environmentARN">environmentARN</a></code> | Generates a condition block for `continuum:EnvironmentArn`. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.repositoryName">repositoryName</a></code> | Generates a condition block for `continuum:RepositoryName`. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.resourceTag">resourceTag</a></code> | Generates a condition block for `aws:ResourceTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.s3BucketName">s3BucketName</a></code> | Generates a condition block for `continuum:S3BucketName`. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
 
 ---
 
@@ -1582,6 +2276,38 @@ Generates a condition block for `continuum:RepositoryName`.
 
 ---
 
+##### `requestTag` <a name="requestTag" id="@cdk_utils/iam.continuum.ContinuumConditions.requestTag"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumConditions.requestTag(value: string)
+```
+
+Generates a condition block for `aws:RequestTag/${TagKey}`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.continuum.ContinuumConditions.requestTag.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `resourceTag` <a name="resourceTag" id="@cdk_utils/iam.continuum.ContinuumConditions.resourceTag"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumConditions.resourceTag(value: string)
+```
+
+Generates a condition block for `aws:ResourceTag/${TagKey}`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.continuum.ContinuumConditions.resourceTag.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 ##### `s3BucketName` <a name="s3BucketName" id="@cdk_utils/iam.continuum.ContinuumConditions.s3BucketName"></a>
 
 ```typescript
@@ -1598,6 +2324,22 @@ Generates a condition block for `continuum:S3BucketName`.
 
 ---
 
+##### `tagKeys` <a name="tagKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.tagKeys"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumConditions.tagKeys(values: string[])
+```
+
+Generates a condition block for `aws:TagKeys`.
+
+###### `values`<sup>Required</sup> <a name="values" id="@cdk_utils/iam.continuum.ContinuumConditions.tagKeys.parameter.values"></a>
+
+- *Type:* string[]
+
+---
+
 
 #### Constants <a name="Constants" id="Constants"></a>
 
@@ -1605,13 +2347,20 @@ Generates a condition block for `continuum:S3BucketName`.
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.actionGetCollectorDataAccessAuthorizationConditionKeys">actionGetCollectorDataAccessAuthorizationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetCollectorDataAccessAuthorization action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.AssociateCollectorConditionKeys">AssociateCollectorConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateCollector action. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.COLLECTOR_ARN">COLLECTOR_ARN</a></code> | <code>string</code> | Condition key: continuum:CollectorArn (ArrayOfARN). |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateEnvironmentConditionKeys">CreateEnvironmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateEnvironment action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateIntegrationConditionKeys">CreateIntegrationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateIntegration action. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateSupplyChainPolicyConditionKeys">CreateSupplyChainPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSupplyChainPolicy action. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateSupplyChainPolicyExceptionConditionKeys">CreateSupplyChainPolicyExceptionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSupplyChainPolicyException action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.DisassociateCollectorConditionKeys">DisassociateCollectorConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateCollector action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.ENVIRONMENT_ARN">ENVIRONMENT_ARN</a></code> | <code>string</code> | Condition key: continuum:EnvironmentArn (ARN). |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.REPOSITORY_NAME">REPOSITORY_NAME</a></code> | <code>string</code> | Condition key: continuum:RepositoryName (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.S3_BUCKET_NAME">S3_BUCKET_NAME</a></code> | <code>string</code> | Condition key: continuum:S3BucketName (String). |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.UpdateEnvironmentConditionKeys">UpdateEnvironmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateEnvironment action. |
 
 ---
@@ -1637,6 +2386,42 @@ public readonly AssociateCollectorConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the AssociateCollector action.
+
+---
+
+##### `AWS_REQUEST_TAG`<sup>Required</sup> <a name="AWS_REQUEST_TAG" id="@cdk_utils/iam.continuum.ContinuumConditions.property.AWS_REQUEST_TAG"></a>
+
+```typescript
+public readonly AWS_REQUEST_TAG: string;
+```
+
+- *Type:* string
+
+Condition key: aws:RequestTag/${TagKey} (String).
+
+---
+
+##### `AWS_RESOURCE_TAG`<sup>Required</sup> <a name="AWS_RESOURCE_TAG" id="@cdk_utils/iam.continuum.ContinuumConditions.property.AWS_RESOURCE_TAG"></a>
+
+```typescript
+public readonly AWS_RESOURCE_TAG: string;
+```
+
+- *Type:* string
+
+Condition key: aws:ResourceTag/${TagKey} (String).
+
+---
+
+##### `AWS_TAG_KEYS`<sup>Required</sup> <a name="AWS_TAG_KEYS" id="@cdk_utils/iam.continuum.ContinuumConditions.property.AWS_TAG_KEYS"></a>
+
+```typescript
+public readonly AWS_TAG_KEYS: string;
+```
+
+- *Type:* string
+
+Condition key: aws:TagKeys (ArrayOfString).
 
 ---
 
@@ -1673,6 +2458,30 @@ public readonly CreateIntegrationConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateIntegration action.
+
+---
+
+##### `CreateSupplyChainPolicyConditionKeys`<sup>Required</sup> <a name="CreateSupplyChainPolicyConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.CreateSupplyChainPolicyConditionKeys"></a>
+
+```typescript
+public readonly CreateSupplyChainPolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateSupplyChainPolicy action.
+
+---
+
+##### `CreateSupplyChainPolicyExceptionConditionKeys`<sup>Required</sup> <a name="CreateSupplyChainPolicyExceptionConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.CreateSupplyChainPolicyExceptionConditionKeys"></a>
+
+```typescript
+public readonly CreateSupplyChainPolicyExceptionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateSupplyChainPolicyException action.
 
 ---
 
@@ -1724,6 +2533,30 @@ Condition key: continuum:S3BucketName (String).
 
 ---
 
+##### `TagResourceConditionKeys`<sup>Required</sup> <a name="TagResourceConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.TagResourceConditionKeys"></a>
+
+```typescript
+public readonly TagResourceConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the TagResource action.
+
+---
+
+##### `UntagResourceConditionKeys`<sup>Required</sup> <a name="UntagResourceConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.UntagResourceConditionKeys"></a>
+
+```typescript
+public readonly UntagResourceConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UntagResource action.
+
+---
+
 ##### `UpdateEnvironmentConditionKeys`<sup>Required</sup> <a name="UpdateEnvironmentConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.UpdateEnvironmentConditionKeys"></a>
 
 ```typescript
@@ -1766,9 +2599,14 @@ new continuum.ContinuumOperations()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateCollector">CreateCollector</a></code> | <code>string[]</code> | IAM actions required for the CreateCollector API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateEnvironment">CreateEnvironment</a></code> | <code>string[]</code> | IAM actions required for the CreateEnvironment API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateIntegration">CreateIntegration</a></code> | <code>string[]</code> | IAM actions required for the CreateIntegration API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreatePackageDecision">CreatePackageDecision</a></code> | <code>string[]</code> | IAM actions required for the CreatePackageDecision API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateSupplyChainPolicy">CreateSupplyChainPolicy</a></code> | <code>string[]</code> | IAM actions required for the CreateSupplyChainPolicy API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateSupplyChainPolicyException">CreateSupplyChainPolicyException</a></code> | <code>string[]</code> | IAM actions required for the CreateSupplyChainPolicyException API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteCollector">DeleteCollector</a></code> | <code>string[]</code> | IAM actions required for the DeleteCollector API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteEnvironment">DeleteEnvironment</a></code> | <code>string[]</code> | IAM actions required for the DeleteEnvironment API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string[]</code> | IAM actions required for the DeleteIntegration API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteSupplyChainPolicy">DeleteSupplyChainPolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteSupplyChainPolicy API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteSupplyChainPolicyException">DeleteSupplyChainPolicyException</a></code> | <code>string[]</code> | IAM actions required for the DeleteSupplyChainPolicyException API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DisassociateCollector">DisassociateCollector</a></code> | <code>string[]</code> | IAM actions required for the DisassociateCollector API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListAssociatedCollectors">ListAssociatedCollectors</a></code> | <code>string[]</code> | IAM actions required for the ListAssociatedCollectors API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListAssociatedEnvironments">ListAssociatedEnvironments</a></code> | <code>string[]</code> | IAM actions required for the ListAssociatedEnvironments API call. |
@@ -1777,8 +2615,13 @@ new continuum.ContinuumOperations()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListCodeIssues">ListCodeIssues</a></code> | <code>string[]</code> | IAM actions required for the ListCodeIssues API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListCodeScans">ListCodeScans</a></code> | <code>string[]</code> | IAM actions required for the ListCodeScans API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListCollectors">ListCollectors</a></code> | <code>string[]</code> | IAM actions required for the ListCollectors API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListDecisionEvidence">ListDecisionEvidence</a></code> | <code>string[]</code> | IAM actions required for the ListDecisionEvidence API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListEnvironments">ListEnvironments</a></code> | <code>string[]</code> | IAM actions required for the ListEnvironments API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListIntegrations">ListIntegrations</a></code> | <code>string[]</code> | IAM actions required for the ListIntegrations API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPackageDecisions">ListPackageDecisions</a></code> | <code>string[]</code> | IAM actions required for the ListPackageDecisions API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListSupplyChainPolicies">ListSupplyChainPolicies</a></code> | <code>string[]</code> | IAM actions required for the ListSupplyChainPolicies API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListSupplyChainPolicyExceptions">ListSupplyChainPolicyExceptions</a></code> | <code>string[]</code> | IAM actions required for the ListSupplyChainPolicyExceptions API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetCodeFinding">opGetCodeFinding</a></code> | <code>string[]</code> | IAM actions required for the GetCodeFinding API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetCodeIssue">opGetCodeIssue</a></code> | <code>string[]</code> | IAM actions required for the GetCodeIssue API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetCodeIssueArtifact">opGetCodeIssueArtifact</a></code> | <code>string[]</code> | IAM actions required for the GetCodeIssueArtifact API call. |
@@ -1787,12 +2630,21 @@ new continuum.ContinuumOperations()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetCollectorDataAccessAuthorization">opGetCollectorDataAccessAuthorization</a></code> | <code>string[]</code> | IAM actions required for the GetCollectorDataAccessAuthorization API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetEnvironment">opGetEnvironment</a></code> | <code>string[]</code> | IAM actions required for the GetEnvironment API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetIntegration">opGetIntegration</a></code> | <code>string[]</code> | IAM actions required for the GetIntegration API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetPackageDecision">opGetPackageDecision</a></code> | <code>string[]</code> | IAM actions required for the GetPackageDecision API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetResourcePolicy">opGetResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the GetResourcePolicy API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetSupplyChainManagedPolicy">opGetSupplyChainManagedPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetSupplyChainManagedPolicy API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetSupplyChainPolicy">opGetSupplyChainPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetSupplyChainPolicy API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetSupplyChainPolicyException">opGetSupplyChainPolicyException</a></code> | <code>string[]</code> | IAM actions required for the GetSupplyChainPolicyException API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetVulnerability">opGetVulnerability</a></code> | <code>string[]</code> | IAM actions required for the GetVulnerability API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the PutResourcePolicy API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.StartIntegrationAuthorization">StartIntegrationAuthorization</a></code> | <code>string[]</code> | IAM actions required for the StartIntegrationAuthorization API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateCollector">UpdateCollector</a></code> | <code>string[]</code> | IAM actions required for the UpdateCollector API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateEnvironment">UpdateEnvironment</a></code> | <code>string[]</code> | IAM actions required for the UpdateEnvironment API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateIntegration">UpdateIntegration</a></code> | <code>string[]</code> | IAM actions required for the UpdateIntegration API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateSupplyChainPolicy">UpdateSupplyChainPolicy</a></code> | <code>string[]</code> | IAM actions required for the UpdateSupplyChainPolicy API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateSupplyChainPolicyException">UpdateSupplyChainPolicyException</a></code> | <code>string[]</code> | IAM actions required for the UpdateSupplyChainPolicyException API call. |
 
 ---
 
@@ -1868,6 +2720,42 @@ IAM actions required for the CreateIntegration API call.
 
 ---
 
+##### `CreatePackageDecision`<sup>Required</sup> <a name="CreatePackageDecision" id="@cdk_utils/iam.continuum.ContinuumOperations.property.CreatePackageDecision"></a>
+
+```typescript
+public readonly CreatePackageDecision: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreatePackageDecision API call.
+
+---
+
+##### `CreateSupplyChainPolicy`<sup>Required</sup> <a name="CreateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumOperations.property.CreateSupplyChainPolicy"></a>
+
+```typescript
+public readonly CreateSupplyChainPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSupplyChainPolicy API call.
+
+---
+
+##### `CreateSupplyChainPolicyException`<sup>Required</sup> <a name="CreateSupplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumOperations.property.CreateSupplyChainPolicyException"></a>
+
+```typescript
+public readonly CreateSupplyChainPolicyException: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateSupplyChainPolicyException API call.
+
+---
+
 ##### `DeleteCollector`<sup>Required</sup> <a name="DeleteCollector" id="@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteCollector"></a>
 
 ```typescript
@@ -1901,6 +2789,30 @@ public readonly DeleteIntegration: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteIntegration API call.
+
+---
+
+##### `DeleteSupplyChainPolicy`<sup>Required</sup> <a name="DeleteSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteSupplyChainPolicy"></a>
+
+```typescript
+public readonly DeleteSupplyChainPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteSupplyChainPolicy API call.
+
+---
+
+##### `DeleteSupplyChainPolicyException`<sup>Required</sup> <a name="DeleteSupplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteSupplyChainPolicyException"></a>
+
+```typescript
+public readonly DeleteSupplyChainPolicyException: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteSupplyChainPolicyException API call.
 
 ---
 
@@ -2000,6 +2912,18 @@ IAM actions required for the ListCollectors API call.
 
 ---
 
+##### `ListDecisionEvidence`<sup>Required</sup> <a name="ListDecisionEvidence" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListDecisionEvidence"></a>
+
+```typescript
+public readonly ListDecisionEvidence: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDecisionEvidence API call.
+
+---
+
 ##### `ListEnvironments`<sup>Required</sup> <a name="ListEnvironments" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListEnvironments"></a>
 
 ```typescript
@@ -2021,6 +2945,54 @@ public readonly ListIntegrations: string[];
 - *Type:* string[]
 
 IAM actions required for the ListIntegrations API call.
+
+---
+
+##### `ListPackageDecisions`<sup>Required</sup> <a name="ListPackageDecisions" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPackageDecisions"></a>
+
+```typescript
+public readonly ListPackageDecisions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPackageDecisions API call.
+
+---
+
+##### `ListSupplyChainPolicies`<sup>Required</sup> <a name="ListSupplyChainPolicies" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListSupplyChainPolicies"></a>
+
+```typescript
+public readonly ListSupplyChainPolicies: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListSupplyChainPolicies API call.
+
+---
+
+##### `ListSupplyChainPolicyExceptions`<sup>Required</sup> <a name="ListSupplyChainPolicyExceptions" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListSupplyChainPolicyExceptions"></a>
+
+```typescript
+public readonly ListSupplyChainPolicyExceptions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListSupplyChainPolicyExceptions API call.
+
+---
+
+##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListTagsForResource"></a>
+
+```typescript
+public readonly ListTagsForResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTagsForResource API call.
 
 ---
 
@@ -2120,6 +3092,18 @@ IAM actions required for the GetIntegration API call.
 
 ---
 
+##### `opGetPackageDecision`<sup>Required</sup> <a name="opGetPackageDecision" id="@cdk_utils/iam.continuum.ContinuumOperations.property.opGetPackageDecision"></a>
+
+```typescript
+public readonly opGetPackageDecision: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetPackageDecision API call.
+
+---
+
 ##### `opGetResourcePolicy`<sup>Required</sup> <a name="opGetResourcePolicy" id="@cdk_utils/iam.continuum.ContinuumOperations.property.opGetResourcePolicy"></a>
 
 ```typescript
@@ -2129,6 +3113,54 @@ public readonly opGetResourcePolicy: string[];
 - *Type:* string[]
 
 IAM actions required for the GetResourcePolicy API call.
+
+---
+
+##### `opGetSupplyChainManagedPolicy`<sup>Required</sup> <a name="opGetSupplyChainManagedPolicy" id="@cdk_utils/iam.continuum.ContinuumOperations.property.opGetSupplyChainManagedPolicy"></a>
+
+```typescript
+public readonly opGetSupplyChainManagedPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSupplyChainManagedPolicy API call.
+
+---
+
+##### `opGetSupplyChainPolicy`<sup>Required</sup> <a name="opGetSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumOperations.property.opGetSupplyChainPolicy"></a>
+
+```typescript
+public readonly opGetSupplyChainPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSupplyChainPolicy API call.
+
+---
+
+##### `opGetSupplyChainPolicyException`<sup>Required</sup> <a name="opGetSupplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumOperations.property.opGetSupplyChainPolicyException"></a>
+
+```typescript
+public readonly opGetSupplyChainPolicyException: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSupplyChainPolicyException API call.
+
+---
+
+##### `opGetVulnerability`<sup>Required</sup> <a name="opGetVulnerability" id="@cdk_utils/iam.continuum.ContinuumOperations.property.opGetVulnerability"></a>
+
+```typescript
+public readonly opGetVulnerability: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetVulnerability API call.
 
 ---
 
@@ -2153,6 +3185,30 @@ public readonly StartIntegrationAuthorization: string[];
 - *Type:* string[]
 
 IAM actions required for the StartIntegrationAuthorization API call.
+
+---
+
+##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.continuum.ContinuumOperations.property.TagResource"></a>
+
+```typescript
+public readonly TagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the TagResource API call.
+
+---
+
+##### `UntagResource`<sup>Required</sup> <a name="UntagResource" id="@cdk_utils/iam.continuum.ContinuumOperations.property.UntagResource"></a>
+
+```typescript
+public readonly UntagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UntagResource API call.
 
 ---
 
@@ -2192,6 +3248,30 @@ IAM actions required for the UpdateIntegration API call.
 
 ---
 
+##### `UpdateSupplyChainPolicy`<sup>Required</sup> <a name="UpdateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateSupplyChainPolicy"></a>
+
+```typescript
+public readonly UpdateSupplyChainPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateSupplyChainPolicy API call.
+
+---
+
+##### `UpdateSupplyChainPolicyException`<sup>Required</sup> <a name="UpdateSupplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateSupplyChainPolicyException"></a>
+
+```typescript
+public readonly UpdateSupplyChainPolicyException: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateSupplyChainPolicyException API call.
+
+---
+
 ### ContinuumResources <a name="ContinuumResources" id="@cdk_utils/iam.continuum.ContinuumResources"></a>
 
 ARN builders, validators, and parsers for continuum resources.
@@ -2226,12 +3306,21 @@ new continuum.ContinuumResources()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidCollectorsArn">isValidCollectorsArn</a></code> | Validates whether a string is a valid ARN for the collectors resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidEnvironmentsArn">isValidEnvironmentsArn</a></code> | Validates whether a string is a valid ARN for the environments resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidIntegrationsArn">isValidIntegrationsArn</a></code> | Validates whether a string is a valid ARN for the integrations resource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainManagedPolicyArn">isValidSupplyChainManagedPolicyArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-managed-policy resource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyArn">isValidSupplyChainPolicyArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-policy resource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyExceptionArn">isValidSupplyChainPolicyExceptionArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-policy-exception resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseCodeFindingsArn">parseCodeFindingsArn</a></code> | Parses a code-findings ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseCodeIssuesArn">parseCodeIssuesArn</a></code> | Parses a code-issues ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseCodeScansArn">parseCodeScansArn</a></code> | Parses a code-scans ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseCollectorsArn">parseCollectorsArn</a></code> | Parses a collectors ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseEnvironmentsArn">parseEnvironmentsArn</a></code> | Parses a environments ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseIntegrationsArn">parseIntegrationsArn</a></code> | Parses a integrations ARN into its components. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainManagedPolicyArn">parseSupplyChainManagedPolicyArn</a></code> | Parses a supply-chain-managed-policy ARN into its components. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyArn">parseSupplyChainPolicyArn</a></code> | Parses a supply-chain-policy ARN into its components. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyExceptionArn">parseSupplyChainPolicyExceptionArn</a></code> | Parses a supply-chain-policy-exception ARN into its components. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainManagedPolicy">supplyChainManagedPolicy</a></code> | Builds an ARN for the supply-chain-managed-policy resource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicy">supplyChainPolicy</a></code> | Builds an ARN for the supply-chain-policy resource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicyException">supplyChainPolicyException</a></code> | Builds an ARN for the supply-chain-policy-exception resource. |
 
 ---
 
@@ -2427,6 +3516,54 @@ Validates whether a string is a valid ARN for the integrations resource.
 
 ---
 
+##### `isValidSupplyChainManagedPolicyArn` <a name="isValidSupplyChainManagedPolicyArn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainManagedPolicyArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.isValidSupplyChainManagedPolicyArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the supply-chain-managed-policy resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainManagedPolicyArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidSupplyChainPolicyArn` <a name="isValidSupplyChainPolicyArn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.isValidSupplyChainPolicyArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the supply-chain-policy resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidSupplyChainPolicyExceptionArn` <a name="isValidSupplyChainPolicyExceptionArn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyExceptionArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.isValidSupplyChainPolicyExceptionArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the supply-chain-policy-exception resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyExceptionArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseCodeFindingsArn` <a name="parseCodeFindingsArn" id="@cdk_utils/iam.continuum.ContinuumResources.parseCodeFindingsArn"></a>
 
 ```typescript
@@ -2520,6 +3657,102 @@ Parses a integrations ARN into its components.
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.parseIntegrationsArn.parameter.arn"></a>
 
 - *Type:* string
+
+---
+
+##### `parseSupplyChainManagedPolicyArn` <a name="parseSupplyChainManagedPolicyArn" id="@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainManagedPolicyArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.parseSupplyChainManagedPolicyArn(arn: string)
+```
+
+Parses a supply-chain-managed-policy ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainManagedPolicyArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseSupplyChainPolicyArn` <a name="parseSupplyChainPolicyArn" id="@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.parseSupplyChainPolicyArn(arn: string)
+```
+
+Parses a supply-chain-policy ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseSupplyChainPolicyExceptionArn` <a name="parseSupplyChainPolicyExceptionArn" id="@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyExceptionArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.parseSupplyChainPolicyExceptionArn(arn: string)
+```
+
+Parses a supply-chain-policy-exception ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyExceptionArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `supplyChainManagedPolicy` <a name="supplyChainManagedPolicy" id="@cdk_utils/iam.continuum.ContinuumResources.supplyChainManagedPolicy"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.supplyChainManagedPolicy(props: ContinuumSupplyChainManagedPolicyArnProps)
+```
+
+Builds an ARN for the supply-chain-managed-policy resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.continuum.ContinuumResources.supplyChainManagedPolicy.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnProps">ContinuumSupplyChainManagedPolicyArnProps</a>
+
+---
+
+##### `supplyChainPolicy` <a name="supplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicy"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.supplyChainPolicy(props: ContinuumSupplyChainPolicyArnProps)
+```
+
+Builds an ARN for the supply-chain-policy resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicy.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyArnProps">ContinuumSupplyChainPolicyArnProps</a>
+
+---
+
+##### `supplyChainPolicyException` <a name="supplyChainPolicyException" id="@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicyException"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.supplyChainPolicyException(props: ContinuumSupplyChainPolicyExceptionArnProps)
+```
+
+Builds an ARN for the supply-chain-policy-exception resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicyException.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps">ContinuumSupplyChainPolicyExceptionArnProps</a>
 
 ---
 

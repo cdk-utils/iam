@@ -100,6 +100,8 @@ export class AthenaActions {
 	static readonly actionGetQueryExecution = "athena:GetQueryExecution";
 	/** [Read] athena:GetQueryExecutions */
 	static readonly actionGetQueryExecutions = "athena:GetQueryExecutions";
+	/** [Read] athena:GetQueryResultStream */
+	static readonly actionGetQueryResultStream = "athena:GetQueryResultStream";
 	/** [Read] athena:GetQueryResults */
 	static readonly actionGetQueryResults = "athena:GetQueryResults";
 	/** [Read] athena:GetQueryResultsStream */
@@ -226,6 +228,7 @@ export class AthenaActions {
 		AthenaActions.actionGetPreparedStatement,
 		AthenaActions.actionGetQueryExecution,
 		AthenaActions.actionGetQueryExecutions,
+		AthenaActions.actionGetQueryResultStream,
 		AthenaActions.actionGetQueryResults,
 		AthenaActions.actionGetQueryResultsStream,
 		AthenaActions.actionGetQueryRuntimeStatistics,
@@ -733,6 +736,10 @@ export class AthenaOperations {
 	];
 	/** IAM actions required for the GetQueryExecution API call. */
 	static readonly opGetQueryExecution: string[] = ["athena:GetQueryExecution"];
+	/** IAM actions required for the GetQueryResultStream API call. */
+	static readonly opGetQueryResultStream: string[] = [
+		"athena:GetQueryResultStream",
+	];
 	/** IAM actions required for the GetQueryResults API call. */
 	static readonly opGetQueryResults: string[] = ["athena:GetQueryResults"];
 	/** IAM actions required for the GetQueryRuntimeStatistics API call. */

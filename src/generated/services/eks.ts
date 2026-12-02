@@ -1115,6 +1115,7 @@ export class EKSOperations {
 	static readonly CreatePodIdentityAssociation: string[] = [
 		"eks:CreatePodIdentityAssociation",
 		"iam:PassRole",
+		"iam:PassWorkloadIdentityTemplate",
 		"eks:TagResource",
 	];
 	/** IAM actions required for the DeleteAccessEntry API call. */
@@ -1285,6 +1286,7 @@ export class EKSOperations {
 	/** IAM actions required for the UpdatePodIdentityAssociation API call. */
 	static readonly UpdatePodIdentityAssociation: string[] = [
 		"iam:PassRole",
+		"iam:PassWorkloadIdentityTemplate",
 		"eks:UpdatePodIdentityAssociation",
 	];
 }

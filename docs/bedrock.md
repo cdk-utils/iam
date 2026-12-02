@@ -473,6 +473,1120 @@ Defaults to "*".
 
 ---
 
+### BedrockAgentcoreGatewayArnComponents <a name="BedrockAgentcoreGatewayArnComponents" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents"></a>
+
+Parsed components of a agentcore-gateway ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAgentcoreGatewayArnComponents: bedrock.BedrockAgentcoreGatewayArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.property.gatewayId">gatewayId</a></code> | <code>string</code> | The GatewayId component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `gatewayId`<sup>Required</sup> <a name="gatewayId" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.property.gatewayId"></a>
+
+```typescript
+public readonly gatewayId: string;
+```
+
+- *Type:* string
+
+The GatewayId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### BedrockAgentcoreGatewayArnProps <a name="BedrockAgentcoreGatewayArnProps" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps"></a>
+
+Properties for building a agentcore-gateway ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAgentcoreGatewayArnProps: bedrock.BedrockAgentcoreGatewayArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.property.gatewayId">gatewayId</a></code> | <code>string</code> | The GatewayId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `gatewayId`<sup>Required</sup> <a name="gatewayId" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.property.gatewayId"></a>
+
+```typescript
+public readonly gatewayId: string;
+```
+
+- *Type:* string
+
+The GatewayId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### BedrockAgentcoreRuntimeArnComponents <a name="BedrockAgentcoreRuntimeArnComponents" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents"></a>
+
+Parsed components of a agentcore-runtime ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAgentcoreRuntimeArnComponents: bedrock.BedrockAgentcoreRuntimeArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.property.runtimeId">runtimeId</a></code> | <code>string</code> | The RuntimeId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `runtimeId`<sup>Required</sup> <a name="runtimeId" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnComponents.property.runtimeId"></a>
+
+```typescript
+public readonly runtimeId: string;
+```
+
+- *Type:* string
+
+The RuntimeId component.
+
+---
+
+### BedrockAgentcoreRuntimeArnProps <a name="BedrockAgentcoreRuntimeArnProps" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps"></a>
+
+Properties for building a agentcore-runtime ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAgentcoreRuntimeArnProps: bedrock.BedrockAgentcoreRuntimeArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.property.runtimeId">runtimeId</a></code> | <code>string</code> | The RuntimeId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `runtimeId`<sup>Required</sup> <a name="runtimeId" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.property.runtimeId"></a>
+
+```typescript
+public readonly runtimeId: string;
+```
+
+- *Type:* string
+
+The RuntimeId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### BedrockAnthropicAgentArnComponents <a name="BedrockAnthropicAgentArnComponents" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents"></a>
+
+Parsed components of a anthropic-agent ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicAgentArnComponents: bedrock.BedrockAnthropicAgentArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.agentId">agentId</a></code> | <code>string</code> | The AgentId component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `agentId`<sup>Required</sup> <a name="agentId" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.agentId"></a>
+
+```typescript
+public readonly agentId: string;
+```
+
+- *Type:* string
+
+The AgentId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### BedrockAnthropicAgentArnProps <a name="BedrockAnthropicAgentArnProps" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps"></a>
+
+Properties for building a anthropic-agent ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicAgentArnProps: bedrock.BedrockAnthropicAgentArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.agentId">agentId</a></code> | <code>string</code> | The AgentId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `agentId`<sup>Required</sup> <a name="agentId" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.agentId"></a>
+
+```typescript
+public readonly agentId: string;
+```
+
+- *Type:* string
+
+The AgentId component of the ARN.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### BedrockAnthropicEncryptionConfigurationArnComponents <a name="BedrockAnthropicEncryptionConfigurationArnComponents" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents"></a>
+
+Parsed components of a anthropic-encryption-configuration ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicEncryptionConfigurationArnComponents: bedrock.BedrockAnthropicEncryptionConfigurationArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### BedrockAnthropicEncryptionConfigurationArnProps <a name="BedrockAnthropicEncryptionConfigurationArnProps" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps"></a>
+
+Properties for building a anthropic-encryption-configuration ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicEncryptionConfigurationArnProps: bedrock.BedrockAnthropicEncryptionConfigurationArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### BedrockAnthropicMemoryStoreArnComponents <a name="BedrockAnthropicMemoryStoreArnComponents" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents"></a>
+
+Parsed components of a anthropic-memory-store ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicMemoryStoreArnComponents: bedrock.BedrockAnthropicMemoryStoreArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.memoryStoreId">memoryStoreId</a></code> | <code>string</code> | The MemoryStoreId component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `memoryStoreId`<sup>Required</sup> <a name="memoryStoreId" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.memoryStoreId"></a>
+
+```typescript
+public readonly memoryStoreId: string;
+```
+
+- *Type:* string
+
+The MemoryStoreId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### BedrockAnthropicMemoryStoreArnProps <a name="BedrockAnthropicMemoryStoreArnProps" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps"></a>
+
+Properties for building a anthropic-memory-store ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicMemoryStoreArnProps: bedrock.BedrockAnthropicMemoryStoreArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.memoryStoreId">memoryStoreId</a></code> | <code>string</code> | The MemoryStoreId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `memoryStoreId`<sup>Required</sup> <a name="memoryStoreId" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.memoryStoreId"></a>
+
+```typescript
+public readonly memoryStoreId: string;
+```
+
+- *Type:* string
+
+The MemoryStoreId component of the ARN.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### BedrockAnthropicSelfHostedArnComponents <a name="BedrockAnthropicSelfHostedArnComponents" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents"></a>
+
+Parsed components of a anthropic-self-hosted ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicSelfHostedArnComponents: bedrock.BedrockAnthropicSelfHostedArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### BedrockAnthropicSelfHostedArnProps <a name="BedrockAnthropicSelfHostedArnProps" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps"></a>
+
+Properties for building a anthropic-self-hosted ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicSelfHostedArnProps: bedrock.BedrockAnthropicSelfHostedArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### BedrockAnthropicSessionArnComponents <a name="BedrockAnthropicSessionArnComponents" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents"></a>
+
+Parsed components of a anthropic-session ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicSessionArnComponents: bedrock.BedrockAnthropicSessionArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.sessionId">sessionId</a></code> | <code>string</code> | The SessionId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `sessionId`<sup>Required</sup> <a name="sessionId" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnComponents.property.sessionId"></a>
+
+```typescript
+public readonly sessionId: string;
+```
+
+- *Type:* string
+
+The SessionId component.
+
+---
+
+### BedrockAnthropicSessionArnProps <a name="BedrockAnthropicSessionArnProps" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps"></a>
+
+Properties for building a anthropic-session ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockAnthropicSessionArnProps: bedrock.BedrockAnthropicSessionArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.projectId">projectId</a></code> | <code>string</code> | The ProjectId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.sessionId">sessionId</a></code> | <code>string</code> | The SessionId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `projectId`<sup>Required</sup> <a name="projectId" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.projectId"></a>
+
+```typescript
+public readonly projectId: string;
+```
+
+- *Type:* string
+
+The ProjectId component of the ARN.
+
+---
+
+##### `sessionId`<sup>Required</sup> <a name="sessionId" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.sessionId"></a>
+
+```typescript
+public readonly sessionId: string;
+```
+
+- *Type:* string
+
+The SessionId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### BedrockApplicationInferenceProfileArnComponents <a name="BedrockApplicationInferenceProfileArnComponents" id="@cdk_utils/iam.bedrock.BedrockApplicationInferenceProfileArnComponents"></a>
 
 Parsed components of a application-inference-profile ARN.
@@ -5905,6 +7019,180 @@ Defaults to "*".
 
 ---
 
+### BedrockS3ObjectArnComponents <a name="BedrockS3ObjectArnComponents" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents"></a>
+
+Parsed components of a s3-object ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockS3ObjectArnComponents: bedrock.BedrockS3ObjectArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.bucketName">bucketName</a></code> | <code>string</code> | The BucketName component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.objectName">objectName</a></code> | <code>string</code> | The ObjectName component. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `bucketName`<sup>Required</sup> <a name="bucketName" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.bucketName"></a>
+
+```typescript
+public readonly bucketName: string;
+```
+
+- *Type:* string
+
+The BucketName component.
+
+---
+
+##### `objectName`<sup>Required</sup> <a name="objectName" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.objectName"></a>
+
+```typescript
+public readonly objectName: string;
+```
+
+- *Type:* string
+
+The ObjectName component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### BedrockS3ObjectArnProps <a name="BedrockS3ObjectArnProps" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps"></a>
+
+Properties for building a s3-object ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockS3ObjectArnProps: bedrock.BedrockS3ObjectArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.bucketName">bucketName</a></code> | <code>string</code> | The BucketName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.objectName">objectName</a></code> | <code>string</code> | The ObjectName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `bucketName`<sup>Required</sup> <a name="bucketName" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.bucketName"></a>
+
+```typescript
+public readonly bucketName: string;
+```
+
+- *Type:* string
+
+The BucketName component of the ARN.
+
+---
+
+##### `objectName`<sup>Required</sup> <a name="objectName" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.objectName"></a>
+
+```typescript
+public readonly objectName: string;
+```
+
+- *Type:* string
+
+The ObjectName component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### BedrockSessionArnComponents <a name="BedrockSessionArnComponents" id="@cdk_utils/iam.bedrock.BedrockSessionArnComponents"></a>
 
 Parsed components of a session ARN.
@@ -6040,6 +7328,154 @@ Defaults to "aws".
 ---
 
 ##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockSessionArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### BedrockSmartRouterArnComponents <a name="BedrockSmartRouterArnComponents" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents"></a>
+
+Parsed components of a smart-router ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockSmartRouterArnComponents: bedrock.BedrockSmartRouterArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.property.resourceId">resourceId</a></code> | <code>string</code> | The ResourceId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `resourceId`<sup>Required</sup> <a name="resourceId" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnComponents.property.resourceId"></a>
+
+```typescript
+public readonly resourceId: string;
+```
+
+- *Type:* string
+
+The ResourceId component.
+
+---
+
+### BedrockSmartRouterArnProps <a name="BedrockSmartRouterArnProps" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps"></a>
+
+Properties for building a smart-router ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.Initializer"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+const bedrockSmartRouterArnProps: bedrock.BedrockSmartRouterArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.property.resourceId">resourceId</a></code> | <code>string</code> | The ResourceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `resourceId`<sup>Required</sup> <a name="resourceId" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.property.resourceId"></a>
+
+```typescript
+public readonly resourceId: string;
+```
+
+- *Type:* string
+
+The ResourceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps.property.region"></a>
 
 ```typescript
 public readonly region: string;
@@ -6357,6 +7793,20 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAgentKnowledgeBase">actionGetAgentKnowledgeBase</a></code> | <code>string</code> | [Read] bedrock:GetAgentKnowledgeBase. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAgentMemory">actionGetAgentMemory</a></code> | <code>string</code> | [Read] bedrock:GetAgentMemory. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAgentVersion">actionGetAgentVersion</a></code> | <code>string</code> | [Read] bedrock:GetAgentVersion. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicAgent">actionGetAnthropicAgent</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicAgent. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicEncryptionConfiguration">actionGetAnthropicEncryptionConfiguration</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicEncryptionConfiguration. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemories">actionGetAnthropicMemories</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicMemories. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemory">actionGetAnthropicMemory</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicMemory. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemoryStore">actionGetAnthropicMemoryStore</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicMemoryStore. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemoryVersion">actionGetAnthropicMemoryVersion</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicMemoryVersion. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemoryVersions">actionGetAnthropicMemoryVersions</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicMemoryVersions. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSession">actionGetAnthropicSession</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicSession. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionEvents">actionGetAnthropicSessionEvents</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicSessionEvents. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionEventsWithResponseStream">actionGetAnthropicSessionEventsWithResponseStream</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicSessionEventsWithResponseStream. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionThread">actionGetAnthropicSessionThread</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicSessionThread. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionThreadEvents">actionGetAnthropicSessionThreadEvents</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicSessionThreadEvents. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionThreadEventsWithResponseStream">actionGetAnthropicSessionThreadEventsWithResponseStream</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicSessionThreadEventsWithResponseStream. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionThreads">actionGetAnthropicSessionThreads</a></code> | <code>string</code> | [Read] bedrock:GetAnthropicSessionThreads. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAsyncInvoke">actionGetAsyncInvoke</a></code> | <code>string</code> | [Read] bedrock:GetAsyncInvoke. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAutomatedReasoningPolicy">actionGetAutomatedReasoningPolicy</a></code> | <code>string</code> | [Read] bedrock:GetAutomatedReasoningPolicy. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAutomatedReasoningPolicyAnnotations">actionGetAutomatedReasoningPolicyAnnotations</a></code> | <code>string</code> | [Read] bedrock:GetAutomatedReasoningPolicyAnnotations. |
@@ -6411,6 +7861,7 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetResourcePolicy">actionGetResourcePolicy</a></code> | <code>string</code> | [Read] bedrock:GetResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetRetrievalInstruction">actionGetRetrievalInstruction</a></code> | <code>string</code> | [Read] bedrock:GetRetrievalInstruction. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetSession">actionGetSession</a></code> | <code>string</code> | [Read] bedrock:GetSession. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetSmartRouter">actionGetSmartRouter</a></code> | <code>string</code> | [Read] bedrock:GetSmartRouter. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetTrustedAccessProgram">actionGetTrustedAccessProgram</a></code> | <code>string</code> | [Read] bedrock:GetTrustedAccessProgram. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetTrustedAccessProgramAccountEnrollment">actionGetTrustedAccessProgramAccountEnrollment</a></code> | <code>string</code> | [Read] bedrock:GetTrustedAccessProgramAccountEnrollment. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.actionGetTrustedAccessProgramOrganizationEnrollment">actionGetTrustedAccessProgramOrganizationEnrollment</a></code> | <code>string</code> | [Read] bedrock:GetTrustedAccessProgramOrganizationEnrollment. |
@@ -6424,6 +7875,10 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ApplyGuardrail">ApplyGuardrail</a></code> | <code>string</code> | [Read] bedrock:ApplyGuardrail. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveAnthropicAgent">ArchiveAnthropicAgent</a></code> | <code>string</code> | [Write] bedrock:ArchiveAnthropicAgent. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveAnthropicMemoryStore">ArchiveAnthropicMemoryStore</a></code> | <code>string</code> | [Write] bedrock:ArchiveAnthropicMemoryStore. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveAnthropicSession">ArchiveAnthropicSession</a></code> | <code>string</code> | [Write] bedrock:ArchiveAnthropicSession. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveAnthropicSessionThread">ArchiveAnthropicSessionThread</a></code> | <code>string</code> | [Write] bedrock:ArchiveAnthropicSessionThread. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveProject">ArchiveProject</a></code> | <code>string</code> | [Write] bedrock:ArchiveProject. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.AssociateAgentCollaborator">AssociateAgentCollaborator</a></code> | <code>string</code> | [Write] bedrock:AssociateAgentCollaborator. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.AssociateAgentKnowledgeBase">AssociateAgentKnowledgeBase</a></code> | <code>string</code> | [Write] bedrock:AssociateAgentKnowledgeBase. |
@@ -6440,6 +7895,12 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAgent">CreateAgent</a></code> | <code>string</code> | [Write] bedrock:CreateAgent. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAgentActionGroup">CreateAgentActionGroup</a></code> | <code>string</code> | [Write] bedrock:CreateAgentActionGroup. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAgentAlias">CreateAgentAlias</a></code> | <code>string</code> | [Write] bedrock:CreateAgentAlias. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicAgent">CreateAnthropicAgent</a></code> | <code>string</code> | [Write] bedrock:CreateAnthropicAgent. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicMemory">CreateAnthropicMemory</a></code> | <code>string</code> | [Write] bedrock:CreateAnthropicMemory. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicMemoryStore">CreateAnthropicMemoryStore</a></code> | <code>string</code> | [Write] bedrock:CreateAnthropicMemoryStore. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicSession">CreateAnthropicSession</a></code> | <code>string</code> | [Write] bedrock:CreateAnthropicSession. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicSessionAttachment">CreateAnthropicSessionAttachment</a></code> | <code>string</code> | [Write] bedrock:CreateAnthropicSessionAttachment. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicSessionConnection">CreateAnthropicSessionConnection</a></code> | <code>string</code> | [Write] bedrock:CreateAnthropicSessionConnection. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAutomatedReasoningPolicy">CreateAutomatedReasoningPolicy</a></code> | <code>string</code> | [Write] bedrock:CreateAutomatedReasoningPolicy. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAutomatedReasoningPolicyTestCase">CreateAutomatedReasoningPolicyTestCase</a></code> | <code>string</code> | [Write] bedrock:CreateAutomatedReasoningPolicyTestCase. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateAutomatedReasoningPolicyVersion">CreateAutomatedReasoningPolicyVersion</a></code> | <code>string</code> | [Write] bedrock:CreateAutomatedReasoningPolicyVersion. |
@@ -6475,12 +7936,16 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateRetrievalInstruction">CreateRetrievalInstruction</a></code> | <code>string</code> | [Write] bedrock:CreateRetrievalInstruction. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateRetrievalInstructionVersion">CreateRetrievalInstructionVersion</a></code> | <code>string</code> | [Write] bedrock:CreateRetrievalInstructionVersion. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateSession">CreateSession</a></code> | <code>string</code> | [Write] bedrock:CreateSession. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.CreateSmartRouter">CreateSmartRouter</a></code> | <code>string</code> | [Write] bedrock:CreateSmartRouter. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAccountDataRetentionStorage">DeleteAccountDataRetentionStorage</a></code> | <code>string</code> | [Write] bedrock:DeleteAccountDataRetentionStorage. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAgent">DeleteAgent</a></code> | <code>string</code> | [Write] bedrock:DeleteAgent. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAgentActionGroup">DeleteAgentActionGroup</a></code> | <code>string</code> | [Write] bedrock:DeleteAgentActionGroup. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAgentAlias">DeleteAgentAlias</a></code> | <code>string</code> | [Write] bedrock:DeleteAgentAlias. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAgentMemory">DeleteAgentMemory</a></code> | <code>string</code> | [Write] bedrock:DeleteAgentMemory. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAgentVersion">DeleteAgentVersion</a></code> | <code>string</code> | [Write] bedrock:DeleteAgentVersion. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAnthropicMemory">DeleteAnthropicMemory</a></code> | <code>string</code> | [Write] bedrock:DeleteAnthropicMemory. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAnthropicMemoryStore">DeleteAnthropicMemoryStore</a></code> | <code>string</code> | [Write] bedrock:DeleteAnthropicMemoryStore. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAnthropicSession">DeleteAnthropicSession</a></code> | <code>string</code> | [Write] bedrock:DeleteAnthropicSession. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAutomatedReasoningPolicy">DeleteAutomatedReasoningPolicy</a></code> | <code>string</code> | [Write] bedrock:DeleteAutomatedReasoningPolicy. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAutomatedReasoningPolicyBuildWorkflow">DeleteAutomatedReasoningPolicyBuildWorkflow</a></code> | <code>string</code> | [Write] bedrock:DeleteAutomatedReasoningPolicyBuildWorkflow. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAutomatedReasoningPolicyTestCase">DeleteAutomatedReasoningPolicyTestCase</a></code> | <code>string</code> | [Write] bedrock:DeleteAutomatedReasoningPolicyTestCase. |
@@ -6512,6 +7977,7 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteResourcePolicy">DeleteResourcePolicy</a></code> | <code>string</code> | [Write] bedrock:DeleteResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteRetrievalInstruction">DeleteRetrievalInstruction</a></code> | <code>string</code> | [Write] bedrock:DeleteRetrievalInstruction. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteSession">DeleteSession</a></code> | <code>string</code> | [Write] bedrock:DeleteSession. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeleteSmartRouter">DeleteSmartRouter</a></code> | <code>string</code> | [Write] bedrock:DeleteSmartRouter. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DeregisterMarketplaceModelEndpoint">DeregisterMarketplaceModelEndpoint</a></code> | <code>string</code> | [Write] bedrock:DeregisterMarketplaceModelEndpoint. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DetectGeneratedContent">DetectGeneratedContent</a></code> | <code>string</code> | [Read] bedrock:DetectGeneratedContent. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.DisassociateAgentCollaborator">DisassociateAgentCollaborator</a></code> | <code>string</code> | [Write] bedrock:DisassociateAgentCollaborator. |
@@ -6541,6 +8007,10 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAgentKnowledgeBases">ListAgentKnowledgeBases</a></code> | <code>string</code> | [List] bedrock:ListAgentKnowledgeBases. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAgents">ListAgents</a></code> | <code>string</code> | [List] bedrock:ListAgents. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAgentVersions">ListAgentVersions</a></code> | <code>string</code> | [List] bedrock:ListAgentVersions. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAnthropicAgents">ListAnthropicAgents</a></code> | <code>string</code> | [List] bedrock:ListAnthropicAgents. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAnthropicAgentVersions">ListAnthropicAgentVersions</a></code> | <code>string</code> | [List] bedrock:ListAnthropicAgentVersions. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAnthropicMemoryStores">ListAnthropicMemoryStores</a></code> | <code>string</code> | [List] bedrock:ListAnthropicMemoryStores. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAnthropicSessions">ListAnthropicSessions</a></code> | <code>string</code> | [List] bedrock:ListAnthropicSessions. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAsyncInvokes">ListAsyncInvokes</a></code> | <code>string</code> | [List] bedrock:ListAsyncInvokes. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAutomatedReasoningPolicies">ListAutomatedReasoningPolicies</a></code> | <code>string</code> | [List] bedrock:ListAutomatedReasoningPolicies. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListAutomatedReasoningPolicyBuildWorkflows">ListAutomatedReasoningPolicyBuildWorkflows</a></code> | <code>string</code> | [List] bedrock:ListAutomatedReasoningPolicyBuildWorkflows. |
@@ -6584,6 +8054,7 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListRetrievalInstructions">ListRetrievalInstructions</a></code> | <code>string</code> | [List] bedrock:ListRetrievalInstructions. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListRetrievalInstructionVersions">ListRetrievalInstructionVersions</a></code> | <code>string</code> | [List] bedrock:ListRetrievalInstructionVersions. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListSessions">ListSessions</a></code> | <code>string</code> | [List] bedrock:ListSessions. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListSmartRouters">ListSmartRouters</a></code> | <code>string</code> | [List] bedrock:ListSmartRouters. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] bedrock:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ListTrustedAccessPrograms">ListTrustedAccessPrograms</a></code> | <code>string</code> | [List] bedrock:ListTrustedAccessPrograms. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.OptimizePrompt">OptimizePrompt</a></code> | <code>string</code> | [Read] bedrock:OptimizePrompt. |
@@ -6591,6 +8062,7 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PrepareFlow">PrepareFlow</a></code> | <code>string</code> | [Write] bedrock:PrepareFlow. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutAccountDataRetention">PutAccountDataRetention</a></code> | <code>string</code> | [Write] bedrock:PutAccountDataRetention. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutAccountDataRetentionStorage">PutAccountDataRetentionStorage</a></code> | <code>string</code> | [Write] bedrock:PutAccountDataRetentionStorage. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutAnthropicEncryptionConfiguration">PutAnthropicEncryptionConfiguration</a></code> | <code>string</code> | [Write] bedrock:PutAnthropicEncryptionConfiguration. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutEnforcedGuardrailConfiguration">PutEnforcedGuardrailConfiguration</a></code> | <code>string</code> | [Write] bedrock:PutEnforcedGuardrailConfiguration. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutFoundationModelEntitlement">PutFoundationModelEntitlement</a></code> | <code>string</code> | [Write] bedrock:PutFoundationModelEntitlement. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutInvocationStep">PutInvocationStep</a></code> | <code>string</code> | [Write] bedrock:PutInvocationStep. |
@@ -6602,11 +8074,15 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutTrustedAccessProgramOrganizationEnrollment">PutTrustedAccessProgramOrganizationEnrollment</a></code> | <code>string</code> | [Write] bedrock:PutTrustedAccessProgramOrganizationEnrollment. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutTrustedAccessProgramProjectEnrollment">PutTrustedAccessProgramProjectEnrollment</a></code> | <code>string</code> | [Write] bedrock:PutTrustedAccessProgramProjectEnrollment. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.PutUseCaseForModelAccess">PutUseCaseForModelAccess</a></code> | <code>string</code> | [Write] bedrock:PutUseCaseForModelAccess. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.RedactAnthropicMemoryVersion">RedactAnthropicMemoryVersion</a></code> | <code>string</code> | [Write] bedrock:RedactAnthropicMemoryVersion. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.RegisterMarketplaceModelEndpoint">RegisterMarketplaceModelEndpoint</a></code> | <code>string</code> | [Write] bedrock:RegisterMarketplaceModelEndpoint. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.RenderPrompt">RenderPrompt</a></code> | <code>string</code> | [Read] bedrock:RenderPrompt. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.Rerank">Rerank</a></code> | <code>string</code> | [Write] bedrock:Rerank. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.Retrieve">Retrieve</a></code> | <code>string</code> | [Read] bedrock:Retrieve. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.RetrieveAndGenerate">RetrieveAndGenerate</a></code> | <code>string</code> | [Write] bedrock:RetrieveAndGenerate. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.SelectModel">SelectModel</a></code> | <code>string</code> | [Read] bedrock:SelectModel. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.SendAnthropicSessionEvents">SendAnthropicSessionEvents</a></code> | <code>string</code> | [Write] bedrock:SendAnthropicSessionEvents. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.SendKnowledgeBaseEntities">SendKnowledgeBaseEntities</a></code> | <code>string</code> | [Write] bedrock:SendKnowledgeBaseEntities. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.StartAutomatedReasoningPolicyBuildWorkflow">StartAutomatedReasoningPolicyBuildWorkflow</a></code> | <code>string</code> | [Write] bedrock:StartAutomatedReasoningPolicyBuildWorkflow. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.StartAutomatedReasoningPolicyTestWorkflow">StartAutomatedReasoningPolicyTestWorkflow</a></code> | <code>string</code> | [Write] bedrock:StartAutomatedReasoningPolicyTestWorkflow. |
@@ -6628,6 +8104,10 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAgentAlias">UpdateAgentAlias</a></code> | <code>string</code> | [Write] bedrock:UpdateAgentAlias. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAgentCollaborator">UpdateAgentCollaborator</a></code> | <code>string</code> | [Write] bedrock:UpdateAgentCollaborator. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAgentKnowledgeBase">UpdateAgentKnowledgeBase</a></code> | <code>string</code> | [Write] bedrock:UpdateAgentKnowledgeBase. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAnthropicAgent">UpdateAnthropicAgent</a></code> | <code>string</code> | [Write] bedrock:UpdateAnthropicAgent. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAnthropicMemory">UpdateAnthropicMemory</a></code> | <code>string</code> | [Write] bedrock:UpdateAnthropicMemory. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAnthropicMemoryStore">UpdateAnthropicMemoryStore</a></code> | <code>string</code> | [Write] bedrock:UpdateAnthropicMemoryStore. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAnthropicSession">UpdateAnthropicSession</a></code> | <code>string</code> | [Write] bedrock:UpdateAnthropicSession. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAutomatedReasoningPolicy">UpdateAutomatedReasoningPolicy</a></code> | <code>string</code> | [Write] bedrock:UpdateAutomatedReasoningPolicy. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAutomatedReasoningPolicyAnnotations">UpdateAutomatedReasoningPolicyAnnotations</a></code> | <code>string</code> | [Write] bedrock:UpdateAutomatedReasoningPolicyAnnotations. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAutomatedReasoningPolicyTestCase">UpdateAutomatedReasoningPolicyTestCase</a></code> | <code>string</code> | [Write] bedrock:UpdateAutomatedReasoningPolicyTestCase. |
@@ -6646,6 +8126,7 @@ new bedrock.BedrockActions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateProvisionedModelThroughput">UpdateProvisionedModelThroughput</a></code> | <code>string</code> | [Write] bedrock:UpdateProvisionedModelThroughput. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateRetrievalInstruction">UpdateRetrievalInstruction</a></code> | <code>string</code> | [Write] bedrock:UpdateRetrievalInstruction. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateSession">UpdateSession</a></code> | <code>string</code> | [Write] bedrock:UpdateSession. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.UpdateSmartRouter">UpdateSmartRouter</a></code> | <code>string</code> | [Write] bedrock:UpdateSmartRouter. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockActions.property.ValidateFlowDefinition">ValidateFlowDefinition</a></code> | <code>string</code> | [Read] bedrock:ValidateFlowDefinition. |
 
 ---
@@ -6767,6 +8248,174 @@ public readonly actionGetAgentVersion: string;
 - *Type:* string
 
 [Read] bedrock:GetAgentVersion.
+
+---
+
+##### `actionGetAnthropicAgent`<sup>Required</sup> <a name="actionGetAnthropicAgent" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicAgent"></a>
+
+```typescript
+public readonly actionGetAnthropicAgent: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicAgent.
+
+---
+
+##### `actionGetAnthropicEncryptionConfiguration`<sup>Required</sup> <a name="actionGetAnthropicEncryptionConfiguration" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicEncryptionConfiguration"></a>
+
+```typescript
+public readonly actionGetAnthropicEncryptionConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicEncryptionConfiguration.
+
+---
+
+##### `actionGetAnthropicMemories`<sup>Required</sup> <a name="actionGetAnthropicMemories" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemories"></a>
+
+```typescript
+public readonly actionGetAnthropicMemories: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicMemories.
+
+---
+
+##### `actionGetAnthropicMemory`<sup>Required</sup> <a name="actionGetAnthropicMemory" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemory"></a>
+
+```typescript
+public readonly actionGetAnthropicMemory: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicMemory.
+
+---
+
+##### `actionGetAnthropicMemoryStore`<sup>Required</sup> <a name="actionGetAnthropicMemoryStore" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemoryStore"></a>
+
+```typescript
+public readonly actionGetAnthropicMemoryStore: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicMemoryStore.
+
+---
+
+##### `actionGetAnthropicMemoryVersion`<sup>Required</sup> <a name="actionGetAnthropicMemoryVersion" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemoryVersion"></a>
+
+```typescript
+public readonly actionGetAnthropicMemoryVersion: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicMemoryVersion.
+
+---
+
+##### `actionGetAnthropicMemoryVersions`<sup>Required</sup> <a name="actionGetAnthropicMemoryVersions" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicMemoryVersions"></a>
+
+```typescript
+public readonly actionGetAnthropicMemoryVersions: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicMemoryVersions.
+
+---
+
+##### `actionGetAnthropicSession`<sup>Required</sup> <a name="actionGetAnthropicSession" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSession"></a>
+
+```typescript
+public readonly actionGetAnthropicSession: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicSession.
+
+---
+
+##### `actionGetAnthropicSessionEvents`<sup>Required</sup> <a name="actionGetAnthropicSessionEvents" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionEvents"></a>
+
+```typescript
+public readonly actionGetAnthropicSessionEvents: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicSessionEvents.
+
+---
+
+##### `actionGetAnthropicSessionEventsWithResponseStream`<sup>Required</sup> <a name="actionGetAnthropicSessionEventsWithResponseStream" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionEventsWithResponseStream"></a>
+
+```typescript
+public readonly actionGetAnthropicSessionEventsWithResponseStream: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicSessionEventsWithResponseStream.
+
+---
+
+##### `actionGetAnthropicSessionThread`<sup>Required</sup> <a name="actionGetAnthropicSessionThread" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionThread"></a>
+
+```typescript
+public readonly actionGetAnthropicSessionThread: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicSessionThread.
+
+---
+
+##### `actionGetAnthropicSessionThreadEvents`<sup>Required</sup> <a name="actionGetAnthropicSessionThreadEvents" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionThreadEvents"></a>
+
+```typescript
+public readonly actionGetAnthropicSessionThreadEvents: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicSessionThreadEvents.
+
+---
+
+##### `actionGetAnthropicSessionThreadEventsWithResponseStream`<sup>Required</sup> <a name="actionGetAnthropicSessionThreadEventsWithResponseStream" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionThreadEventsWithResponseStream"></a>
+
+```typescript
+public readonly actionGetAnthropicSessionThreadEventsWithResponseStream: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicSessionThreadEventsWithResponseStream.
+
+---
+
+##### `actionGetAnthropicSessionThreads`<sup>Required</sup> <a name="actionGetAnthropicSessionThreads" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetAnthropicSessionThreads"></a>
+
+```typescript
+public readonly actionGetAnthropicSessionThreads: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetAnthropicSessionThreads.
 
 ---
 
@@ -7418,6 +9067,18 @@ public readonly actionGetSession: string;
 
 ---
 
+##### `actionGetSmartRouter`<sup>Required</sup> <a name="actionGetSmartRouter" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetSmartRouter"></a>
+
+```typescript
+public readonly actionGetSmartRouter: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:GetSmartRouter.
+
+---
+
 ##### `actionGetTrustedAccessProgram`<sup>Required</sup> <a name="actionGetTrustedAccessProgram" id="@cdk_utils/iam.bedrock.BedrockActions.property.actionGetTrustedAccessProgram"></a>
 
 ```typescript
@@ -7571,6 +9232,54 @@ public readonly ApplyGuardrail: string;
 - *Type:* string
 
 [Read] bedrock:ApplyGuardrail.
+
+---
+
+##### `ArchiveAnthropicAgent`<sup>Required</sup> <a name="ArchiveAnthropicAgent" id="@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveAnthropicAgent"></a>
+
+```typescript
+public readonly ArchiveAnthropicAgent: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:ArchiveAnthropicAgent.
+
+---
+
+##### `ArchiveAnthropicMemoryStore`<sup>Required</sup> <a name="ArchiveAnthropicMemoryStore" id="@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveAnthropicMemoryStore"></a>
+
+```typescript
+public readonly ArchiveAnthropicMemoryStore: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:ArchiveAnthropicMemoryStore.
+
+---
+
+##### `ArchiveAnthropicSession`<sup>Required</sup> <a name="ArchiveAnthropicSession" id="@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveAnthropicSession"></a>
+
+```typescript
+public readonly ArchiveAnthropicSession: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:ArchiveAnthropicSession.
+
+---
+
+##### `ArchiveAnthropicSessionThread`<sup>Required</sup> <a name="ArchiveAnthropicSessionThread" id="@cdk_utils/iam.bedrock.BedrockActions.property.ArchiveAnthropicSessionThread"></a>
+
+```typescript
+public readonly ArchiveAnthropicSessionThread: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:ArchiveAnthropicSessionThread.
 
 ---
 
@@ -7763,6 +9472,78 @@ public readonly CreateAgentAlias: string;
 - *Type:* string
 
 [Write] bedrock:CreateAgentAlias.
+
+---
+
+##### `CreateAnthropicAgent`<sup>Required</sup> <a name="CreateAnthropicAgent" id="@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicAgent"></a>
+
+```typescript
+public readonly CreateAnthropicAgent: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:CreateAnthropicAgent.
+
+---
+
+##### `CreateAnthropicMemory`<sup>Required</sup> <a name="CreateAnthropicMemory" id="@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicMemory"></a>
+
+```typescript
+public readonly CreateAnthropicMemory: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:CreateAnthropicMemory.
+
+---
+
+##### `CreateAnthropicMemoryStore`<sup>Required</sup> <a name="CreateAnthropicMemoryStore" id="@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicMemoryStore"></a>
+
+```typescript
+public readonly CreateAnthropicMemoryStore: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:CreateAnthropicMemoryStore.
+
+---
+
+##### `CreateAnthropicSession`<sup>Required</sup> <a name="CreateAnthropicSession" id="@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicSession"></a>
+
+```typescript
+public readonly CreateAnthropicSession: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:CreateAnthropicSession.
+
+---
+
+##### `CreateAnthropicSessionAttachment`<sup>Required</sup> <a name="CreateAnthropicSessionAttachment" id="@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicSessionAttachment"></a>
+
+```typescript
+public readonly CreateAnthropicSessionAttachment: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:CreateAnthropicSessionAttachment.
+
+---
+
+##### `CreateAnthropicSessionConnection`<sup>Required</sup> <a name="CreateAnthropicSessionConnection" id="@cdk_utils/iam.bedrock.BedrockActions.property.CreateAnthropicSessionConnection"></a>
+
+```typescript
+public readonly CreateAnthropicSessionConnection: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:CreateAnthropicSessionConnection.
 
 ---
 
@@ -8186,6 +9967,18 @@ public readonly CreateSession: string;
 
 ---
 
+##### `CreateSmartRouter`<sup>Required</sup> <a name="CreateSmartRouter" id="@cdk_utils/iam.bedrock.BedrockActions.property.CreateSmartRouter"></a>
+
+```typescript
+public readonly CreateSmartRouter: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:CreateSmartRouter.
+
+---
+
 ##### `DeleteAccountDataRetentionStorage`<sup>Required</sup> <a name="DeleteAccountDataRetentionStorage" id="@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAccountDataRetentionStorage"></a>
 
 ```typescript
@@ -8255,6 +10048,42 @@ public readonly DeleteAgentVersion: string;
 - *Type:* string
 
 [Write] bedrock:DeleteAgentVersion.
+
+---
+
+##### `DeleteAnthropicMemory`<sup>Required</sup> <a name="DeleteAnthropicMemory" id="@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAnthropicMemory"></a>
+
+```typescript
+public readonly DeleteAnthropicMemory: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:DeleteAnthropicMemory.
+
+---
+
+##### `DeleteAnthropicMemoryStore`<sup>Required</sup> <a name="DeleteAnthropicMemoryStore" id="@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAnthropicMemoryStore"></a>
+
+```typescript
+public readonly DeleteAnthropicMemoryStore: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:DeleteAnthropicMemoryStore.
+
+---
+
+##### `DeleteAnthropicSession`<sup>Required</sup> <a name="DeleteAnthropicSession" id="@cdk_utils/iam.bedrock.BedrockActions.property.DeleteAnthropicSession"></a>
+
+```typescript
+public readonly DeleteAnthropicSession: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:DeleteAnthropicSession.
 
 ---
 
@@ -8630,6 +10459,18 @@ public readonly DeleteSession: string;
 
 ---
 
+##### `DeleteSmartRouter`<sup>Required</sup> <a name="DeleteSmartRouter" id="@cdk_utils/iam.bedrock.BedrockActions.property.DeleteSmartRouter"></a>
+
+```typescript
+public readonly DeleteSmartRouter: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:DeleteSmartRouter.
+
+---
+
 ##### `DeregisterMarketplaceModelEndpoint`<sup>Required</sup> <a name="DeregisterMarketplaceModelEndpoint" id="@cdk_utils/iam.bedrock.BedrockActions.property.DeregisterMarketplaceModelEndpoint"></a>
 
 ```typescript
@@ -8975,6 +10816,54 @@ public readonly ListAgentVersions: string;
 - *Type:* string
 
 [List] bedrock:ListAgentVersions.
+
+---
+
+##### `ListAnthropicAgents`<sup>Required</sup> <a name="ListAnthropicAgents" id="@cdk_utils/iam.bedrock.BedrockActions.property.ListAnthropicAgents"></a>
+
+```typescript
+public readonly ListAnthropicAgents: string;
+```
+
+- *Type:* string
+
+[List] bedrock:ListAnthropicAgents.
+
+---
+
+##### `ListAnthropicAgentVersions`<sup>Required</sup> <a name="ListAnthropicAgentVersions" id="@cdk_utils/iam.bedrock.BedrockActions.property.ListAnthropicAgentVersions"></a>
+
+```typescript
+public readonly ListAnthropicAgentVersions: string;
+```
+
+- *Type:* string
+
+[List] bedrock:ListAnthropicAgentVersions.
+
+---
+
+##### `ListAnthropicMemoryStores`<sup>Required</sup> <a name="ListAnthropicMemoryStores" id="@cdk_utils/iam.bedrock.BedrockActions.property.ListAnthropicMemoryStores"></a>
+
+```typescript
+public readonly ListAnthropicMemoryStores: string;
+```
+
+- *Type:* string
+
+[List] bedrock:ListAnthropicMemoryStores.
+
+---
+
+##### `ListAnthropicSessions`<sup>Required</sup> <a name="ListAnthropicSessions" id="@cdk_utils/iam.bedrock.BedrockActions.property.ListAnthropicSessions"></a>
+
+```typescript
+public readonly ListAnthropicSessions: string;
+```
+
+- *Type:* string
+
+[List] bedrock:ListAnthropicSessions.
 
 ---
 
@@ -9494,6 +11383,18 @@ public readonly ListSessions: string;
 
 ---
 
+##### `ListSmartRouters`<sup>Required</sup> <a name="ListSmartRouters" id="@cdk_utils/iam.bedrock.BedrockActions.property.ListSmartRouters"></a>
+
+```typescript
+public readonly ListSmartRouters: string;
+```
+
+- *Type:* string
+
+[List] bedrock:ListSmartRouters.
+
+---
+
 ##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.bedrock.BedrockActions.property.ListTagsForResource"></a>
 
 ```typescript
@@ -9575,6 +11476,18 @@ public readonly PutAccountDataRetentionStorage: string;
 - *Type:* string
 
 [Write] bedrock:PutAccountDataRetentionStorage.
+
+---
+
+##### `PutAnthropicEncryptionConfiguration`<sup>Required</sup> <a name="PutAnthropicEncryptionConfiguration" id="@cdk_utils/iam.bedrock.BedrockActions.property.PutAnthropicEncryptionConfiguration"></a>
+
+```typescript
+public readonly PutAnthropicEncryptionConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:PutAnthropicEncryptionConfiguration.
 
 ---
 
@@ -9710,6 +11623,18 @@ public readonly PutUseCaseForModelAccess: string;
 
 ---
 
+##### `RedactAnthropicMemoryVersion`<sup>Required</sup> <a name="RedactAnthropicMemoryVersion" id="@cdk_utils/iam.bedrock.BedrockActions.property.RedactAnthropicMemoryVersion"></a>
+
+```typescript
+public readonly RedactAnthropicMemoryVersion: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:RedactAnthropicMemoryVersion.
+
+---
+
 ##### `RegisterMarketplaceModelEndpoint`<sup>Required</sup> <a name="RegisterMarketplaceModelEndpoint" id="@cdk_utils/iam.bedrock.BedrockActions.property.RegisterMarketplaceModelEndpoint"></a>
 
 ```typescript
@@ -9767,6 +11692,42 @@ public readonly RetrieveAndGenerate: string;
 - *Type:* string
 
 [Write] bedrock:RetrieveAndGenerate.
+
+---
+
+##### `SelectModel`<sup>Required</sup> <a name="SelectModel" id="@cdk_utils/iam.bedrock.BedrockActions.property.SelectModel"></a>
+
+```typescript
+public readonly SelectModel: string;
+```
+
+- *Type:* string
+
+[Read] bedrock:SelectModel.
+
+---
+
+##### `SendAnthropicSessionEvents`<sup>Required</sup> <a name="SendAnthropicSessionEvents" id="@cdk_utils/iam.bedrock.BedrockActions.property.SendAnthropicSessionEvents"></a>
+
+```typescript
+public readonly SendAnthropicSessionEvents: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:SendAnthropicSessionEvents.
+
+---
+
+##### `SendKnowledgeBaseEntities`<sup>Required</sup> <a name="SendKnowledgeBaseEntities" id="@cdk_utils/iam.bedrock.BedrockActions.property.SendKnowledgeBaseEntities"></a>
+
+```typescript
+public readonly SendKnowledgeBaseEntities: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:SendKnowledgeBaseEntities.
 
 ---
 
@@ -10022,6 +11983,54 @@ public readonly UpdateAgentKnowledgeBase: string;
 
 ---
 
+##### `UpdateAnthropicAgent`<sup>Required</sup> <a name="UpdateAnthropicAgent" id="@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAnthropicAgent"></a>
+
+```typescript
+public readonly UpdateAnthropicAgent: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:UpdateAnthropicAgent.
+
+---
+
+##### `UpdateAnthropicMemory`<sup>Required</sup> <a name="UpdateAnthropicMemory" id="@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAnthropicMemory"></a>
+
+```typescript
+public readonly UpdateAnthropicMemory: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:UpdateAnthropicMemory.
+
+---
+
+##### `UpdateAnthropicMemoryStore`<sup>Required</sup> <a name="UpdateAnthropicMemoryStore" id="@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAnthropicMemoryStore"></a>
+
+```typescript
+public readonly UpdateAnthropicMemoryStore: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:UpdateAnthropicMemoryStore.
+
+---
+
+##### `UpdateAnthropicSession`<sup>Required</sup> <a name="UpdateAnthropicSession" id="@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAnthropicSession"></a>
+
+```typescript
+public readonly UpdateAnthropicSession: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:UpdateAnthropicSession.
+
+---
+
 ##### `UpdateAutomatedReasoningPolicy`<sup>Required</sup> <a name="UpdateAutomatedReasoningPolicy" id="@cdk_utils/iam.bedrock.BedrockActions.property.UpdateAutomatedReasoningPolicy"></a>
 
 ```typescript
@@ -10238,6 +12247,18 @@ public readonly UpdateSession: string;
 
 ---
 
+##### `UpdateSmartRouter`<sup>Required</sup> <a name="UpdateSmartRouter" id="@cdk_utils/iam.bedrock.BedrockActions.property.UpdateSmartRouter"></a>
+
+```typescript
+public readonly UpdateSmartRouter: string;
+```
+
+- *Type:* string
+
+[Write] bedrock:UpdateSmartRouter.
+
+---
+
 ##### `ValidateFlowDefinition`<sup>Required</sup> <a name="ValidateFlowDefinition" id="@cdk_utils/iam.bedrock.BedrockActions.property.ValidateFlowDefinition"></a>
 
 ```typescript
@@ -10272,6 +12293,13 @@ new bedrock.BedrockConditions()
 
 | **Name** | **Description** |
 | --- | --- |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsCreatorRoleARN">anthropicAgentsCreatorRoleARN</a></code> | Generates a condition block for `bedrock:AnthropicAgentsCreatorRoleArn`. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideMcpServers">anthropicAgentsOverrideMcpServers</a></code> | Generates a condition block for `bedrock:AnthropicAgentsOverrideMcpServers`. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideModel">anthropicAgentsOverrideModel</a></code> | Generates a condition block for `bedrock:AnthropicAgentsOverrideModel`. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideSkills">anthropicAgentsOverrideSkills</a></code> | Generates a condition block for `bedrock:AnthropicAgentsOverrideSkills`. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideSystem">anthropicAgentsOverrideSystem</a></code> | Generates a condition block for `bedrock:AnthropicAgentsOverrideSystem`. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideTools">anthropicAgentsOverrideTools</a></code> | Generates a condition block for `bedrock:AnthropicAgentsOverrideTools`. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.anthropicMemoryStoreAccess">anthropicMemoryStoreAccess</a></code> | Generates a condition block for `bedrock:AnthropicMemoryStoreAccess`. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.bearerTokenType">bearerTokenType</a></code> | Generates a condition block for `bedrock:BearerTokenType`. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.dataRetentionMode">dataRetentionMode</a></code> | Generates a condition block for `bedrock:DataRetentionMode`. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.guardrailIdentifier">guardrailIdentifier</a></code> | Generates a condition block for `bedrock:GuardrailIdentifier`. |
@@ -10284,9 +12312,122 @@ new bedrock.BedrockConditions()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.resourceTag">resourceTag</a></code> | Generates a condition block for `aws:ResourceTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.serviceTier">serviceTier</a></code> | Generates a condition block for `bedrock:ServiceTier`. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.smartRouterARN">smartRouterARN</a></code> | Generates a condition block for `bedrock:SmartRouterArn`. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.thirdPartyKnowledgeBaseCredentialsSecretARN">thirdPartyKnowledgeBaseCredentialsSecretARN</a></code> | Generates a condition block for `bedrock:ThirdPartyKnowledgeBaseCredentialsSecretArn`. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.trustedAccessProgramOptIn">trustedAccessProgramOptIn</a></code> | Generates a condition block for `bedrock:TrustedAccessProgramOptIn`. |
+
+---
+
+##### `anthropicAgentsCreatorRoleARN` <a name="anthropicAgentsCreatorRoleARN" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsCreatorRoleARN"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockConditions.anthropicAgentsCreatorRoleARN(value: string)
+```
+
+Generates a condition block for `bedrock:AnthropicAgentsCreatorRoleArn`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsCreatorRoleARN.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `anthropicAgentsOverrideMcpServers` <a name="anthropicAgentsOverrideMcpServers" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideMcpServers"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockConditions.anthropicAgentsOverrideMcpServers(value: boolean)
+```
+
+Generates a condition block for `bedrock:AnthropicAgentsOverrideMcpServers`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideMcpServers.parameter.value"></a>
+
+- *Type:* boolean
+
+---
+
+##### `anthropicAgentsOverrideModel` <a name="anthropicAgentsOverrideModel" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideModel"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockConditions.anthropicAgentsOverrideModel(value: boolean)
+```
+
+Generates a condition block for `bedrock:AnthropicAgentsOverrideModel`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideModel.parameter.value"></a>
+
+- *Type:* boolean
+
+---
+
+##### `anthropicAgentsOverrideSkills` <a name="anthropicAgentsOverrideSkills" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideSkills"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockConditions.anthropicAgentsOverrideSkills(value: boolean)
+```
+
+Generates a condition block for `bedrock:AnthropicAgentsOverrideSkills`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideSkills.parameter.value"></a>
+
+- *Type:* boolean
+
+---
+
+##### `anthropicAgentsOverrideSystem` <a name="anthropicAgentsOverrideSystem" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideSystem"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockConditions.anthropicAgentsOverrideSystem(value: boolean)
+```
+
+Generates a condition block for `bedrock:AnthropicAgentsOverrideSystem`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideSystem.parameter.value"></a>
+
+- *Type:* boolean
+
+---
+
+##### `anthropicAgentsOverrideTools` <a name="anthropicAgentsOverrideTools" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideTools"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockConditions.anthropicAgentsOverrideTools(value: boolean)
+```
+
+Generates a condition block for `bedrock:AnthropicAgentsOverrideTools`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicAgentsOverrideTools.parameter.value"></a>
+
+- *Type:* boolean
+
+---
+
+##### `anthropicMemoryStoreAccess` <a name="anthropicMemoryStoreAccess" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicMemoryStoreAccess"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockConditions.anthropicMemoryStoreAccess(value: string)
+```
+
+Generates a condition block for `bedrock:AnthropicMemoryStoreAccess`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.bedrock.BedrockConditions.anthropicMemoryStoreAccess.parameter.value"></a>
+
+- *Type:* string
 
 ---
 
@@ -10482,6 +12623,22 @@ Generates a condition block for `bedrock:ServiceTier`.
 
 ---
 
+##### `smartRouterARN` <a name="smartRouterARN" id="@cdk_utils/iam.bedrock.BedrockConditions.smartRouterARN"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockConditions.smartRouterARN(value: string)
+```
+
+Generates a condition block for `bedrock:SmartRouterArn`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.bedrock.BedrockConditions.smartRouterARN.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 ##### `tagKeys` <a name="tagKeys" id="@cdk_utils/iam.bedrock.BedrockConditions.tagKeys"></a>
 
 ```typescript
@@ -10541,6 +12698,13 @@ Generates a condition block for `bedrock:TrustedAccessProgramOptIn`.
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.actionGetTrustedAccessProgramConditionKeys">actionGetTrustedAccessProgramConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetTrustedAccessProgram action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.actionGetTrustedAccessProgramOrganizationEnrollmentConditionKeys">actionGetTrustedAccessProgramOrganizationEnrollmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetTrustedAccessProgramOrganizationEnrollment action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.actionGetTrustedAccessProgramProjectEnrollmentConditionKeys">actionGetTrustedAccessProgramProjectEnrollmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetTrustedAccessProgramProjectEnrollment action. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_CREATOR_ROLE_ARN">ANTHROPIC_AGENTS_CREATOR_ROLE_ARN</a></code> | <code>string</code> | Condition key: bedrock:AnthropicAgentsCreatorRoleArn (ARN). |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_MCP_SERVERS">ANTHROPIC_AGENTS_OVERRIDE_MCP_SERVERS</a></code> | <code>string</code> | Condition key: bedrock:AnthropicAgentsOverrideMcpServers (Bool). |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_MODEL">ANTHROPIC_AGENTS_OVERRIDE_MODEL</a></code> | <code>string</code> | Condition key: bedrock:AnthropicAgentsOverrideModel (Bool). |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_SKILLS">ANTHROPIC_AGENTS_OVERRIDE_SKILLS</a></code> | <code>string</code> | Condition key: bedrock:AnthropicAgentsOverrideSkills (Bool). |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_SYSTEM">ANTHROPIC_AGENTS_OVERRIDE_SYSTEM</a></code> | <code>string</code> | Condition key: bedrock:AnthropicAgentsOverrideSystem (Bool). |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_TOOLS">ANTHROPIC_AGENTS_OVERRIDE_TOOLS</a></code> | <code>string</code> | Condition key: bedrock:AnthropicAgentsOverrideTools (Bool). |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_MEMORY_STORE_ACCESS">ANTHROPIC_MEMORY_STORE_ACCESS</a></code> | <code>string</code> | Condition key: bedrock:AnthropicMemoryStoreAccess (String). |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.AssociateThirdPartyKnowledgeBaseConditionKeys">AssociateThirdPartyKnowledgeBaseConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateThirdPartyKnowledgeBase action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
@@ -10551,6 +12715,9 @@ Generates a condition block for `bedrock:TrustedAccessProgramOptIn`.
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAgentActionGroupConditionKeys">CreateAgentActionGroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgentActionGroup action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAgentAliasConditionKeys">CreateAgentAliasConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgentAlias action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAgentConditionKeys">CreateAgentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgent action. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAnthropicAgentConditionKeys">CreateAnthropicAgentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAnthropicAgent action. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAnthropicMemoryStoreConditionKeys">CreateAnthropicMemoryStoreConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAnthropicMemoryStore action. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAnthropicSessionConditionKeys">CreateAnthropicSessionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAnthropicSession action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAutomatedReasoningPolicyConditionKeys">CreateAutomatedReasoningPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAutomatedReasoningPolicy action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAutomatedReasoningPolicyVersionConditionKeys">CreateAutomatedReasoningPolicyVersionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAutomatedReasoningPolicyVersion action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateBlueprintConditionKeys">CreateBlueprintConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateBlueprint action. |
@@ -10576,6 +12743,7 @@ Generates a condition block for `bedrock:TrustedAccessProgramOptIn`.
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateProvisionedModelThroughputConditionKeys">CreateProvisionedModelThroughputConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateProvisionedModelThroughput action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateRetrievalInstructionConditionKeys">CreateRetrievalInstructionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRetrievalInstruction action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateSessionConditionKeys">CreateSessionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSession action. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.CreateSmartRouterConditionKeys">CreateSmartRouterConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSmartRouter action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.DATA_RETENTION_MODE">DATA_RETENTION_MODE</a></code> | <code>string</code> | Condition key: bedrock:DataRetentionMode (String). |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.GUARDRAIL_IDENTIFIER">GUARDRAIL_IDENTIFIER</a></code> | <code>string</code> | Condition key: bedrock:GuardrailIdentifier (ARN). |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.INFERENCE_PROFILE_ARN">INFERENCE_PROFILE_ARN</a></code> | <code>string</code> | Condition key: bedrock:InferenceProfileArn (ARN). |
@@ -10598,6 +12766,7 @@ Generates a condition block for `bedrock:TrustedAccessProgramOptIn`.
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.PutTrustedAccessProgramOrganizationEnrollmentConditionKeys">PutTrustedAccessProgramOrganizationEnrollmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutTrustedAccessProgramOrganizationEnrollment action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.PutTrustedAccessProgramProjectEnrollmentConditionKeys">PutTrustedAccessProgramProjectEnrollmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutTrustedAccessProgramProjectEnrollment action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.SERVICE_TIER">SERVICE_TIER</a></code> | <code>string</code> | Condition key: bedrock:ServiceTier (String). |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.SMART_ROUTER_ARN">SMART_ROUTER_ARN</a></code> | <code>string</code> | Condition key: bedrock:SmartRouterArn (ARN). |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.StartTrustedAccessProgramAccountApplicationConditionKeys">StartTrustedAccessProgramAccountApplicationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StartTrustedAccessProgramAccountApplication action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.StartTrustedAccessProgramOrganizationApplicationConditionKeys">StartTrustedAccessProgramOrganizationApplicationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StartTrustedAccessProgramOrganizationApplication action. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockConditions.property.StartTrustedAccessProgramProjectApplicationConditionKeys">StartTrustedAccessProgramProjectApplicationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StartTrustedAccessProgramProjectApplication action. |
@@ -10678,6 +12847,90 @@ public readonly actionGetTrustedAccessProgramProjectEnrollmentConditionKeys: str
 - *Type:* string[]
 
 Condition keys applicable to the GetTrustedAccessProgramProjectEnrollment action.
+
+---
+
+##### `ANTHROPIC_AGENTS_CREATOR_ROLE_ARN`<sup>Required</sup> <a name="ANTHROPIC_AGENTS_CREATOR_ROLE_ARN" id="@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_CREATOR_ROLE_ARN"></a>
+
+```typescript
+public readonly ANTHROPIC_AGENTS_CREATOR_ROLE_ARN: string;
+```
+
+- *Type:* string
+
+Condition key: bedrock:AnthropicAgentsCreatorRoleArn (ARN).
+
+---
+
+##### `ANTHROPIC_AGENTS_OVERRIDE_MCP_SERVERS`<sup>Required</sup> <a name="ANTHROPIC_AGENTS_OVERRIDE_MCP_SERVERS" id="@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_MCP_SERVERS"></a>
+
+```typescript
+public readonly ANTHROPIC_AGENTS_OVERRIDE_MCP_SERVERS: string;
+```
+
+- *Type:* string
+
+Condition key: bedrock:AnthropicAgentsOverrideMcpServers (Bool).
+
+---
+
+##### `ANTHROPIC_AGENTS_OVERRIDE_MODEL`<sup>Required</sup> <a name="ANTHROPIC_AGENTS_OVERRIDE_MODEL" id="@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_MODEL"></a>
+
+```typescript
+public readonly ANTHROPIC_AGENTS_OVERRIDE_MODEL: string;
+```
+
+- *Type:* string
+
+Condition key: bedrock:AnthropicAgentsOverrideModel (Bool).
+
+---
+
+##### `ANTHROPIC_AGENTS_OVERRIDE_SKILLS`<sup>Required</sup> <a name="ANTHROPIC_AGENTS_OVERRIDE_SKILLS" id="@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_SKILLS"></a>
+
+```typescript
+public readonly ANTHROPIC_AGENTS_OVERRIDE_SKILLS: string;
+```
+
+- *Type:* string
+
+Condition key: bedrock:AnthropicAgentsOverrideSkills (Bool).
+
+---
+
+##### `ANTHROPIC_AGENTS_OVERRIDE_SYSTEM`<sup>Required</sup> <a name="ANTHROPIC_AGENTS_OVERRIDE_SYSTEM" id="@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_SYSTEM"></a>
+
+```typescript
+public readonly ANTHROPIC_AGENTS_OVERRIDE_SYSTEM: string;
+```
+
+- *Type:* string
+
+Condition key: bedrock:AnthropicAgentsOverrideSystem (Bool).
+
+---
+
+##### `ANTHROPIC_AGENTS_OVERRIDE_TOOLS`<sup>Required</sup> <a name="ANTHROPIC_AGENTS_OVERRIDE_TOOLS" id="@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_AGENTS_OVERRIDE_TOOLS"></a>
+
+```typescript
+public readonly ANTHROPIC_AGENTS_OVERRIDE_TOOLS: string;
+```
+
+- *Type:* string
+
+Condition key: bedrock:AnthropicAgentsOverrideTools (Bool).
+
+---
+
+##### `ANTHROPIC_MEMORY_STORE_ACCESS`<sup>Required</sup> <a name="ANTHROPIC_MEMORY_STORE_ACCESS" id="@cdk_utils/iam.bedrock.BedrockConditions.property.ANTHROPIC_MEMORY_STORE_ACCESS"></a>
+
+```typescript
+public readonly ANTHROPIC_MEMORY_STORE_ACCESS: string;
+```
+
+- *Type:* string
+
+Condition key: bedrock:AnthropicMemoryStoreAccess (String).
 
 ---
 
@@ -10798,6 +13051,42 @@ public readonly CreateAgentConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateAgent action.
+
+---
+
+##### `CreateAnthropicAgentConditionKeys`<sup>Required</sup> <a name="CreateAnthropicAgentConditionKeys" id="@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAnthropicAgentConditionKeys"></a>
+
+```typescript
+public readonly CreateAnthropicAgentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAnthropicAgent action.
+
+---
+
+##### `CreateAnthropicMemoryStoreConditionKeys`<sup>Required</sup> <a name="CreateAnthropicMemoryStoreConditionKeys" id="@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAnthropicMemoryStoreConditionKeys"></a>
+
+```typescript
+public readonly CreateAnthropicMemoryStoreConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAnthropicMemoryStore action.
+
+---
+
+##### `CreateAnthropicSessionConditionKeys`<sup>Required</sup> <a name="CreateAnthropicSessionConditionKeys" id="@cdk_utils/iam.bedrock.BedrockConditions.property.CreateAnthropicSessionConditionKeys"></a>
+
+```typescript
+public readonly CreateAnthropicSessionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAnthropicSession action.
 
 ---
 
@@ -11101,6 +13390,18 @@ Condition keys applicable to the CreateSession action.
 
 ---
 
+##### `CreateSmartRouterConditionKeys`<sup>Required</sup> <a name="CreateSmartRouterConditionKeys" id="@cdk_utils/iam.bedrock.BedrockConditions.property.CreateSmartRouterConditionKeys"></a>
+
+```typescript
+public readonly CreateSmartRouterConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateSmartRouter action.
+
+---
+
 ##### `DATA_RETENTION_MODE`<sup>Required</sup> <a name="DATA_RETENTION_MODE" id="@cdk_utils/iam.bedrock.BedrockConditions.property.DATA_RETENTION_MODE"></a>
 
 ```typescript
@@ -11362,6 +13663,18 @@ public readonly SERVICE_TIER: string;
 - *Type:* string
 
 Condition key: bedrock:ServiceTier (String).
+
+---
+
+##### `SMART_ROUTER_ARN`<sup>Required</sup> <a name="SMART_ROUTER_ARN" id="@cdk_utils/iam.bedrock.BedrockConditions.property.SMART_ROUTER_ARN"></a>
+
+```typescript
+public readonly SMART_ROUTER_ARN: string;
+```
+
+- *Type:* string
+
+Condition key: bedrock:SmartRouterArn (ARN).
 
 ---
 
@@ -15192,6 +17505,13 @@ new bedrock.BedrockResources()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.advancedPromptOptimizationJob">advancedPromptOptimizationJob</a></code> | Builds an ARN for the advanced-prompt-optimization-job resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.agent">agent</a></code> | Builds an ARN for the agent resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.agentAlias">agentAlias</a></code> | Builds an ARN for the agent-alias resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.agentcoreGateway">agentcoreGateway</a></code> | Builds an ARN for the agentcore-gateway resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.agentcoreRuntime">agentcoreRuntime</a></code> | Builds an ARN for the agentcore-runtime resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.anthropicAgent">anthropicAgent</a></code> | Builds an ARN for the anthropic-agent resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.anthropicEncryptionConfiguration">anthropicEncryptionConfiguration</a></code> | Builds an ARN for the anthropic-encryption-configuration resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.anthropicMemoryStore">anthropicMemoryStore</a></code> | Builds an ARN for the anthropic-memory-store resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.anthropicSelfHosted">anthropicSelfHosted</a></code> | Builds an ARN for the anthropic-self-hosted resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.anthropicSession">anthropicSession</a></code> | Builds an ARN for the anthropic-session resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.applicationInferenceProfile">applicationInferenceProfile</a></code> | Builds an ARN for the application-inference-profile resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.asyncInvoke">asyncInvoke</a></code> | Builds an ARN for the async-invoke resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.automatedReasoningPolicy">automatedReasoningPolicy</a></code> | Builds an ARN for the automated-reasoning-policy resource. |
@@ -15219,6 +17539,13 @@ new bedrock.BedrockResources()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAdvancedPromptOptimizationJobArn">isValidAdvancedPromptOptimizationJobArn</a></code> | Validates whether a string is a valid ARN for the advanced-prompt-optimization-job resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAgentAliasArn">isValidAgentAliasArn</a></code> | Validates whether a string is a valid ARN for the agent-alias resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAgentArn">isValidAgentArn</a></code> | Validates whether a string is a valid ARN for the agent resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAgentcoreGatewayArn">isValidAgentcoreGatewayArn</a></code> | Validates whether a string is a valid ARN for the agentcore-gateway resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAgentcoreRuntimeArn">isValidAgentcoreRuntimeArn</a></code> | Validates whether a string is a valid ARN for the agentcore-runtime resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicAgentArn">isValidAnthropicAgentArn</a></code> | Validates whether a string is a valid ARN for the anthropic-agent resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicEncryptionConfigurationArn">isValidAnthropicEncryptionConfigurationArn</a></code> | Validates whether a string is a valid ARN for the anthropic-encryption-configuration resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicMemoryStoreArn">isValidAnthropicMemoryStoreArn</a></code> | Validates whether a string is a valid ARN for the anthropic-memory-store resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicSelfHostedArn">isValidAnthropicSelfHostedArn</a></code> | Validates whether a string is a valid ARN for the anthropic-self-hosted resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicSessionArn">isValidAnthropicSessionArn</a></code> | Validates whether a string is a valid ARN for the anthropic-session resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidApplicationInferenceProfileArn">isValidApplicationInferenceProfileArn</a></code> | Validates whether a string is a valid ARN for the application-inference-profile resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAsyncInvokeArn">isValidAsyncInvokeArn</a></code> | Validates whether a string is a valid ARN for the async-invoke resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidAutomatedReasoningPolicyArn">isValidAutomatedReasoningPolicyArn</a></code> | Validates whether a string is a valid ARN for the automated-reasoning-policy resource. |
@@ -15255,7 +17582,9 @@ new bedrock.BedrockResources()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidPromptVersionArn">isValidPromptVersionArn</a></code> | Validates whether a string is a valid ARN for the prompt-version resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidProvisionedModelArn">isValidProvisionedModelArn</a></code> | Validates whether a string is a valid ARN for the provisioned-model resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidRetrievalInstructionArn">isValidRetrievalInstructionArn</a></code> | Validates whether a string is a valid ARN for the retrieval-instruction resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidS3ObjectArn">isValidS3ObjectArn</a></code> | Validates whether a string is a valid ARN for the s3-object resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidSessionArn">isValidSessionArn</a></code> | Validates whether a string is a valid ARN for the session resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidSmartRouterArn">isValidSmartRouterArn</a></code> | Validates whether a string is a valid ARN for the smart-router resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidSystemToolArn">isValidSystemToolArn</a></code> | Validates whether a string is a valid ARN for the system-tool resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.isValidTrustedAccessProgramArn">isValidTrustedAccessProgramArn</a></code> | Validates whether a string is a valid ARN for the trusted-access-program resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.knowledgeBase">knowledgeBase</a></code> | Builds an ARN for the knowledge-base resource. |
@@ -15267,6 +17596,13 @@ new bedrock.BedrockResources()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAdvancedPromptOptimizationJobArn">parseAdvancedPromptOptimizationJobArn</a></code> | Parses a advanced-prompt-optimization-job ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAgentAliasArn">parseAgentAliasArn</a></code> | Parses a agent-alias ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAgentArn">parseAgentArn</a></code> | Parses a agent ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAgentcoreGatewayArn">parseAgentcoreGatewayArn</a></code> | Parses a agentcore-gateway ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAgentcoreRuntimeArn">parseAgentcoreRuntimeArn</a></code> | Parses a agentcore-runtime ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicAgentArn">parseAnthropicAgentArn</a></code> | Parses a anthropic-agent ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicEncryptionConfigurationArn">parseAnthropicEncryptionConfigurationArn</a></code> | Parses a anthropic-encryption-configuration ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicMemoryStoreArn">parseAnthropicMemoryStoreArn</a></code> | Parses a anthropic-memory-store ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicSelfHostedArn">parseAnthropicSelfHostedArn</a></code> | Parses a anthropic-self-hosted ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicSessionArn">parseAnthropicSessionArn</a></code> | Parses a anthropic-session ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseApplicationInferenceProfileArn">parseApplicationInferenceProfileArn</a></code> | Parses a application-inference-profile ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAsyncInvokeArn">parseAsyncInvokeArn</a></code> | Parses a async-invoke ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseAutomatedReasoningPolicyArn">parseAutomatedReasoningPolicyArn</a></code> | Parses a automated-reasoning-policy ARN into its components. |
@@ -15303,7 +17639,9 @@ new bedrock.BedrockResources()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parsePromptVersionArn">parsePromptVersionArn</a></code> | Parses a prompt-version ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseProvisionedModelArn">parseProvisionedModelArn</a></code> | Parses a provisioned-model ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseRetrievalInstructionArn">parseRetrievalInstructionArn</a></code> | Parses a retrieval-instruction ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseS3ObjectArn">parseS3ObjectArn</a></code> | Parses a s3-object ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseSessionArn">parseSessionArn</a></code> | Parses a session ARN into its components. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseSmartRouterArn">parseSmartRouterArn</a></code> | Parses a smart-router ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseSystemToolArn">parseSystemToolArn</a></code> | Parses a system-tool ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.parseTrustedAccessProgramArn">parseTrustedAccessProgramArn</a></code> | Parses a trusted-access-program ARN into its components. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.project">project</a></code> | Builds an ARN for the project resource. |
@@ -15312,7 +17650,9 @@ new bedrock.BedrockResources()
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.promptVersion">promptVersion</a></code> | Builds an ARN for the prompt-version resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.provisionedModel">provisionedModel</a></code> | Builds an ARN for the provisioned-model resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.retrievalInstruction">retrievalInstruction</a></code> | Builds an ARN for the retrieval-instruction resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.s3Object">s3Object</a></code> | Builds an ARN for the s3-object resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.session">session</a></code> | Builds an ARN for the session resource. |
+| <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.smartRouter">smartRouter</a></code> | Builds an ARN for the smart-router resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.systemTool">systemTool</a></code> | Builds an ARN for the system-tool resource. |
 | <code><a href="#@cdk_utils/iam.bedrock.BedrockResources.trustedAccessProgram">trustedAccessProgram</a></code> | Builds an ARN for the trusted-access-program resource. |
 
@@ -15363,6 +17703,118 @@ Builds an ARN for the agent-alias resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.agentAlias.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockAgentAliasArnProps">BedrockAgentAliasArnProps</a>
+
+---
+
+##### `agentcoreGateway` <a name="agentcoreGateway" id="@cdk_utils/iam.bedrock.BedrockResources.agentcoreGateway"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.agentcoreGateway(props: BedrockAgentcoreGatewayArnProps)
+```
+
+Builds an ARN for the agentcore-gateway resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.agentcoreGateway.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreGatewayArnProps">BedrockAgentcoreGatewayArnProps</a>
+
+---
+
+##### `agentcoreRuntime` <a name="agentcoreRuntime" id="@cdk_utils/iam.bedrock.BedrockResources.agentcoreRuntime"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.agentcoreRuntime(props: BedrockAgentcoreRuntimeArnProps)
+```
+
+Builds an ARN for the agentcore-runtime resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.agentcoreRuntime.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockAgentcoreRuntimeArnProps">BedrockAgentcoreRuntimeArnProps</a>
+
+---
+
+##### `anthropicAgent` <a name="anthropicAgent" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicAgent"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.anthropicAgent(props: BedrockAnthropicAgentArnProps)
+```
+
+Builds an ARN for the anthropic-agent resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicAgent.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockAnthropicAgentArnProps">BedrockAnthropicAgentArnProps</a>
+
+---
+
+##### `anthropicEncryptionConfiguration` <a name="anthropicEncryptionConfiguration" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicEncryptionConfiguration"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.anthropicEncryptionConfiguration(props: BedrockAnthropicEncryptionConfigurationArnProps)
+```
+
+Builds an ARN for the anthropic-encryption-configuration resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicEncryptionConfiguration.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockAnthropicEncryptionConfigurationArnProps">BedrockAnthropicEncryptionConfigurationArnProps</a>
+
+---
+
+##### `anthropicMemoryStore` <a name="anthropicMemoryStore" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicMemoryStore"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.anthropicMemoryStore(props: BedrockAnthropicMemoryStoreArnProps)
+```
+
+Builds an ARN for the anthropic-memory-store resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicMemoryStore.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockAnthropicMemoryStoreArnProps">BedrockAnthropicMemoryStoreArnProps</a>
+
+---
+
+##### `anthropicSelfHosted` <a name="anthropicSelfHosted" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicSelfHosted"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.anthropicSelfHosted(props: BedrockAnthropicSelfHostedArnProps)
+```
+
+Builds an ARN for the anthropic-self-hosted resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicSelfHosted.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSelfHostedArnProps">BedrockAnthropicSelfHostedArnProps</a>
+
+---
+
+##### `anthropicSession` <a name="anthropicSession" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicSession"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.anthropicSession(props: BedrockAnthropicSessionArnProps)
+```
+
+Builds an ARN for the anthropic-session resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.anthropicSession.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockAnthropicSessionArnProps">BedrockAnthropicSessionArnProps</a>
 
 ---
 
@@ -15793,6 +18245,118 @@ bedrock.BedrockResources.isValidAgentArn(arn: string)
 Validates whether a string is a valid ARN for the agent resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAgentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAgentcoreGatewayArn` <a name="isValidAgentcoreGatewayArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAgentcoreGatewayArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidAgentcoreGatewayArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the agentcore-gateway resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAgentcoreGatewayArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAgentcoreRuntimeArn` <a name="isValidAgentcoreRuntimeArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAgentcoreRuntimeArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidAgentcoreRuntimeArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the agentcore-runtime resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAgentcoreRuntimeArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAnthropicAgentArn` <a name="isValidAnthropicAgentArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicAgentArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidAnthropicAgentArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the anthropic-agent resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicAgentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAnthropicEncryptionConfigurationArn` <a name="isValidAnthropicEncryptionConfigurationArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicEncryptionConfigurationArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidAnthropicEncryptionConfigurationArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the anthropic-encryption-configuration resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicEncryptionConfigurationArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAnthropicMemoryStoreArn` <a name="isValidAnthropicMemoryStoreArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicMemoryStoreArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidAnthropicMemoryStoreArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the anthropic-memory-store resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicMemoryStoreArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAnthropicSelfHostedArn` <a name="isValidAnthropicSelfHostedArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicSelfHostedArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidAnthropicSelfHostedArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the anthropic-self-hosted resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicSelfHostedArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAnthropicSessionArn` <a name="isValidAnthropicSessionArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicSessionArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidAnthropicSessionArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the anthropic-session resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidAnthropicSessionArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -16374,6 +18938,22 @@ Validates whether a string is a valid ARN for the retrieval-instruction resource
 
 ---
 
+##### `isValidS3ObjectArn` <a name="isValidS3ObjectArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidS3ObjectArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidS3ObjectArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the s3-object resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidS3ObjectArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `isValidSessionArn` <a name="isValidSessionArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidSessionArn"></a>
 
 ```typescript
@@ -16385,6 +18965,22 @@ bedrock.BedrockResources.isValidSessionArn(arn: string)
 Validates whether a string is a valid ARN for the session resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidSessionArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidSmartRouterArn` <a name="isValidSmartRouterArn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidSmartRouterArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.isValidSmartRouterArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the smart-router resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.isValidSmartRouterArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -16561,6 +19157,118 @@ bedrock.BedrockResources.parseAgentArn(arn: string)
 Parses a agent ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAgentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAgentcoreGatewayArn` <a name="parseAgentcoreGatewayArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAgentcoreGatewayArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseAgentcoreGatewayArn(arn: string)
+```
+
+Parses a agentcore-gateway ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAgentcoreGatewayArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAgentcoreRuntimeArn` <a name="parseAgentcoreRuntimeArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAgentcoreRuntimeArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseAgentcoreRuntimeArn(arn: string)
+```
+
+Parses a agentcore-runtime ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAgentcoreRuntimeArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAnthropicAgentArn` <a name="parseAnthropicAgentArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicAgentArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseAnthropicAgentArn(arn: string)
+```
+
+Parses a anthropic-agent ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicAgentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAnthropicEncryptionConfigurationArn` <a name="parseAnthropicEncryptionConfigurationArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicEncryptionConfigurationArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseAnthropicEncryptionConfigurationArn(arn: string)
+```
+
+Parses a anthropic-encryption-configuration ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicEncryptionConfigurationArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAnthropicMemoryStoreArn` <a name="parseAnthropicMemoryStoreArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicMemoryStoreArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseAnthropicMemoryStoreArn(arn: string)
+```
+
+Parses a anthropic-memory-store ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicMemoryStoreArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAnthropicSelfHostedArn` <a name="parseAnthropicSelfHostedArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicSelfHostedArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseAnthropicSelfHostedArn(arn: string)
+```
+
+Parses a anthropic-self-hosted ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicSelfHostedArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAnthropicSessionArn` <a name="parseAnthropicSessionArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicSessionArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseAnthropicSessionArn(arn: string)
+```
+
+Parses a anthropic-session ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseAnthropicSessionArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -17142,6 +19850,22 @@ Parses a retrieval-instruction ARN into its components.
 
 ---
 
+##### `parseS3ObjectArn` <a name="parseS3ObjectArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseS3ObjectArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseS3ObjectArn(arn: string)
+```
+
+Parses a s3-object ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseS3ObjectArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseSessionArn` <a name="parseSessionArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseSessionArn"></a>
 
 ```typescript
@@ -17153,6 +19877,22 @@ bedrock.BedrockResources.parseSessionArn(arn: string)
 Parses a session ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseSessionArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseSmartRouterArn` <a name="parseSmartRouterArn" id="@cdk_utils/iam.bedrock.BedrockResources.parseSmartRouterArn"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.parseSmartRouterArn(arn: string)
+```
+
+Parses a smart-router ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.bedrock.BedrockResources.parseSmartRouterArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -17286,6 +20026,22 @@ Builds an ARN for the retrieval-instruction resource.
 
 ---
 
+##### `s3Object` <a name="s3Object" id="@cdk_utils/iam.bedrock.BedrockResources.s3Object"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.s3Object(props: BedrockS3ObjectArnProps)
+```
+
+Builds an ARN for the s3-object resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.s3Object.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockS3ObjectArnProps">BedrockS3ObjectArnProps</a>
+
+---
+
 ##### `session` <a name="session" id="@cdk_utils/iam.bedrock.BedrockResources.session"></a>
 
 ```typescript
@@ -17299,6 +20055,22 @@ Builds an ARN for the session resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.session.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockSessionArnProps">BedrockSessionArnProps</a>
+
+---
+
+##### `smartRouter` <a name="smartRouter" id="@cdk_utils/iam.bedrock.BedrockResources.smartRouter"></a>
+
+```typescript
+import { bedrock } from '@cdk_utils/iam'
+
+bedrock.BedrockResources.smartRouter(props: BedrockSmartRouterArnProps)
+```
+
+Builds an ARN for the smart-router resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.bedrock.BedrockResources.smartRouter.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.bedrock.BedrockSmartRouterArnProps">BedrockSmartRouterArnProps</a>
 
 ---
 

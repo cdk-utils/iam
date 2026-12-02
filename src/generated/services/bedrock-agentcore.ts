@@ -586,6 +586,9 @@ export class BedrockAgentcoreActions {
 	static readonly PutResourcePolicy = "bedrock-agentcore:PutResourcePolicy";
 	/** [Write] bedrock-agentcore:PutSystemLogEvents */
 	static readonly PutSystemLogEvents = "bedrock-agentcore:PutSystemLogEvents";
+	/** [Write] bedrock-agentcore:QuarantineAgentRuntime */
+	static readonly QuarantineAgentRuntime =
+		"bedrock-agentcore:QuarantineAgentRuntime";
 	/** [Write] bedrock-agentcore:ResetTokenVaultKeyMaterial */
 	static readonly ResetTokenVaultKeyMaterial =
 		"bedrock-agentcore:ResetTokenVaultKeyMaterial";
@@ -639,6 +642,9 @@ export class BedrockAgentcoreActions {
 		"bedrock-agentcore:SynchronizeGatewayTargets";
 	/** [Tagging] bedrock-agentcore:TagResource */
 	static readonly TagResource = "bedrock-agentcore:TagResource";
+	/** [Write] bedrock-agentcore:UnquarantineAgentRuntime */
+	static readonly UnquarantineAgentRuntime =
+		"bedrock-agentcore:UnquarantineAgentRuntime";
 	/** [Tagging] bedrock-agentcore:UntagResource */
 	static readonly UntagResource = "bedrock-agentcore:UntagResource";
 	/** [Write] bedrock-agentcore:UpdateABTest */
@@ -893,6 +899,7 @@ export class BedrockAgentcoreActions {
 		BedrockAgentcoreActions.ProcessPayment,
 		BedrockAgentcoreActions.PutResourcePolicy,
 		BedrockAgentcoreActions.PutSystemLogEvents,
+		BedrockAgentcoreActions.QuarantineAgentRuntime,
 		BedrockAgentcoreActions.ResetTokenVaultKeyMaterial,
 		BedrockAgentcoreActions.RotatePaymentConnectorCredentials,
 		BedrockAgentcoreActions.SaveBrowserSessionProfile,
@@ -909,6 +916,7 @@ export class BedrockAgentcoreActions {
 		BedrockAgentcoreActions.StopCodeInterpreterSession,
 		BedrockAgentcoreActions.StopRuntimeSession,
 		BedrockAgentcoreActions.SubmitRegistryRecordForApproval,
+		BedrockAgentcoreActions.UnquarantineAgentRuntime,
 		BedrockAgentcoreActions.UpdateABTest,
 		BedrockAgentcoreActions.UpdateAgentInsight,
 		BedrockAgentcoreActions.UpdateAgentInsightStore,
@@ -3326,6 +3334,7 @@ export class BedrockAgentcoreOperations {
 		"bedrock-agentcore:CreateAgentRuntimeEndpoint",
 		"bedrock-agentcore:PassCapacityProvider",
 		"iam:PassRole",
+		"iam:PassWorkloadIdentityTemplate",
 		"bedrock-agentcore:TagResource",
 	];
 	/** IAM actions required for the CreateAgentRuntimeEndpoint API call. */
@@ -3396,6 +3405,7 @@ export class BedrockAgentcoreOperations {
 	static readonly CreateGateway: string[] = [
 		"bedrock-agentcore:CreateGateway",
 		"iam:PassRole",
+		"iam:PassWorkloadIdentityTemplate",
 		"bedrock-agentcore:SynchronizeGatewayTargets",
 		"bedrock-agentcore:TagResource",
 	];

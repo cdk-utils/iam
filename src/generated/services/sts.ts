@@ -26,6 +26,8 @@ export class STSActions {
 	static readonly actionGetAccessKeyInfo = "sts:GetAccessKeyInfo";
 	/** [Read] sts:GetCallerIdentity */
 	static readonly actionGetCallerIdentity = "sts:GetCallerIdentity";
+	/** [Write] sts:GetCertificate */
+	static readonly actionGetCertificate = "sts:GetCertificate";
 	/** [Write] sts:GetDelegatedAccessToken */
 	static readonly actionGetDelegatedAccessToken = "sts:GetDelegatedAccessToken";
 	/** [Write] sts:GetFederationToken */
@@ -36,8 +38,13 @@ export class STSActions {
 	static readonly actionGetServiceBearerToken = "sts:GetServiceBearerToken";
 	/** [Read] sts:GetSessionToken */
 	static readonly actionGetSessionToken = "sts:GetSessionToken";
+	/** [Read] sts:GetTrustBundles */
+	static readonly actionGetTrustBundles = "sts:GetTrustBundles";
 	/** [Write] sts:GetWebIdentityToken */
 	static readonly actionGetWebIdentityToken = "sts:GetWebIdentityToken";
+	/** [Write] sts:IssueWorkloadIdentityContext */
+	static readonly IssueWorkloadIdentityContext =
+		"sts:IssueWorkloadIdentityContext";
 	/** [Write] sts:SetContext */
 	static readonly actionSetContext = "sts:SetContext";
 	/** [Write] sts:SetSourceIdentity */
@@ -56,6 +63,7 @@ export class STSActions {
 		STSActions.actionGetCallerIdentity,
 		STSActions.actionGetServiceBearerToken,
 		STSActions.actionGetSessionToken,
+		STSActions.actionGetTrustBundles,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
@@ -64,10 +72,12 @@ export class STSActions {
 		STSActions.AssumeRoleWithWebIdentity,
 		STSActions.AssumeRoot,
 		STSActions.DecodeAuthorizationMessage,
+		STSActions.actionGetCertificate,
 		STSActions.actionGetDelegatedAccessToken,
 		STSActions.actionGetFederationToken,
 		STSActions.actionGetScopedCredentials,
 		STSActions.actionGetWebIdentityToken,
+		STSActions.IssueWorkloadIdentityContext,
 		STSActions.actionSetContext,
 		STSActions.actionSetSourceIdentity,
 		STSActions.actionSetWebIdentityTokenScope,
@@ -389,6 +399,8 @@ export class STSOperations {
 	static readonly opGetAccessKeyInfo: string[] = ["sts:GetAccessKeyInfo"];
 	/** IAM actions required for the GetCallerIdentity API call. */
 	static readonly opGetCallerIdentity: string[] = ["sts:GetCallerIdentity"];
+	/** IAM actions required for the GetCertificate API call. */
+	static readonly opGetCertificate: string[] = ["sts:GetCertificate"];
 	/** IAM actions required for the GetDelegatedAccessToken API call. */
 	static readonly opGetDelegatedAccessToken: string[] = [
 		"sts:GetDelegatedAccessToken",
@@ -404,11 +416,17 @@ export class STSOperations {
 	];
 	/** IAM actions required for the GetSessionToken API call. */
 	static readonly opGetSessionToken: string[] = ["sts:GetSessionToken"];
+	/** IAM actions required for the GetTrustBundles API call. */
+	static readonly opGetTrustBundles: string[] = ["sts:GetTrustBundles"];
 	/** IAM actions required for the GetWebIdentityToken API call. */
 	static readonly opGetWebIdentityToken: string[] = [
 		"sts:GetWebIdentityToken",
 		"sts:SetWebIdentityTokenScope",
 		"sts:TagGetWebIdentityToken",
+	];
+	/** IAM actions required for the IssueWorkloadIdentityContext API call. */
+	static readonly IssueWorkloadIdentityContext: string[] = [
+		"sts:IssueWorkloadIdentityContext",
 	];
 }
 
@@ -599,6 +617,7 @@ export class STSConditions {
 		"sts:IdentityTokenScope",
 		"sts:SigningAlgorithm",
 		"sts:SubjectMode",
+		"sts:TokenType",
 	];
 	/** Condition keys applicable to the SetContext action. */
 	static readonly actionSetContextConditionKeys: string[] = [
@@ -816,6 +835,8 @@ export class STSConditions {
 	static readonly SUBJECT_MODE = "sts:SubjectMode";
 	/** Condition key: sts:TaskPolicyArn (ARN) */
 	static readonly TASK_POLICY_ARN = "sts:TaskPolicyArn";
+	/** Condition key: sts:TokenType (String) */
+	static readonly TOKEN_TYPE = "sts:TokenType";
 	/** Condition key: sts:TransitiveTagKeys (ArrayOfString) */
 	static readonly TRANSITIVE_TAG_KEYS = "sts:TransitiveTagKeys";
 
@@ -949,6 +970,13 @@ export class STSConditions {
 	 */
 	static taskPolicyARN(value: string): Record<string, Record<string, string>> {
 		return { ArnEquals: { "sts:TaskPolicyArn": value } };
+	}
+
+	/**
+	 * Generates a condition block for `sts:TokenType`.
+	 */
+	static tokenType(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "sts:TokenType": value } };
 	}
 
 	/**

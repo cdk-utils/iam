@@ -607,11 +607,13 @@ new sts.STSActions()
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetAccessKeyInfo">actionGetAccessKeyInfo</a></code> | <code>string</code> | [Read] sts:GetAccessKeyInfo. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetCallerIdentity">actionGetCallerIdentity</a></code> | <code>string</code> | [Read] sts:GetCallerIdentity. |
+| <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetCertificate">actionGetCertificate</a></code> | <code>string</code> | [Write] sts:GetCertificate. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetDelegatedAccessToken">actionGetDelegatedAccessToken</a></code> | <code>string</code> | [Write] sts:GetDelegatedAccessToken. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetFederationToken">actionGetFederationToken</a></code> | <code>string</code> | [Write] sts:GetFederationToken. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetScopedCredentials">actionGetScopedCredentials</a></code> | <code>string</code> | [Write] sts:GetScopedCredentials. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetServiceBearerToken">actionGetServiceBearerToken</a></code> | <code>string</code> | [Read] sts:GetServiceBearerToken. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetSessionToken">actionGetSessionToken</a></code> | <code>string</code> | [Read] sts:GetSessionToken. |
+| <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetTrustBundles">actionGetTrustBundles</a></code> | <code>string</code> | [Read] sts:GetTrustBundles. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionGetWebIdentityToken">actionGetWebIdentityToken</a></code> | <code>string</code> | [Write] sts:GetWebIdentityToken. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionSetContext">actionSetContext</a></code> | <code>string</code> | [Write] sts:SetContext. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.actionSetSourceIdentity">actionSetSourceIdentity</a></code> | <code>string</code> | [Write] sts:SetSourceIdentity. |
@@ -626,6 +628,7 @@ new sts.STSActions()
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.AssumeRoleWithWebIdentity">AssumeRoleWithWebIdentity</a></code> | <code>string</code> | [Write] sts:AssumeRoleWithWebIdentity. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.AssumeRoot">AssumeRoot</a></code> | <code>string</code> | [Write] sts:AssumeRoot. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.DecodeAuthorizationMessage">DecodeAuthorizationMessage</a></code> | <code>string</code> | [Write] sts:DecodeAuthorizationMessage. |
+| <code><a href="#@cdk_utils/iam.sts.STSActions.property.IssueWorkloadIdentityContext">IssueWorkloadIdentityContext</a></code> | <code>string</code> | [Write] sts:IssueWorkloadIdentityContext. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.TagGetWebIdentityToken">TagGetWebIdentityToken</a></code> | <code>string</code> | [Tagging] sts:TagGetWebIdentityToken. |
 | <code><a href="#@cdk_utils/iam.sts.STSActions.property.TagSession">TagSession</a></code> | <code>string</code> | [Tagging] sts:TagSession. |
@@ -653,6 +656,18 @@ public readonly actionGetCallerIdentity: string;
 - *Type:* string
 
 [Read] sts:GetCallerIdentity.
+
+---
+
+##### `actionGetCertificate`<sup>Required</sup> <a name="actionGetCertificate" id="@cdk_utils/iam.sts.STSActions.property.actionGetCertificate"></a>
+
+```typescript
+public readonly actionGetCertificate: string;
+```
+
+- *Type:* string
+
+[Write] sts:GetCertificate.
 
 ---
 
@@ -713,6 +728,18 @@ public readonly actionGetSessionToken: string;
 - *Type:* string
 
 [Read] sts:GetSessionToken.
+
+---
+
+##### `actionGetTrustBundles`<sup>Required</sup> <a name="actionGetTrustBundles" id="@cdk_utils/iam.sts.STSActions.property.actionGetTrustBundles"></a>
+
+```typescript
+public readonly actionGetTrustBundles: string;
+```
+
+- *Type:* string
+
+[Read] sts:GetTrustBundles.
 
 ---
 
@@ -884,6 +911,18 @@ public readonly DecodeAuthorizationMessage: string;
 
 ---
 
+##### `IssueWorkloadIdentityContext`<sup>Required</sup> <a name="IssueWorkloadIdentityContext" id="@cdk_utils/iam.sts.STSActions.property.IssueWorkloadIdentityContext"></a>
+
+```typescript
+public readonly IssueWorkloadIdentityContext: string;
+```
+
+- *Type:* string
+
+[Write] sts:IssueWorkloadIdentityContext.
+
+---
+
 ##### `SERVICE_PREFIX`<sup>Required</sup> <a name="SERVICE_PREFIX" id="@cdk_utils/iam.sts.STSActions.property.SERVICE_PREFIX"></a>
 
 ```typescript
@@ -958,6 +997,7 @@ new sts.STSConditions()
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.subjectMode">subjectMode</a></code> | Generates a condition block for `sts:SubjectMode`. |
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.taskPolicyARN">taskPolicyARN</a></code> | Generates a condition block for `sts:TaskPolicyArn`. |
+| <code><a href="#@cdk_utils/iam.sts.STSConditions.tokenType">tokenType</a></code> | Generates a condition block for `sts:TokenType`. |
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.transitiveTagKeys">transitiveTagKeys</a></code> | Generates a condition block for `sts:TransitiveTagKeys`. |
 
 ---
@@ -1218,6 +1258,22 @@ Generates a condition block for `sts:TaskPolicyArn`.
 
 ---
 
+##### `tokenType` <a name="tokenType" id="@cdk_utils/iam.sts.STSConditions.tokenType"></a>
+
+```typescript
+import { sts } from '@cdk_utils/iam'
+
+sts.STSConditions.tokenType(value: string)
+```
+
+Generates a condition block for `sts:TokenType`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.sts.STSConditions.tokenType.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 ##### `transitiveTagKeys` <a name="transitiveTagKeys" id="@cdk_utils/iam.sts.STSConditions.transitiveTagKeys"></a>
 
 ```typescript
@@ -1327,6 +1383,7 @@ Generates a condition block for `sts:TransitiveTagKeys`.
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.property.TagGetWebIdentityTokenConditionKeys">TagGetWebIdentityTokenConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagGetWebIdentityToken action. |
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.property.TagSessionConditionKeys">TagSessionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagSession action. |
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.property.TASK_POLICY_ARN">TASK_POLICY_ARN</a></code> | <code>string</code> | Condition key: sts:TaskPolicyArn (ARN). |
+| <code><a href="#@cdk_utils/iam.sts.STSConditions.property.TOKEN_TYPE">TOKEN_TYPE</a></code> | <code>string</code> | Condition key: sts:TokenType (String). |
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.property.TRANSITIVE_TAG_KEYS">TRANSITIVE_TAG_KEYS</a></code> | <code>string</code> | Condition key: sts:TransitiveTagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.property.UID">UID</a></code> | <code>string</code> | Condition key: saml:uid (String). |
 | <code><a href="#@cdk_utils/iam.sts.STSConditions.property.USER_ACCESS_LEVEL">USER_ACCESS_LEVEL</a></code> | <code>string</code> | Condition key: gitlab.com:user_access_level (String). |
@@ -2394,6 +2451,18 @@ Condition key: sts:TaskPolicyArn (ARN).
 
 ---
 
+##### `TOKEN_TYPE`<sup>Required</sup> <a name="TOKEN_TYPE" id="@cdk_utils/iam.sts.STSConditions.property.TOKEN_TYPE"></a>
+
+```typescript
+public readonly TOKEN_TYPE: string;
+```
+
+- *Type:* string
+
+Condition key: sts:TokenType (String).
+
+---
+
 ##### `TRANSITIVE_TAG_KEYS`<sup>Required</sup> <a name="TRANSITIVE_TAG_KEYS" id="@cdk_utils/iam.sts.STSConditions.property.TRANSITIVE_TAG_KEYS"></a>
 
 ```typescript
@@ -2519,12 +2588,15 @@ new sts.STSOperations()
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.AssumeRoleWithWebIdentity">AssumeRoleWithWebIdentity</a></code> | <code>string[]</code> | IAM actions required for the AssumeRoleWithWebIdentity API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.AssumeRoot">AssumeRoot</a></code> | <code>string[]</code> | IAM actions required for the AssumeRoot API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.DecodeAuthorizationMessage">DecodeAuthorizationMessage</a></code> | <code>string[]</code> | IAM actions required for the DecodeAuthorizationMessage API call. |
+| <code><a href="#@cdk_utils/iam.sts.STSOperations.property.IssueWorkloadIdentityContext">IssueWorkloadIdentityContext</a></code> | <code>string[]</code> | IAM actions required for the IssueWorkloadIdentityContext API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetAccessKeyInfo">opGetAccessKeyInfo</a></code> | <code>string[]</code> | IAM actions required for the GetAccessKeyInfo API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetCallerIdentity">opGetCallerIdentity</a></code> | <code>string[]</code> | IAM actions required for the GetCallerIdentity API call. |
+| <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetCertificate">opGetCertificate</a></code> | <code>string[]</code> | IAM actions required for the GetCertificate API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetDelegatedAccessToken">opGetDelegatedAccessToken</a></code> | <code>string[]</code> | IAM actions required for the GetDelegatedAccessToken API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetFederationToken">opGetFederationToken</a></code> | <code>string[]</code> | IAM actions required for the GetFederationToken API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetScopedCredentials">opGetScopedCredentials</a></code> | <code>string[]</code> | IAM actions required for the GetScopedCredentials API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetSessionToken">opGetSessionToken</a></code> | <code>string[]</code> | IAM actions required for the GetSessionToken API call. |
+| <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetTrustBundles">opGetTrustBundles</a></code> | <code>string[]</code> | IAM actions required for the GetTrustBundles API call. |
 | <code><a href="#@cdk_utils/iam.sts.STSOperations.property.opGetWebIdentityToken">opGetWebIdentityToken</a></code> | <code>string[]</code> | IAM actions required for the GetWebIdentityToken API call. |
 
 ---
@@ -2589,6 +2661,18 @@ IAM actions required for the DecodeAuthorizationMessage API call.
 
 ---
 
+##### `IssueWorkloadIdentityContext`<sup>Required</sup> <a name="IssueWorkloadIdentityContext" id="@cdk_utils/iam.sts.STSOperations.property.IssueWorkloadIdentityContext"></a>
+
+```typescript
+public readonly IssueWorkloadIdentityContext: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the IssueWorkloadIdentityContext API call.
+
+---
+
 ##### `opGetAccessKeyInfo`<sup>Required</sup> <a name="opGetAccessKeyInfo" id="@cdk_utils/iam.sts.STSOperations.property.opGetAccessKeyInfo"></a>
 
 ```typescript
@@ -2610,6 +2694,18 @@ public readonly opGetCallerIdentity: string[];
 - *Type:* string[]
 
 IAM actions required for the GetCallerIdentity API call.
+
+---
+
+##### `opGetCertificate`<sup>Required</sup> <a name="opGetCertificate" id="@cdk_utils/iam.sts.STSOperations.property.opGetCertificate"></a>
+
+```typescript
+public readonly opGetCertificate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetCertificate API call.
 
 ---
 
@@ -2658,6 +2754,18 @@ public readonly opGetSessionToken: string[];
 - *Type:* string[]
 
 IAM actions required for the GetSessionToken API call.
+
+---
+
+##### `opGetTrustBundles`<sup>Required</sup> <a name="opGetTrustBundles" id="@cdk_utils/iam.sts.STSOperations.property.opGetTrustBundles"></a>
+
+```typescript
+public readonly opGetTrustBundles: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetTrustBundles API call.
 
 ---
 

@@ -194,6 +194,8 @@ export class DRSActions {
 	static readonly NotifyVolumeEventForDrs = "drs:NotifyVolumeEventForDrs";
 	/** [Write] drs:PutLaunchAction */
 	static readonly PutLaunchAction = "drs:PutLaunchAction";
+	/** [Write] drs:RebindSourceServer */
+	static readonly RebindSourceServer = "drs:RebindSourceServer";
 	/** [Write] drs:ReorderRecoveryPlanSteps */
 	static readonly ReorderRecoveryPlanSteps = "drs:ReorderRecoveryPlanSteps";
 	/** [Write] drs:RetryDataReplication */
@@ -364,6 +366,7 @@ export class DRSActions {
 		DRSActions.NotifyReplicationServerAuthenticationForDrs,
 		DRSActions.NotifyVolumeEventForDrs,
 		DRSActions.PutLaunchAction,
+		DRSActions.RebindSourceServer,
 		DRSActions.ReorderRecoveryPlanSteps,
 		DRSActions.RetryDataReplication,
 		DRSActions.RetryRecoveryPlanExecutionStep,

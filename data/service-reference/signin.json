@@ -152,8 +152,7 @@
     {
       "Name": "CreateOAuth2Token",
       "ActionConditionKeys": [
-        "signin:MaxSigninSessionDuration",
-        "signin:PutSignInDurationBlock"
+        "signin:MaxSigninSessionDuration"
       ],
       "Annotations": {
         "Properties": {
@@ -476,12 +475,6 @@
       "Name": "signin:PrincipalArn",
       "Types": [
         "ARN"
-      ]
-    },
-    {
-      "Name": "signin:PutSignInDurationBlock",
-      "Types": [
-        "Bool"
       ]
     }
   ],

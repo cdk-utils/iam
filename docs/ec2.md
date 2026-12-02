@@ -43612,6 +43612,7 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ExportImage">ExportImage</a></code> | <code>string[]</code> | IAM actions required for the ExportImage API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ExportTransitGatewayRoutes">ExportTransitGatewayRoutes</a></code> | <code>string[]</code> | IAM actions required for the ExportTransitGatewayRoutes API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ExportVerifiedAccessInstanceClientConfiguration">ExportVerifiedAccessInstanceClientConfiguration</a></code> | <code>string[]</code> | IAM actions required for the ExportVerifiedAccessInstanceClientConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.FailoverVolumes">FailoverVolumes</a></code> | <code>string[]</code> | IAM actions required for the FailoverVolumes API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ImportClientVpnClientCertificateRevocationList">ImportClientVpnClientCertificateRevocationList</a></code> | <code>string[]</code> | IAM actions required for the ImportClientVpnClientCertificateRevocationList API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ImportImage">ImportImage</a></code> | <code>string[]</code> | IAM actions required for the ImportImage API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ImportInstance">ImportInstance</a></code> | <code>string[]</code> | IAM actions required for the ImportInstance API call. |
@@ -51029,6 +51030,18 @@ public readonly ExportVerifiedAccessInstanceClientConfiguration: string[];
 - *Type:* string[]
 
 IAM actions required for the ExportVerifiedAccessInstanceClientConfiguration API call.
+
+---
+
+##### `FailoverVolumes`<sup>Required</sup> <a name="FailoverVolumes" id="@cdk_utils/iam.ec2.EC2Operations.property.FailoverVolumes"></a>
+
+```typescript
+public readonly FailoverVolumes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the FailoverVolumes API call.
 
 ---
 

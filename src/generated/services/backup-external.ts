@@ -408,7 +408,7 @@ export class BackupExternalResources {
  */
 export class BackupExternalOperations {
 	/** IAM actions required for the AssociateDisk API call. */
-	static readonly AssociateDisk: string[] = [];
+	static readonly AssociateDisk: string[] = ["backup-external:AssociateDisk"];
 	/** IAM actions required for the CreateAppliance API call. */
 	static readonly CreateAppliance: string[] = [
 		"backup-external:CreateAppliance",
@@ -443,11 +443,15 @@ export class BackupExternalOperations {
 		"backup-external:GetAgentDownload",
 	];
 	/** IAM actions required for the GetAgentUpgradeSettings API call. */
-	static readonly opGetAgentUpgradeSettings: string[] = [];
+	static readonly opGetAgentUpgradeSettings: string[] = [
+		"backup-external:GetAgentUpgradeSettings",
+	];
 	/** IAM actions required for the GetAppliance API call. */
 	static readonly opGetAppliance: string[] = ["backup-external:GetAppliance"];
 	/** IAM actions required for the GetApplianceSizingRecommendation API call. */
-	static readonly opGetApplianceSizingRecommendation: string[] = [];
+	static readonly opGetApplianceSizingRecommendation: string[] = [
+		"backup-external:GetApplianceSizingRecommendation",
+	];
 	/** IAM actions required for the GetNode API call. */
 	static readonly opGetNode: string[] = ["backup-external:GetNode"];
 	/** IAM actions required for the GetResourceProvider API call. */
@@ -461,7 +465,7 @@ export class BackupExternalOperations {
 	/** IAM actions required for the ListAppliances API call. */
 	static readonly ListAppliances: string[] = ["backup-external:ListAppliances"];
 	/** IAM actions required for the ListDisks API call. */
-	static readonly ListDisks: string[] = [];
+	static readonly ListDisks: string[] = ["backup-external:ListDisks"];
 	/** IAM actions required for the ListNodes API call. */
 	static readonly ListNodes: string[] = ["backup-external:ListNodes"];
 	/** IAM actions required for the ListResourceProviders API call. */
@@ -475,11 +479,17 @@ export class BackupExternalOperations {
 	/** IAM actions required for the ListTags API call. */
 	static readonly ListTags: string[] = ["backup-external:ListTags"];
 	/** IAM actions required for the PutAgentUpgradeSettings API call. */
-	static readonly PutAgentUpgradeSettings: string[] = [];
+	static readonly PutAgentUpgradeSettings: string[] = [
+		"backup-external:PutAgentUpgradeSettings",
+	];
 	/** IAM actions required for the StartResourceProviderAgentUpgrade API call. */
-	static readonly StartResourceProviderAgentUpgrade: string[] = [];
+	static readonly StartResourceProviderAgentUpgrade: string[] = [
+		"backup-external:StartResourceProviderAgentUpgrade",
+	];
 	/** IAM actions required for the StartResourceProviderMigration API call. */
-	static readonly StartResourceProviderMigration: string[] = [];
+	static readonly StartResourceProviderMigration: string[] = [
+		"backup-external:StartResourceProviderMigration",
+	];
 	/** IAM actions required for the StartResourceProviderSync API call. */
 	static readonly StartResourceProviderSync: string[] = [
 		"backup-external:StartResourceProviderSync",

@@ -479,7 +479,6 @@ export class SigninConditions {
 	/** Condition keys applicable to the CreateOAuth2Token action. */
 	static readonly CreateOAuth2TokenConditionKeys: string[] = [
 		"signin:MaxSigninSessionDuration",
-		"signin:PutSignInDurationBlock",
 	];
 	/** Condition keys applicable to the IntrospectOAuth2Token action. */
 	static readonly IntrospectOAuth2TokenConditionKeys: string[] = [
@@ -507,8 +506,6 @@ export class SigninConditions {
 	static readonly O_AUTH_TOKEN_TYPE = "signin:OAuthTokenType";
 	/** Condition key: signin:PrincipalArn (ARN) */
 	static readonly PRINCIPAL_ARN = "signin:PrincipalArn";
-	/** Condition key: signin:PutSignInDurationBlock (Bool) */
-	static readonly PUT_SIGN_IN_DURATION_BLOCK = "signin:PutSignInDurationBlock";
 
 	/**
 	 * Generates a condition block for `signin:MaxSigninSessionDuration`.
@@ -563,14 +560,5 @@ export class SigninConditions {
 	 */
 	static principalARN(value: string): Record<string, Record<string, string>> {
 		return { ArnEquals: { "signin:PrincipalArn": value } };
-	}
-
-	/**
-	 * Generates a condition block for `signin:PutSignInDurationBlock`.
-	 */
-	static putSignInDurationBlock(
-		value: boolean,
-	): Record<string, Record<string, boolean>> {
-		return { Bool: { "signin:PutSignInDurationBlock": value } };
 	}
 }

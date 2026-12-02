@@ -1,0 +1,70 @@
+{
+  "Name": "greenlight",
+  "ServiceName": "Greenlight",
+  "Actions": [
+    {
+      "Name": "AnalyzePolicies",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CheckAction",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "SimulatePolicies",
+      "ActionConditionKeys": [
+        "greenlight:SimulationEventSourceBucket",
+        "greenlight:SimulationResultsBucket"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    }
+  ],
+  "ConditionKeys": [
+    {
+      "Name": "greenlight:SimulationEventSourceBucket",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "greenlight:SimulationResultsBucket",
+      "Types": [
+        "String"
+      ]
+    }
+  ],
+  "Version": "v1.5"
+}

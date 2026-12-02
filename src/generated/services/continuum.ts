@@ -24,12 +24,24 @@ export class ContinuumActions {
 	static readonly CreateEnvironment = "continuum:CreateEnvironment";
 	/** [Write] continuum:CreateIntegration */
 	static readonly CreateIntegration = "continuum:CreateIntegration";
+	/** [Write] continuum:CreatePackageDecision */
+	static readonly CreatePackageDecision = "continuum:CreatePackageDecision";
+	/** [Write] continuum:CreateSupplyChainPolicy */
+	static readonly CreateSupplyChainPolicy = "continuum:CreateSupplyChainPolicy";
+	/** [Write] continuum:CreateSupplyChainPolicyException */
+	static readonly CreateSupplyChainPolicyException =
+		"continuum:CreateSupplyChainPolicyException";
 	/** [Write] continuum:DeleteCollector */
 	static readonly DeleteCollector = "continuum:DeleteCollector";
 	/** [Write] continuum:DeleteEnvironment */
 	static readonly DeleteEnvironment = "continuum:DeleteEnvironment";
 	/** [Write] continuum:DeleteIntegration */
 	static readonly DeleteIntegration = "continuum:DeleteIntegration";
+	/** [Write] continuum:DeleteSupplyChainPolicy */
+	static readonly DeleteSupplyChainPolicy = "continuum:DeleteSupplyChainPolicy";
+	/** [Write] continuum:DeleteSupplyChainPolicyException */
+	static readonly DeleteSupplyChainPolicyException =
+		"continuum:DeleteSupplyChainPolicyException";
 	/** [Write] continuum:DisassociateCollector */
 	static readonly DisassociateCollector = "continuum:DisassociateCollector";
 	/** [Read] continuum:GetCodeFinding */
@@ -49,8 +61,20 @@ export class ContinuumActions {
 	static readonly actionGetEnvironment = "continuum:GetEnvironment";
 	/** [Read] continuum:GetIntegration */
 	static readonly actionGetIntegration = "continuum:GetIntegration";
+	/** [Read] continuum:GetPackageDecision */
+	static readonly actionGetPackageDecision = "continuum:GetPackageDecision";
 	/** [Read] continuum:GetResourcePolicy */
 	static readonly actionGetResourcePolicy = "continuum:GetResourcePolicy";
+	/** [Read] continuum:GetSupplyChainManagedPolicy */
+	static readonly actionGetSupplyChainManagedPolicy =
+		"continuum:GetSupplyChainManagedPolicy";
+	/** [Read] continuum:GetSupplyChainPolicy */
+	static readonly actionGetSupplyChainPolicy = "continuum:GetSupplyChainPolicy";
+	/** [Read] continuum:GetSupplyChainPolicyException */
+	static readonly actionGetSupplyChainPolicyException =
+		"continuum:GetSupplyChainPolicyException";
+	/** [Read] continuum:GetVulnerability */
+	static readonly actionGetVulnerability = "continuum:GetVulnerability";
 	/** [List] continuum:ListAssociatedCollectors */
 	static readonly ListAssociatedCollectors =
 		"continuum:ListAssociatedCollectors";
@@ -67,21 +91,41 @@ export class ContinuumActions {
 	static readonly ListCodeScans = "continuum:ListCodeScans";
 	/** [List] continuum:ListCollectors */
 	static readonly ListCollectors = "continuum:ListCollectors";
+	/** [Read] continuum:ListDecisionEvidence */
+	static readonly ListDecisionEvidence = "continuum:ListDecisionEvidence";
 	/** [List] continuum:ListEnvironments */
 	static readonly ListEnvironments = "continuum:ListEnvironments";
 	/** [List] continuum:ListIntegrations */
 	static readonly ListIntegrations = "continuum:ListIntegrations";
+	/** [Read] continuum:ListPackageDecisions */
+	static readonly ListPackageDecisions = "continuum:ListPackageDecisions";
+	/** [List] continuum:ListSupplyChainPolicies */
+	static readonly ListSupplyChainPolicies = "continuum:ListSupplyChainPolicies";
+	/** [List] continuum:ListSupplyChainPolicyExceptions */
+	static readonly ListSupplyChainPolicyExceptions =
+		"continuum:ListSupplyChainPolicyExceptions";
+	/** [Read] continuum:ListTagsForResource */
+	static readonly ListTagsForResource = "continuum:ListTagsForResource";
 	/** [Write] continuum:PutResourcePolicy */
 	static readonly PutResourcePolicy = "continuum:PutResourcePolicy";
 	/** [Write] continuum:StartIntegrationAuthorization */
 	static readonly StartIntegrationAuthorization =
 		"continuum:StartIntegrationAuthorization";
+	/** [Tagging] continuum:TagResource */
+	static readonly TagResource = "continuum:TagResource";
+	/** [Tagging] continuum:UntagResource */
+	static readonly UntagResource = "continuum:UntagResource";
 	/** [Write] continuum:UpdateCollector */
 	static readonly UpdateCollector = "continuum:UpdateCollector";
 	/** [Write] continuum:UpdateEnvironment */
 	static readonly UpdateEnvironment = "continuum:UpdateEnvironment";
 	/** [Write] continuum:UpdateIntegration */
 	static readonly UpdateIntegration = "continuum:UpdateIntegration";
+	/** [Write] continuum:UpdateSupplyChainPolicy */
+	static readonly UpdateSupplyChainPolicy = "continuum:UpdateSupplyChainPolicy";
+	/** [Write] continuum:UpdateSupplyChainPolicyException */
+	static readonly UpdateSupplyChainPolicyException =
+		"continuum:UpdateSupplyChainPolicyException";
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
@@ -93,7 +137,15 @@ export class ContinuumActions {
 		ContinuumActions.actionGetCollectorDataAccessAuthorization,
 		ContinuumActions.actionGetEnvironment,
 		ContinuumActions.actionGetIntegration,
+		ContinuumActions.actionGetPackageDecision,
 		ContinuumActions.actionGetResourcePolicy,
+		ContinuumActions.actionGetSupplyChainManagedPolicy,
+		ContinuumActions.actionGetSupplyChainPolicy,
+		ContinuumActions.actionGetSupplyChainPolicyException,
+		ContinuumActions.actionGetVulnerability,
+		ContinuumActions.ListDecisionEvidence,
+		ContinuumActions.ListPackageDecisions,
+		ContinuumActions.ListTagsForResource,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
@@ -103,15 +155,22 @@ export class ContinuumActions {
 		ContinuumActions.CreateCollector,
 		ContinuumActions.CreateEnvironment,
 		ContinuumActions.CreateIntegration,
+		ContinuumActions.CreatePackageDecision,
+		ContinuumActions.CreateSupplyChainPolicy,
+		ContinuumActions.CreateSupplyChainPolicyException,
 		ContinuumActions.DeleteCollector,
 		ContinuumActions.DeleteEnvironment,
 		ContinuumActions.DeleteIntegration,
+		ContinuumActions.DeleteSupplyChainPolicy,
+		ContinuumActions.DeleteSupplyChainPolicyException,
 		ContinuumActions.DisassociateCollector,
 		ContinuumActions.PutResourcePolicy,
 		ContinuumActions.StartIntegrationAuthorization,
 		ContinuumActions.UpdateCollector,
 		ContinuumActions.UpdateEnvironment,
 		ContinuumActions.UpdateIntegration,
+		ContinuumActions.UpdateSupplyChainPolicy,
+		ContinuumActions.UpdateSupplyChainPolicyException,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
@@ -124,11 +183,16 @@ export class ContinuumActions {
 		ContinuumActions.ListCollectors,
 		ContinuumActions.ListEnvironments,
 		ContinuumActions.ListIntegrations,
+		ContinuumActions.ListSupplyChainPolicies,
+		ContinuumActions.ListSupplyChainPolicyExceptions,
 	];
 	/** All permission-management-level actions. */
 	static readonly AllPermissionManagementActions: string[] = [];
 	/** All tagging-level actions. */
-	static readonly AllTaggingActions: string[] = [];
+	static readonly AllTaggingActions: string[] = [
+		ContinuumActions.TagResource,
+		ContinuumActions.UntagResource,
+	];
 }
 
 /**
@@ -311,6 +375,90 @@ export interface ContinuumIntegrationsArnComponents {
 	readonly integrationId: string;
 }
 
+/**
+ * Properties for building a supply-chain-managed-policy ARN.
+ */
+export interface ContinuumSupplyChainManagedPolicyArnProps {
+	/** The ManagedPolicyId component of the ARN. */
+	readonly managedPolicyId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a supply-chain-managed-policy ARN.
+ */
+export interface ContinuumSupplyChainManagedPolicyArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ManagedPolicyId component. */
+	readonly managedPolicyId: string;
+}
+
+/**
+ * Properties for building a supply-chain-policy ARN.
+ */
+export interface ContinuumSupplyChainPolicyArnProps {
+	/** The PolicyId component of the ARN. */
+	readonly policyId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a supply-chain-policy ARN.
+ */
+export interface ContinuumSupplyChainPolicyArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The PolicyId component. */
+	readonly policyId: string;
+}
+
+/**
+ * Properties for building a supply-chain-policy-exception ARN.
+ */
+export interface ContinuumSupplyChainPolicyExceptionArnProps {
+	/** The PolicyExceptionId component of the ARN. */
+	readonly policyExceptionId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a supply-chain-policy-exception ARN.
+ */
+export interface ContinuumSupplyChainPolicyExceptionArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The PolicyExceptionId component. */
+	readonly policyExceptionId: string;
+}
+
 const CodeFindingsArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):environments\/(?<environmentId>[^:/?]+)\/code-findings\/(?<findingId>[^:/?]+)$/;
 const CodeIssuesArnRegex =
@@ -323,6 +471,12 @@ const EnvironmentsArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):environments\/(?<environmentId>[^:/?]+)$/;
 const IntegrationsArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):integrations\/(?<integrationId>[^:/?]+)$/;
+const SupplyChainManagedPolicyArnRegex =
+	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):supply-chain-managed-policy\/(?<managedPolicyId>[^:/?]+)$/;
+const SupplyChainPolicyArnRegex =
+	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):supply-chain-policy\/(?<policyId>[^:/?]+)$/;
+const SupplyChainPolicyExceptionArnRegex =
+	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):supply-chain-policy-exception\/(?<policyExceptionId>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for continuum resources.
@@ -516,6 +670,109 @@ export class ContinuumResources {
 			integrationId: match.groups!.integrationId,
 		};
 	}
+
+	/**
+	 * Builds an ARN for the supply-chain-managed-policy resource.
+	 */
+	static supplyChainManagedPolicy(
+		props: ContinuumSupplyChainManagedPolicyArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:continuum:${props.region ?? "*"}:${props.account ?? "*"}:supply-chain-managed-policy/${props.managedPolicyId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the supply-chain-managed-policy resource.
+	 */
+	static isValidSupplyChainManagedPolicyArn(arn: string): boolean {
+		return SupplyChainManagedPolicyArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a supply-chain-managed-policy ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseSupplyChainManagedPolicyArn(
+		arn: string,
+	): ContinuumSupplyChainManagedPolicyArnComponents {
+		const match = SupplyChainManagedPolicyArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid supply-chain-managed-policy ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			managedPolicyId: match.groups!.managedPolicyId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the supply-chain-policy resource.
+	 */
+	static supplyChainPolicy(props: ContinuumSupplyChainPolicyArnProps): string {
+		return `arn:${props.partition ?? "aws"}:continuum:${props.region ?? "*"}:${props.account ?? "*"}:supply-chain-policy/${props.policyId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the supply-chain-policy resource.
+	 */
+	static isValidSupplyChainPolicyArn(arn: string): boolean {
+		return SupplyChainPolicyArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a supply-chain-policy ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseSupplyChainPolicyArn(
+		arn: string,
+	): ContinuumSupplyChainPolicyArnComponents {
+		const match = SupplyChainPolicyArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid supply-chain-policy ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			policyId: match.groups!.policyId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the supply-chain-policy-exception resource.
+	 */
+	static supplyChainPolicyException(
+		props: ContinuumSupplyChainPolicyExceptionArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:continuum:${props.region ?? "*"}:${props.account ?? "*"}:supply-chain-policy-exception/${props.policyExceptionId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the supply-chain-policy-exception resource.
+	 */
+	static isValidSupplyChainPolicyExceptionArn(arn: string): boolean {
+		return SupplyChainPolicyExceptionArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a supply-chain-policy-exception ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseSupplyChainPolicyExceptionArn(
+		arn: string,
+	): ContinuumSupplyChainPolicyExceptionArnComponents {
+		const match = SupplyChainPolicyExceptionArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid supply-chain-policy-exception ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			policyExceptionId: match.groups!.policyExceptionId,
+		};
+	}
 }
 
 /**
@@ -545,6 +802,17 @@ export class ContinuumOperations {
 	static readonly CreateIntegration: string[] = [
 		"continuum:CreateIntegration",
 		"iam:PassRole",
+		"continuum:TagResource",
+	];
+	/** IAM actions required for the CreatePackageDecision API call. */
+	static readonly CreatePackageDecision: string[] = [];
+	/** IAM actions required for the CreateSupplyChainPolicy API call. */
+	static readonly CreateSupplyChainPolicy: string[] = [
+		"continuum:CreateSupplyChainPolicy",
+	];
+	/** IAM actions required for the CreateSupplyChainPolicyException API call. */
+	static readonly CreateSupplyChainPolicyException: string[] = [
+		"continuum:CreateSupplyChainPolicyException",
 	];
 	/** IAM actions required for the DeleteCollector API call. */
 	static readonly DeleteCollector: string[] = ["continuum:DeleteCollector"];
@@ -552,6 +820,14 @@ export class ContinuumOperations {
 	static readonly DeleteEnvironment: string[] = ["continuum:DeleteEnvironment"];
 	/** IAM actions required for the DeleteIntegration API call. */
 	static readonly DeleteIntegration: string[] = ["continuum:DeleteIntegration"];
+	/** IAM actions required for the DeleteSupplyChainPolicy API call. */
+	static readonly DeleteSupplyChainPolicy: string[] = [
+		"continuum:DeleteSupplyChainPolicy",
+	];
+	/** IAM actions required for the DeleteSupplyChainPolicyException API call. */
+	static readonly DeleteSupplyChainPolicyException: string[] = [
+		"continuum:DeleteSupplyChainPolicyException",
+	];
 	/** IAM actions required for the DisassociateCollector API call. */
 	static readonly DisassociateCollector: string[] = [
 		"continuum:DisassociateCollector",
@@ -576,10 +852,26 @@ export class ContinuumOperations {
 	static readonly opGetEnvironment: string[] = ["continuum:GetEnvironment"];
 	/** IAM actions required for the GetIntegration API call. */
 	static readonly opGetIntegration: string[] = ["continuum:GetIntegration"];
+	/** IAM actions required for the GetPackageDecision API call. */
+	static readonly opGetPackageDecision: string[] = [];
 	/** IAM actions required for the GetResourcePolicy API call. */
 	static readonly opGetResourcePolicy: string[] = [
 		"continuum:GetResourcePolicy",
 	];
+	/** IAM actions required for the GetSupplyChainManagedPolicy API call. */
+	static readonly opGetSupplyChainManagedPolicy: string[] = [
+		"continuum:GetSupplyChainManagedPolicy",
+	];
+	/** IAM actions required for the GetSupplyChainPolicy API call. */
+	static readonly opGetSupplyChainPolicy: string[] = [
+		"continuum:GetSupplyChainPolicy",
+	];
+	/** IAM actions required for the GetSupplyChainPolicyException API call. */
+	static readonly opGetSupplyChainPolicyException: string[] = [
+		"continuum:GetSupplyChainPolicyException",
+	];
+	/** IAM actions required for the GetVulnerability API call. */
+	static readonly opGetVulnerability: string[] = [];
 	/** IAM actions required for the ListAssociatedCollectors API call. */
 	static readonly ListAssociatedCollectors: string[] = [
 		"continuum:ListAssociatedCollectors",
@@ -600,16 +892,36 @@ export class ContinuumOperations {
 	static readonly ListCodeScans: string[] = ["continuum:ListCodeScans"];
 	/** IAM actions required for the ListCollectors API call. */
 	static readonly ListCollectors: string[] = ["continuum:ListCollectors"];
+	/** IAM actions required for the ListDecisionEvidence API call. */
+	static readonly ListDecisionEvidence: string[] = [];
 	/** IAM actions required for the ListEnvironments API call. */
 	static readonly ListEnvironments: string[] = ["continuum:ListEnvironments"];
 	/** IAM actions required for the ListIntegrations API call. */
 	static readonly ListIntegrations: string[] = ["continuum:ListIntegrations"];
+	/** IAM actions required for the ListPackageDecisions API call. */
+	static readonly ListPackageDecisions: string[] = [];
+	/** IAM actions required for the ListSupplyChainPolicies API call. */
+	static readonly ListSupplyChainPolicies: string[] = [
+		"continuum:ListSupplyChainPolicies",
+	];
+	/** IAM actions required for the ListSupplyChainPolicyExceptions API call. */
+	static readonly ListSupplyChainPolicyExceptions: string[] = [
+		"continuum:ListSupplyChainPolicyExceptions",
+	];
+	/** IAM actions required for the ListTagsForResource API call. */
+	static readonly ListTagsForResource: string[] = [
+		"continuum:ListTagsForResource",
+	];
 	/** IAM actions required for the PutResourcePolicy API call. */
 	static readonly PutResourcePolicy: string[] = ["continuum:PutResourcePolicy"];
 	/** IAM actions required for the StartIntegrationAuthorization API call. */
 	static readonly StartIntegrationAuthorization: string[] = [
 		"continuum:StartIntegrationAuthorization",
 	];
+	/** IAM actions required for the TagResource API call. */
+	static readonly TagResource: string[] = ["continuum:TagResource"];
+	/** IAM actions required for the UntagResource API call. */
+	static readonly UntagResource: string[] = ["continuum:UntagResource"];
 	/** IAM actions required for the UpdateCollector API call. */
 	static readonly UpdateCollector: string[] = [
 		"iam:PassRole",
@@ -624,6 +936,14 @@ export class ContinuumOperations {
 	static readonly UpdateIntegration: string[] = [
 		"iam:PassRole",
 		"continuum:UpdateIntegration",
+	];
+	/** IAM actions required for the UpdateSupplyChainPolicy API call. */
+	static readonly UpdateSupplyChainPolicy: string[] = [
+		"continuum:UpdateSupplyChainPolicy",
+	];
+	/** IAM actions required for the UpdateSupplyChainPolicyException API call. */
+	static readonly UpdateSupplyChainPolicyException: string[] = [
+		"continuum:UpdateSupplyChainPolicyException",
 	];
 }
 
@@ -643,6 +963,16 @@ export class ContinuumConditions {
 	static readonly CreateIntegrationConditionKeys: string[] = [
 		"continuum:S3BucketName",
 	];
+	/** Condition keys applicable to the CreateSupplyChainPolicy action. */
+	static readonly CreateSupplyChainPolicyConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateSupplyChainPolicyException action. */
+	static readonly CreateSupplyChainPolicyExceptionConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the DisassociateCollector action. */
 	static readonly DisassociateCollectorConditionKeys: string[] = [
 		"continuum:CollectorArn",
@@ -650,11 +980,24 @@ export class ContinuumConditions {
 	/** Condition keys applicable to the GetCollectorDataAccessAuthorization action. */
 	static readonly actionGetCollectorDataAccessAuthorizationConditionKeys: string[] =
 		["continuum:EnvironmentArn"];
+	/** Condition keys applicable to the TagResource action. */
+	static readonly TagResourceConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the UntagResource action. */
+	static readonly UntagResourceConditionKeys: string[] = ["aws:TagKeys"];
 	/** Condition keys applicable to the UpdateEnvironment action. */
 	static readonly UpdateEnvironmentConditionKeys: string[] = [
 		"continuum:RepositoryName",
 	];
 
+	/** Condition key: aws:RequestTag/${TagKey} (String) */
+	static readonly AWS_REQUEST_TAG = "aws:RequestTag/${TagKey}";
+	/** Condition key: aws:ResourceTag/${TagKey} (String) */
+	static readonly AWS_RESOURCE_TAG = "aws:ResourceTag/${TagKey}";
+	/** Condition key: aws:TagKeys (ArrayOfString) */
+	static readonly AWS_TAG_KEYS = "aws:TagKeys";
 	/** Condition key: continuum:CollectorArn (ArrayOfARN) */
 	static readonly COLLECTOR_ARN = "continuum:CollectorArn";
 	/** Condition key: continuum:EnvironmentArn (ARN) */
@@ -663,6 +1006,27 @@ export class ContinuumConditions {
 	static readonly REPOSITORY_NAME = "continuum:RepositoryName";
 	/** Condition key: continuum:S3BucketName (String) */
 	static readonly S3_BUCKET_NAME = "continuum:S3BucketName";
+
+	/**
+	 * Generates a condition block for `aws:RequestTag/${TagKey}`.
+	 */
+	static requestTag(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "aws:RequestTag/${TagKey}": value } };
+	}
+
+	/**
+	 * Generates a condition block for `aws:ResourceTag/${TagKey}`.
+	 */
+	static resourceTag(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "aws:ResourceTag/${TagKey}": value } };
+	}
+
+	/**
+	 * Generates a condition block for `aws:TagKeys`.
+	 */
+	static tagKeys(values: string[]): Record<string, Record<string, string[]>> {
+		return { "ForAllValues:StringEquals": { "aws:TagKeys": values } };
+	}
 
 	/**
 	 * Generates a condition block for `continuum:CollectorArn`.

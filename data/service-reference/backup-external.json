@@ -21,6 +21,7 @@
       "Name": "AssociateDisk",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -229,6 +230,7 @@
       "Name": "GetAgentUpgradeSettings",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -270,6 +272,7 @@
       "Name": "GetApplianceSizingRecommendation",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -367,6 +370,7 @@
       "Name": "ListDisks",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -473,6 +477,7 @@
       "Name": "PutAgentUpgradeSettings",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -528,6 +533,7 @@
       "Name": "StartResourceProviderAgentUpgrade",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -548,6 +554,7 @@
       "Name": "StartResourceProviderMigration",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -783,6 +790,12 @@
   "Operations": [
     {
       "Name": "AssociateDisk",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateDisk",
+          "Service": "backup-external"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup-external",
@@ -938,6 +951,12 @@
     },
     {
       "Name": "GetAgentUpgradeSettings",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAgentUpgradeSettings",
+          "Service": "backup-external"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup-external",
@@ -964,6 +983,12 @@
     },
     {
       "Name": "GetApplianceSizingRecommendation",
+      "AuthorizedActions": [
+        {
+          "Name": "GetApplianceSizingRecommendation",
+          "Service": "backup-external"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup-external",
@@ -1038,6 +1063,12 @@
     },
     {
       "Name": "ListDisks",
+      "AuthorizedActions": [
+        {
+          "Name": "ListDisks",
+          "Service": "backup-external"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup-external",
@@ -1112,6 +1143,12 @@
     },
     {
       "Name": "PutAgentUpgradeSettings",
+      "AuthorizedActions": [
+        {
+          "Name": "PutAgentUpgradeSettings",
+          "Service": "backup-external"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup-external",
@@ -1122,6 +1159,12 @@
     },
     {
       "Name": "StartResourceProviderAgentUpgrade",
+      "AuthorizedActions": [
+        {
+          "Name": "StartResourceProviderAgentUpgrade",
+          "Service": "backup-external"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup-external",
@@ -1132,6 +1175,12 @@
     },
     {
       "Name": "StartResourceProviderMigration",
+      "AuthorizedActions": [
+        {
+          "Name": "StartResourceProviderMigration",
+          "Service": "backup-external"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup-external",

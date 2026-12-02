@@ -1290,6 +1290,7 @@ new drs.DRSActions()
 | <code><a href="#@cdk_utils/iam.drs.DRSActions.property.NotifyReplicationServerAuthenticationForDrs">NotifyReplicationServerAuthenticationForDrs</a></code> | <code>string</code> | [Write] drs:NotifyReplicationServerAuthenticationForDrs. |
 | <code><a href="#@cdk_utils/iam.drs.DRSActions.property.NotifyVolumeEventForDrs">NotifyVolumeEventForDrs</a></code> | <code>string</code> | [Write] drs:NotifyVolumeEventForDrs. |
 | <code><a href="#@cdk_utils/iam.drs.DRSActions.property.PutLaunchAction">PutLaunchAction</a></code> | <code>string</code> | [Write] drs:PutLaunchAction. |
+| <code><a href="#@cdk_utils/iam.drs.DRSActions.property.RebindSourceServer">RebindSourceServer</a></code> | <code>string</code> | [Write] drs:RebindSourceServer. |
 | <code><a href="#@cdk_utils/iam.drs.DRSActions.property.ReorderRecoveryPlanSteps">ReorderRecoveryPlanSteps</a></code> | <code>string</code> | [Write] drs:ReorderRecoveryPlanSteps. |
 | <code><a href="#@cdk_utils/iam.drs.DRSActions.property.RetryDataReplication">RetryDataReplication</a></code> | <code>string</code> | [Write] drs:RetryDataReplication. |
 | <code><a href="#@cdk_utils/iam.drs.DRSActions.property.RetryRecoveryPlanExecutionStep">RetryRecoveryPlanExecutionStep</a></code> | <code>string</code> | [Write] drs:RetryRecoveryPlanExecutionStep. |
@@ -2253,6 +2254,18 @@ public readonly PutLaunchAction: string;
 - *Type:* string
 
 [Write] drs:PutLaunchAction.
+
+---
+
+##### `RebindSourceServer`<sup>Required</sup> <a name="RebindSourceServer" id="@cdk_utils/iam.drs.DRSActions.property.RebindSourceServer"></a>
+
+```typescript
+public readonly RebindSourceServer: string;
+```
+
+- *Type:* string
+
+[Write] drs:RebindSourceServer.
 
 ---
 
