@@ -398,6 +398,270 @@ export class AssuranceResources {
 }
 
 /**
+ * API operation to required IAM actions mapping for assurance.
+ */
+export class AssuranceOperations {
+	/** IAM actions required for the AcceptInvitation API call. */
+	static readonly AcceptInvitation: string[] = [
+		"assurance:AcceptInvitation",
+		"iam:PassRole",
+	];
+	/** IAM actions required for the AssignPermissionSet API call. */
+	static readonly AssignPermissionSet: string[] = [
+		"assurance:AssignPermissionSet",
+	];
+	/** IAM actions required for the BatchGetComment API call. */
+	static readonly BatchGetComment: string[] = ["assurance:BatchGetComment"];
+	/** IAM actions required for the BatchGetControl API call. */
+	static readonly BatchGetControl: string[] = ["assurance:BatchGetControl"];
+	/** IAM actions required for the BatchGetTask API call. */
+	static readonly BatchGetTask: string[] = ["assurance:BatchGetTask"];
+	/** IAM actions required for the Chat API call. */
+	static readonly Chat: string[] = ["assurance:Chat"];
+	/** IAM actions required for the CreateComment API call. */
+	static readonly CreateComment: string[] = ["assurance:CreateComment"];
+	/** IAM actions required for the CreateControl API call. */
+	static readonly CreateControl: string[] = ["assurance:CreateControl"];
+	/** IAM actions required for the CreateControlGroup API call. */
+	static readonly CreateControlGroup: string[] = [
+		"assurance:CreateControlGroup",
+	];
+	/** IAM actions required for the CreateEnvironment API call. */
+	static readonly CreateEnvironment: string[] = [
+		"assurance:CreateEnvironment",
+		"iam:PassRole",
+		"assurance:TagResource",
+	];
+	/** IAM actions required for the CreateEnvironmentConnection API call. */
+	static readonly CreateEnvironmentConnection: string[] = [
+		"assurance:CreateEnvironmentConnection",
+	];
+	/** IAM actions required for the CreateFramework API call. */
+	static readonly CreateFramework: string[] = ["assurance:CreateFramework"];
+	/** IAM actions required for the CreateInvitation API call. */
+	static readonly CreateInvitation: string[] = ["assurance:CreateInvitation"];
+	/** IAM actions required for the CreatePermissionSet API call. */
+	static readonly CreatePermissionSet: string[] = [
+		"assurance:CreatePermissionSet",
+	];
+	/** IAM actions required for the CreateProject API call. */
+	static readonly CreateProject: string[] = ["assurance:CreateProject"];
+	/** IAM actions required for the DeleteComment API call. */
+	static readonly DeleteComment: string[] = ["assurance:DeleteComment"];
+	/** IAM actions required for the DeleteControl API call. */
+	static readonly DeleteControl: string[] = ["assurance:DeleteControl"];
+	/** IAM actions required for the DeleteControlGroup API call. */
+	static readonly DeleteControlGroup: string[] = [
+		"assurance:DeleteControlGroup",
+	];
+	/** IAM actions required for the DeleteEnvironment API call. */
+	static readonly DeleteEnvironment: string[] = ["assurance:DeleteEnvironment"];
+	/** IAM actions required for the DeleteEnvironmentConnection API call. */
+	static readonly DeleteEnvironmentConnection: string[] = [
+		"assurance:DeleteEnvironmentConnection",
+	];
+	/** IAM actions required for the DeleteEvidence API call. */
+	static readonly DeleteEvidence: string[] = ["assurance:DeleteEvidence"];
+	/** IAM actions required for the DeleteFramework API call. */
+	static readonly DeleteFramework: string[] = ["assurance:DeleteFramework"];
+	/** IAM actions required for the DeleteInvitation API call. */
+	static readonly DeleteInvitation: string[] = ["assurance:DeleteInvitation"];
+	/** IAM actions required for the DeletePermissionSet API call. */
+	static readonly DeletePermissionSet: string[] = [
+		"assurance:DeletePermissionSet",
+	];
+	/** IAM actions required for the DeleteProject API call. */
+	static readonly DeleteProject: string[] = ["assurance:DeleteProject"];
+	/** IAM actions required for the DeregisterOrganizationDelegatedAdmin API call. */
+	static readonly DeregisterOrganizationDelegatedAdmin: string[] = [
+		"assurance:DeregisterOrganizationDelegatedAdmin",
+	];
+	/** IAM actions required for the DisableFramework API call. */
+	static readonly DisableFramework: string[] = ["assurance:DisableFramework"];
+	/** IAM actions required for the EnableFramework API call. */
+	static readonly EnableFramework: string[] = ["assurance:EnableFramework"];
+	/** IAM actions required for the GetAnnotation API call. */
+	static readonly opGetAnnotation: string[] = ["assurance:GetAnnotation"];
+	/** IAM actions required for the GetAssessment API call. */
+	static readonly opGetAssessment: string[] = ["assurance:GetAssessment"];
+	/** IAM actions required for the GetAssessmentReportContent API call. */
+	static readonly opGetAssessmentReportContent: string[] = [
+		"assurance:GetAssessmentReportContent",
+	];
+	/** IAM actions required for the GetAssessmentReportExport API call. */
+	static readonly opGetAssessmentReportExport: string[] = [
+		"assurance:GetAssessmentReportExport",
+	];
+	/** IAM actions required for the GetChatMessages API call. */
+	static readonly opGetChatMessages: string[] = ["assurance:GetChatMessages"];
+	/** IAM actions required for the GetComment API call. */
+	static readonly opGetComment: string[] = ["assurance:GetComment"];
+	/** IAM actions required for the GetControl API call. */
+	static readonly opGetControl: string[] = ["assurance:GetControl"];
+	/** IAM actions required for the GetControlGroup API call. */
+	static readonly opGetControlGroup: string[] = ["assurance:GetControlGroup"];
+	/** IAM actions required for the GetControlStatus API call. */
+	static readonly opGetControlStatus: string[] = ["assurance:GetControlStatus"];
+	/** IAM actions required for the GetEnvironment API call. */
+	static readonly opGetEnvironment: string[] = ["assurance:GetEnvironment"];
+	/** IAM actions required for the GetEvidence API call. */
+	static readonly opGetEvidence: string[] = ["assurance:GetEvidence"];
+	/** IAM actions required for the GetEvidenceContent API call. */
+	static readonly opGetEvidenceContent: string[] = [
+		"assurance:GetEvidenceContent",
+	];
+	/** IAM actions required for the GetFramework API call. */
+	static readonly opGetFramework: string[] = ["assurance:GetFramework"];
+	/** IAM actions required for the GetInvitation API call. */
+	static readonly opGetInvitation: string[] = ["assurance:GetInvitation"];
+	/** IAM actions required for the GetPermissionSet API call. */
+	static readonly opGetPermissionSet: string[] = ["assurance:GetPermissionSet"];
+	/** IAM actions required for the GetProject API call. */
+	static readonly opGetProject: string[] = ["assurance:GetProject"];
+	/** IAM actions required for the GetResourceActivitiesQueryResults API call. */
+	static readonly opGetResourceActivitiesQueryResults: string[] = [
+		"assurance:GetResourceActivitiesQueryResults",
+	];
+	/** IAM actions required for the GetTask API call. */
+	static readonly opGetTask: string[] = ["assurance:GetTask"];
+	/** IAM actions required for the ListAssessmentAnnotations API call. */
+	static readonly ListAssessmentAnnotations: string[] = [
+		"assurance:ListAssessmentAnnotations",
+	];
+	/** IAM actions required for the ListAssessmentJournalRecords API call. */
+	static readonly ListAssessmentJournalRecords: string[] = [
+		"assurance:ListAssessmentJournalRecords",
+	];
+	/** IAM actions required for the ListAssessmentOutcomes API call. */
+	static readonly ListAssessmentOutcomes: string[] = [
+		"assurance:ListAssessmentOutcomes",
+	];
+	/** IAM actions required for the ListAssessments API call. */
+	static readonly ListAssessments: string[] = ["assurance:ListAssessments"];
+	/** IAM actions required for the ListChatSessions API call. */
+	static readonly ListChatSessions: string[] = ["assurance:ListChatSessions"];
+	/** IAM actions required for the ListComments API call. */
+	static readonly ListComments: string[] = ["assurance:ListComments"];
+	/** IAM actions required for the ListConnectionItems API call. */
+	static readonly ListConnectionItems: string[] = [
+		"assurance:ListConnectionItems",
+	];
+	/** IAM actions required for the ListControlGroups API call. */
+	static readonly ListControlGroups: string[] = ["assurance:ListControlGroups"];
+	/** IAM actions required for the ListControlResources API call. */
+	static readonly ListControlResources: string[] = [
+		"assurance:ListControlResources",
+	];
+	/** IAM actions required for the ListControls API call. */
+	static readonly ListControls: string[] = ["assurance:ListControls"];
+	/** IAM actions required for the ListDiscoveredResources API call. */
+	static readonly ListDiscoveredResources: string[] = [
+		"assurance:ListDiscoveredResources",
+	];
+	/** IAM actions required for the ListEnabledFrameworks API call. */
+	static readonly ListEnabledFrameworks: string[] = [
+		"assurance:ListEnabledFrameworks",
+	];
+	/** IAM actions required for the ListEnvironmentConnections API call. */
+	static readonly ListEnvironmentConnections: string[] = [
+		"assurance:ListEnvironmentConnections",
+	];
+	/** IAM actions required for the ListEnvironments API call. */
+	static readonly ListEnvironments: string[] = ["assurance:ListEnvironments"];
+	/** IAM actions required for the ListEvidence API call. */
+	static readonly ListEvidence: string[] = ["assurance:ListEvidence"];
+	/** IAM actions required for the ListEvidenceAnnotations API call. */
+	static readonly ListEvidenceAnnotations: string[] = [
+		"assurance:ListEvidenceAnnotations",
+	];
+	/** IAM actions required for the ListFrameworks API call. */
+	static readonly ListFrameworks: string[] = ["assurance:ListFrameworks"];
+	/** IAM actions required for the ListInboundInvitations API call. */
+	static readonly ListInboundInvitations: string[] = [
+		"assurance:ListInboundInvitations",
+	];
+	/** IAM actions required for the ListOutboundInvitations API call. */
+	static readonly ListOutboundInvitations: string[] = [
+		"assurance:ListOutboundInvitations",
+	];
+	/** IAM actions required for the ListPermissionSetAssignments API call. */
+	static readonly ListPermissionSetAssignments: string[] = [
+		"assurance:ListPermissionSetAssignments",
+	];
+	/** IAM actions required for the ListPermissionSets API call. */
+	static readonly ListPermissionSets: string[] = [
+		"assurance:ListPermissionSets",
+	];
+	/** IAM actions required for the ListProjects API call. */
+	static readonly ListProjects: string[] = ["assurance:ListProjects"];
+	/** IAM actions required for the ListTagsForResource API call. */
+	static readonly ListTagsForResource: string[] = [
+		"assurance:ListTagsForResource",
+	];
+	/** IAM actions required for the ListTaskHistory API call. */
+	static readonly ListTaskHistory: string[] = ["assurance:ListTaskHistory"];
+	/** IAM actions required for the ListTasks API call. */
+	static readonly ListTasks: string[] = ["assurance:ListTasks"];
+	/** IAM actions required for the PublishFramework API call. */
+	static readonly PublishFramework: string[] = ["assurance:PublishFramework"];
+	/** IAM actions required for the PutControlStatusOverride API call. */
+	static readonly PutControlStatusOverride: string[] = [
+		"assurance:PutControlStatusOverride",
+	];
+	/** IAM actions required for the PutEvidence API call. */
+	static readonly PutEvidence: string[] = ["assurance:PutEvidence"];
+	/** IAM actions required for the RegisterOrganizationDelegatedAdmin API call. */
+	static readonly RegisterOrganizationDelegatedAdmin: string[] = [
+		"assurance:RegisterOrganizationDelegatedAdmin",
+	];
+	/** IAM actions required for the RejectInvitation API call. */
+	static readonly RejectInvitation: string[] = ["assurance:RejectInvitation"];
+	/** IAM actions required for the RevokePermissionSet API call. */
+	static readonly RevokePermissionSet: string[] = [
+		"assurance:RevokePermissionSet",
+	];
+	/** IAM actions required for the StartAssessment API call. */
+	static readonly StartAssessment: string[] = ["assurance:StartAssessment"];
+	/** IAM actions required for the StartAssessmentReportExport API call. */
+	static readonly StartAssessmentReportExport: string[] = [
+		"assurance:StartAssessmentReportExport",
+	];
+	/** IAM actions required for the StartResourceActivitiesQuery API call. */
+	static readonly StartResourceActivitiesQuery: string[] = [
+		"assurance:StartResourceActivitiesQuery",
+	];
+	/** IAM actions required for the TagResource API call. */
+	static readonly TagResource: string[] = ["assurance:TagResource"];
+	/** IAM actions required for the UntagResource API call. */
+	static readonly UntagResource: string[] = ["assurance:UntagResource"];
+	/** IAM actions required for the UpdateComment API call. */
+	static readonly UpdateComment: string[] = ["assurance:UpdateComment"];
+	/** IAM actions required for the UpdateControl API call. */
+	static readonly UpdateControl: string[] = ["assurance:UpdateControl"];
+	/** IAM actions required for the UpdateControlGroup API call. */
+	static readonly UpdateControlGroup: string[] = [
+		"assurance:UpdateControlGroup",
+	];
+	/** IAM actions required for the UpdateEnvironment API call. */
+	static readonly UpdateEnvironment: string[] = [
+		"iam:PassRole",
+		"assurance:UpdateEnvironment",
+	];
+	/** IAM actions required for the UpdateEvidence API call. */
+	static readonly UpdateEvidence: string[] = ["assurance:UpdateEvidence"];
+	/** IAM actions required for the UpdateFramework API call. */
+	static readonly UpdateFramework: string[] = ["assurance:UpdateFramework"];
+	/** IAM actions required for the UpdatePermissionSet API call. */
+	static readonly UpdatePermissionSet: string[] = [
+		"assurance:UpdatePermissionSet",
+	];
+	/** IAM actions required for the UpdateProject API call. */
+	static readonly UpdateProject: string[] = ["assurance:UpdateProject"];
+	/** IAM actions required for the UpdateTask API call. */
+	static readonly UpdateTask: string[] = ["assurance:UpdateTask"];
+}
+
+/**
  * Condition key constants and builders for assurance.
  */
 export class AssuranceConditions {

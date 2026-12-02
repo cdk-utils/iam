@@ -12355,6 +12355,8 @@ export class EC2Operations {
 	static readonly ExportVerifiedAccessInstanceClientConfiguration: string[] = [
 		"ec2:ExportVerifiedAccessInstanceClientConfiguration",
 	];
+	/** IAM actions required for the FailoverVolumes API call. */
+	static readonly FailoverVolumes: string[] = [];
 	/** IAM actions required for the GetActiveVpnTunnelStatus API call. */
 	static readonly opGetActiveVpnTunnelStatus: string[] = [
 		"ec2:GetActiveVpnTunnelStatus",

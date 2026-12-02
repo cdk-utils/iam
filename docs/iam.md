@@ -65,6 +65,11 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionGetSSHPublicKey">actionGetSSHPublicKey</a></code> | <code>string</code> | [Read] iam:GetSSHPublicKey. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionGetUser">actionGetUser</a></code> | <code>string</code> | [Read] iam:GetUser. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionGetUserPolicy">actionGetUserPolicy</a></code> | <code>string</code> | [Read] iam:GetUserPolicy. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityProvider">actionGetWorkloadIdentityProvider</a></code> | <code>string</code> | [Read] iam:GetWorkloadIdentityProvider. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityProviderDeletionStatus">actionGetWorkloadIdentityProviderDeletionStatus</a></code> | <code>string</code> | [Read] iam:GetWorkloadIdentityProviderDeletionStatus. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityProviderResourcePolicy">actionGetWorkloadIdentityProviderResourcePolicy</a></code> | <code>string</code> | [Read] iam:GetWorkloadIdentityProviderResourcePolicy. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityTemplate">actionGetWorkloadIdentityTemplate</a></code> | <code>string</code> | [Read] iam:GetWorkloadIdentityTemplate. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityTemplateAttestationPolicy">actionGetWorkloadIdentityTemplateAttestationPolicy</a></code> | <code>string</code> | [Read] iam:GetWorkloadIdentityTemplateAttestationPolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionSetDefaultPolicyVersion">actionSetDefaultPolicyVersion</a></code> | <code>string</code> | [PermissionManagement] iam:SetDefaultPolicyVersion. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionSetSecurityTokenServicePreferences">actionSetSecurityTokenServicePreferences</a></code> | <code>string</code> | [Write] iam:SetSecurityTokenServicePreferences. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.actionSetSTSRegionalEndpointStatus">actionSetSTSRegionalEndpointStatus</a></code> | <code>string</code> | [Write] iam:SetSTSRegionalEndpointStatus. |
@@ -77,6 +82,7 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.AssociateDelegationRequest">AssociateDelegationRequest</a></code> | <code>string</code> | [Write] iam:AssociateDelegationRequest. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.AssociateWorkloadIdentityTemplate">AssociateWorkloadIdentityTemplate</a></code> | <code>string</code> | [Write] iam:AssociateWorkloadIdentityTemplate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.AttachGroupPolicy">AttachGroupPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:AttachGroupPolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.AttachRolePolicy">AttachRolePolicy</a></code> | <code>string</code> | [PermissionManagement] iam:AttachRolePolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.AttachUserPolicy">AttachUserPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:AttachUserPolicy. |
@@ -96,6 +102,9 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.CreateServiceSpecificCredential">CreateServiceSpecificCredential</a></code> | <code>string</code> | [Write] iam:CreateServiceSpecificCredential. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.CreateUser">CreateUser</a></code> | <code>string</code> | [Write] iam:CreateUser. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.CreateVirtualMFADevice">CreateVirtualMFADevice</a></code> | <code>string</code> | [Write] iam:CreateVirtualMFADevice. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.CreateWorkloadIdentityProvider">CreateWorkloadIdentityProvider</a></code> | <code>string</code> | [Write] iam:CreateWorkloadIdentityProvider. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.CreateWorkloadIdentityProviderOutboundSigner">CreateWorkloadIdentityProviderOutboundSigner</a></code> | <code>string</code> | [Write] iam:CreateWorkloadIdentityProviderOutboundSigner. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.CreateWorkloadIdentityTemplate">CreateWorkloadIdentityTemplate</a></code> | <code>string</code> | [Write] iam:CreateWorkloadIdentityTemplate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeactivateMFADevice">DeactivateMFADevice</a></code> | <code>string</code> | [Write] iam:DeactivateMFADevice. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteAccessKey">DeleteAccessKey</a></code> | <code>string</code> | [Write] iam:DeleteAccessKey. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteAccountAlias">DeleteAccountAlias</a></code> | <code>string</code> | [Write] iam:DeleteAccountAlias. |
@@ -121,16 +130,26 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteUserPermissionsBoundary">DeleteUserPermissionsBoundary</a></code> | <code>string</code> | [PermissionManagement] iam:DeleteUserPermissionsBoundary. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteUserPolicy">DeleteUserPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:DeleteUserPolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteVirtualMFADevice">DeleteVirtualMFADevice</a></code> | <code>string</code> | [Write] iam:DeleteVirtualMFADevice. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityProvider">DeleteWorkloadIdentityProvider</a></code> | <code>string</code> | [Write] iam:DeleteWorkloadIdentityProvider. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityProviderOutboundSigner">DeleteWorkloadIdentityProviderOutboundSigner</a></code> | <code>string</code> | [Write] iam:DeleteWorkloadIdentityProviderOutboundSigner. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityProviderResourcePolicy">DeleteWorkloadIdentityProviderResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] iam:DeleteWorkloadIdentityProviderResourcePolicy. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityTemplate">DeleteWorkloadIdentityTemplate</a></code> | <code>string</code> | [Write] iam:DeleteWorkloadIdentityTemplate. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityTemplateAttestationPolicy">DeleteWorkloadIdentityTemplateAttestationPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:DeleteWorkloadIdentityTemplateAttestationPolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DetachGroupPolicy">DetachGroupPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:DetachGroupPolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DetachRolePolicy">DetachRolePolicy</a></code> | <code>string</code> | [PermissionManagement] iam:DetachRolePolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DetachUserPolicy">DetachUserPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:DetachUserPolicy. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DisableOrganizationLevelResources">DisableOrganizationLevelResources</a></code> | <code>string</code> | [Write] iam:DisableOrganizationLevelResources. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DisableOrganizationsRootCredentialsManagement">DisableOrganizationsRootCredentialsManagement</a></code> | <code>string</code> | [Write] iam:DisableOrganizationsRootCredentialsManagement. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DisableOrganizationsRootSessions">DisableOrganizationsRootSessions</a></code> | <code>string</code> | [Write] iam:DisableOrganizationsRootSessions. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DisableOutboundWebIdentityFederation">DisableOutboundWebIdentityFederation</a></code> | <code>string</code> | [Write] iam:DisableOutboundWebIdentityFederation. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DisableWorkloadIdentityProviderOutboundSigner">DisableWorkloadIdentityProviderOutboundSigner</a></code> | <code>string</code> | [Write] iam:DisableWorkloadIdentityProviderOutboundSigner. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.DisassociateWorkloadIdentityTemplate">DisassociateWorkloadIdentityTemplate</a></code> | <code>string</code> | [Write] iam:DisassociateWorkloadIdentityTemplate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.EnableMFADevice">EnableMFADevice</a></code> | <code>string</code> | [Write] iam:EnableMFADevice. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.EnableOrganizationLevelResources">EnableOrganizationLevelResources</a></code> | <code>string</code> | [Write] iam:EnableOrganizationLevelResources. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.EnableOrganizationsRootCredentialsManagement">EnableOrganizationsRootCredentialsManagement</a></code> | <code>string</code> | [Write] iam:EnableOrganizationsRootCredentialsManagement. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.EnableOrganizationsRootSessions">EnableOrganizationsRootSessions</a></code> | <code>string</code> | [Write] iam:EnableOrganizationsRootSessions. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.EnableOutboundWebIdentityFederation">EnableOutboundWebIdentityFederation</a></code> | <code>string</code> | [Write] iam:EnableOutboundWebIdentityFederation. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.EnableWorkloadIdentityProviderOutboundSigner">EnableWorkloadIdentityProviderOutboundSigner</a></code> | <code>string</code> | [Write] iam:EnableWorkloadIdentityProviderOutboundSigner. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.GenerateCredentialReport">GenerateCredentialReport</a></code> | <code>string</code> | [Read] iam:GenerateCredentialReport. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.GenerateOrganizationsAccessReport">GenerateOrganizationsAccessReport</a></code> | <code>string</code> | [Read] iam:GenerateOrganizationsAccessReport. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.GenerateServiceLastAccessedDetails">GenerateServiceLastAccessedDetails</a></code> | <code>string</code> | [Read] iam:GenerateServiceLastAccessedDetails. |
@@ -172,13 +191,21 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.ListUsers">ListUsers</a></code> | <code>string</code> | [List] iam:ListUsers. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.ListUserTags">ListUserTags</a></code> | <code>string</code> | [List] iam:ListUserTags. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.ListVirtualMFADevices">ListVirtualMFADevices</a></code> | <code>string</code> | [List] iam:ListVirtualMFADevices. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityProviderOutboundSigners">ListWorkloadIdentityProviderOutboundSigners</a></code> | <code>string</code> | [List] iam:ListWorkloadIdentityProviderOutboundSigners. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityProviders">ListWorkloadIdentityProviders</a></code> | <code>string</code> | [List] iam:ListWorkloadIdentityProviders. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityProviderTags">ListWorkloadIdentityProviderTags</a></code> | <code>string</code> | [List] iam:ListWorkloadIdentityProviderTags. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityTemplates">ListWorkloadIdentityTemplates</a></code> | <code>string</code> | [List] iam:ListWorkloadIdentityTemplates. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityTemplateTags">ListWorkloadIdentityTemplateTags</a></code> | <code>string</code> | [List] iam:ListWorkloadIdentityTemplateTags. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PassRole">PassRole</a></code> | <code>string</code> | [Write] iam:PassRole. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PassWorkloadIdentityTemplate">PassWorkloadIdentityTemplate</a></code> | <code>string</code> | [Write] iam:PassWorkloadIdentityTemplate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PutAccountProperties">PutAccountProperties</a></code> | <code>string</code> | [Write] iam:PutAccountProperties. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PutGroupPolicy">PutGroupPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:PutGroupPolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PutRolePermissionsBoundary">PutRolePermissionsBoundary</a></code> | <code>string</code> | [PermissionManagement] iam:PutRolePermissionsBoundary. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PutRolePolicy">PutRolePolicy</a></code> | <code>string</code> | [PermissionManagement] iam:PutRolePolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PutUserPermissionsBoundary">PutUserPermissionsBoundary</a></code> | <code>string</code> | [PermissionManagement] iam:PutUserPermissionsBoundary. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PutUserPolicy">PutUserPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:PutUserPolicy. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PutWorkloadIdentityProviderResourcePolicy">PutWorkloadIdentityProviderResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] iam:PutWorkloadIdentityProviderResourcePolicy. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.PutWorkloadIdentityTemplateAttestationPolicy">PutWorkloadIdentityTemplateAttestationPolicy</a></code> | <code>string</code> | [PermissionManagement] iam:PutWorkloadIdentityTemplateAttestationPolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.RejectDelegationRequest">RejectDelegationRequest</a></code> | <code>string</code> | [Write] iam:RejectDelegationRequest. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.RemoveClientIDFromOpenIDConnectProvider">RemoveClientIDFromOpenIDConnectProvider</a></code> | <code>string</code> | [Write] iam:RemoveClientIDFromOpenIDConnectProvider. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.RemoveRoleFromInstanceProfile">RemoveRoleFromInstanceProfile</a></code> | <code>string</code> | [Write] iam:RemoveRoleFromInstanceProfile. |
@@ -197,6 +224,8 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TagSAMLProvider">TagSAMLProvider</a></code> | <code>string</code> | [Tagging] iam:TagSAMLProvider. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TagServerCertificate">TagServerCertificate</a></code> | <code>string</code> | [Tagging] iam:TagServerCertificate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TagUser">TagUser</a></code> | <code>string</code> | [Tagging] iam:TagUser. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TagWorkloadIdentityProvider">TagWorkloadIdentityProvider</a></code> | <code>string</code> | [Tagging] iam:TagWorkloadIdentityProvider. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TagWorkloadIdentityTemplate">TagWorkloadIdentityTemplate</a></code> | <code>string</code> | [Tagging] iam:TagWorkloadIdentityTemplate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagInstanceProfile">UntagInstanceProfile</a></code> | <code>string</code> | [Tagging] iam:UntagInstanceProfile. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagMFADevice">UntagMFADevice</a></code> | <code>string</code> | [Tagging] iam:UntagMFADevice. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagOpenIDConnectProvider">UntagOpenIDConnectProvider</a></code> | <code>string</code> | [Tagging] iam:UntagOpenIDConnectProvider. |
@@ -205,6 +234,8 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagSAMLProvider">UntagSAMLProvider</a></code> | <code>string</code> | [Tagging] iam:UntagSAMLProvider. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagServerCertificate">UntagServerCertificate</a></code> | <code>string</code> | [Tagging] iam:UntagServerCertificate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagUser">UntagUser</a></code> | <code>string</code> | [Tagging] iam:UntagUser. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagWorkloadIdentityProvider">UntagWorkloadIdentityProvider</a></code> | <code>string</code> | [Tagging] iam:UntagWorkloadIdentityProvider. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagWorkloadIdentityTemplate">UntagWorkloadIdentityTemplate</a></code> | <code>string</code> | [Tagging] iam:UntagWorkloadIdentityTemplate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateAccessKey">UpdateAccessKey</a></code> | <code>string</code> | [Write] iam:UpdateAccessKey. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateAccountEmailAddress">UpdateAccountEmailAddress</a></code> | <code>string</code> | [Write] iam:UpdateAccountEmailAddress. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateAccountName">UpdateAccountName</a></code> | <code>string</code> | [Write] iam:UpdateAccountName. |
@@ -223,6 +254,7 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateSigningCertificate">UpdateSigningCertificate</a></code> | <code>string</code> | [Write] iam:UpdateSigningCertificate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateSSHPublicKey">UpdateSSHPublicKey</a></code> | <code>string</code> | [Write] iam:UpdateSSHPublicKey. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateUser">UpdateUser</a></code> | <code>string</code> | [Write] iam:UpdateUser. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateWorkloadIdentityProviderOutboundSigner">UpdateWorkloadIdentityProviderOutboundSigner</a></code> | <code>string</code> | [Write] iam:UpdateWorkloadIdentityProviderOutboundSigner. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UploadCloudFrontPublicKey">UploadCloudFrontPublicKey</a></code> | <code>string</code> | [Write] iam:UploadCloudFrontPublicKey. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UploadServerCertificate">UploadServerCertificate</a></code> | <code>string</code> | [Write] iam:UploadServerCertificate. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UploadSigningCertificate">UploadSigningCertificate</a></code> | <code>string</code> | [Write] iam:UploadSigningCertificate. |
@@ -674,6 +706,66 @@ public readonly actionGetUserPolicy: string;
 
 ---
 
+##### `actionGetWorkloadIdentityProvider`<sup>Required</sup> <a name="actionGetWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityProvider: string;
+```
+
+- *Type:* string
+
+[Read] iam:GetWorkloadIdentityProvider.
+
+---
+
+##### `actionGetWorkloadIdentityProviderDeletionStatus`<sup>Required</sup> <a name="actionGetWorkloadIdentityProviderDeletionStatus" id="@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityProviderDeletionStatus"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityProviderDeletionStatus: string;
+```
+
+- *Type:* string
+
+[Read] iam:GetWorkloadIdentityProviderDeletionStatus.
+
+---
+
+##### `actionGetWorkloadIdentityProviderResourcePolicy`<sup>Required</sup> <a name="actionGetWorkloadIdentityProviderResourcePolicy" id="@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityProviderResourcePolicy"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityProviderResourcePolicy: string;
+```
+
+- *Type:* string
+
+[Read] iam:GetWorkloadIdentityProviderResourcePolicy.
+
+---
+
+##### `actionGetWorkloadIdentityTemplate`<sup>Required</sup> <a name="actionGetWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityTemplate: string;
+```
+
+- *Type:* string
+
+[Read] iam:GetWorkloadIdentityTemplate.
+
+---
+
+##### `actionGetWorkloadIdentityTemplateAttestationPolicy`<sup>Required</sup> <a name="actionGetWorkloadIdentityTemplateAttestationPolicy" id="@cdk_utils/iam.iam.IAMActions.property.actionGetWorkloadIdentityTemplateAttestationPolicy"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityTemplateAttestationPolicy: string;
+```
+
+- *Type:* string
+
+[Read] iam:GetWorkloadIdentityTemplateAttestationPolicy.
+
+---
+
 ##### `actionSetDefaultPolicyVersion`<sup>Required</sup> <a name="actionSetDefaultPolicyVersion" id="@cdk_utils/iam.iam.IAMActions.property.actionSetDefaultPolicyVersion"></a>
 
 ```typescript
@@ -815,6 +907,18 @@ public readonly AssociateDelegationRequest: string;
 - *Type:* string
 
 [Write] iam:AssociateDelegationRequest.
+
+---
+
+##### `AssociateWorkloadIdentityTemplate`<sup>Required</sup> <a name="AssociateWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMActions.property.AssociateWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly AssociateWorkloadIdentityTemplate: string;
+```
+
+- *Type:* string
+
+[Write] iam:AssociateWorkloadIdentityTemplate.
 
 ---
 
@@ -1043,6 +1147,42 @@ public readonly CreateVirtualMFADevice: string;
 - *Type:* string
 
 [Write] iam:CreateVirtualMFADevice.
+
+---
+
+##### `CreateWorkloadIdentityProvider`<sup>Required</sup> <a name="CreateWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMActions.property.CreateWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityProvider: string;
+```
+
+- *Type:* string
+
+[Write] iam:CreateWorkloadIdentityProvider.
+
+---
+
+##### `CreateWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="CreateWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMActions.property.CreateWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityProviderOutboundSigner: string;
+```
+
+- *Type:* string
+
+[Write] iam:CreateWorkloadIdentityProviderOutboundSigner.
+
+---
+
+##### `CreateWorkloadIdentityTemplate`<sup>Required</sup> <a name="CreateWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMActions.property.CreateWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityTemplate: string;
+```
+
+- *Type:* string
+
+[Write] iam:CreateWorkloadIdentityTemplate.
 
 ---
 
@@ -1346,6 +1486,66 @@ public readonly DeleteVirtualMFADevice: string;
 
 ---
 
+##### `DeleteWorkloadIdentityProvider`<sup>Required</sup> <a name="DeleteWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProvider: string;
+```
+
+- *Type:* string
+
+[Write] iam:DeleteWorkloadIdentityProvider.
+
+---
+
+##### `DeleteWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="DeleteWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProviderOutboundSigner: string;
+```
+
+- *Type:* string
+
+[Write] iam:DeleteWorkloadIdentityProviderOutboundSigner.
+
+---
+
+##### `DeleteWorkloadIdentityProviderResourcePolicy`<sup>Required</sup> <a name="DeleteWorkloadIdentityProviderResourcePolicy" id="@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityProviderResourcePolicy"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProviderResourcePolicy: string;
+```
+
+- *Type:* string
+
+[PermissionManagement] iam:DeleteWorkloadIdentityProviderResourcePolicy.
+
+---
+
+##### `DeleteWorkloadIdentityTemplate`<sup>Required</sup> <a name="DeleteWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityTemplate: string;
+```
+
+- *Type:* string
+
+[Write] iam:DeleteWorkloadIdentityTemplate.
+
+---
+
+##### `DeleteWorkloadIdentityTemplateAttestationPolicy`<sup>Required</sup> <a name="DeleteWorkloadIdentityTemplateAttestationPolicy" id="@cdk_utils/iam.iam.IAMActions.property.DeleteWorkloadIdentityTemplateAttestationPolicy"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityTemplateAttestationPolicy: string;
+```
+
+- *Type:* string
+
+[PermissionManagement] iam:DeleteWorkloadIdentityTemplateAttestationPolicy.
+
+---
+
 ##### `DetachGroupPolicy`<sup>Required</sup> <a name="DetachGroupPolicy" id="@cdk_utils/iam.iam.IAMActions.property.DetachGroupPolicy"></a>
 
 ```typescript
@@ -1379,6 +1579,18 @@ public readonly DetachUserPolicy: string;
 - *Type:* string
 
 [PermissionManagement] iam:DetachUserPolicy.
+
+---
+
+##### `DisableOrganizationLevelResources`<sup>Required</sup> <a name="DisableOrganizationLevelResources" id="@cdk_utils/iam.iam.IAMActions.property.DisableOrganizationLevelResources"></a>
+
+```typescript
+public readonly DisableOrganizationLevelResources: string;
+```
+
+- *Type:* string
+
+[Write] iam:DisableOrganizationLevelResources.
 
 ---
 
@@ -1418,6 +1630,30 @@ public readonly DisableOutboundWebIdentityFederation: string;
 
 ---
 
+##### `DisableWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="DisableWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMActions.property.DisableWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly DisableWorkloadIdentityProviderOutboundSigner: string;
+```
+
+- *Type:* string
+
+[Write] iam:DisableWorkloadIdentityProviderOutboundSigner.
+
+---
+
+##### `DisassociateWorkloadIdentityTemplate`<sup>Required</sup> <a name="DisassociateWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMActions.property.DisassociateWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly DisassociateWorkloadIdentityTemplate: string;
+```
+
+- *Type:* string
+
+[Write] iam:DisassociateWorkloadIdentityTemplate.
+
+---
+
 ##### `EnableMFADevice`<sup>Required</sup> <a name="EnableMFADevice" id="@cdk_utils/iam.iam.IAMActions.property.EnableMFADevice"></a>
 
 ```typescript
@@ -1427,6 +1663,18 @@ public readonly EnableMFADevice: string;
 - *Type:* string
 
 [Write] iam:EnableMFADevice.
+
+---
+
+##### `EnableOrganizationLevelResources`<sup>Required</sup> <a name="EnableOrganizationLevelResources" id="@cdk_utils/iam.iam.IAMActions.property.EnableOrganizationLevelResources"></a>
+
+```typescript
+public readonly EnableOrganizationLevelResources: string;
+```
+
+- *Type:* string
+
+[Write] iam:EnableOrganizationLevelResources.
 
 ---
 
@@ -1463,6 +1711,18 @@ public readonly EnableOutboundWebIdentityFederation: string;
 - *Type:* string
 
 [Write] iam:EnableOutboundWebIdentityFederation.
+
+---
+
+##### `EnableWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="EnableWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMActions.property.EnableWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly EnableWorkloadIdentityProviderOutboundSigner: string;
+```
+
+- *Type:* string
+
+[Write] iam:EnableWorkloadIdentityProviderOutboundSigner.
 
 ---
 
@@ -1958,6 +2218,66 @@ public readonly ListVirtualMFADevices: string;
 
 ---
 
+##### `ListWorkloadIdentityProviderOutboundSigners`<sup>Required</sup> <a name="ListWorkloadIdentityProviderOutboundSigners" id="@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityProviderOutboundSigners"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProviderOutboundSigners: string;
+```
+
+- *Type:* string
+
+[List] iam:ListWorkloadIdentityProviderOutboundSigners.
+
+---
+
+##### `ListWorkloadIdentityProviders`<sup>Required</sup> <a name="ListWorkloadIdentityProviders" id="@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityProviders"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProviders: string;
+```
+
+- *Type:* string
+
+[List] iam:ListWorkloadIdentityProviders.
+
+---
+
+##### `ListWorkloadIdentityProviderTags`<sup>Required</sup> <a name="ListWorkloadIdentityProviderTags" id="@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityProviderTags"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProviderTags: string;
+```
+
+- *Type:* string
+
+[List] iam:ListWorkloadIdentityProviderTags.
+
+---
+
+##### `ListWorkloadIdentityTemplates`<sup>Required</sup> <a name="ListWorkloadIdentityTemplates" id="@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityTemplates"></a>
+
+```typescript
+public readonly ListWorkloadIdentityTemplates: string;
+```
+
+- *Type:* string
+
+[List] iam:ListWorkloadIdentityTemplates.
+
+---
+
+##### `ListWorkloadIdentityTemplateTags`<sup>Required</sup> <a name="ListWorkloadIdentityTemplateTags" id="@cdk_utils/iam.iam.IAMActions.property.ListWorkloadIdentityTemplateTags"></a>
+
+```typescript
+public readonly ListWorkloadIdentityTemplateTags: string;
+```
+
+- *Type:* string
+
+[List] iam:ListWorkloadIdentityTemplateTags.
+
+---
+
 ##### `PassRole`<sup>Required</sup> <a name="PassRole" id="@cdk_utils/iam.iam.IAMActions.property.PassRole"></a>
 
 ```typescript
@@ -1967,6 +2287,18 @@ public readonly PassRole: string;
 - *Type:* string
 
 [Write] iam:PassRole.
+
+---
+
+##### `PassWorkloadIdentityTemplate`<sup>Required</sup> <a name="PassWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMActions.property.PassWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly PassWorkloadIdentityTemplate: string;
+```
+
+- *Type:* string
+
+[Write] iam:PassWorkloadIdentityTemplate.
 
 ---
 
@@ -2039,6 +2371,30 @@ public readonly PutUserPolicy: string;
 - *Type:* string
 
 [PermissionManagement] iam:PutUserPolicy.
+
+---
+
+##### `PutWorkloadIdentityProviderResourcePolicy`<sup>Required</sup> <a name="PutWorkloadIdentityProviderResourcePolicy" id="@cdk_utils/iam.iam.IAMActions.property.PutWorkloadIdentityProviderResourcePolicy"></a>
+
+```typescript
+public readonly PutWorkloadIdentityProviderResourcePolicy: string;
+```
+
+- *Type:* string
+
+[PermissionManagement] iam:PutWorkloadIdentityProviderResourcePolicy.
+
+---
+
+##### `PutWorkloadIdentityTemplateAttestationPolicy`<sup>Required</sup> <a name="PutWorkloadIdentityTemplateAttestationPolicy" id="@cdk_utils/iam.iam.IAMActions.property.PutWorkloadIdentityTemplateAttestationPolicy"></a>
+
+```typescript
+public readonly PutWorkloadIdentityTemplateAttestationPolicy: string;
+```
+
+- *Type:* string
+
+[PermissionManagement] iam:PutWorkloadIdentityTemplateAttestationPolicy.
 
 ---
 
@@ -2258,6 +2614,30 @@ public readonly TagUser: string;
 
 ---
 
+##### `TagWorkloadIdentityProvider`<sup>Required</sup> <a name="TagWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMActions.property.TagWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly TagWorkloadIdentityProvider: string;
+```
+
+- *Type:* string
+
+[Tagging] iam:TagWorkloadIdentityProvider.
+
+---
+
+##### `TagWorkloadIdentityTemplate`<sup>Required</sup> <a name="TagWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMActions.property.TagWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly TagWorkloadIdentityTemplate: string;
+```
+
+- *Type:* string
+
+[Tagging] iam:TagWorkloadIdentityTemplate.
+
+---
+
 ##### `UntagInstanceProfile`<sup>Required</sup> <a name="UntagInstanceProfile" id="@cdk_utils/iam.iam.IAMActions.property.UntagInstanceProfile"></a>
 
 ```typescript
@@ -2351,6 +2731,30 @@ public readonly UntagUser: string;
 - *Type:* string
 
 [Tagging] iam:UntagUser.
+
+---
+
+##### `UntagWorkloadIdentityProvider`<sup>Required</sup> <a name="UntagWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMActions.property.UntagWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly UntagWorkloadIdentityProvider: string;
+```
+
+- *Type:* string
+
+[Tagging] iam:UntagWorkloadIdentityProvider.
+
+---
+
+##### `UntagWorkloadIdentityTemplate`<sup>Required</sup> <a name="UntagWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMActions.property.UntagWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly UntagWorkloadIdentityTemplate: string;
+```
+
+- *Type:* string
+
+[Tagging] iam:UntagWorkloadIdentityTemplate.
 
 ---
 
@@ -2570,6 +2974,18 @@ public readonly UpdateUser: string;
 
 ---
 
+##### `UpdateWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="UpdateWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMActions.property.UpdateWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly UpdateWorkloadIdentityProviderOutboundSigner: string;
+```
+
+- *Type:* string
+
+[Write] iam:UpdateWorkloadIdentityProviderOutboundSigner.
+
+---
+
 ##### `UploadCloudFrontPublicKey`<sup>Required</sup> <a name="UploadCloudFrontPublicKey" id="@cdk_utils/iam.iam.IAMActions.property.UploadCloudFrontPublicKey"></a>
 
 ```typescript
@@ -2643,6 +3059,7 @@ new iam.IAMConditions()
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.accountPropertyNamespaces">accountPropertyNamespaces</a></code> | Generates a condition block for `iam:AccountPropertyNamespaces`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.associatedResourceARN">associatedResourceARN</a></code> | Generates a condition block for `iam:AssociatedResourceArn`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.awsServiceName">awsServiceName</a></code> | Generates a condition block for `iam:AWSServiceName`. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.certificateAuthorityAccount">certificateAuthorityAccount</a></code> | Generates a condition block for `iam:CertificateAuthorityAccount`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.delegationDuration">delegationDuration</a></code> | Generates a condition block for `iam:DelegationDuration`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.delegationRequestOwner">delegationRequestOwner</a></code> | Generates a condition block for `iam:DelegationRequestOwner`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.enableIdentityCenterAssociation">enableIdentityCenterAssociation</a></code> | Generates a condition block for `iam:EnableIdentityCenterAssociation`. |
@@ -2658,6 +3075,7 @@ new iam.IAMConditions()
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.registerSecurityKey">registerSecurityKey</a></code> | Generates a condition block for `iam:RegisterSecurityKey`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.requestIdentityCenterInstanceARN">requestIdentityCenterInstanceARN</a></code> | Generates a condition block for `iam:RequestIdentityCenterInstanceArn`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.requestIdentityProviderIssuers">requestIdentityProviderIssuers</a></code> | Generates a condition block for `iam:RequestIdentityProviderIssuers`. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.requestSigninSessionDuration">requestSigninSessionDuration</a></code> | Generates a condition block for `iam:RequestSigninSessionDuration`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.resourceIdentityCenterInstanceARN">resourceIdentityCenterInstanceARN</a></code> | Generates a condition block for `iam:ResourceIdentityCenterInstanceArn`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.resourceIdentityProviderIssuers">resourceIdentityProviderIssuers</a></code> | Generates a condition block for `iam:ResourceIdentityProviderIssuers`. |
@@ -2667,6 +3085,11 @@ new iam.IAMConditions()
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.serviceSpecificCredentialServiceName">serviceSpecificCredentialServiceName</a></code> | Generates a condition block for `iam:ServiceSpecificCredentialServiceName`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.templateARN">templateARN</a></code> | Generates a condition block for `iam:TemplateArn`. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.workloadIdentityPathPattern">workloadIdentityPathPattern</a></code> | Generates a condition block for `iam:WorkloadIdentityPathPattern`. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.workloadIdentityPathPrefix">workloadIdentityPathPrefix</a></code> | Generates a condition block for `iam:WorkloadIdentityPathPrefix`. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.workloadIdentityProviderDomain">workloadIdentityProviderDomain</a></code> | Generates a condition block for `iam:WorkloadIdentityProviderDomain`. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.workloadIdentityProviderScope">workloadIdentityProviderScope</a></code> | Generates a condition block for `iam:WorkloadIdentityProviderScope`. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.workloadIdentityResourceScope">workloadIdentityResourceScope</a></code> | Generates a condition block for `iam:WorkloadIdentityResourceScope`. |
 
 ---
 
@@ -2713,6 +3136,22 @@ iam.IAMConditions.awsServiceName(value: string)
 Generates a condition block for `iam:AWSServiceName`.
 
 ###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.iam.IAMConditions.awsServiceName.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `certificateAuthorityAccount` <a name="certificateAuthorityAccount" id="@cdk_utils/iam.iam.IAMConditions.certificateAuthorityAccount"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMConditions.certificateAuthorityAccount(value: string)
+```
+
+Generates a condition block for `iam:CertificateAuthorityAccount`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.iam.IAMConditions.certificateAuthorityAccount.parameter.value"></a>
 
 - *Type:* string
 
@@ -2958,6 +3397,22 @@ Generates a condition block for `iam:RequestIdentityProviderIssuers`.
 
 ---
 
+##### `requestSigninSessionDuration` <a name="requestSigninSessionDuration" id="@cdk_utils/iam.iam.IAMConditions.requestSigninSessionDuration"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMConditions.requestSigninSessionDuration(value: number)
+```
+
+Generates a condition block for `iam:RequestSigninSessionDuration`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.iam.IAMConditions.requestSigninSessionDuration.parameter.value"></a>
+
+- *Type:* number
+
+---
+
 ##### `requestTag` <a name="requestTag" id="@cdk_utils/iam.iam.IAMConditions.requestTag"></a>
 
 ```typescript
@@ -3102,6 +3557,86 @@ Generates a condition block for `iam:TemplateArn`.
 
 ---
 
+##### `workloadIdentityPathPattern` <a name="workloadIdentityPathPattern" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityPathPattern"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMConditions.workloadIdentityPathPattern(value: string)
+```
+
+Generates a condition block for `iam:WorkloadIdentityPathPattern`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityPathPattern.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `workloadIdentityPathPrefix` <a name="workloadIdentityPathPrefix" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityPathPrefix"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMConditions.workloadIdentityPathPrefix(value: string)
+```
+
+Generates a condition block for `iam:WorkloadIdentityPathPrefix`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityPathPrefix.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `workloadIdentityProviderDomain` <a name="workloadIdentityProviderDomain" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityProviderDomain"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMConditions.workloadIdentityProviderDomain(value: string)
+```
+
+Generates a condition block for `iam:WorkloadIdentityProviderDomain`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityProviderDomain.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `workloadIdentityProviderScope` <a name="workloadIdentityProviderScope" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityProviderScope"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMConditions.workloadIdentityProviderScope(value: string)
+```
+
+Generates a condition block for `iam:WorkloadIdentityProviderScope`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityProviderScope.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `workloadIdentityResourceScope` <a name="workloadIdentityResourceScope" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityResourceScope"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMConditions.workloadIdentityResourceScope(value: string)
+```
+
+Generates a condition block for `iam:WorkloadIdentityResourceScope`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.iam.IAMConditions.workloadIdentityResourceScope.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 
 #### Constants <a name="Constants" id="Constants"></a>
 
@@ -3110,7 +3645,13 @@ Generates a condition block for `iam:TemplateArn`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ACCOUNT_PROPERTY_NAMESPACES">ACCOUNT_PROPERTY_NAMESPACES</a></code> | <code>string</code> | Condition key: iam:AccountPropertyNamespaces (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetAccountPropertiesConditionKeys">actionGetAccountPropertiesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetAccountProperties action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetRoleConditionKeys">actionGetRoleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetRole action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityProviderConditionKeys">actionGetWorkloadIdentityProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityProvider action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityProviderDeletionStatusConditionKeys">actionGetWorkloadIdentityProviderDeletionStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityProviderDeletionStatus action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityProviderResourcePolicyConditionKeys">actionGetWorkloadIdentityProviderResourcePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityProviderResourcePolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys">actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityTemplateAttestationPolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityTemplateConditionKeys">actionGetWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ASSOCIATED_RESOURCE_ARN">ASSOCIATED_RESOURCE_ARN</a></code> | <code>string</code> | Condition key: iam:AssociatedResourceArn (ARN). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AssociateWorkloadIdentityTemplateConditionKeys">AssociateWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AttachGroupPolicyConditionKeys">AttachGroupPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AttachGroupPolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AttachRolePolicyConditionKeys">AttachRolePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AttachRolePolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AttachUserPolicyConditionKeys">AttachUserPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AttachUserPolicy action. |
@@ -3118,8 +3659,10 @@ Generates a condition block for `iam:TemplateArn`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AWS_SERVICE_NAME">AWS_SERVICE_NAME</a></code> | <code>string</code> | Condition key: iam:AWSServiceName (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CERTIFICATE_AUTHORITY_ACCOUNT">CERTIFICATE_AUTHORITY_ACCOUNT</a></code> | <code>string</code> | Condition key: iam:CertificateAuthorityAccount (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateDelegationRequestConditionKeys">CreateDelegationRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDelegationRequest action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateInstanceProfileConditionKeys">CreateInstanceProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateInstanceProfile action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateLoginProfileConditionKeys">CreateLoginProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLoginProfile action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateOpenIDConnectProviderConditionKeys">CreateOpenIDConnectProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateOpenIDConnectProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreatePolicyConditionKeys">CreatePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreatePolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateRoleConditionKeys">CreateRoleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRole action. |
@@ -3128,6 +3671,9 @@ Generates a condition block for `iam:TemplateArn`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateServiceSpecificCredentialConditionKeys">CreateServiceSpecificCredentialConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateServiceSpecificCredential action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateUserConditionKeys">CreateUserConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateUser action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateVirtualMFADeviceConditionKeys">CreateVirtualMFADeviceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateVirtualMFADevice action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateWorkloadIdentityProviderConditionKeys">CreateWorkloadIdentityProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWorkloadIdentityProvider action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateWorkloadIdentityProviderOutboundSignerConditionKeys">CreateWorkloadIdentityProviderOutboundSignerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWorkloadIdentityProviderOutboundSigner action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateWorkloadIdentityTemplateConditionKeys">CreateWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DELEGATION_DURATION">DELEGATION_DURATION</a></code> | <code>string</code> | Condition key: iam:DelegationDuration (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DELEGATION_REQUEST_OWNER">DELEGATION_REQUEST_OWNER</a></code> | <code>string</code> | Condition key: iam:DelegationRequestOwner (ARN). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteRoleConditionKeys">DeleteRoleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteRole action. |
@@ -3136,21 +3682,35 @@ Generates a condition block for `iam:TemplateArn`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteServiceSpecificCredentialConditionKeys">DeleteServiceSpecificCredentialConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteServiceSpecificCredential action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteUserPermissionsBoundaryConditionKeys">DeleteUserPermissionsBoundaryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteUserPermissionsBoundary action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteUserPolicyConditionKeys">DeleteUserPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteUserPolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityProviderConditionKeys">DeleteWorkloadIdentityProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWorkloadIdentityProvider action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityProviderOutboundSignerConditionKeys">DeleteWorkloadIdentityProviderOutboundSignerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWorkloadIdentityProviderOutboundSigner action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityProviderResourcePolicyConditionKeys">DeleteWorkloadIdentityProviderResourcePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWorkloadIdentityProviderResourcePolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityTemplateAttestationPolicyConditionKeys">DeleteWorkloadIdentityTemplateAttestationPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWorkloadIdentityTemplateAttestationPolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityTemplateConditionKeys">DeleteWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DetachGroupPolicyConditionKeys">DetachGroupPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DetachGroupPolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DetachRolePolicyConditionKeys">DetachRolePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DetachRolePolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DetachUserPolicyConditionKeys">DetachUserPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DetachUserPolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DisableWorkloadIdentityProviderOutboundSignerConditionKeys">DisableWorkloadIdentityProviderOutboundSignerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisableWorkloadIdentityProviderOutboundSigner action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DisassociateWorkloadIdentityTemplateConditionKeys">DisassociateWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ENABLE_IDENTITY_CENTER_ASSOCIATION">ENABLE_IDENTITY_CENTER_ASSOCIATION</a></code> | <code>string</code> | Condition key: iam:EnableIdentityCenterAssociation (Bool). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ENABLE_IDENTITY_PROPAGATION">ENABLE_IDENTITY_PROPAGATION</a></code> | <code>string</code> | Condition key: iam:EnableIdentityPropagation (Bool). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.EnableMFADeviceConditionKeys">EnableMFADeviceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the EnableMFADevice action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.EnableWorkloadIdentityProviderOutboundSignerConditionKeys">EnableWorkloadIdentityProviderOutboundSignerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the EnableWorkloadIdentityProviderOutboundSigner action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.FIDO_CERTIFICATION">FIDO_CERTIFICATION</a></code> | <code>string</code> | Condition key: iam:FIDO-certification (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.FIDO_FIPS_140_2_CERTIFICATION">FIDO_FIPS_140_2_CERTIFICATION</a></code> | <code>string</code> | Condition key: iam:FIDO-FIPS-140-2-certification (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.FIDO_FIPS_140_3_CERTIFICATION">FIDO_FIPS_140_3_CERTIFICATION</a></code> | <code>string</code> | Condition key: iam:FIDO-FIPS-140-3-certification (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.GenerateOrganizationsAccessReportConditionKeys">GenerateOrganizationsAccessReportConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GenerateOrganizationsAccessReport action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ListDelegationRequestsConditionKeys">ListDelegationRequestsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListDelegationRequests action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityProviderOutboundSignersConditionKeys">ListWorkloadIdentityProviderOutboundSignersConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListWorkloadIdentityProviderOutboundSigners action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityProvidersConditionKeys">ListWorkloadIdentityProvidersConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListWorkloadIdentityProviders action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityProviderTagsConditionKeys">ListWorkloadIdentityProviderTagsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListWorkloadIdentityProviderTags action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityTemplatesConditionKeys">ListWorkloadIdentityTemplatesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListWorkloadIdentityTemplates action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityTemplateTagsConditionKeys">ListWorkloadIdentityTemplateTagsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListWorkloadIdentityTemplateTags action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.NOTIFICATION_CHANNEL">NOTIFICATION_CHANNEL</a></code> | <code>string</code> | Condition key: iam:NotificationChannel (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ORGANIZATIONS_POLICY_ID">ORGANIZATIONS_POLICY_ID</a></code> | <code>string</code> | Condition key: iam:OrganizationsPolicyId (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PASSED_TO_SERVICE">PASSED_TO_SERVICE</a></code> | <code>string</code> | Condition key: iam:PassedToService (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PassRoleConditionKeys">PassRoleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PassRole action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PassWorkloadIdentityTemplateConditionKeys">PassWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PassWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PERMISSIONS_BOUNDARY">PERMISSIONS_BOUNDARY</a></code> | <code>string</code> | Condition key: iam:PermissionsBoundary (ARN). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.POLICY_ARN">POLICY_ARN</a></code> | <code>string</code> | Condition key: iam:PolicyARN (ARN). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PutAccountPropertiesConditionKeys">PutAccountPropertiesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutAccountProperties action. |
@@ -3158,9 +3718,12 @@ Generates a condition block for `iam:TemplateArn`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PutRolePolicyConditionKeys">PutRolePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutRolePolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PutUserPermissionsBoundaryConditionKeys">PutUserPermissionsBoundaryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutUserPermissionsBoundary action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PutUserPolicyConditionKeys">PutUserPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutUserPolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PutWorkloadIdentityProviderResourcePolicyConditionKeys">PutWorkloadIdentityProviderResourcePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutWorkloadIdentityProviderResourcePolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PutWorkloadIdentityTemplateAttestationPolicyConditionKeys">PutWorkloadIdentityTemplateAttestationPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutWorkloadIdentityTemplateAttestationPolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.REGISTER_SECURITY_KEY">REGISTER_SECURITY_KEY</a></code> | <code>string</code> | Condition key: iam:RegisterSecurityKey (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.REQUEST_IDENTITY_CENTER_INSTANCE_ARN">REQUEST_IDENTITY_CENTER_INSTANCE_ARN</a></code> | <code>string</code> | Condition key: iam:RequestIdentityCenterInstanceArn (ARN). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.REQUEST_IDENTITY_PROVIDER_ISSUERS">REQUEST_IDENTITY_PROVIDER_ISSUERS</a></code> | <code>string</code> | Condition key: iam:RequestIdentityProviderIssuers (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.REQUEST_SIGNIN_SESSION_DURATION">REQUEST_SIGNIN_SESSION_DURATION</a></code> | <code>string</code> | Condition key: iam:RequestSigninSessionDuration (Numeric). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ResetServiceSpecificCredentialConditionKeys">ResetServiceSpecificCredentialConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ResetServiceSpecificCredential action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.RESOURCE_IDENTITY_CENTER_INSTANCE_ARN">RESOURCE_IDENTITY_CENTER_INSTANCE_ARN</a></code> | <code>string</code> | Condition key: iam:ResourceIdentityCenterInstanceArn (ARN). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.RESOURCE_IDENTITY_PROVIDER_ISSUERS">RESOURCE_IDENTITY_PROVIDER_ISSUERS</a></code> | <code>string</code> | Condition key: iam:ResourceIdentityProviderIssuers (ArrayOfString). |
@@ -3176,6 +3739,8 @@ Generates a condition block for `iam:TemplateArn`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.TagSAMLProviderConditionKeys">TagSAMLProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagSAMLProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.TagServerCertificateConditionKeys">TagServerCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagServerCertificate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.TagUserConditionKeys">TagUserConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagUser action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.TagWorkloadIdentityProviderConditionKeys">TagWorkloadIdentityProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagWorkloadIdentityProvider action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.TagWorkloadIdentityTemplateConditionKeys">TagWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.TEMPLATE_ARN">TEMPLATE_ARN</a></code> | <code>string</code> | Condition key: iam:TemplateArn (ARN). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagInstanceProfileConditionKeys">UntagInstanceProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagInstanceProfile action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagMFADeviceConditionKeys">UntagMFADeviceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagMFADevice action. |
@@ -3185,13 +3750,22 @@ Generates a condition block for `iam:TemplateArn`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagSAMLProviderConditionKeys">UntagSAMLProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagSAMLProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagServerCertificateConditionKeys">UntagServerCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagServerCertificate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagUserConditionKeys">UntagUserConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagUser action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagWorkloadIdentityProviderConditionKeys">UntagWorkloadIdentityProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagWorkloadIdentityProvider action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagWorkloadIdentityTemplateConditionKeys">UntagWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateAssumeRolePolicyConditionKeys">UpdateAssumeRolePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAssumeRolePolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateLoginProfileConditionKeys">UpdateLoginProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateLoginProfile action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateOpenIDConnectProviderConditionKeys">UpdateOpenIDConnectProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateOpenIDConnectProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateRoleConditionKeys">UpdateRoleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateRole action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateRoleDescriptionConditionKeys">UpdateRoleDescriptionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateRoleDescription action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateSAMLProviderConditionKeys">UpdateSAMLProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateSAMLProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateServiceSpecificCredentialConditionKeys">UpdateServiceSpecificCredentialConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateServiceSpecificCredential action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateWorkloadIdentityProviderOutboundSignerConditionKeys">UpdateWorkloadIdentityProviderOutboundSignerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateWorkloadIdentityProviderOutboundSigner action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UploadServerCertificateConditionKeys">UploadServerCertificateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UploadServerCertificate action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PATH_PATTERN">WORKLOAD_IDENTITY_PATH_PATTERN</a></code> | <code>string</code> | Condition key: iam:WorkloadIdentityPathPattern (String). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PATH_PREFIX">WORKLOAD_IDENTITY_PATH_PREFIX</a></code> | <code>string</code> | Condition key: iam:WorkloadIdentityPathPrefix (String). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PROVIDER_DOMAIN">WORKLOAD_IDENTITY_PROVIDER_DOMAIN</a></code> | <code>string</code> | Condition key: iam:WorkloadIdentityProviderDomain (String). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PROVIDER_SCOPE">WORKLOAD_IDENTITY_PROVIDER_SCOPE</a></code> | <code>string</code> | Condition key: iam:WorkloadIdentityProviderScope (String). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_RESOURCE_SCOPE">WORKLOAD_IDENTITY_RESOURCE_SCOPE</a></code> | <code>string</code> | Condition key: iam:WorkloadIdentityResourceScope (String). |
 
 ---
 
@@ -3231,6 +3805,66 @@ Condition keys applicable to the GetRole action.
 
 ---
 
+##### `actionGetWorkloadIdentityProviderConditionKeys`<sup>Required</sup> <a name="actionGetWorkloadIdentityProviderConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityProviderConditionKeys"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityProviderConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetWorkloadIdentityProvider action.
+
+---
+
+##### `actionGetWorkloadIdentityProviderDeletionStatusConditionKeys`<sup>Required</sup> <a name="actionGetWorkloadIdentityProviderDeletionStatusConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityProviderDeletionStatusConditionKeys"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityProviderDeletionStatusConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetWorkloadIdentityProviderDeletionStatus action.
+
+---
+
+##### `actionGetWorkloadIdentityProviderResourcePolicyConditionKeys`<sup>Required</sup> <a name="actionGetWorkloadIdentityProviderResourcePolicyConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityProviderResourcePolicyConditionKeys"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityProviderResourcePolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetWorkloadIdentityProviderResourcePolicy action.
+
+---
+
+##### `actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys`<sup>Required</sup> <a name="actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetWorkloadIdentityTemplateAttestationPolicy action.
+
+---
+
+##### `actionGetWorkloadIdentityTemplateConditionKeys`<sup>Required</sup> <a name="actionGetWorkloadIdentityTemplateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityTemplateConditionKeys"></a>
+
+```typescript
+public readonly actionGetWorkloadIdentityTemplateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetWorkloadIdentityTemplate action.
+
+---
+
 ##### `ASSOCIATED_RESOURCE_ARN`<sup>Required</sup> <a name="ASSOCIATED_RESOURCE_ARN" id="@cdk_utils/iam.iam.IAMConditions.property.ASSOCIATED_RESOURCE_ARN"></a>
 
 ```typescript
@@ -3240,6 +3874,18 @@ public readonly ASSOCIATED_RESOURCE_ARN: string;
 - *Type:* string
 
 Condition key: iam:AssociatedResourceArn (ARN).
+
+---
+
+##### `AssociateWorkloadIdentityTemplateConditionKeys`<sup>Required</sup> <a name="AssociateWorkloadIdentityTemplateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.AssociateWorkloadIdentityTemplateConditionKeys"></a>
+
+```typescript
+public readonly AssociateWorkloadIdentityTemplateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the AssociateWorkloadIdentityTemplate action.
 
 ---
 
@@ -3327,6 +3973,18 @@ Condition key: aws:TagKeys (ArrayOfString).
 
 ---
 
+##### `CERTIFICATE_AUTHORITY_ACCOUNT`<sup>Required</sup> <a name="CERTIFICATE_AUTHORITY_ACCOUNT" id="@cdk_utils/iam.iam.IAMConditions.property.CERTIFICATE_AUTHORITY_ACCOUNT"></a>
+
+```typescript
+public readonly CERTIFICATE_AUTHORITY_ACCOUNT: string;
+```
+
+- *Type:* string
+
+Condition key: iam:CertificateAuthorityAccount (String).
+
+---
+
 ##### `CreateDelegationRequestConditionKeys`<sup>Required</sup> <a name="CreateDelegationRequestConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.CreateDelegationRequestConditionKeys"></a>
 
 ```typescript
@@ -3348,6 +4006,18 @@ public readonly CreateInstanceProfileConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateInstanceProfile action.
+
+---
+
+##### `CreateLoginProfileConditionKeys`<sup>Required</sup> <a name="CreateLoginProfileConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.CreateLoginProfileConditionKeys"></a>
+
+```typescript
+public readonly CreateLoginProfileConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateLoginProfile action.
 
 ---
 
@@ -3447,6 +4117,42 @@ Condition keys applicable to the CreateVirtualMFADevice action.
 
 ---
 
+##### `CreateWorkloadIdentityProviderConditionKeys`<sup>Required</sup> <a name="CreateWorkloadIdentityProviderConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.CreateWorkloadIdentityProviderConditionKeys"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityProviderConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateWorkloadIdentityProvider action.
+
+---
+
+##### `CreateWorkloadIdentityProviderOutboundSignerConditionKeys`<sup>Required</sup> <a name="CreateWorkloadIdentityProviderOutboundSignerConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.CreateWorkloadIdentityProviderOutboundSignerConditionKeys"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityProviderOutboundSignerConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateWorkloadIdentityProviderOutboundSigner action.
+
+---
+
+##### `CreateWorkloadIdentityTemplateConditionKeys`<sup>Required</sup> <a name="CreateWorkloadIdentityTemplateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.CreateWorkloadIdentityTemplateConditionKeys"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityTemplateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateWorkloadIdentityTemplate action.
+
+---
+
 ##### `DELEGATION_DURATION`<sup>Required</sup> <a name="DELEGATION_DURATION" id="@cdk_utils/iam.iam.IAMConditions.property.DELEGATION_DURATION"></a>
 
 ```typescript
@@ -3543,6 +4249,66 @@ Condition keys applicable to the DeleteUserPolicy action.
 
 ---
 
+##### `DeleteWorkloadIdentityProviderConditionKeys`<sup>Required</sup> <a name="DeleteWorkloadIdentityProviderConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityProviderConditionKeys"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProviderConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteWorkloadIdentityProvider action.
+
+---
+
+##### `DeleteWorkloadIdentityProviderOutboundSignerConditionKeys`<sup>Required</sup> <a name="DeleteWorkloadIdentityProviderOutboundSignerConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityProviderOutboundSignerConditionKeys"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProviderOutboundSignerConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteWorkloadIdentityProviderOutboundSigner action.
+
+---
+
+##### `DeleteWorkloadIdentityProviderResourcePolicyConditionKeys`<sup>Required</sup> <a name="DeleteWorkloadIdentityProviderResourcePolicyConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityProviderResourcePolicyConditionKeys"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProviderResourcePolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteWorkloadIdentityProviderResourcePolicy action.
+
+---
+
+##### `DeleteWorkloadIdentityTemplateAttestationPolicyConditionKeys`<sup>Required</sup> <a name="DeleteWorkloadIdentityTemplateAttestationPolicyConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityTemplateAttestationPolicyConditionKeys"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityTemplateAttestationPolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteWorkloadIdentityTemplateAttestationPolicy action.
+
+---
+
+##### `DeleteWorkloadIdentityTemplateConditionKeys`<sup>Required</sup> <a name="DeleteWorkloadIdentityTemplateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DeleteWorkloadIdentityTemplateConditionKeys"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityTemplateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteWorkloadIdentityTemplate action.
+
+---
+
 ##### `DetachGroupPolicyConditionKeys`<sup>Required</sup> <a name="DetachGroupPolicyConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DetachGroupPolicyConditionKeys"></a>
 
 ```typescript
@@ -3579,6 +4345,30 @@ Condition keys applicable to the DetachUserPolicy action.
 
 ---
 
+##### `DisableWorkloadIdentityProviderOutboundSignerConditionKeys`<sup>Required</sup> <a name="DisableWorkloadIdentityProviderOutboundSignerConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DisableWorkloadIdentityProviderOutboundSignerConditionKeys"></a>
+
+```typescript
+public readonly DisableWorkloadIdentityProviderOutboundSignerConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DisableWorkloadIdentityProviderOutboundSigner action.
+
+---
+
+##### `DisassociateWorkloadIdentityTemplateConditionKeys`<sup>Required</sup> <a name="DisassociateWorkloadIdentityTemplateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DisassociateWorkloadIdentityTemplateConditionKeys"></a>
+
+```typescript
+public readonly DisassociateWorkloadIdentityTemplateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DisassociateWorkloadIdentityTemplate action.
+
+---
+
 ##### `ENABLE_IDENTITY_CENTER_ASSOCIATION`<sup>Required</sup> <a name="ENABLE_IDENTITY_CENTER_ASSOCIATION" id="@cdk_utils/iam.iam.IAMConditions.property.ENABLE_IDENTITY_CENTER_ASSOCIATION"></a>
 
 ```typescript
@@ -3612,6 +4402,18 @@ public readonly EnableMFADeviceConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the EnableMFADevice action.
+
+---
+
+##### `EnableWorkloadIdentityProviderOutboundSignerConditionKeys`<sup>Required</sup> <a name="EnableWorkloadIdentityProviderOutboundSignerConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.EnableWorkloadIdentityProviderOutboundSignerConditionKeys"></a>
+
+```typescript
+public readonly EnableWorkloadIdentityProviderOutboundSignerConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the EnableWorkloadIdentityProviderOutboundSigner action.
 
 ---
 
@@ -3675,6 +4477,66 @@ Condition keys applicable to the ListDelegationRequests action.
 
 ---
 
+##### `ListWorkloadIdentityProviderOutboundSignersConditionKeys`<sup>Required</sup> <a name="ListWorkloadIdentityProviderOutboundSignersConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityProviderOutboundSignersConditionKeys"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProviderOutboundSignersConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListWorkloadIdentityProviderOutboundSigners action.
+
+---
+
+##### `ListWorkloadIdentityProvidersConditionKeys`<sup>Required</sup> <a name="ListWorkloadIdentityProvidersConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityProvidersConditionKeys"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProvidersConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListWorkloadIdentityProviders action.
+
+---
+
+##### `ListWorkloadIdentityProviderTagsConditionKeys`<sup>Required</sup> <a name="ListWorkloadIdentityProviderTagsConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityProviderTagsConditionKeys"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProviderTagsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListWorkloadIdentityProviderTags action.
+
+---
+
+##### `ListWorkloadIdentityTemplatesConditionKeys`<sup>Required</sup> <a name="ListWorkloadIdentityTemplatesConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityTemplatesConditionKeys"></a>
+
+```typescript
+public readonly ListWorkloadIdentityTemplatesConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListWorkloadIdentityTemplates action.
+
+---
+
+##### `ListWorkloadIdentityTemplateTagsConditionKeys`<sup>Required</sup> <a name="ListWorkloadIdentityTemplateTagsConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.ListWorkloadIdentityTemplateTagsConditionKeys"></a>
+
+```typescript
+public readonly ListWorkloadIdentityTemplateTagsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListWorkloadIdentityTemplateTags action.
+
+---
+
 ##### `NOTIFICATION_CHANNEL`<sup>Required</sup> <a name="NOTIFICATION_CHANNEL" id="@cdk_utils/iam.iam.IAMConditions.property.NOTIFICATION_CHANNEL"></a>
 
 ```typescript
@@ -3720,6 +4582,18 @@ public readonly PassRoleConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the PassRole action.
+
+---
+
+##### `PassWorkloadIdentityTemplateConditionKeys`<sup>Required</sup> <a name="PassWorkloadIdentityTemplateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.PassWorkloadIdentityTemplateConditionKeys"></a>
+
+```typescript
+public readonly PassWorkloadIdentityTemplateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the PassWorkloadIdentityTemplate action.
 
 ---
 
@@ -3807,6 +4681,30 @@ Condition keys applicable to the PutUserPolicy action.
 
 ---
 
+##### `PutWorkloadIdentityProviderResourcePolicyConditionKeys`<sup>Required</sup> <a name="PutWorkloadIdentityProviderResourcePolicyConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.PutWorkloadIdentityProviderResourcePolicyConditionKeys"></a>
+
+```typescript
+public readonly PutWorkloadIdentityProviderResourcePolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the PutWorkloadIdentityProviderResourcePolicy action.
+
+---
+
+##### `PutWorkloadIdentityTemplateAttestationPolicyConditionKeys`<sup>Required</sup> <a name="PutWorkloadIdentityTemplateAttestationPolicyConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.PutWorkloadIdentityTemplateAttestationPolicyConditionKeys"></a>
+
+```typescript
+public readonly PutWorkloadIdentityTemplateAttestationPolicyConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the PutWorkloadIdentityTemplateAttestationPolicy action.
+
+---
+
 ##### `REGISTER_SECURITY_KEY`<sup>Required</sup> <a name="REGISTER_SECURITY_KEY" id="@cdk_utils/iam.iam.IAMConditions.property.REGISTER_SECURITY_KEY"></a>
 
 ```typescript
@@ -3840,6 +4738,18 @@ public readonly REQUEST_IDENTITY_PROVIDER_ISSUERS: string;
 - *Type:* string
 
 Condition key: iam:RequestIdentityProviderIssuers (ArrayOfString).
+
+---
+
+##### `REQUEST_SIGNIN_SESSION_DURATION`<sup>Required</sup> <a name="REQUEST_SIGNIN_SESSION_DURATION" id="@cdk_utils/iam.iam.IAMConditions.property.REQUEST_SIGNIN_SESSION_DURATION"></a>
+
+```typescript
+public readonly REQUEST_SIGNIN_SESSION_DURATION: string;
+```
+
+- *Type:* string
+
+Condition key: iam:RequestSigninSessionDuration (Numeric).
 
 ---
 
@@ -4023,6 +4933,30 @@ Condition keys applicable to the TagUser action.
 
 ---
 
+##### `TagWorkloadIdentityProviderConditionKeys`<sup>Required</sup> <a name="TagWorkloadIdentityProviderConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.TagWorkloadIdentityProviderConditionKeys"></a>
+
+```typescript
+public readonly TagWorkloadIdentityProviderConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the TagWorkloadIdentityProvider action.
+
+---
+
+##### `TagWorkloadIdentityTemplateConditionKeys`<sup>Required</sup> <a name="TagWorkloadIdentityTemplateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.TagWorkloadIdentityTemplateConditionKeys"></a>
+
+```typescript
+public readonly TagWorkloadIdentityTemplateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the TagWorkloadIdentityTemplate action.
+
+---
+
 ##### `TEMPLATE_ARN`<sup>Required</sup> <a name="TEMPLATE_ARN" id="@cdk_utils/iam.iam.IAMConditions.property.TEMPLATE_ARN"></a>
 
 ```typescript
@@ -4131,6 +5065,30 @@ Condition keys applicable to the UntagUser action.
 
 ---
 
+##### `UntagWorkloadIdentityProviderConditionKeys`<sup>Required</sup> <a name="UntagWorkloadIdentityProviderConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.UntagWorkloadIdentityProviderConditionKeys"></a>
+
+```typescript
+public readonly UntagWorkloadIdentityProviderConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UntagWorkloadIdentityProvider action.
+
+---
+
+##### `UntagWorkloadIdentityTemplateConditionKeys`<sup>Required</sup> <a name="UntagWorkloadIdentityTemplateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.UntagWorkloadIdentityTemplateConditionKeys"></a>
+
+```typescript
+public readonly UntagWorkloadIdentityTemplateConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UntagWorkloadIdentityTemplate action.
+
+---
+
 ##### `UpdateAssumeRolePolicyConditionKeys`<sup>Required</sup> <a name="UpdateAssumeRolePolicyConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.UpdateAssumeRolePolicyConditionKeys"></a>
 
 ```typescript
@@ -4140,6 +5098,18 @@ public readonly UpdateAssumeRolePolicyConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the UpdateAssumeRolePolicy action.
+
+---
+
+##### `UpdateLoginProfileConditionKeys`<sup>Required</sup> <a name="UpdateLoginProfileConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.UpdateLoginProfileConditionKeys"></a>
+
+```typescript
+public readonly UpdateLoginProfileConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateLoginProfile action.
 
 ---
 
@@ -4203,6 +5173,18 @@ Condition keys applicable to the UpdateServiceSpecificCredential action.
 
 ---
 
+##### `UpdateWorkloadIdentityProviderOutboundSignerConditionKeys`<sup>Required</sup> <a name="UpdateWorkloadIdentityProviderOutboundSignerConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.UpdateWorkloadIdentityProviderOutboundSignerConditionKeys"></a>
+
+```typescript
+public readonly UpdateWorkloadIdentityProviderOutboundSignerConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateWorkloadIdentityProviderOutboundSigner action.
+
+---
+
 ##### `UploadServerCertificateConditionKeys`<sup>Required</sup> <a name="UploadServerCertificateConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.UploadServerCertificateConditionKeys"></a>
 
 ```typescript
@@ -4212,6 +5194,66 @@ public readonly UploadServerCertificateConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the UploadServerCertificate action.
+
+---
+
+##### `WORKLOAD_IDENTITY_PATH_PATTERN`<sup>Required</sup> <a name="WORKLOAD_IDENTITY_PATH_PATTERN" id="@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PATH_PATTERN"></a>
+
+```typescript
+public readonly WORKLOAD_IDENTITY_PATH_PATTERN: string;
+```
+
+- *Type:* string
+
+Condition key: iam:WorkloadIdentityPathPattern (String).
+
+---
+
+##### `WORKLOAD_IDENTITY_PATH_PREFIX`<sup>Required</sup> <a name="WORKLOAD_IDENTITY_PATH_PREFIX" id="@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PATH_PREFIX"></a>
+
+```typescript
+public readonly WORKLOAD_IDENTITY_PATH_PREFIX: string;
+```
+
+- *Type:* string
+
+Condition key: iam:WorkloadIdentityPathPrefix (String).
+
+---
+
+##### `WORKLOAD_IDENTITY_PROVIDER_DOMAIN`<sup>Required</sup> <a name="WORKLOAD_IDENTITY_PROVIDER_DOMAIN" id="@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PROVIDER_DOMAIN"></a>
+
+```typescript
+public readonly WORKLOAD_IDENTITY_PROVIDER_DOMAIN: string;
+```
+
+- *Type:* string
+
+Condition key: iam:WorkloadIdentityProviderDomain (String).
+
+---
+
+##### `WORKLOAD_IDENTITY_PROVIDER_SCOPE`<sup>Required</sup> <a name="WORKLOAD_IDENTITY_PROVIDER_SCOPE" id="@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PROVIDER_SCOPE"></a>
+
+```typescript
+public readonly WORKLOAD_IDENTITY_PROVIDER_SCOPE: string;
+```
+
+- *Type:* string
+
+Condition key: iam:WorkloadIdentityProviderScope (String).
+
+---
+
+##### `WORKLOAD_IDENTITY_RESOURCE_SCOPE`<sup>Required</sup> <a name="WORKLOAD_IDENTITY_RESOURCE_SCOPE" id="@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_RESOURCE_SCOPE"></a>
+
+```typescript
+public readonly WORKLOAD_IDENTITY_RESOURCE_SCOPE: string;
+```
+
+- *Type:* string
+
+Condition key: iam:WorkloadIdentityResourceScope (String).
 
 ---
 
@@ -4264,6 +5306,9 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.CreateServiceSpecificCredential">CreateServiceSpecificCredential</a></code> | <code>string[]</code> | IAM actions required for the CreateServiceSpecificCredential API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.CreateUser">CreateUser</a></code> | <code>string[]</code> | IAM actions required for the CreateUser API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.CreateVirtualMFADevice">CreateVirtualMFADevice</a></code> | <code>string[]</code> | IAM actions required for the CreateVirtualMFADevice API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.CreateWorkloadIdentityProvider">CreateWorkloadIdentityProvider</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkloadIdentityProvider API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.CreateWorkloadIdentityProviderOutboundSigner">CreateWorkloadIdentityProviderOutboundSigner</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkloadIdentityProviderOutboundSigner API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.CreateWorkloadIdentityTemplate">CreateWorkloadIdentityTemplate</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkloadIdentityTemplate API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeactivateMFADevice">DeactivateMFADevice</a></code> | <code>string[]</code> | IAM actions required for the DeactivateMFADevice API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteAccessKey">DeleteAccessKey</a></code> | <code>string[]</code> | IAM actions required for the DeleteAccessKey API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteAccountAlias">DeleteAccountAlias</a></code> | <code>string[]</code> | IAM actions required for the DeleteAccountAlias API call. |
@@ -4288,16 +5333,25 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteUserPermissionsBoundary">DeleteUserPermissionsBoundary</a></code> | <code>string[]</code> | IAM actions required for the DeleteUserPermissionsBoundary API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteUserPolicy">DeleteUserPolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteUserPolicy API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteVirtualMFADevice">DeleteVirtualMFADevice</a></code> | <code>string[]</code> | IAM actions required for the DeleteVirtualMFADevice API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityProvider">DeleteWorkloadIdentityProvider</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkloadIdentityProvider API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityProviderOutboundSigner">DeleteWorkloadIdentityProviderOutboundSigner</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkloadIdentityProviderOutboundSigner API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityProviderResourcePolicy">DeleteWorkloadIdentityProviderResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkloadIdentityProviderResourcePolicy API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityTemplate">DeleteWorkloadIdentityTemplate</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkloadIdentityTemplate API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityTemplateAttestationPolicy">DeleteWorkloadIdentityTemplateAttestationPolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkloadIdentityTemplateAttestationPolicy API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DetachGroupPolicy">DetachGroupPolicy</a></code> | <code>string[]</code> | IAM actions required for the DetachGroupPolicy API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DetachRolePolicy">DetachRolePolicy</a></code> | <code>string[]</code> | IAM actions required for the DetachRolePolicy API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DetachUserPolicy">DetachUserPolicy</a></code> | <code>string[]</code> | IAM actions required for the DetachUserPolicy API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DisableOrganizationLevelResources">DisableOrganizationLevelResources</a></code> | <code>string[]</code> | IAM actions required for the DisableOrganizationLevelResources API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DisableOrganizationsRootCredentialsManagement">DisableOrganizationsRootCredentialsManagement</a></code> | <code>string[]</code> | IAM actions required for the DisableOrganizationsRootCredentialsManagement API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DisableOrganizationsRootSessions">DisableOrganizationsRootSessions</a></code> | <code>string[]</code> | IAM actions required for the DisableOrganizationsRootSessions API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DisableOutboundWebIdentityFederation">DisableOutboundWebIdentityFederation</a></code> | <code>string[]</code> | IAM actions required for the DisableOutboundWebIdentityFederation API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.DisableWorkloadIdentityProviderOutboundSigner">DisableWorkloadIdentityProviderOutboundSigner</a></code> | <code>string[]</code> | IAM actions required for the DisableWorkloadIdentityProviderOutboundSigner API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.EnableMFADevice">EnableMFADevice</a></code> | <code>string[]</code> | IAM actions required for the EnableMFADevice API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.EnableOrganizationLevelResources">EnableOrganizationLevelResources</a></code> | <code>string[]</code> | IAM actions required for the EnableOrganizationLevelResources API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.EnableOrganizationsRootCredentialsManagement">EnableOrganizationsRootCredentialsManagement</a></code> | <code>string[]</code> | IAM actions required for the EnableOrganizationsRootCredentialsManagement API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.EnableOrganizationsRootSessions">EnableOrganizationsRootSessions</a></code> | <code>string[]</code> | IAM actions required for the EnableOrganizationsRootSessions API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.EnableOutboundWebIdentityFederation">EnableOutboundWebIdentityFederation</a></code> | <code>string[]</code> | IAM actions required for the EnableOutboundWebIdentityFederation API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.EnableWorkloadIdentityProviderOutboundSigner">EnableWorkloadIdentityProviderOutboundSigner</a></code> | <code>string[]</code> | IAM actions required for the EnableWorkloadIdentityProviderOutboundSigner API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.GenerateCredentialReport">GenerateCredentialReport</a></code> | <code>string[]</code> | IAM actions required for the GenerateCredentialReport API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.GenerateOrganizationsAccessReport">GenerateOrganizationsAccessReport</a></code> | <code>string[]</code> | IAM actions required for the GenerateOrganizationsAccessReport API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.GenerateServiceLastAccessedDetails">GenerateServiceLastAccessedDetails</a></code> | <code>string[]</code> | IAM actions required for the GenerateServiceLastAccessedDetails API call. |
@@ -4337,6 +5391,11 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.ListUsers">ListUsers</a></code> | <code>string[]</code> | IAM actions required for the ListUsers API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.ListUserTags">ListUserTags</a></code> | <code>string[]</code> | IAM actions required for the ListUserTags API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.ListVirtualMFADevices">ListVirtualMFADevices</a></code> | <code>string[]</code> | IAM actions required for the ListVirtualMFADevices API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityProviderOutboundSigners">ListWorkloadIdentityProviderOutboundSigners</a></code> | <code>string[]</code> | IAM actions required for the ListWorkloadIdentityProviderOutboundSigners API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityProviders">ListWorkloadIdentityProviders</a></code> | <code>string[]</code> | IAM actions required for the ListWorkloadIdentityProviders API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityProviderTags">ListWorkloadIdentityProviderTags</a></code> | <code>string[]</code> | IAM actions required for the ListWorkloadIdentityProviderTags API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityTemplates">ListWorkloadIdentityTemplates</a></code> | <code>string[]</code> | IAM actions required for the ListWorkloadIdentityTemplates API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityTemplateTags">ListWorkloadIdentityTemplateTags</a></code> | <code>string[]</code> | IAM actions required for the ListWorkloadIdentityTemplateTags API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetAccessKeyLastUsed">opGetAccessKeyLastUsed</a></code> | <code>string[]</code> | IAM actions required for the GetAccessKeyLastUsed API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetAccountAuthorizationDetails">opGetAccountAuthorizationDetails</a></code> | <code>string[]</code> | IAM actions required for the GetAccountAuthorizationDetails API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetAccountPasswordPolicy">opGetAccountPasswordPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetAccountPasswordPolicy API call. |
@@ -4370,6 +5429,11 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetSSHPublicKey">opGetSSHPublicKey</a></code> | <code>string[]</code> | IAM actions required for the GetSSHPublicKey API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetUser">opGetUser</a></code> | <code>string[]</code> | IAM actions required for the GetUser API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetUserPolicy">opGetUserPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetUserPolicy API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityProvider">opGetWorkloadIdentityProvider</a></code> | <code>string[]</code> | IAM actions required for the GetWorkloadIdentityProvider API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityProviderDeletionStatus">opGetWorkloadIdentityProviderDeletionStatus</a></code> | <code>string[]</code> | IAM actions required for the GetWorkloadIdentityProviderDeletionStatus API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityProviderResourcePolicy">opGetWorkloadIdentityProviderResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the GetWorkloadIdentityProviderResourcePolicy API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityTemplate">opGetWorkloadIdentityTemplate</a></code> | <code>string[]</code> | IAM actions required for the GetWorkloadIdentityTemplate API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityTemplateAttestationPolicy">opGetWorkloadIdentityTemplateAttestationPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetWorkloadIdentityTemplateAttestationPolicy API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opSetDefaultPolicyVersion">opSetDefaultPolicyVersion</a></code> | <code>string[]</code> | IAM actions required for the SetDefaultPolicyVersion API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.opSetSecurityTokenServicePreferences">opSetSecurityTokenServicePreferences</a></code> | <code>string[]</code> | IAM actions required for the SetSecurityTokenServicePreferences API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.PutAccountProperties">PutAccountProperties</a></code> | <code>string[]</code> | IAM actions required for the PutAccountProperties API call. |
@@ -4378,6 +5442,8 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.PutRolePolicy">PutRolePolicy</a></code> | <code>string[]</code> | IAM actions required for the PutRolePolicy API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.PutUserPermissionsBoundary">PutUserPermissionsBoundary</a></code> | <code>string[]</code> | IAM actions required for the PutUserPermissionsBoundary API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.PutUserPolicy">PutUserPolicy</a></code> | <code>string[]</code> | IAM actions required for the PutUserPolicy API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.PutWorkloadIdentityProviderResourcePolicy">PutWorkloadIdentityProviderResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the PutWorkloadIdentityProviderResourcePolicy API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.PutWorkloadIdentityTemplateAttestationPolicy">PutWorkloadIdentityTemplateAttestationPolicy</a></code> | <code>string[]</code> | IAM actions required for the PutWorkloadIdentityTemplateAttestationPolicy API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.RejectDelegationRequest">RejectDelegationRequest</a></code> | <code>string[]</code> | IAM actions required for the RejectDelegationRequest API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.RemoveClientIDFromOpenIDConnectProvider">RemoveClientIDFromOpenIDConnectProvider</a></code> | <code>string[]</code> | IAM actions required for the RemoveClientIDFromOpenIDConnectProvider API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.RemoveRoleFromInstanceProfile">RemoveRoleFromInstanceProfile</a></code> | <code>string[]</code> | IAM actions required for the RemoveRoleFromInstanceProfile API call. |
@@ -4395,6 +5461,8 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TagSAMLProvider">TagSAMLProvider</a></code> | <code>string[]</code> | IAM actions required for the TagSAMLProvider API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TagServerCertificate">TagServerCertificate</a></code> | <code>string[]</code> | IAM actions required for the TagServerCertificate API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TagUser">TagUser</a></code> | <code>string[]</code> | IAM actions required for the TagUser API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TagWorkloadIdentityProvider">TagWorkloadIdentityProvider</a></code> | <code>string[]</code> | IAM actions required for the TagWorkloadIdentityProvider API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TagWorkloadIdentityTemplate">TagWorkloadIdentityTemplate</a></code> | <code>string[]</code> | IAM actions required for the TagWorkloadIdentityTemplate API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagInstanceProfile">UntagInstanceProfile</a></code> | <code>string[]</code> | IAM actions required for the UntagInstanceProfile API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagMFADevice">UntagMFADevice</a></code> | <code>string[]</code> | IAM actions required for the UntagMFADevice API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagOpenIDConnectProvider">UntagOpenIDConnectProvider</a></code> | <code>string[]</code> | IAM actions required for the UntagOpenIDConnectProvider API call. |
@@ -4403,6 +5471,8 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagSAMLProvider">UntagSAMLProvider</a></code> | <code>string[]</code> | IAM actions required for the UntagSAMLProvider API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagServerCertificate">UntagServerCertificate</a></code> | <code>string[]</code> | IAM actions required for the UntagServerCertificate API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagUser">UntagUser</a></code> | <code>string[]</code> | IAM actions required for the UntagUser API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagWorkloadIdentityProvider">UntagWorkloadIdentityProvider</a></code> | <code>string[]</code> | IAM actions required for the UntagWorkloadIdentityProvider API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagWorkloadIdentityTemplate">UntagWorkloadIdentityTemplate</a></code> | <code>string[]</code> | IAM actions required for the UntagWorkloadIdentityTemplate API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UpdateAccessKey">UpdateAccessKey</a></code> | <code>string[]</code> | IAM actions required for the UpdateAccessKey API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UpdateAccountPasswordPolicy">UpdateAccountPasswordPolicy</a></code> | <code>string[]</code> | IAM actions required for the UpdateAccountPasswordPolicy API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UpdateAssumeRolePolicy">UpdateAssumeRolePolicy</a></code> | <code>string[]</code> | IAM actions required for the UpdateAssumeRolePolicy API call. |
@@ -4419,6 +5489,7 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UpdateSigningCertificate">UpdateSigningCertificate</a></code> | <code>string[]</code> | IAM actions required for the UpdateSigningCertificate API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UpdateSSHPublicKey">UpdateSSHPublicKey</a></code> | <code>string[]</code> | IAM actions required for the UpdateSSHPublicKey API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UpdateUser">UpdateUser</a></code> | <code>string[]</code> | IAM actions required for the UpdateUser API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UpdateWorkloadIdentityProviderOutboundSigner">UpdateWorkloadIdentityProviderOutboundSigner</a></code> | <code>string[]</code> | IAM actions required for the UpdateWorkloadIdentityProviderOutboundSigner API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UploadServerCertificate">UploadServerCertificate</a></code> | <code>string[]</code> | IAM actions required for the UploadServerCertificate API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UploadSigningCertificate">UploadSigningCertificate</a></code> | <code>string[]</code> | IAM actions required for the UploadSigningCertificate API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UploadSSHPublicKey">UploadSSHPublicKey</a></code> | <code>string[]</code> | IAM actions required for the UploadSSHPublicKey API call. |
@@ -4725,6 +5796,42 @@ IAM actions required for the CreateVirtualMFADevice API call.
 
 ---
 
+##### `CreateWorkloadIdentityProvider`<sup>Required</sup> <a name="CreateWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMOperations.property.CreateWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityProvider: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateWorkloadIdentityProvider API call.
+
+---
+
+##### `CreateWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="CreateWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMOperations.property.CreateWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityProviderOutboundSigner: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateWorkloadIdentityProviderOutboundSigner API call.
+
+---
+
+##### `CreateWorkloadIdentityTemplate`<sup>Required</sup> <a name="CreateWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMOperations.property.CreateWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly CreateWorkloadIdentityTemplate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateWorkloadIdentityTemplate API call.
+
+---
+
 ##### `DeactivateMFADevice`<sup>Required</sup> <a name="DeactivateMFADevice" id="@cdk_utils/iam.iam.IAMOperations.property.DeactivateMFADevice"></a>
 
 ```typescript
@@ -5013,6 +6120,66 @@ IAM actions required for the DeleteVirtualMFADevice API call.
 
 ---
 
+##### `DeleteWorkloadIdentityProvider`<sup>Required</sup> <a name="DeleteWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProvider: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteWorkloadIdentityProvider API call.
+
+---
+
+##### `DeleteWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="DeleteWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProviderOutboundSigner: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteWorkloadIdentityProviderOutboundSigner API call.
+
+---
+
+##### `DeleteWorkloadIdentityProviderResourcePolicy`<sup>Required</sup> <a name="DeleteWorkloadIdentityProviderResourcePolicy" id="@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityProviderResourcePolicy"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityProviderResourcePolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteWorkloadIdentityProviderResourcePolicy API call.
+
+---
+
+##### `DeleteWorkloadIdentityTemplate`<sup>Required</sup> <a name="DeleteWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityTemplate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteWorkloadIdentityTemplate API call.
+
+---
+
+##### `DeleteWorkloadIdentityTemplateAttestationPolicy`<sup>Required</sup> <a name="DeleteWorkloadIdentityTemplateAttestationPolicy" id="@cdk_utils/iam.iam.IAMOperations.property.DeleteWorkloadIdentityTemplateAttestationPolicy"></a>
+
+```typescript
+public readonly DeleteWorkloadIdentityTemplateAttestationPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteWorkloadIdentityTemplateAttestationPolicy API call.
+
+---
+
 ##### `DetachGroupPolicy`<sup>Required</sup> <a name="DetachGroupPolicy" id="@cdk_utils/iam.iam.IAMOperations.property.DetachGroupPolicy"></a>
 
 ```typescript
@@ -5046,6 +6213,18 @@ public readonly DetachUserPolicy: string[];
 - *Type:* string[]
 
 IAM actions required for the DetachUserPolicy API call.
+
+---
+
+##### `DisableOrganizationLevelResources`<sup>Required</sup> <a name="DisableOrganizationLevelResources" id="@cdk_utils/iam.iam.IAMOperations.property.DisableOrganizationLevelResources"></a>
+
+```typescript
+public readonly DisableOrganizationLevelResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisableOrganizationLevelResources API call.
 
 ---
 
@@ -5085,6 +6264,18 @@ IAM actions required for the DisableOutboundWebIdentityFederation API call.
 
 ---
 
+##### `DisableWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="DisableWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMOperations.property.DisableWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly DisableWorkloadIdentityProviderOutboundSigner: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisableWorkloadIdentityProviderOutboundSigner API call.
+
+---
+
 ##### `EnableMFADevice`<sup>Required</sup> <a name="EnableMFADevice" id="@cdk_utils/iam.iam.IAMOperations.property.EnableMFADevice"></a>
 
 ```typescript
@@ -5094,6 +6285,18 @@ public readonly EnableMFADevice: string[];
 - *Type:* string[]
 
 IAM actions required for the EnableMFADevice API call.
+
+---
+
+##### `EnableOrganizationLevelResources`<sup>Required</sup> <a name="EnableOrganizationLevelResources" id="@cdk_utils/iam.iam.IAMOperations.property.EnableOrganizationLevelResources"></a>
+
+```typescript
+public readonly EnableOrganizationLevelResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the EnableOrganizationLevelResources API call.
 
 ---
 
@@ -5130,6 +6333,18 @@ public readonly EnableOutboundWebIdentityFederation: string[];
 - *Type:* string[]
 
 IAM actions required for the EnableOutboundWebIdentityFederation API call.
+
+---
+
+##### `EnableWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="EnableWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMOperations.property.EnableWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly EnableWorkloadIdentityProviderOutboundSigner: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the EnableWorkloadIdentityProviderOutboundSigner API call.
 
 ---
 
@@ -5601,6 +6816,66 @@ IAM actions required for the ListVirtualMFADevices API call.
 
 ---
 
+##### `ListWorkloadIdentityProviderOutboundSigners`<sup>Required</sup> <a name="ListWorkloadIdentityProviderOutboundSigners" id="@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityProviderOutboundSigners"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProviderOutboundSigners: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListWorkloadIdentityProviderOutboundSigners API call.
+
+---
+
+##### `ListWorkloadIdentityProviders`<sup>Required</sup> <a name="ListWorkloadIdentityProviders" id="@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityProviders"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProviders: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListWorkloadIdentityProviders API call.
+
+---
+
+##### `ListWorkloadIdentityProviderTags`<sup>Required</sup> <a name="ListWorkloadIdentityProviderTags" id="@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityProviderTags"></a>
+
+```typescript
+public readonly ListWorkloadIdentityProviderTags: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListWorkloadIdentityProviderTags API call.
+
+---
+
+##### `ListWorkloadIdentityTemplates`<sup>Required</sup> <a name="ListWorkloadIdentityTemplates" id="@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityTemplates"></a>
+
+```typescript
+public readonly ListWorkloadIdentityTemplates: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListWorkloadIdentityTemplates API call.
+
+---
+
+##### `ListWorkloadIdentityTemplateTags`<sup>Required</sup> <a name="ListWorkloadIdentityTemplateTags" id="@cdk_utils/iam.iam.IAMOperations.property.ListWorkloadIdentityTemplateTags"></a>
+
+```typescript
+public readonly ListWorkloadIdentityTemplateTags: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListWorkloadIdentityTemplateTags API call.
+
+---
+
 ##### `opGetAccessKeyLastUsed`<sup>Required</sup> <a name="opGetAccessKeyLastUsed" id="@cdk_utils/iam.iam.IAMOperations.property.opGetAccessKeyLastUsed"></a>
 
 ```typescript
@@ -5997,6 +7272,66 @@ IAM actions required for the GetUserPolicy API call.
 
 ---
 
+##### `opGetWorkloadIdentityProvider`<sup>Required</sup> <a name="opGetWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly opGetWorkloadIdentityProvider: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetWorkloadIdentityProvider API call.
+
+---
+
+##### `opGetWorkloadIdentityProviderDeletionStatus`<sup>Required</sup> <a name="opGetWorkloadIdentityProviderDeletionStatus" id="@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityProviderDeletionStatus"></a>
+
+```typescript
+public readonly opGetWorkloadIdentityProviderDeletionStatus: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetWorkloadIdentityProviderDeletionStatus API call.
+
+---
+
+##### `opGetWorkloadIdentityProviderResourcePolicy`<sup>Required</sup> <a name="opGetWorkloadIdentityProviderResourcePolicy" id="@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityProviderResourcePolicy"></a>
+
+```typescript
+public readonly opGetWorkloadIdentityProviderResourcePolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetWorkloadIdentityProviderResourcePolicy API call.
+
+---
+
+##### `opGetWorkloadIdentityTemplate`<sup>Required</sup> <a name="opGetWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly opGetWorkloadIdentityTemplate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetWorkloadIdentityTemplate API call.
+
+---
+
+##### `opGetWorkloadIdentityTemplateAttestationPolicy`<sup>Required</sup> <a name="opGetWorkloadIdentityTemplateAttestationPolicy" id="@cdk_utils/iam.iam.IAMOperations.property.opGetWorkloadIdentityTemplateAttestationPolicy"></a>
+
+```typescript
+public readonly opGetWorkloadIdentityTemplateAttestationPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetWorkloadIdentityTemplateAttestationPolicy API call.
+
+---
+
 ##### `opSetDefaultPolicyVersion`<sup>Required</sup> <a name="opSetDefaultPolicyVersion" id="@cdk_utils/iam.iam.IAMOperations.property.opSetDefaultPolicyVersion"></a>
 
 ```typescript
@@ -6090,6 +7425,30 @@ public readonly PutUserPolicy: string[];
 - *Type:* string[]
 
 IAM actions required for the PutUserPolicy API call.
+
+---
+
+##### `PutWorkloadIdentityProviderResourcePolicy`<sup>Required</sup> <a name="PutWorkloadIdentityProviderResourcePolicy" id="@cdk_utils/iam.iam.IAMOperations.property.PutWorkloadIdentityProviderResourcePolicy"></a>
+
+```typescript
+public readonly PutWorkloadIdentityProviderResourcePolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutWorkloadIdentityProviderResourcePolicy API call.
+
+---
+
+##### `PutWorkloadIdentityTemplateAttestationPolicy`<sup>Required</sup> <a name="PutWorkloadIdentityTemplateAttestationPolicy" id="@cdk_utils/iam.iam.IAMOperations.property.PutWorkloadIdentityTemplateAttestationPolicy"></a>
+
+```typescript
+public readonly PutWorkloadIdentityTemplateAttestationPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutWorkloadIdentityTemplateAttestationPolicy API call.
 
 ---
 
@@ -6297,6 +7656,30 @@ IAM actions required for the TagUser API call.
 
 ---
 
+##### `TagWorkloadIdentityProvider`<sup>Required</sup> <a name="TagWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMOperations.property.TagWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly TagWorkloadIdentityProvider: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the TagWorkloadIdentityProvider API call.
+
+---
+
+##### `TagWorkloadIdentityTemplate`<sup>Required</sup> <a name="TagWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMOperations.property.TagWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly TagWorkloadIdentityTemplate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the TagWorkloadIdentityTemplate API call.
+
+---
+
 ##### `UntagInstanceProfile`<sup>Required</sup> <a name="UntagInstanceProfile" id="@cdk_utils/iam.iam.IAMOperations.property.UntagInstanceProfile"></a>
 
 ```typescript
@@ -6390,6 +7773,30 @@ public readonly UntagUser: string[];
 - *Type:* string[]
 
 IAM actions required for the UntagUser API call.
+
+---
+
+##### `UntagWorkloadIdentityProvider`<sup>Required</sup> <a name="UntagWorkloadIdentityProvider" id="@cdk_utils/iam.iam.IAMOperations.property.UntagWorkloadIdentityProvider"></a>
+
+```typescript
+public readonly UntagWorkloadIdentityProvider: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UntagWorkloadIdentityProvider API call.
+
+---
+
+##### `UntagWorkloadIdentityTemplate`<sup>Required</sup> <a name="UntagWorkloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMOperations.property.UntagWorkloadIdentityTemplate"></a>
+
+```typescript
+public readonly UntagWorkloadIdentityTemplate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UntagWorkloadIdentityTemplate API call.
 
 ---
 
@@ -6585,6 +7992,18 @@ IAM actions required for the UpdateUser API call.
 
 ---
 
+##### `UpdateWorkloadIdentityProviderOutboundSigner`<sup>Required</sup> <a name="UpdateWorkloadIdentityProviderOutboundSigner" id="@cdk_utils/iam.iam.IAMOperations.property.UpdateWorkloadIdentityProviderOutboundSigner"></a>
+
+```typescript
+public readonly UpdateWorkloadIdentityProviderOutboundSigner: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateWorkloadIdentityProviderOutboundSigner API call.
+
+---
+
 ##### `UploadServerCertificate`<sup>Required</sup> <a name="UploadServerCertificate" id="@cdk_utils/iam.iam.IAMOperations.property.UploadServerCertificate"></a>
 
 ```typescript
@@ -6664,6 +8083,8 @@ new iam.IAMResources()
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.isValidServerCertificateArn">isValidServerCertificateArn</a></code> | Validates whether a string is a valid ARN for the server-certificate resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.isValidSMSMFAArn">isValidSMSMFAArn</a></code> | Validates whether a string is a valid ARN for the sms-mfa resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.isValidUserArn">isValidUserArn</a></code> | Validates whether a string is a valid ARN for the user resource. |
+| <code><a href="#@cdk_utils/iam.iam.IAMResources.isValidWorkloadIdentityProviderArn">isValidWorkloadIdentityProviderArn</a></code> | Validates whether a string is a valid ARN for the workload-identity-provider resource. |
+| <code><a href="#@cdk_utils/iam.iam.IAMResources.isValidWorkloadIdentityTemplateArn">isValidWorkloadIdentityTemplateArn</a></code> | Validates whether a string is a valid ARN for the workload-identity-template resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.mfa">mfa</a></code> | Builds an ARN for the mfa resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.oidcProvider">oidcProvider</a></code> | Builds an ARN for the oidc-provider resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.parseAccessReportArn">parseAccessReportArn</a></code> | Parses a access-report ARN into its components. |
@@ -6681,6 +8102,8 @@ new iam.IAMResources()
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.parseServerCertificateArn">parseServerCertificateArn</a></code> | Parses a server-certificate ARN into its components. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.parseSMSMFAArn">parseSMSMFAArn</a></code> | Parses a sms-mfa ARN into its components. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.parseUserArn">parseUserArn</a></code> | Parses a user ARN into its components. |
+| <code><a href="#@cdk_utils/iam.iam.IAMResources.parseWorkloadIdentityProviderArn">parseWorkloadIdentityProviderArn</a></code> | Parses a workload-identity-provider ARN into its components. |
+| <code><a href="#@cdk_utils/iam.iam.IAMResources.parseWorkloadIdentityTemplateArn">parseWorkloadIdentityTemplateArn</a></code> | Parses a workload-identity-template ARN into its components. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.policy">policy</a></code> | Builds an ARN for the policy resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.role">role</a></code> | Builds an ARN for the role resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.roleTemplate">roleTemplate</a></code> | Builds an ARN for the role-template resource. |
@@ -6688,6 +8111,8 @@ new iam.IAMResources()
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.serverCertificate">serverCertificate</a></code> | Builds an ARN for the server-certificate resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.smsMFA">smsMFA</a></code> | Builds an ARN for the sms-mfa resource. |
 | <code><a href="#@cdk_utils/iam.iam.IAMResources.user">user</a></code> | Builds an ARN for the user resource. |
+| <code><a href="#@cdk_utils/iam.iam.IAMResources.workloadIdentityProvider">workloadIdentityProvider</a></code> | Builds an ARN for the workload-identity-provider resource. |
+| <code><a href="#@cdk_utils/iam.iam.IAMResources.workloadIdentityTemplate">workloadIdentityTemplate</a></code> | Builds an ARN for the workload-identity-template resource. |
 
 ---
 
@@ -7027,6 +8452,38 @@ Validates whether a string is a valid ARN for the user resource.
 
 ---
 
+##### `isValidWorkloadIdentityProviderArn` <a name="isValidWorkloadIdentityProviderArn" id="@cdk_utils/iam.iam.IAMResources.isValidWorkloadIdentityProviderArn"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMResources.isValidWorkloadIdentityProviderArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the workload-identity-provider resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.iam.IAMResources.isValidWorkloadIdentityProviderArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidWorkloadIdentityTemplateArn` <a name="isValidWorkloadIdentityTemplateArn" id="@cdk_utils/iam.iam.IAMResources.isValidWorkloadIdentityTemplateArn"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMResources.isValidWorkloadIdentityTemplateArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the workload-identity-template resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.iam.IAMResources.isValidWorkloadIdentityTemplateArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `mfa` <a name="mfa" id="@cdk_utils/iam.iam.IAMResources.mfa"></a>
 
 ```typescript
@@ -7299,6 +8756,38 @@ Parses a user ARN into its components.
 
 ---
 
+##### `parseWorkloadIdentityProviderArn` <a name="parseWorkloadIdentityProviderArn" id="@cdk_utils/iam.iam.IAMResources.parseWorkloadIdentityProviderArn"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMResources.parseWorkloadIdentityProviderArn(arn: string)
+```
+
+Parses a workload-identity-provider ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.iam.IAMResources.parseWorkloadIdentityProviderArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseWorkloadIdentityTemplateArn` <a name="parseWorkloadIdentityTemplateArn" id="@cdk_utils/iam.iam.IAMResources.parseWorkloadIdentityTemplateArn"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMResources.parseWorkloadIdentityTemplateArn(arn: string)
+```
+
+Parses a workload-identity-template ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.iam.IAMResources.parseWorkloadIdentityTemplateArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `policy` <a name="policy" id="@cdk_utils/iam.iam.IAMResources.policy"></a>
 
 ```typescript
@@ -7408,6 +8897,38 @@ Builds an ARN for the user resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.iam.IAMResources.user.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.iam.IAMUserArnProps">IAMUserArnProps</a>
+
+---
+
+##### `workloadIdentityProvider` <a name="workloadIdentityProvider" id="@cdk_utils/iam.iam.IAMResources.workloadIdentityProvider"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMResources.workloadIdentityProvider(props: IAMWorkloadIdentityProviderArnProps)
+```
+
+Builds an ARN for the workload-identity-provider resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.iam.IAMResources.workloadIdentityProvider.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps">IAMWorkloadIdentityProviderArnProps</a>
+
+---
+
+##### `workloadIdentityTemplate` <a name="workloadIdentityTemplate" id="@cdk_utils/iam.iam.IAMResources.workloadIdentityTemplate"></a>
+
+```typescript
+import { iam } from '@cdk_utils/iam'
+
+iam.IAMResources.workloadIdentityTemplate(props: IAMWorkloadIdentityTemplateArnProps)
+```
+
+Builds an ARN for the workload-identity-template resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.iam.IAMResources.workloadIdentityTemplate.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps">IAMWorkloadIdentityTemplateArnProps</a>
 
 ---
 
@@ -9168,6 +10689,334 @@ public readonly partition: string;
 AWS partition.
 
 Defaults to "aws".
+
+---
+
+### IAMWorkloadIdentityProviderArnComponents <a name="IAMWorkloadIdentityProviderArnComponents" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents"></a>
+
+- *Implemented By:* <a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents">IAMWorkloadIdentityProviderArnComponents</a>
+
+Parsed components of a workload-identity-provider ARN.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.accountOrOrganizationId">accountOrOrganizationId</a></code> | <code>string</code> | The AccountOrOrganizationId component. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.workloadIdentityProviderName">workloadIdentityProviderName</a></code> | <code>string</code> | The WorkloadIdentityProviderName component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `accountOrOrganizationId`<sup>Required</sup> <a name="accountOrOrganizationId" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.accountOrOrganizationId"></a>
+
+```typescript
+public readonly accountOrOrganizationId: string;
+```
+
+- *Type:* string
+
+The AccountOrOrganizationId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `workloadIdentityProviderName`<sup>Required</sup> <a name="workloadIdentityProviderName" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnComponents.property.workloadIdentityProviderName"></a>
+
+```typescript
+public readonly workloadIdentityProviderName: string;
+```
+
+- *Type:* string
+
+The WorkloadIdentityProviderName component.
+
+---
+
+### IAMWorkloadIdentityProviderArnProps <a name="IAMWorkloadIdentityProviderArnProps" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps"></a>
+
+- *Implemented By:* <a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps">IAMWorkloadIdentityProviderArnProps</a>
+
+Properties for building a workload-identity-provider ARN.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.accountOrOrganizationId">accountOrOrganizationId</a></code> | <code>string</code> | The AccountOrOrganizationId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.workloadIdentityProviderName">workloadIdentityProviderName</a></code> | <code>string</code> | The WorkloadIdentityProviderName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `accountOrOrganizationId`<sup>Required</sup> <a name="accountOrOrganizationId" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.accountOrOrganizationId"></a>
+
+```typescript
+public readonly accountOrOrganizationId: string;
+```
+
+- *Type:* string
+
+The AccountOrOrganizationId component of the ARN.
+
+---
+
+##### `workloadIdentityProviderName`<sup>Required</sup> <a name="workloadIdentityProviderName" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.workloadIdentityProviderName"></a>
+
+```typescript
+public readonly workloadIdentityProviderName: string;
+```
+
+- *Type:* string
+
+The WorkloadIdentityProviderName component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.iam.IAMWorkloadIdentityProviderArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### IAMWorkloadIdentityTemplateArnComponents <a name="IAMWorkloadIdentityTemplateArnComponents" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents"></a>
+
+- *Implemented By:* <a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents">IAMWorkloadIdentityTemplateArnComponents</a>
+
+Parsed components of a workload-identity-template ARN.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.accountOrOrganizationId">accountOrOrganizationId</a></code> | <code>string</code> | The AccountOrOrganizationId component. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.workloadIdentityTemplateName">workloadIdentityTemplateName</a></code> | <code>string</code> | The WorkloadIdentityTemplateName component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `accountOrOrganizationId`<sup>Required</sup> <a name="accountOrOrganizationId" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.accountOrOrganizationId"></a>
+
+```typescript
+public readonly accountOrOrganizationId: string;
+```
+
+- *Type:* string
+
+The AccountOrOrganizationId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `workloadIdentityTemplateName`<sup>Required</sup> <a name="workloadIdentityTemplateName" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnComponents.property.workloadIdentityTemplateName"></a>
+
+```typescript
+public readonly workloadIdentityTemplateName: string;
+```
+
+- *Type:* string
+
+The WorkloadIdentityTemplateName component.
+
+---
+
+### IAMWorkloadIdentityTemplateArnProps <a name="IAMWorkloadIdentityTemplateArnProps" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps"></a>
+
+- *Implemented By:* <a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps">IAMWorkloadIdentityTemplateArnProps</a>
+
+Properties for building a workload-identity-template ARN.
+
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.accountOrOrganizationId">accountOrOrganizationId</a></code> | <code>string</code> | The AccountOrOrganizationId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.workloadIdentityTemplateName">workloadIdentityTemplateName</a></code> | <code>string</code> | The WorkloadIdentityTemplateName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `accountOrOrganizationId`<sup>Required</sup> <a name="accountOrOrganizationId" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.accountOrOrganizationId"></a>
+
+```typescript
+public readonly accountOrOrganizationId: string;
+```
+
+- *Type:* string
+
+The AccountOrOrganizationId component of the ARN.
+
+---
+
+##### `workloadIdentityTemplateName`<sup>Required</sup> <a name="workloadIdentityTemplateName" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.workloadIdentityTemplateName"></a>
+
+```typescript
+public readonly workloadIdentityTemplateName: string;
+```
+
+- *Type:* string
+
+The WorkloadIdentityTemplateName component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.iam.IAMWorkloadIdentityTemplateArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
 
 ---
 

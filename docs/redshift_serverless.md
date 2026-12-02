@@ -151,6 +151,128 @@ Defaults to "*".
 
 ---
 
+### RedshiftServerlessExpressConfigurationArnComponents <a name="RedshiftServerlessExpressConfigurationArnComponents" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents"></a>
+
+Parsed components of a expressConfiguration ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents.Initializer"></a>
+
+```typescript
+import { redshift_serverless } from '@cdk_utils/iam'
+
+const redshiftServerlessExpressConfigurationArnComponents: redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### RedshiftServerlessExpressConfigurationArnProps <a name="RedshiftServerlessExpressConfigurationArnProps" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps"></a>
+
+Properties for building a expressConfiguration ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps.Initializer"></a>
+
+```typescript
+import { redshift_serverless } from '@cdk_utils/iam'
+
+const redshiftServerlessExpressConfigurationArnProps: redshift_serverless.RedshiftServerlessExpressConfigurationArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### RedshiftServerlessManagedWorkgroupArnComponents <a name="RedshiftServerlessManagedWorkgroupArnComponents" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessManagedWorkgroupArnComponents"></a>
 
 Parsed components of a managed-workgroup ARN.
@@ -920,6 +1042,7 @@ new redshift_serverless.RedshiftServerlessActions()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.actionGetCredentials">actionGetCredentials</a></code> | <code>string</code> | [Write] redshift-serverless:GetCredentials. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.actionGetCustomDomainAssociation">actionGetCustomDomainAssociation</a></code> | <code>string</code> | [Read] redshift-serverless:GetCustomDomainAssociation. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.actionGetEndpointAccess">actionGetEndpointAccess</a></code> | <code>string</code> | [Read] redshift-serverless:GetEndpointAccess. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.actionGetExpressConfiguration">actionGetExpressConfiguration</a></code> | <code>string</code> | [Read] redshift-serverless:GetExpressConfiguration. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.actionGetIdentityCenterAuthToken">actionGetIdentityCenterAuthToken</a></code> | <code>string</code> | [Read] redshift-serverless:GetIdentityCenterAuthToken. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.actionGetManagedWorkgroup">actionGetManagedWorkgroup</a></code> | <code>string</code> | [Read] redshift-serverless:GetManagedWorkgroup. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.actionGetNamespace">actionGetNamespace</a></code> | <code>string</code> | [Read] redshift-serverless:GetNamespace. |
@@ -943,15 +1066,18 @@ new redshift_serverless.RedshiftServerlessActions()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateEndpointAccess">CreateEndpointAccess</a></code> | <code>string</code> | [Write] redshift-serverless:CreateEndpointAccess. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateNamespace">CreateNamespace</a></code> | <code>string</code> | [Write] redshift-serverless:CreateNamespace. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateReservation">CreateReservation</a></code> | <code>string</code> | [Write] redshift-serverless:CreateReservation. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateRoleAssociation">CreateRoleAssociation</a></code> | <code>string</code> | [Write] redshift-serverless:CreateRoleAssociation. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateScheduledAction">CreateScheduledAction</a></code> | <code>string</code> | [Write] redshift-serverless:CreateScheduledAction. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateSnapshot">CreateSnapshot</a></code> | <code>string</code> | [Write] redshift-serverless:CreateSnapshot. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateSnapshotCopyConfiguration">CreateSnapshotCopyConfiguration</a></code> | <code>string</code> | [Write] redshift-serverless:CreateSnapshotCopyConfiguration. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateUsageLimit">CreateUsageLimit</a></code> | <code>string</code> | [Write] redshift-serverless:CreateUsageLimit. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateWorkgroup">CreateWorkgroup</a></code> | <code>string</code> | [Write] redshift-serverless:CreateWorkgroup. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DbConnect">DbConnect</a></code> | <code>string</code> | [Write] redshift-serverless:DbConnect. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteCustomDomainAssociation">DeleteCustomDomainAssociation</a></code> | <code>string</code> | [Write] redshift-serverless:DeleteCustomDomainAssociation. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteEndpointAccess">DeleteEndpointAccess</a></code> | <code>string</code> | [Write] redshift-serverless:DeleteEndpointAccess. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteNamespace">DeleteNamespace</a></code> | <code>string</code> | [Write] redshift-serverless:DeleteNamespace. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteResourcePolicy">DeleteResourcePolicy</a></code> | <code>string</code> | [Write] redshift-serverless:DeleteResourcePolicy. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteRoleAssociation">DeleteRoleAssociation</a></code> | <code>string</code> | [Write] redshift-serverless:DeleteRoleAssociation. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteScheduledAction">DeleteScheduledAction</a></code> | <code>string</code> | [Write] redshift-serverless:DeleteScheduledAction. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteSnapshot">DeleteSnapshot</a></code> | <code>string</code> | [Write] redshift-serverless:DeleteSnapshot. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteSnapshotCopyConfiguration">DeleteSnapshotCopyConfiguration</a></code> | <code>string</code> | [Write] redshift-serverless:DeleteSnapshotCopyConfiguration. |
@@ -966,6 +1092,7 @@ new redshift_serverless.RedshiftServerlessActions()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.ListRecoveryPoints">ListRecoveryPoints</a></code> | <code>string</code> | [List] redshift-serverless:ListRecoveryPoints. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.ListReservationOfferings">ListReservationOfferings</a></code> | <code>string</code> | [List] redshift-serverless:ListReservationOfferings. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.ListReservations">ListReservations</a></code> | <code>string</code> | [List] redshift-serverless:ListReservations. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.ListRoleAssociations">ListRoleAssociations</a></code> | <code>string</code> | [List] redshift-serverless:ListRoleAssociations. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.ListScheduledActions">ListScheduledActions</a></code> | <code>string</code> | [List] redshift-serverless:ListScheduledActions. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.ListSnapshotCopyConfigurations">ListSnapshotCopyConfigurations</a></code> | <code>string</code> | [List] redshift-serverless:ListSnapshotCopyConfigurations. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.ListSnapshots">ListSnapshots</a></code> | <code>string</code> | [List] redshift-serverless:ListSnapshots. |
@@ -985,6 +1112,7 @@ new redshift_serverless.RedshiftServerlessActions()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateAutonomicsDenylist">UpdateAutonomicsDenylist</a></code> | <code>string</code> | [Write] redshift-serverless:UpdateAutonomicsDenylist. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateCustomDomainAssociation">UpdateCustomDomainAssociation</a></code> | <code>string</code> | [Write] redshift-serverless:UpdateCustomDomainAssociation. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateEndpointAccess">UpdateEndpointAccess</a></code> | <code>string</code> | [Write] redshift-serverless:UpdateEndpointAccess. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateExpressConfiguration">UpdateExpressConfiguration</a></code> | <code>string</code> | [Write] redshift-serverless:UpdateExpressConfiguration. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateLakehouseConfiguration">UpdateLakehouseConfiguration</a></code> | <code>string</code> | [Write] redshift-serverless:UpdateLakehouseConfiguration. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateNamespace">UpdateNamespace</a></code> | <code>string</code> | [Write] redshift-serverless:UpdateNamespace. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateScheduledAction">UpdateScheduledAction</a></code> | <code>string</code> | [Write] redshift-serverless:UpdateScheduledAction. |
@@ -1028,6 +1156,18 @@ public readonly actionGetEndpointAccess: string;
 - *Type:* string
 
 [Read] redshift-serverless:GetEndpointAccess.
+
+---
+
+##### `actionGetExpressConfiguration`<sup>Required</sup> <a name="actionGetExpressConfiguration" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.actionGetExpressConfiguration"></a>
+
+```typescript
+public readonly actionGetExpressConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] redshift-serverless:GetExpressConfiguration.
 
 ---
 
@@ -1307,6 +1447,18 @@ public readonly CreateReservation: string;
 
 ---
 
+##### `CreateRoleAssociation`<sup>Required</sup> <a name="CreateRoleAssociation" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateRoleAssociation"></a>
+
+```typescript
+public readonly CreateRoleAssociation: string;
+```
+
+- *Type:* string
+
+[Write] redshift-serverless:CreateRoleAssociation.
+
+---
+
 ##### `CreateScheduledAction`<sup>Required</sup> <a name="CreateScheduledAction" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.CreateScheduledAction"></a>
 
 ```typescript
@@ -1367,6 +1519,18 @@ public readonly CreateWorkgroup: string;
 
 ---
 
+##### `DbConnect`<sup>Required</sup> <a name="DbConnect" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DbConnect"></a>
+
+```typescript
+public readonly DbConnect: string;
+```
+
+- *Type:* string
+
+[Write] redshift-serverless:DbConnect.
+
+---
+
 ##### `DeleteCustomDomainAssociation`<sup>Required</sup> <a name="DeleteCustomDomainAssociation" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteCustomDomainAssociation"></a>
 
 ```typescript
@@ -1412,6 +1576,18 @@ public readonly DeleteResourcePolicy: string;
 - *Type:* string
 
 [Write] redshift-serverless:DeleteResourcePolicy.
+
+---
+
+##### `DeleteRoleAssociation`<sup>Required</sup> <a name="DeleteRoleAssociation" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.DeleteRoleAssociation"></a>
+
+```typescript
+public readonly DeleteRoleAssociation: string;
+```
+
+- *Type:* string
+
+[Write] redshift-serverless:DeleteRoleAssociation.
 
 ---
 
@@ -1580,6 +1756,18 @@ public readonly ListReservations: string;
 - *Type:* string
 
 [List] redshift-serverless:ListReservations.
+
+---
+
+##### `ListRoleAssociations`<sup>Required</sup> <a name="ListRoleAssociations" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.ListRoleAssociations"></a>
+
+```typescript
+public readonly ListRoleAssociations: string;
+```
+
+- *Type:* string
+
+[List] redshift-serverless:ListRoleAssociations.
 
 ---
 
@@ -1811,6 +1999,18 @@ public readonly UpdateEndpointAccess: string;
 
 ---
 
+##### `UpdateExpressConfiguration`<sup>Required</sup> <a name="UpdateExpressConfiguration" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateExpressConfiguration"></a>
+
+```typescript
+public readonly UpdateExpressConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] redshift-serverless:UpdateExpressConfiguration.
+
+---
+
 ##### `UpdateLakehouseConfiguration`<sup>Required</sup> <a name="UpdateLakehouseConfiguration" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessActions.property.UpdateLakehouseConfiguration"></a>
 
 ```typescript
@@ -1923,6 +2123,7 @@ new redshift_serverless.RedshiftServerlessConditions()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.recoveryPointId">recoveryPointId</a></code> | Generates a condition block for `redshift-serverless:recoveryPointId`. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.resourceTag">resourceTag</a></code> | Generates a condition block for `aws:ResourceTag/${TagKey}`. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.roleType">roleType</a></code> | Generates a condition block for `redshift-serverless:roleType`. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.snapshotId">snapshotId</a></code> | Generates a condition block for `redshift-serverless:snapshotId`. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.tableRestoreRequestId">tableRestoreRequestId</a></code> | Generates a condition block for `redshift-serverless:tableRestoreRequestId`. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
@@ -2026,6 +2227,22 @@ Generates a condition block for `aws:ResourceTag/${TagKey}`.
 
 ---
 
+##### `roleType` <a name="roleType" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.roleType"></a>
+
+```typescript
+import { redshift_serverless } from '@cdk_utils/iam'
+
+redshift_serverless.RedshiftServerlessConditions.roleType(value: string)
+```
+
+Generates a condition block for `redshift-serverless:roleType`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.roleType.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 ##### `snapshotId` <a name="snapshotId" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.snapshotId"></a>
 
 ```typescript
@@ -2100,13 +2317,16 @@ Generates a condition block for `redshift-serverless:workgroupId`.
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.ConvertRecoveryPointToSnapshotConditionKeys">ConvertRecoveryPointToSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ConvertRecoveryPointToSnapshot action. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.CreateNamespaceConditionKeys">CreateNamespaceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateNamespace action. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.CreateRoleAssociationConditionKeys">CreateRoleAssociationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRoleAssociation action. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.CreateSnapshotConditionKeys">CreateSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSnapshot action. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.CreateWorkgroupConditionKeys">CreateWorkgroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWorkgroup action. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.DeleteRoleAssociationConditionKeys">DeleteRoleAssociationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteRoleAssociation action. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.ENDPOINT_ACCESS_ID">ENDPOINT_ACCESS_ID</a></code> | <code>string</code> | Condition key: redshift-serverless:endpointAccessId (String). |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.MANAGED_WORKGROUP_NAME">MANAGED_WORKGROUP_NAME</a></code> | <code>string</code> | Condition key: redshift-serverless:managedWorkgroupName (String). |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.NAMESPACE_ID">NAMESPACE_ID</a></code> | <code>string</code> | Condition key: redshift-serverless:namespaceId (String). |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.RECOVERY_POINT_ID">RECOVERY_POINT_ID</a></code> | <code>string</code> | Condition key: redshift-serverless:recoveryPointId (String). |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.ROLE_TYPE">ROLE_TYPE</a></code> | <code>string</code> | Condition key: redshift-serverless:roleType (String). |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.SNAPSHOT_ID">SNAPSHOT_ID</a></code> | <code>string</code> | Condition key: redshift-serverless:snapshotId (String). |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.TABLE_RESTORE_REQUEST_ID">TABLE_RESTORE_REQUEST_ID</a></code> | <code>string</code> | Condition key: redshift-serverless:tableRestoreRequestId (String). |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
@@ -2175,6 +2395,18 @@ Condition keys applicable to the CreateNamespace action.
 
 ---
 
+##### `CreateRoleAssociationConditionKeys`<sup>Required</sup> <a name="CreateRoleAssociationConditionKeys" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.CreateRoleAssociationConditionKeys"></a>
+
+```typescript
+public readonly CreateRoleAssociationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateRoleAssociation action.
+
+---
+
 ##### `CreateSnapshotConditionKeys`<sup>Required</sup> <a name="CreateSnapshotConditionKeys" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.CreateSnapshotConditionKeys"></a>
 
 ```typescript
@@ -2196,6 +2428,18 @@ public readonly CreateWorkgroupConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateWorkgroup action.
+
+---
+
+##### `DeleteRoleAssociationConditionKeys`<sup>Required</sup> <a name="DeleteRoleAssociationConditionKeys" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.DeleteRoleAssociationConditionKeys"></a>
+
+```typescript
+public readonly DeleteRoleAssociationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteRoleAssociation action.
 
 ---
 
@@ -2256,6 +2500,18 @@ public readonly RECOVERY_POINT_ID: string;
 - *Type:* string
 
 Condition key: redshift-serverless:recoveryPointId (String).
+
+---
+
+##### `ROLE_TYPE`<sup>Required</sup> <a name="ROLE_TYPE" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessConditions.property.ROLE_TYPE"></a>
+
+```typescript
+public readonly ROLE_TYPE: string;
+```
+
+- *Type:* string
+
+Condition key: redshift-serverless:roleType (String).
 
 ---
 
@@ -2348,6 +2604,7 @@ new redshift_serverless.RedshiftServerlessOperations()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.CreateEndpointAccess">CreateEndpointAccess</a></code> | <code>string[]</code> | IAM actions required for the CreateEndpointAccess API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.CreateNamespace">CreateNamespace</a></code> | <code>string[]</code> | IAM actions required for the CreateNamespace API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.CreateReservation">CreateReservation</a></code> | <code>string[]</code> | IAM actions required for the CreateReservation API call. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.CreateRoleAssociation">CreateRoleAssociation</a></code> | <code>string[]</code> | IAM actions required for the CreateRoleAssociation API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.CreateScheduledAction">CreateScheduledAction</a></code> | <code>string[]</code> | IAM actions required for the CreateScheduledAction API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.CreateSnapshot">CreateSnapshot</a></code> | <code>string[]</code> | IAM actions required for the CreateSnapshot API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.CreateSnapshotCopyConfiguration">CreateSnapshotCopyConfiguration</a></code> | <code>string[]</code> | IAM actions required for the CreateSnapshotCopyConfiguration API call. |
@@ -2357,6 +2614,7 @@ new redshift_serverless.RedshiftServerlessOperations()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.DeleteEndpointAccess">DeleteEndpointAccess</a></code> | <code>string[]</code> | IAM actions required for the DeleteEndpointAccess API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.DeleteNamespace">DeleteNamespace</a></code> | <code>string[]</code> | IAM actions required for the DeleteNamespace API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.DeleteResourcePolicy">DeleteResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteResourcePolicy API call. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.DeleteRoleAssociation">DeleteRoleAssociation</a></code> | <code>string[]</code> | IAM actions required for the DeleteRoleAssociation API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.DeleteScheduledAction">DeleteScheduledAction</a></code> | <code>string[]</code> | IAM actions required for the DeleteScheduledAction API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.DeleteSnapshot">DeleteSnapshot</a></code> | <code>string[]</code> | IAM actions required for the DeleteSnapshot API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.DeleteSnapshotCopyConfiguration">DeleteSnapshotCopyConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DeleteSnapshotCopyConfiguration API call. |
@@ -2369,6 +2627,7 @@ new redshift_serverless.RedshiftServerlessOperations()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListRecoveryPoints">ListRecoveryPoints</a></code> | <code>string[]</code> | IAM actions required for the ListRecoveryPoints API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListReservationOfferings">ListReservationOfferings</a></code> | <code>string[]</code> | IAM actions required for the ListReservationOfferings API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListReservations">ListReservations</a></code> | <code>string[]</code> | IAM actions required for the ListReservations API call. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListRoleAssociations">ListRoleAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListRoleAssociations API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListScheduledActions">ListScheduledActions</a></code> | <code>string[]</code> | IAM actions required for the ListScheduledActions API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListSnapshotCopyConfigurations">ListSnapshotCopyConfigurations</a></code> | <code>string[]</code> | IAM actions required for the ListSnapshotCopyConfigurations API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListSnapshots">ListSnapshots</a></code> | <code>string[]</code> | IAM actions required for the ListSnapshots API call. |
@@ -2380,6 +2639,7 @@ new redshift_serverless.RedshiftServerlessOperations()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.opGetCredentials">opGetCredentials</a></code> | <code>string[]</code> | IAM actions required for the GetCredentials API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.opGetCustomDomainAssociation">opGetCustomDomainAssociation</a></code> | <code>string[]</code> | IAM actions required for the GetCustomDomainAssociation API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.opGetEndpointAccess">opGetEndpointAccess</a></code> | <code>string[]</code> | IAM actions required for the GetEndpointAccess API call. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.opGetExpressConfiguration">opGetExpressConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetExpressConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.opGetIdentityCenterAuthToken">opGetIdentityCenterAuthToken</a></code> | <code>string[]</code> | IAM actions required for the GetIdentityCenterAuthToken API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.opGetNamespace">opGetNamespace</a></code> | <code>string[]</code> | IAM actions required for the GetNamespace API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.opGetRecoveryPoint">opGetRecoveryPoint</a></code> | <code>string[]</code> | IAM actions required for the GetRecoveryPoint API call. |
@@ -2401,6 +2661,7 @@ new redshift_serverless.RedshiftServerlessOperations()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UpdateCustomDomainAssociation">UpdateCustomDomainAssociation</a></code> | <code>string[]</code> | IAM actions required for the UpdateCustomDomainAssociation API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UpdateEndpointAccess">UpdateEndpointAccess</a></code> | <code>string[]</code> | IAM actions required for the UpdateEndpointAccess API call. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UpdateExpressConfiguration">UpdateExpressConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateExpressConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UpdateLakehouseConfiguration">UpdateLakehouseConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateLakehouseConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UpdateNamespace">UpdateNamespace</a></code> | <code>string[]</code> | IAM actions required for the UpdateNamespace API call. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UpdateScheduledAction">UpdateScheduledAction</a></code> | <code>string[]</code> | IAM actions required for the UpdateScheduledAction API call. |
@@ -2468,6 +2729,18 @@ public readonly CreateReservation: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateReservation API call.
+
+---
+
+##### `CreateRoleAssociation`<sup>Required</sup> <a name="CreateRoleAssociation" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.CreateRoleAssociation"></a>
+
+```typescript
+public readonly CreateRoleAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateRoleAssociation API call.
 
 ---
 
@@ -2576,6 +2849,18 @@ public readonly DeleteResourcePolicy: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteResourcePolicy API call.
+
+---
+
+##### `DeleteRoleAssociation`<sup>Required</sup> <a name="DeleteRoleAssociation" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.DeleteRoleAssociation"></a>
+
+```typescript
+public readonly DeleteRoleAssociation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteRoleAssociation API call.
 
 ---
 
@@ -2723,6 +3008,18 @@ IAM actions required for the ListReservations API call.
 
 ---
 
+##### `ListRoleAssociations`<sup>Required</sup> <a name="ListRoleAssociations" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListRoleAssociations"></a>
+
+```typescript
+public readonly ListRoleAssociations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListRoleAssociations API call.
+
+---
+
 ##### `ListScheduledActions`<sup>Required</sup> <a name="ListScheduledActions" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.ListScheduledActions"></a>
 
 ```typescript
@@ -2852,6 +3149,18 @@ public readonly opGetEndpointAccess: string[];
 - *Type:* string[]
 
 IAM actions required for the GetEndpointAccess API call.
+
+---
+
+##### `opGetExpressConfiguration`<sup>Required</sup> <a name="opGetExpressConfiguration" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.opGetExpressConfiguration"></a>
+
+```typescript
+public readonly opGetExpressConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetExpressConfiguration API call.
 
 ---
 
@@ -3107,6 +3416,18 @@ IAM actions required for the UpdateEndpointAccess API call.
 
 ---
 
+##### `UpdateExpressConfiguration`<sup>Required</sup> <a name="UpdateExpressConfiguration" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UpdateExpressConfiguration"></a>
+
+```typescript
+public readonly UpdateExpressConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateExpressConfiguration API call.
+
+---
+
 ##### `UpdateLakehouseConfiguration`<sup>Required</sup> <a name="UpdateLakehouseConfiguration" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessOperations.property.UpdateLakehouseConfiguration"></a>
 
 ```typescript
@@ -3214,7 +3535,9 @@ new redshift_serverless.RedshiftServerlessResources()
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.endpointAccess">endpointAccess</a></code> | Builds an ARN for the endpointAccess resource. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.expressConfiguration">expressConfiguration</a></code> | Builds an ARN for the expressConfiguration resource. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidEndpointAccessArn">isValidEndpointAccessArn</a></code> | Validates whether a string is a valid ARN for the endpointAccess resource. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidExpressConfigurationArn">isValidExpressConfigurationArn</a></code> | Validates whether a string is a valid ARN for the expressConfiguration resource. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidManagedWorkgroupArn">isValidManagedWorkgroupArn</a></code> | Validates whether a string is a valid ARN for the managed-workgroup resource. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidNamespaceArn">isValidNamespaceArn</a></code> | Validates whether a string is a valid ARN for the namespace resource. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidRecoveryPointArn">isValidRecoveryPointArn</a></code> | Validates whether a string is a valid ARN for the recoveryPoint resource. |
@@ -3223,6 +3546,7 @@ new redshift_serverless.RedshiftServerlessResources()
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.managedWorkgroup">managedWorkgroup</a></code> | Builds an ARN for the managed-workgroup resource. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.namespace">namespace</a></code> | Builds an ARN for the namespace resource. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.parseEndpointAccessArn">parseEndpointAccessArn</a></code> | Parses a endpointAccess ARN into its components. |
+| <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.parseExpressConfigurationArn">parseExpressConfigurationArn</a></code> | Parses a expressConfiguration ARN into its components. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.parseManagedWorkgroupArn">parseManagedWorkgroupArn</a></code> | Parses a managed-workgroup ARN into its components. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.parseNamespaceArn">parseNamespaceArn</a></code> | Parses a namespace ARN into its components. |
 | <code><a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.parseRecoveryPointArn">parseRecoveryPointArn</a></code> | Parses a recoveryPoint ARN into its components. |
@@ -3250,6 +3574,22 @@ Builds an ARN for the endpointAccess resource.
 
 ---
 
+##### `expressConfiguration` <a name="expressConfiguration" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.expressConfiguration"></a>
+
+```typescript
+import { redshift_serverless } from '@cdk_utils/iam'
+
+redshift_serverless.RedshiftServerlessResources.expressConfiguration(props: RedshiftServerlessExpressConfigurationArnProps)
+```
+
+Builds an ARN for the expressConfiguration resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.expressConfiguration.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.redshift_serverless.RedshiftServerlessExpressConfigurationArnProps">RedshiftServerlessExpressConfigurationArnProps</a>
+
+---
+
 ##### `isValidEndpointAccessArn` <a name="isValidEndpointAccessArn" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidEndpointAccessArn"></a>
 
 ```typescript
@@ -3261,6 +3601,22 @@ redshift_serverless.RedshiftServerlessResources.isValidEndpointAccessArn(arn: st
 Validates whether a string is a valid ARN for the endpointAccess resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidEndpointAccessArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidExpressConfigurationArn` <a name="isValidExpressConfigurationArn" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidExpressConfigurationArn"></a>
+
+```typescript
+import { redshift_serverless } from '@cdk_utils/iam'
+
+redshift_serverless.RedshiftServerlessResources.isValidExpressConfigurationArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the expressConfiguration resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.isValidExpressConfigurationArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -3389,6 +3745,22 @@ redshift_serverless.RedshiftServerlessResources.parseEndpointAccessArn(arn: stri
 Parses a endpointAccess ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.parseEndpointAccessArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseExpressConfigurationArn` <a name="parseExpressConfigurationArn" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.parseExpressConfigurationArn"></a>
+
+```typescript
+import { redshift_serverless } from '@cdk_utils/iam'
+
+redshift_serverless.RedshiftServerlessResources.parseExpressConfigurationArn(arn: string)
+```
+
+Parses a expressConfiguration ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.redshift_serverless.RedshiftServerlessResources.parseExpressConfigurationArn.parameter.arn"></a>
 
 - *Type:* string
 

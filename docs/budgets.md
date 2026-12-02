@@ -747,6 +747,8 @@ new budgets.BudgetsOperations()
 | <code><a href="#@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeBudgetNotificationsForAccount">DescribeBudgetNotificationsForAccount</a></code> | <code>string[]</code> | IAM actions required for the DescribeBudgetNotificationsForAccount API call. |
 | <code><a href="#@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeBudgetPerformanceHistory">DescribeBudgetPerformanceHistory</a></code> | <code>string[]</code> | IAM actions required for the DescribeBudgetPerformanceHistory API call. |
 | <code><a href="#@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeBudgets">DescribeBudgets</a></code> | <code>string[]</code> | IAM actions required for the DescribeBudgets API call. |
+| <code><a href="#@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeBudgetSpend">DescribeBudgetSpend</a></code> | <code>string[]</code> | IAM actions required for the DescribeBudgetSpend API call. |
+| <code><a href="#@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeBudgetSpendForPrincipal">DescribeBudgetSpendForPrincipal</a></code> | <code>string[]</code> | IAM actions required for the DescribeBudgetSpendForPrincipal API call. |
 | <code><a href="#@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeNotificationsForBudget">DescribeNotificationsForBudget</a></code> | <code>string[]</code> | IAM actions required for the DescribeNotificationsForBudget API call. |
 | <code><a href="#@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeSubscribersForNotification">DescribeSubscribersForNotification</a></code> | <code>string[]</code> | IAM actions required for the DescribeSubscribersForNotification API call. |
 | <code><a href="#@cdk_utils/iam.budgets.BudgetsOperations.property.ExecuteBudgetAction">ExecuteBudgetAction</a></code> | <code>string[]</code> | IAM actions required for the ExecuteBudgetAction API call. |
@@ -949,6 +951,30 @@ public readonly DescribeBudgets: string[];
 - *Type:* string[]
 
 IAM actions required for the DescribeBudgets API call.
+
+---
+
+##### `DescribeBudgetSpend`<sup>Required</sup> <a name="DescribeBudgetSpend" id="@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeBudgetSpend"></a>
+
+```typescript
+public readonly DescribeBudgetSpend: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeBudgetSpend API call.
+
+---
+
+##### `DescribeBudgetSpendForPrincipal`<sup>Required</sup> <a name="DescribeBudgetSpendForPrincipal" id="@cdk_utils/iam.budgets.BudgetsOperations.property.DescribeBudgetSpendForPrincipal"></a>
+
+```typescript
+public readonly DescribeBudgetSpendForPrincipal: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeBudgetSpendForPrincipal API call.
 
 ---
 

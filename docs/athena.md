@@ -814,6 +814,7 @@ new athena.AthenaActions()
 | <code><a href="#@cdk_utils/iam.athena.AthenaActions.property.actionGetQueryExecutions">actionGetQueryExecutions</a></code> | <code>string</code> | [Read] athena:GetQueryExecutions. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaActions.property.actionGetQueryResults">actionGetQueryResults</a></code> | <code>string</code> | [Read] athena:GetQueryResults. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaActions.property.actionGetQueryResultsStream">actionGetQueryResultsStream</a></code> | <code>string</code> | [Read] athena:GetQueryResultsStream. |
+| <code><a href="#@cdk_utils/iam.athena.AthenaActions.property.actionGetQueryResultStream">actionGetQueryResultStream</a></code> | <code>string</code> | [Read] athena:GetQueryResultStream. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaActions.property.actionGetQueryRuntimeStatistics">actionGetQueryRuntimeStatistics</a></code> | <code>string</code> | [Read] athena:GetQueryRuntimeStatistics. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaActions.property.actionGetResourceDashboard">actionGetResourceDashboard</a></code> | <code>string</code> | [Read] athena:GetResourceDashboard. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaActions.property.actionGetSession">actionGetSession</a></code> | <code>string</code> | [Read] athena:GetSession. |
@@ -1115,6 +1116,18 @@ public readonly actionGetQueryResultsStream: string;
 - *Type:* string
 
 [Read] athena:GetQueryResultsStream.
+
+---
+
+##### `actionGetQueryResultStream`<sup>Required</sup> <a name="actionGetQueryResultStream" id="@cdk_utils/iam.athena.AthenaActions.property.actionGetQueryResultStream"></a>
+
+```typescript
+public readonly actionGetQueryResultStream: string;
+```
+
+- *Type:* string
+
+[Read] athena:GetQueryResultStream.
 
 ---
 
@@ -2282,6 +2295,7 @@ new athena.AthenaOperations()
 | <code><a href="#@cdk_utils/iam.athena.AthenaOperations.property.opGetPreparedStatement">opGetPreparedStatement</a></code> | <code>string[]</code> | IAM actions required for the GetPreparedStatement API call. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaOperations.property.opGetQueryExecution">opGetQueryExecution</a></code> | <code>string[]</code> | IAM actions required for the GetQueryExecution API call. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaOperations.property.opGetQueryResults">opGetQueryResults</a></code> | <code>string[]</code> | IAM actions required for the GetQueryResults API call. |
+| <code><a href="#@cdk_utils/iam.athena.AthenaOperations.property.opGetQueryResultStream">opGetQueryResultStream</a></code> | <code>string[]</code> | IAM actions required for the GetQueryResultStream API call. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaOperations.property.opGetQueryRuntimeStatistics">opGetQueryRuntimeStatistics</a></code> | <code>string[]</code> | IAM actions required for the GetQueryRuntimeStatistics API call. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaOperations.property.opGetResourceDashboard">opGetResourceDashboard</a></code> | <code>string[]</code> | IAM actions required for the GetResourceDashboard API call. |
 | <code><a href="#@cdk_utils/iam.athena.AthenaOperations.property.opGetSession">opGetSession</a></code> | <code>string[]</code> | IAM actions required for the GetSession API call. |
@@ -2907,6 +2921,18 @@ public readonly opGetQueryResults: string[];
 - *Type:* string[]
 
 IAM actions required for the GetQueryResults API call.
+
+---
+
+##### `opGetQueryResultStream`<sup>Required</sup> <a name="opGetQueryResultStream" id="@cdk_utils/iam.athena.AthenaOperations.property.opGetQueryResultStream"></a>
+
+```typescript
+public readonly opGetQueryResultStream: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetQueryResultStream API call.
 
 ---
 

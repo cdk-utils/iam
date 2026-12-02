@@ -1061,7 +1061,6 @@ new signin.SigninConditions()
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.oAuthRedirectURI">oAuthRedirectURI</a></code> | Generates a condition block for `signin:OAuthRedirectUri`. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.oAuthTokenType">oAuthTokenType</a></code> | Generates a condition block for `signin:OAuthTokenType`. |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.principalARN">principalARN</a></code> | Generates a condition block for `signin:PrincipalArn`. |
-| <code><a href="#@cdk_utils/iam.signin.SigninConditions.putSignInDurationBlock">putSignInDurationBlock</a></code> | Generates a condition block for `signin:PutSignInDurationBlock`. |
 
 ---
 
@@ -1177,22 +1176,6 @@ Generates a condition block for `signin:PrincipalArn`.
 
 ---
 
-##### `putSignInDurationBlock` <a name="putSignInDurationBlock" id="@cdk_utils/iam.signin.SigninConditions.putSignInDurationBlock"></a>
-
-```typescript
-import { signin } from '@cdk_utils/iam'
-
-signin.SigninConditions.putSignInDurationBlock(value: boolean)
-```
-
-Generates a condition block for `signin:PutSignInDurationBlock`.
-
-###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.signin.SigninConditions.putSignInDurationBlock.parameter.value"></a>
-
-- *Type:* boolean
-
----
-
 
 #### Constants <a name="Constants" id="Constants"></a>
 
@@ -1209,7 +1192,6 @@ Generates a condition block for `signin:PutSignInDurationBlock`.
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.O_AUTH_REDIRECT_URI">O_AUTH_REDIRECT_URI</a></code> | <code>string</code> | Condition key: signin:OAuthRedirectUri (String). |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.O_AUTH_TOKEN_TYPE">O_AUTH_TOKEN_TYPE</a></code> | <code>string</code> | Condition key: signin:OAuthTokenType (String). |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.PRINCIPAL_ARN">PRINCIPAL_ARN</a></code> | <code>string</code> | Condition key: signin:PrincipalArn (ARN). |
-| <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.PUT_SIGN_IN_DURATION_BLOCK">PUT_SIGN_IN_DURATION_BLOCK</a></code> | <code>string</code> | Condition key: signin:PutSignInDurationBlock (Bool). |
 | <code><a href="#@cdk_utils/iam.signin.SigninConditions.property.RevokeOAuth2TokenConditionKeys">RevokeOAuth2TokenConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RevokeOAuth2Token action. |
 
 ---
@@ -1343,18 +1325,6 @@ public readonly PRINCIPAL_ARN: string;
 - *Type:* string
 
 Condition key: signin:PrincipalArn (ARN).
-
----
-
-##### `PUT_SIGN_IN_DURATION_BLOCK`<sup>Required</sup> <a name="PUT_SIGN_IN_DURATION_BLOCK" id="@cdk_utils/iam.signin.SigninConditions.property.PUT_SIGN_IN_DURATION_BLOCK"></a>
-
-```typescript
-public readonly PUT_SIGN_IN_DURATION_BLOCK: string;
-```
-
-- *Type:* string
-
-Condition key: signin:PutSignInDurationBlock (Bool).
 
 ---
 

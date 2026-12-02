@@ -61,8 +61,14 @@ export class AgentRegistryActions {
 	static readonly ListRegistryRecords = "agent-registry:ListRegistryRecords";
 	/** [List] agent-registry:ListTagsForResource */
 	static readonly ListTagsForResource = "agent-registry:ListTagsForResource";
+	/** [PermissionManagement] agent-registry:PutRecordVisibilityConfiguration */
+	static readonly PutRecordVisibilityConfiguration =
+		"agent-registry:PutRecordVisibilityConfiguration";
 	/** [Write] agent-registry:PutResourcePolicy */
 	static readonly PutResourcePolicy = "agent-registry:PutResourcePolicy";
+	/** [Write] agent-registry:QuarantineRegisteredWorkload */
+	static readonly QuarantineRegisteredWorkload =
+		"agent-registry:QuarantineRegisteredWorkload";
 	/** [Read] agent-registry:SearchDiscoverableRegistryRecords */
 	static readonly SearchDiscoverableRegistryRecords =
 		"agent-registry:SearchDiscoverableRegistryRecords";
@@ -71,6 +77,9 @@ export class AgentRegistryActions {
 		"agent-registry:SubmitRegistryRecordForApproval";
 	/** [Tagging] agent-registry:TagResource */
 	static readonly TagResource = "agent-registry:TagResource";
+	/** [Write] agent-registry:UnquarantineRegisteredWorkload */
+	static readonly UnquarantineRegisteredWorkload =
+		"agent-registry:UnquarantineRegisteredWorkload";
 	/** [Tagging] agent-registry:UntagResource */
 	static readonly UntagResource = "agent-registry:UntagResource";
 	/** [Write] agent-registry:UpdatePublisherAssociationApprovalStatus */
@@ -109,7 +118,9 @@ export class AgentRegistryActions {
 		AgentRegistryActions.DeleteResourcePolicy,
 		AgentRegistryActions.DisassociatePublisher,
 		AgentRegistryActions.PutResourcePolicy,
+		AgentRegistryActions.QuarantineRegisteredWorkload,
 		AgentRegistryActions.SubmitRegistryRecordForApproval,
+		AgentRegistryActions.UnquarantineRegisteredWorkload,
 		AgentRegistryActions.UpdatePublisherAssociationApprovalStatus,
 		AgentRegistryActions.UpdateRegistry,
 		AgentRegistryActions.UpdateRegistryRecord,
@@ -126,7 +137,9 @@ export class AgentRegistryActions {
 		AgentRegistryActions.ListTagsForResource,
 	];
 	/** All permission-management-level actions. */
-	static readonly AllPermissionManagementActions: string[] = [];
+	static readonly AllPermissionManagementActions: string[] = [
+		AgentRegistryActions.PutRecordVisibilityConfiguration,
+	];
 	/** All tagging-level actions. */
 	static readonly AllTaggingActions: string[] = [
 		AgentRegistryActions.TagResource,
@@ -355,6 +368,7 @@ export class AgentRegistryOperations {
 	/** IAM actions required for the CreateRegistry API call. */
 	static readonly CreateRegistry: string[] = [
 		"agent-registry:CreateRegistry",
+		"agent-registry:PutRecordVisibilityConfiguration",
 		"agent-registry:TagResource",
 	];
 	/** IAM actions required for the CreateRegistryRecord API call. */
@@ -407,6 +421,10 @@ export class AgentRegistryOperations {
 	static readonly ListTagsForResource: string[] = [
 		"agent-registry:ListTagsForResource",
 	];
+	/** IAM actions required for the QuarantineRegisteredWorkload API call. */
+	static readonly QuarantineRegisteredWorkload: string[] = [
+		"agent-registry:QuarantineRegisteredWorkload",
+	];
 	/** IAM actions required for the SearchDiscoverableRegistryRecords API call. */
 	static readonly SearchDiscoverableRegistryRecords: string[] = [
 		"agent-registry:SearchDiscoverableRegistryRecords",
@@ -417,6 +435,10 @@ export class AgentRegistryOperations {
 	];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["agent-registry:TagResource"];
+	/** IAM actions required for the UnquarantineRegisteredWorkload API call. */
+	static readonly UnquarantineRegisteredWorkload: string[] = [
+		"agent-registry:UnquarantineRegisteredWorkload",
+	];
 	/** IAM actions required for the UntagResource API call. */
 	static readonly UntagResource: string[] = ["agent-registry:UntagResource"];
 	/** IAM actions required for the UpdatePublisherAssociationApprovalStatus API call. */
@@ -424,7 +446,10 @@ export class AgentRegistryOperations {
 		"agent-registry:UpdatePublisherAssociationApprovalStatus",
 	];
 	/** IAM actions required for the UpdateRegistry API call. */
-	static readonly UpdateRegistry: string[] = ["agent-registry:UpdateRegistry"];
+	static readonly UpdateRegistry: string[] = [
+		"agent-registry:PutRecordVisibilityConfiguration",
+		"agent-registry:UpdateRegistry",
+	];
 	/** IAM actions required for the UpdateRegistryRecord API call. */
 	static readonly UpdateRegistryRecord: string[] = [
 		"bedrock-agentcore:GetResourceOauth2Token",

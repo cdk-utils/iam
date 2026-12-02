@@ -14,6 +14,8 @@ export class LakeFormationActions {
 
 	/** [Tagging] lakeformation:AddLFTagsToResource */
 	static readonly AddLFTagsToResource = "lakeformation:AddLFTagsToResource";
+	/** [Read] lakeformation:AnalyzeAccess */
+	static readonly AnalyzeAccess = "lakeformation:AnalyzeAccess";
 	/** [PermissionManagement] lakeformation:AttachRLSPolicy */
 	static readonly AttachRLSPolicy = "lakeformation:AttachRLSPolicy";
 	/** [PermissionManagement] lakeformation:BatchGrantPermissions */
@@ -95,6 +97,9 @@ export class LakeFormationActions {
 	static readonly actionGetResourceLFTags = "lakeformation:GetResourceLFTags";
 	/** [Read] lakeformation:GetTableObjects */
 	static readonly actionGetTableObjects = "lakeformation:GetTableObjects";
+	/** [Read] lakeformation:GetTemporaryGlueFunctionCredentials */
+	static readonly actionGetTemporaryGlueFunctionCredentials =
+		"lakeformation:GetTemporaryGlueFunctionCredentials";
 	/** [Read] lakeformation:GetTemporaryGluePartitionCredentials */
 	static readonly actionGetTemporaryGluePartitionCredentials =
 		"lakeformation:GetTemporaryGluePartitionCredentials";
@@ -172,6 +177,7 @@ export class LakeFormationActions {
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
+		LakeFormationActions.AnalyzeAccess,
 		LakeFormationActions.DescribeLakeFormationIdentityCenterConfiguration,
 		LakeFormationActions.DescribeResource,
 		LakeFormationActions.DescribeTransaction,
@@ -186,6 +192,7 @@ export class LakeFormationActions {
 		LakeFormationActions.actionGetRLSPolicy,
 		LakeFormationActions.actionGetResourceLFTags,
 		LakeFormationActions.actionGetTableObjects,
+		LakeFormationActions.actionGetTemporaryGlueFunctionCredentials,
 		LakeFormationActions.actionGetTemporaryGluePartitionCredentials,
 		LakeFormationActions.actionGetTemporaryGlueTableCredentials,
 		LakeFormationActions.actionGetWorkUnitResults,
@@ -262,6 +269,8 @@ export class LakeFormationActions {
 export class LakeFormationOperations {
 	/** IAM actions required for the AddLFTagsToResource API call. */
 	static readonly AddLFTagsToResource: string[] = [];
+	/** IAM actions required for the AnalyzeAccess API call. */
+	static readonly AnalyzeAccess: string[] = ["lakeformation:AnalyzeAccess"];
 	/** IAM actions required for the AssumeDecoratedRoleWithSAML API call. */
 	static readonly AssumeDecoratedRoleWithSAML: string[] = [];
 	/** IAM actions required for the AttachRLSPolicy API call. */
@@ -379,6 +388,7 @@ export class LakeFormationOperations {
 	/** IAM actions required for the GetTemporaryGlueFunctionCredentials API call. */
 	static readonly opGetTemporaryGlueFunctionCredentials: string[] = [
 		"lakeformation:GetDataAccess",
+		"lakeformation:GetTemporaryGlueFunctionCredentials",
 	];
 	/** IAM actions required for the GetTemporaryGluePartitionCredentials API call. */
 	static readonly opGetTemporaryGluePartitionCredentials: string[] = [];

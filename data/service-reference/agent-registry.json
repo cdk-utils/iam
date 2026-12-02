@@ -473,6 +473,27 @@
       }
     },
     {
+      "Name": "PutRecordVisibilityConfiguration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": true,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "registry"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "PutResourcePolicy",
       "Annotations": {
         "Properties": {
@@ -488,6 +509,27 @@
         },
         {
           "Name": "registry"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "QuarantineRegisteredWorkload",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "registry-record"
         }
       ],
       "SupportedBy": {
@@ -559,6 +601,27 @@
         {
           "Name": "registry"
         },
+        {
+          "Name": "registry-record"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UnquarantineRegisteredWorkload",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
         {
           "Name": "registry-record"
         }
@@ -794,6 +857,10 @@
       "AuthorizedActions": [
         {
           "Name": "CreateRegistry",
+          "Service": "agent-registry"
+        },
+        {
+          "Name": "PutRecordVisibilityConfiguration",
           "Service": "agent-registry"
         },
         {
@@ -1055,6 +1122,22 @@
       ]
     },
     {
+      "Name": "QuarantineRegisteredWorkload",
+      "AuthorizedActions": [
+        {
+          "Name": "QuarantineRegisteredWorkload",
+          "Service": "agent-registry"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "agent-registry-control",
+          "Method": "quarantine_registered_workload",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "SearchDiscoverableRegistryRecords",
       "AuthorizedActions": [
         {
@@ -1103,6 +1186,22 @@
       ]
     },
     {
+      "Name": "UnquarantineRegisteredWorkload",
+      "AuthorizedActions": [
+        {
+          "Name": "UnquarantineRegisteredWorkload",
+          "Service": "agent-registry"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "agent-registry-control",
+          "Method": "unquarantine_registered_workload",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "UntagResource",
       "AuthorizedActions": [
         {
@@ -1137,6 +1236,10 @@
     {
       "Name": "UpdateRegistry",
       "AuthorizedActions": [
+        {
+          "Name": "PutRecordVisibilityConfiguration",
+          "Service": "agent-registry"
+        },
         {
           "Name": "UpdateRegistry",
           "Service": "agent-registry"

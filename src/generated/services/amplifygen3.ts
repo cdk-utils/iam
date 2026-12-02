@@ -869,6 +869,287 @@ export class Amplifygen3Resources {
 }
 
 /**
+ * API operation to required IAM actions mapping for amplifygen3.
+ */
+export class Amplifygen3Operations {
+	/** IAM actions required for the AcceptForkPullRequestDeployment API call. */
+	static readonly AcceptForkPullRequestDeployment: string[] = [];
+	/** IAM actions required for the CancelGradualRollout API call. */
+	static readonly CancelGradualRollout: string[] = [];
+	/** IAM actions required for the CreateApp API call. */
+	static readonly CreateApp: string[] = [
+		"amplifygen3:CreateApp",
+		"iam:PassRole",
+		"amplifygen3:TagResource",
+	];
+	/** IAM actions required for the CreateDeployment API call. */
+	static readonly CreateDeployment: string[] = [
+		"amplifygen3:CreateDeployment",
+		"amplifygen3:TagResource",
+	];
+	/** IAM actions required for the CreateDomainAssociation API call. */
+	static readonly CreateDomainAssociation: string[] = [
+		"amplifygen3:CreateDomainAssociation",
+		"amplifygen3:TagResource",
+	];
+	/** IAM actions required for the CreateEnvironment API call. */
+	static readonly CreateEnvironment: string[] = [
+		"amplifygen3:CreateEnvironment",
+		"iam:PassRole",
+		"amplifygen3:TagResource",
+	];
+	/** IAM actions required for the CreateIntegrationConfiguration API call. */
+	static readonly CreateIntegrationConfiguration: string[] = [
+		"amplifygen3:CreateIntegrationConfiguration",
+		"amplifygen3:TagResource",
+	];
+	/** IAM actions required for the CreateIntegrationConnection API call. */
+	static readonly CreateIntegrationConnection: string[] = [
+		"amplifygen3:CreateIntegrationConnection",
+	];
+	/** IAM actions required for the CreateNetworkConnector API call. */
+	static readonly CreateNetworkConnector: string[] = [
+		"amplifygen3:CreateNetworkConnector",
+		"iam:PassRole",
+		"amplifygen3:TagResource",
+	];
+	/** IAM actions required for the CreateSourceUpload API call. */
+	static readonly CreateSourceUpload: string[] = [
+		"amplifygen3:CreateSourceUpload",
+	];
+	/** IAM actions required for the DeleteAlias API call. */
+	static readonly DeleteAlias: string[] = ["amplifygen3:DeleteAlias"];
+	/** IAM actions required for the DeleteApp API call. */
+	static readonly DeleteApp: string[] = ["amplifygen3:DeleteApp"];
+	/** IAM actions required for the DeleteBackendFromApp API call. */
+	static readonly DeleteBackendFromApp: string[] = [
+		"amplifygen3:DeleteBackendFromApp",
+	];
+	/** IAM actions required for the DeleteBranch API call. */
+	static readonly DeleteBranch: string[] = ["amplifygen3:DeleteBranch"];
+	/** IAM actions required for the DeleteDeployment API call. */
+	static readonly DeleteDeployment: string[] = ["amplifygen3:DeleteDeployment"];
+	/** IAM actions required for the DeleteDomainAssociation API call. */
+	static readonly DeleteDomainAssociation: string[] = [
+		"amplifygen3:DeleteDomainAssociation",
+	];
+	/** IAM actions required for the DeleteEnvironment API call. */
+	static readonly DeleteEnvironment: string[] = [
+		"amplifygen3:DeleteEnvironment",
+	];
+	/** IAM actions required for the DeleteEnvironmentVariables API call. */
+	static readonly DeleteEnvironmentVariables: string[] = [
+		"amplifygen3:DeleteEnvironmentVariables",
+	];
+	/** IAM actions required for the DeleteGitConnection API call. */
+	static readonly DeleteGitConnection: string[] = [];
+	/** IAM actions required for the DeleteIdentityProviderConfig API call. */
+	static readonly DeleteIdentityProviderConfig: string[] = [
+		"amplifygen3:DeleteIdentityProviderConfig",
+	];
+	/** IAM actions required for the DeleteIntegrationConfiguration API call. */
+	static readonly DeleteIntegrationConfiguration: string[] = [
+		"amplifygen3:DeleteIntegrationConfiguration",
+	];
+	/** IAM actions required for the DeleteIntegrationConnection API call. */
+	static readonly DeleteIntegrationConnection: string[] = [
+		"amplifygen3:DeleteIntegrationConnection",
+	];
+	/** IAM actions required for the DeleteNetworkConnector API call. */
+	static readonly DeleteNetworkConnector: string[] = [
+		"amplifygen3:DeleteNetworkConnector",
+	];
+	/** IAM actions required for the DeleteSourceUpload API call. */
+	static readonly DeleteSourceUpload: string[] = [];
+	/** IAM actions required for the DisableAccessControl API call. */
+	static readonly DisableAccessControl: string[] = [
+		"amplifygen3:DisableAccessControl",
+	];
+	/** IAM actions required for the EnableAccessControl API call. */
+	static readonly EnableAccessControl: string[] = [
+		"amplifygen3:EnableAccessControl",
+	];
+	/** IAM actions required for the GetAccessControl API call. */
+	static readonly opGetAccessControl: string[] = [
+		"amplifygen3:GetAccessControl",
+	];
+	/** IAM actions required for the GetAlias API call. */
+	static readonly opGetAlias: string[] = ["amplifygen3:GetAlias"];
+	/** IAM actions required for the GetApiKey API call. */
+	static readonly opGetApiKey: string[] = ["amplifygen3:GetApiKey"];
+	/** IAM actions required for the GetApp API call. */
+	static readonly opGetApp: string[] = ["amplifygen3:GetApp"];
+	/** IAM actions required for the GetBranch API call. */
+	static readonly opGetBranch: string[] = ["amplifygen3:GetBranch"];
+	/** IAM actions required for the GetDeployment API call. */
+	static readonly opGetDeployment: string[] = ["amplifygen3:GetDeployment"];
+	/** IAM actions required for the GetDomainAssociation API call. */
+	static readonly opGetDomainAssociation: string[] = [
+		"amplifygen3:GetDomainAssociation",
+	];
+	/** IAM actions required for the GetDomainConnectUrl API call. */
+	static readonly opGetDomainConnectUrl: string[] = [];
+	/** IAM actions required for the GetEnvironment API call. */
+	static readonly opGetEnvironment: string[] = ["amplifygen3:GetEnvironment"];
+	/** IAM actions required for the GetEnvironmentsForNetworkConnector API call. */
+	static readonly opGetEnvironmentsForNetworkConnector: string[] = [
+		"amplifygen3:GetEnvironmentsForNetworkConnector",
+	];
+	/** IAM actions required for the GetFile API call. */
+	static readonly opGetFile: string[] = ["amplifygen3:GetFile"];
+	/** IAM actions required for the GetFolder API call. */
+	static readonly opGetFolder: string[] = ["amplifygen3:GetFolder"];
+	/** IAM actions required for the GetIdentityProviderConfig API call. */
+	static readonly opGetIdentityProviderConfig: string[] = [
+		"amplifygen3:GetIdentityProviderConfig",
+	];
+	/** IAM actions required for the GetIntegrationConfiguration API call. */
+	static readonly opGetIntegrationConfiguration: string[] = [
+		"amplifygen3:GetIntegrationConfiguration",
+	];
+	/** IAM actions required for the GetIntegrationConnection API call. */
+	static readonly opGetIntegrationConnection: string[] = [
+		"amplifygen3:GetIntegrationConnection",
+	];
+	/** IAM actions required for the GetNetworkConnector API call. */
+	static readonly opGetNetworkConnector: string[] = [
+		"amplifygen3:GetNetworkConnector",
+	];
+	/** IAM actions required for the GetRestoreWindow API call. */
+	static readonly opGetRestoreWindow: string[] = [
+		"amplifygen3:GetRestoreWindow",
+	];
+	/** IAM actions required for the GetSourceUpload API call. */
+	static readonly opGetSourceUpload: string[] = ["amplifygen3:GetSourceUpload"];
+	/** IAM actions required for the ListAccessControls API call. */
+	static readonly ListAccessControls: string[] = [
+		"amplifygen3:ListAccessControls",
+	];
+	/** IAM actions required for the ListAliases API call. */
+	static readonly ListAliases: string[] = ["amplifygen3:ListAliases"];
+	/** IAM actions required for the ListApiKeys API call. */
+	static readonly ListApiKeys: string[] = ["amplifygen3:ListApiKeys"];
+	/** IAM actions required for the ListApps API call. */
+	static readonly ListApps: string[] = ["amplifygen3:ListApps"];
+	/** IAM actions required for the ListBranches API call. */
+	static readonly ListBranches: string[] = ["amplifygen3:ListBranches"];
+	/** IAM actions required for the ListDeploymentsForApp API call. */
+	static readonly ListDeploymentsForApp: string[] = [
+		"amplifygen3:ListDeploymentsForApp",
+	];
+	/** IAM actions required for the ListDeploymentsForEnvironment API call. */
+	static readonly ListDeploymentsForEnvironment: string[] = [
+		"amplifygen3:ListDeploymentsForEnvironment",
+	];
+	/** IAM actions required for the ListDomainAssociationsForAccount API call. */
+	static readonly ListDomainAssociationsForAccount: string[] = [
+		"amplifygen3:ListDomainAssociationsForAccount",
+	];
+	/** IAM actions required for the ListDomainAssociationsForApp API call. */
+	static readonly ListDomainAssociationsForApp: string[] = [
+		"amplifygen3:ListDomainAssociationsForApp",
+	];
+	/** IAM actions required for the ListEnvironmentVariables API call. */
+	static readonly ListEnvironmentVariables: string[] = [
+		"amplifygen3:ListEnvironmentVariables",
+	];
+	/** IAM actions required for the ListEnvironments API call. */
+	static readonly ListEnvironments: string[] = ["amplifygen3:ListEnvironments"];
+	/** IAM actions required for the ListGitBranches API call. */
+	static readonly ListGitBranches: string[] = ["amplifygen3:ListGitBranches"];
+	/** IAM actions required for the ListGitConnections API call. */
+	static readonly ListGitConnections: string[] = [
+		"amplifygen3:ListGitConnections",
+	];
+	/** IAM actions required for the ListIntegrationConfigurations API call. */
+	static readonly ListIntegrationConfigurations: string[] = [
+		"amplifygen3:ListIntegrationConfigurations",
+	];
+	/** IAM actions required for the ListIntegrationConnections API call. */
+	static readonly ListIntegrationConnections: string[] = [
+		"amplifygen3:ListIntegrationConnections",
+	];
+	/** IAM actions required for the ListIntegrationTypes API call. */
+	static readonly ListIntegrationTypes: string[] = [
+		"amplifygen3:ListIntegrationTypes",
+	];
+	/** IAM actions required for the ListNetworkConnectors API call. */
+	static readonly ListNetworkConnectors: string[] = [
+		"amplifygen3:ListNetworkConnectors",
+	];
+	/** IAM actions required for the ListPlanViolations API call. */
+	static readonly ListPlanViolations: string[] = [
+		"amplifygen3:ListPlanViolations",
+	];
+	/** IAM actions required for the ListRepositories API call. */
+	static readonly ListRepositories: string[] = ["amplifygen3:ListRepositories"];
+	/** IAM actions required for the ListSourceUploads API call. */
+	static readonly ListSourceUploads: string[] = [
+		"amplifygen3:ListSourceUploads",
+	];
+	/** IAM actions required for the ListTagsForResource API call. */
+	static readonly ListTagsForResource: string[] = [
+		"amplifygen3:ListTagsForResource",
+	];
+	/** IAM actions required for the PutEnvironmentVariables API call. */
+	static readonly PutEnvironmentVariables: string[] = [
+		"amplifygen3:PutEnvironmentVariables",
+	];
+	/** IAM actions required for the PutIdentityProviderConfig API call. */
+	static readonly PutIdentityProviderConfig: string[] = [
+		"amplifygen3:PutIdentityProviderConfig",
+	];
+	/** IAM actions required for the ResetCache API call. */
+	static readonly ResetCache: string[] = ["amplifygen3:ResetCache"];
+	/** IAM actions required for the RestoreBranch API call. */
+	static readonly RestoreBranch: string[] = ["amplifygen3:RestoreBranch"];
+	/** IAM actions required for the ResumeBackend API call. */
+	static readonly ResumeBackend: string[] = ["amplifygen3:ResumeBackend"];
+	/** IAM actions required for the RevokeApiKey API call. */
+	static readonly RevokeApiKey: string[] = ["amplifygen3:RevokeApiKey"];
+	/** IAM actions required for the RotateIdentityProviderSecret API call. */
+	static readonly RotateIdentityProviderSecret: string[] = [];
+	/** IAM actions required for the StartAuthorizationFlow API call. */
+	static readonly StartAuthorizationFlow: string[] = [
+		"amplifygen3:StartAuthorizationFlow",
+	];
+	/** IAM actions required for the StartCacheRevalidation API call. */
+	static readonly StartCacheRevalidation: string[] = [
+		"amplifygen3:StartCacheRevalidation",
+	];
+	/** IAM actions required for the TagResource API call. */
+	static readonly TagResource: string[] = ["amplifygen3:TagResource"];
+	/** IAM actions required for the UntagResource API call. */
+	static readonly UntagResource: string[] = ["amplifygen3:UntagResource"];
+	/** IAM actions required for the UpdateAccessControl API call. */
+	static readonly UpdateAccessControl: string[] = [];
+	/** IAM actions required for the UpdateAliasRouting API call. */
+	static readonly UpdateAliasRouting: string[] = [
+		"amplifygen3:UpdateAliasRouting",
+	];
+	/** IAM actions required for the UpdateApp API call. */
+	static readonly UpdateApp: string[] = ["amplifygen3:UpdateApp"];
+	/** IAM actions required for the UpdateDomainAssociation API call. */
+	static readonly UpdateDomainAssociation: string[] = [
+		"amplifygen3:UpdateDomainAssociation",
+	];
+	/** IAM actions required for the UpdateEnvironment API call. */
+	static readonly UpdateEnvironment: string[] = [
+		"iam:PassRole",
+		"amplifygen3:UpdateEnvironment",
+	];
+	/** IAM actions required for the UpdateIntegrationConfiguration API call. */
+	static readonly UpdateIntegrationConfiguration: string[] = [
+		"amplifygen3:UpdateIntegrationConfiguration",
+	];
+	/** IAM actions required for the UpdateNetworkConnector API call. */
+	static readonly UpdateNetworkConnector: string[] = [
+		"iam:PassRole",
+		"amplifygen3:UpdateNetworkConnector",
+	];
+}
+
+/**
  * Condition key constants and builders for amplifygen3.
  */
 export class Amplifygen3Conditions {

@@ -24,10 +24,22 @@ export class PaymentsActions {
 		"payments:CreateFinancingApplication";
 	/** [Write] payments:CreatePaymentInstrument */
 	static readonly CreatePaymentInstrument = "payments:CreatePaymentInstrument";
+	/** [Write] payments:CreatePaymentsManagerIntegration */
+	static readonly CreatePaymentsManagerIntegration =
+		"payments:CreatePaymentsManagerIntegration";
+	/** [Write] payments:CreatePaymentsManagerIntegrationUser */
+	static readonly CreatePaymentsManagerIntegrationUser =
+		"payments:CreatePaymentsManagerIntegrationUser";
 	/** [Write] payments:DeleteConnectedAccount */
 	static readonly DeleteConnectedAccount = "payments:DeleteConnectedAccount";
 	/** [Write] payments:DeletePaymentInstrument */
 	static readonly DeletePaymentInstrument = "payments:DeletePaymentInstrument";
+	/** [Write] payments:DeletePaymentsManagerIntegration */
+	static readonly DeletePaymentsManagerIntegration =
+		"payments:DeletePaymentsManagerIntegration";
+	/** [Write] payments:DeletePaymentsManagerIntegrationUser */
+	static readonly DeletePaymentsManagerIntegrationUser =
+		"payments:DeletePaymentsManagerIntegrationUser";
 	/** [Read] payments:GetAccountBalance */
 	static readonly actionGetAccountBalance = "payments:GetAccountBalance";
 	/** [Read] payments:GetConnectedAccount */
@@ -48,6 +60,9 @@ export class PaymentsActions {
 	static readonly actionGetPaymentInstrument = "payments:GetPaymentInstrument";
 	/** [Read] payments:GetPaymentStatus */
 	static readonly actionGetPaymentStatus = "payments:GetPaymentStatus";
+	/** [Read] payments:GetPaymentsManagerIntegration */
+	static readonly actionGetPaymentsManagerIntegration =
+		"payments:GetPaymentsManagerIntegration";
 	/** [List] payments:ListConnectedAccounts */
 	static readonly ListConnectedAccounts = "payments:ListConnectedAccounts";
 	/** [List] payments:ListFinancialRecords */
@@ -70,6 +85,12 @@ export class PaymentsActions {
 	/** [List] payments:ListPaymentProgramStatus */
 	static readonly ListPaymentProgramStatus =
 		"payments:ListPaymentProgramStatus";
+	/** [List] payments:ListPaymentsManagerIntegrationUsers */
+	static readonly ListPaymentsManagerIntegrationUsers =
+		"payments:ListPaymentsManagerIntegrationUsers";
+	/** [List] payments:ListPaymentsManagerIntegrations */
+	static readonly ListPaymentsManagerIntegrations =
+		"payments:ListPaymentsManagerIntegrations";
 	/** [List] payments:ListTagsForResource */
 	static readonly ListTagsForResource = "payments:ListTagsForResource";
 	/** [Write] payments:MakePayment */
@@ -86,6 +107,9 @@ export class PaymentsActions {
 	/** [Write] payments:UpdatePaymentPreferences */
 	static readonly UpdatePaymentPreferences =
 		"payments:UpdatePaymentPreferences";
+	/** [Write] payments:UpdatePaymentsManagerIntegration */
+	static readonly UpdatePaymentsManagerIntegration =
+		"payments:UpdatePaymentsManagerIntegration";
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
@@ -99,6 +123,7 @@ export class PaymentsActions {
 		PaymentsActions.actionGetFinancingOption,
 		PaymentsActions.actionGetPaymentInstrument,
 		PaymentsActions.actionGetPaymentStatus,
+		PaymentsActions.actionGetPaymentsManagerIntegration,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
@@ -106,12 +131,17 @@ export class PaymentsActions {
 		PaymentsActions.CreateConnectedAccount,
 		PaymentsActions.CreateFinancingApplication,
 		PaymentsActions.CreatePaymentInstrument,
+		PaymentsActions.CreatePaymentsManagerIntegration,
+		PaymentsActions.CreatePaymentsManagerIntegrationUser,
 		PaymentsActions.DeleteConnectedAccount,
 		PaymentsActions.DeletePaymentInstrument,
+		PaymentsActions.DeletePaymentsManagerIntegration,
+		PaymentsActions.DeletePaymentsManagerIntegrationUser,
 		PaymentsActions.MakePayment,
 		PaymentsActions.UpdateFinancingApplication,
 		PaymentsActions.UpdatePaymentInstrument,
 		PaymentsActions.UpdatePaymentPreferences,
+		PaymentsActions.UpdatePaymentsManagerIntegration,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
@@ -124,6 +154,8 @@ export class PaymentsActions {
 		PaymentsActions.ListPaymentPreferences,
 		PaymentsActions.ListPaymentProgramOptions,
 		PaymentsActions.ListPaymentProgramStatus,
+		PaymentsActions.ListPaymentsManagerIntegrationUsers,
+		PaymentsActions.ListPaymentsManagerIntegrations,
 		PaymentsActions.ListTagsForResource,
 	];
 	/** All permission-management-level actions. */
@@ -183,10 +215,36 @@ export interface PaymentsPaymentInstrumentArnComponents {
 	readonly resourceId: string;
 }
 
+/**
+ * Properties for building a payments-manager-integration ARN.
+ */
+export interface PaymentsPaymentsManagerIntegrationArnProps {
+	/** The IntegrationId component of the ARN. */
+	readonly integrationId: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a payments-manager-integration ARN.
+ */
+export interface PaymentsPaymentsManagerIntegrationArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The IntegrationId component. */
+	readonly integrationId: string;
+}
+
 const ConnectedaccountArnRegex =
 	/^arn:(?<partition>[^:]+):payments::(?<account>[^:]*):connectedaccount\/(?<resourceId>[^:/?]+)$/;
 const PaymentInstrumentArnRegex =
 	/^arn:(?<partition>[^:]+):payments::(?<account>[^:]*):payment-instrument:(?<resourceId>[^:/?]+)$/;
+const PaymentsManagerIntegrationArnRegex =
+	/^arn:(?<partition>[^:]+):payments::(?<account>[^:]*):payments-manager-integration\/(?<integrationId>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for payments resources.
@@ -255,6 +313,40 @@ export class PaymentsResources {
 			resourceId: match.groups!.resourceId,
 		};
 	}
+
+	/**
+	 * Builds an ARN for the payments-manager-integration resource.
+	 */
+	static paymentsManagerIntegration(
+		props: PaymentsPaymentsManagerIntegrationArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:payments::${props.account ?? "*"}:payments-manager-integration/${props.integrationId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the payments-manager-integration resource.
+	 */
+	static isValidPaymentsManagerIntegrationArn(arn: string): boolean {
+		return PaymentsManagerIntegrationArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a payments-manager-integration ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parsePaymentsManagerIntegrationArn(
+		arn: string,
+	): PaymentsPaymentsManagerIntegrationArnComponents {
+		const match = PaymentsManagerIntegrationArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid payments-manager-integration ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			account: match.groups.account,
+			integrationId: match.groups!.integrationId,
+		};
+	}
 }
 
 /**
@@ -308,6 +400,11 @@ export class PaymentsConditions {
 	];
 	/** Condition keys applicable to the CreatePaymentInstrument action. */
 	static readonly CreatePaymentInstrumentConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreatePaymentsManagerIntegration action. */
+	static readonly CreatePaymentsManagerIntegrationConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];

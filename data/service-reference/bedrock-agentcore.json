@@ -4868,6 +4868,26 @@
       }
     },
     {
+      "Name": "QuarantineAgentRuntime",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "runtime"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ResetTokenVaultKeyMaterial",
       "Annotations": {
         "Properties": {
@@ -5361,6 +5381,26 @@
         },
         {
           "Name": "workload-identity-directory"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UnquarantineAgentRuntime",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "runtime"
         }
       ],
       "SupportedBy": {
@@ -6567,6 +6607,10 @@
           "Service": "iam"
         },
         {
+          "Name": "PassWorkloadIdentityTemplate",
+          "Service": "iam"
+        },
+        {
           "Name": "TagResource",
           "Service": "bedrock-agentcore"
         }
@@ -6878,6 +6922,10 @@
               "bedrock-agentcore.amazonaws.com"
             ]
           },
+          "Service": "iam"
+        },
+        {
+          "Name": "PassWorkloadIdentityTemplate",
           "Service": "iam"
         },
         {

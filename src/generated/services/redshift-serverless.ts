@@ -25,6 +25,9 @@ export class RedshiftServerlessActions {
 	static readonly CreateNamespace = "redshift-serverless:CreateNamespace";
 	/** [Write] redshift-serverless:CreateReservation */
 	static readonly CreateReservation = "redshift-serverless:CreateReservation";
+	/** [Write] redshift-serverless:CreateRoleAssociation */
+	static readonly CreateRoleAssociation =
+		"redshift-serverless:CreateRoleAssociation";
 	/** [Write] redshift-serverless:CreateScheduledAction */
 	static readonly CreateScheduledAction =
 		"redshift-serverless:CreateScheduledAction";
@@ -37,6 +40,8 @@ export class RedshiftServerlessActions {
 	static readonly CreateUsageLimit = "redshift-serverless:CreateUsageLimit";
 	/** [Write] redshift-serverless:CreateWorkgroup */
 	static readonly CreateWorkgroup = "redshift-serverless:CreateWorkgroup";
+	/** [Write] redshift-serverless:DbConnect */
+	static readonly DbConnect = "redshift-serverless:DbConnect";
 	/** [Write] redshift-serverless:DeleteCustomDomainAssociation */
 	static readonly DeleteCustomDomainAssociation =
 		"redshift-serverless:DeleteCustomDomainAssociation";
@@ -48,6 +53,9 @@ export class RedshiftServerlessActions {
 	/** [Write] redshift-serverless:DeleteResourcePolicy */
 	static readonly DeleteResourcePolicy =
 		"redshift-serverless:DeleteResourcePolicy";
+	/** [Write] redshift-serverless:DeleteRoleAssociation */
+	static readonly DeleteRoleAssociation =
+		"redshift-serverless:DeleteRoleAssociation";
 	/** [Write] redshift-serverless:DeleteScheduledAction */
 	static readonly DeleteScheduledAction =
 		"redshift-serverless:DeleteScheduledAction";
@@ -71,6 +79,9 @@ export class RedshiftServerlessActions {
 	/** [Read] redshift-serverless:GetEndpointAccess */
 	static readonly actionGetEndpointAccess =
 		"redshift-serverless:GetEndpointAccess";
+	/** [Read] redshift-serverless:GetExpressConfiguration */
+	static readonly actionGetExpressConfiguration =
+		"redshift-serverless:GetExpressConfiguration";
 	/** [Read] redshift-serverless:GetIdentityCenterAuthToken */
 	static readonly actionGetIdentityCenterAuthToken =
 		"redshift-serverless:GetIdentityCenterAuthToken";
@@ -124,6 +135,9 @@ export class RedshiftServerlessActions {
 		"redshift-serverless:ListReservationOfferings";
 	/** [List] redshift-serverless:ListReservations */
 	static readonly ListReservations = "redshift-serverless:ListReservations";
+	/** [List] redshift-serverless:ListRoleAssociations */
+	static readonly ListRoleAssociations =
+		"redshift-serverless:ListRoleAssociations";
 	/** [List] redshift-serverless:ListScheduledActions */
 	static readonly ListScheduledActions =
 		"redshift-serverless:ListScheduledActions";
@@ -171,6 +185,9 @@ export class RedshiftServerlessActions {
 	/** [Write] redshift-serverless:UpdateEndpointAccess */
 	static readonly UpdateEndpointAccess =
 		"redshift-serverless:UpdateEndpointAccess";
+	/** [Write] redshift-serverless:UpdateExpressConfiguration */
+	static readonly UpdateExpressConfiguration =
+		"redshift-serverless:UpdateExpressConfiguration";
 	/** [Write] redshift-serverless:UpdateLakehouseConfiguration */
 	static readonly UpdateLakehouseConfiguration =
 		"redshift-serverless:UpdateLakehouseConfiguration";
@@ -194,6 +211,7 @@ export class RedshiftServerlessActions {
 		RedshiftServerlessActions.DescribeOneTimeCredit,
 		RedshiftServerlessActions.actionGetCustomDomainAssociation,
 		RedshiftServerlessActions.actionGetEndpointAccess,
+		RedshiftServerlessActions.actionGetExpressConfiguration,
 		RedshiftServerlessActions.actionGetIdentityCenterAuthToken,
 		RedshiftServerlessActions.actionGetManagedWorkgroup,
 		RedshiftServerlessActions.actionGetNamespace,
@@ -216,15 +234,18 @@ export class RedshiftServerlessActions {
 		RedshiftServerlessActions.CreateEndpointAccess,
 		RedshiftServerlessActions.CreateNamespace,
 		RedshiftServerlessActions.CreateReservation,
+		RedshiftServerlessActions.CreateRoleAssociation,
 		RedshiftServerlessActions.CreateScheduledAction,
 		RedshiftServerlessActions.CreateSnapshot,
 		RedshiftServerlessActions.CreateSnapshotCopyConfiguration,
 		RedshiftServerlessActions.CreateUsageLimit,
 		RedshiftServerlessActions.CreateWorkgroup,
+		RedshiftServerlessActions.DbConnect,
 		RedshiftServerlessActions.DeleteCustomDomainAssociation,
 		RedshiftServerlessActions.DeleteEndpointAccess,
 		RedshiftServerlessActions.DeleteNamespace,
 		RedshiftServerlessActions.DeleteResourcePolicy,
+		RedshiftServerlessActions.DeleteRoleAssociation,
 		RedshiftServerlessActions.DeleteScheduledAction,
 		RedshiftServerlessActions.DeleteSnapshot,
 		RedshiftServerlessActions.DeleteSnapshotCopyConfiguration,
@@ -239,6 +260,7 @@ export class RedshiftServerlessActions {
 		RedshiftServerlessActions.UpdateAutonomicsDenylist,
 		RedshiftServerlessActions.UpdateCustomDomainAssociation,
 		RedshiftServerlessActions.UpdateEndpointAccess,
+		RedshiftServerlessActions.UpdateExpressConfiguration,
 		RedshiftServerlessActions.UpdateLakehouseConfiguration,
 		RedshiftServerlessActions.UpdateNamespace,
 		RedshiftServerlessActions.UpdateScheduledAction,
@@ -256,6 +278,7 @@ export class RedshiftServerlessActions {
 		RedshiftServerlessActions.ListRecoveryPoints,
 		RedshiftServerlessActions.ListReservationOfferings,
 		RedshiftServerlessActions.ListReservations,
+		RedshiftServerlessActions.ListRoleAssociations,
 		RedshiftServerlessActions.ListScheduledActions,
 		RedshiftServerlessActions.ListSnapshotCopyConfigurations,
 		RedshiftServerlessActions.ListSnapshots,
@@ -300,6 +323,30 @@ export interface RedshiftServerlessEndpointAccessArnComponents {
 	readonly account: string;
 	/** The EndpointAccessId component. */
 	readonly endpointAccessId: string;
+}
+
+/**
+ * Properties for building a expressConfiguration ARN.
+ */
+export interface RedshiftServerlessExpressConfigurationArnProps {
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a expressConfiguration ARN.
+ */
+export interface RedshiftServerlessExpressConfigurationArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
 }
 
 /**
@@ -444,6 +491,8 @@ export interface RedshiftServerlessWorkgroupArnComponents {
 
 const EndpointAccessArnRegex =
 	/^arn:(?<partition>[^:]+):redshift-serverless:(?<region>[^:]*):(?<account>[^:]*):managedvpcendpoint\/(?<endpointAccessId>[^:/?]+)$/;
+const ExpressConfigurationArnRegex =
+	/^arn:(?<partition>[^:]+):redshift-serverless:(?<region>[^:]*):(?<account>[^:]*):workgroup\/express\/express-default$/;
 const ManagedWorkgroupArnRegex =
 	/^arn:(?<partition>[^:]+):redshift-serverless:(?<region>[^:]*):(?<account>[^:]*):managed-workgroup\/(?<managedWorkgroupName>[^:/?]+)$/;
 const NamespaceArnRegex =
@@ -491,6 +540,40 @@ export class RedshiftServerlessResources {
 			region: match.groups.region,
 			account: match.groups.account,
 			endpointAccessId: match.groups!.endpointAccessId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the expressConfiguration resource.
+	 */
+	static expressConfiguration(
+		props: RedshiftServerlessExpressConfigurationArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:redshift-serverless:${props.region ?? "*"}:${props.account ?? "*"}:workgroup/express/express-default`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the expressConfiguration resource.
+	 */
+	static isValidExpressConfigurationArn(arn: string): boolean {
+		return ExpressConfigurationArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a expressConfiguration ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseExpressConfigurationArn(
+		arn: string,
+	): RedshiftServerlessExpressConfigurationArnComponents {
+		const match = ExpressConfigurationArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid expressConfiguration ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
 		};
 	}
 
@@ -689,6 +772,8 @@ export class RedshiftServerlessOperations {
 	static readonly CreateReservation: string[] = [
 		"redshift-serverless:CreateReservation",
 	];
+	/** IAM actions required for the CreateRoleAssociation API call. */
+	static readonly CreateRoleAssociation: string[] = [];
 	/** IAM actions required for the CreateScheduledAction API call. */
 	static readonly CreateScheduledAction: string[] = [
 		"redshift-serverless:CreateScheduledAction",
@@ -729,6 +814,8 @@ export class RedshiftServerlessOperations {
 	static readonly DeleteResourcePolicy: string[] = [
 		"redshift-serverless:DeleteResourcePolicy",
 	];
+	/** IAM actions required for the DeleteRoleAssociation API call. */
+	static readonly DeleteRoleAssociation: string[] = [];
 	/** IAM actions required for the DeleteScheduledAction API call. */
 	static readonly DeleteScheduledAction: string[] = [
 		"redshift-serverless:DeleteScheduledAction",
@@ -760,6 +847,10 @@ export class RedshiftServerlessOperations {
 	/** IAM actions required for the GetEndpointAccess API call. */
 	static readonly opGetEndpointAccess: string[] = [
 		"redshift-serverless:GetEndpointAccess",
+	];
+	/** IAM actions required for the GetExpressConfiguration API call. */
+	static readonly opGetExpressConfiguration: string[] = [
+		"redshift-serverless:GetExpressConfiguration",
 	];
 	/** IAM actions required for the GetIdentityCenterAuthToken API call. */
 	static readonly opGetIdentityCenterAuthToken: string[] = [
@@ -833,6 +924,10 @@ export class RedshiftServerlessOperations {
 	static readonly ListReservations: string[] = [
 		"redshift-serverless:ListReservations",
 	];
+	/** IAM actions required for the ListRoleAssociations API call. */
+	static readonly ListRoleAssociations: string[] = [
+		"redshift-serverless:ListRoleAssociations",
+	];
 	/** IAM actions required for the ListScheduledActions API call. */
 	static readonly ListScheduledActions: string[] = [
 		"redshift-serverless:ListScheduledActions",
@@ -897,6 +992,10 @@ export class RedshiftServerlessOperations {
 	static readonly UpdateEndpointAccess: string[] = [
 		"redshift-serverless:UpdateEndpointAccess",
 	];
+	/** IAM actions required for the UpdateExpressConfiguration API call. */
+	static readonly UpdateExpressConfiguration: string[] = [
+		"redshift-serverless:UpdateExpressConfiguration",
+	];
 	/** IAM actions required for the UpdateLakehouseConfiguration API call. */
 	static readonly UpdateLakehouseConfiguration: string[] = [
 		"redshift:AssociateDataShareConsumer",
@@ -948,6 +1047,10 @@ export class RedshiftServerlessConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the CreateRoleAssociation action. */
+	static readonly CreateRoleAssociationConditionKeys: string[] = [
+		"redshift-serverless:roleType",
+	];
 	/** Condition keys applicable to the CreateSnapshot action. */
 	static readonly CreateSnapshotConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -957,6 +1060,10 @@ export class RedshiftServerlessConditions {
 	static readonly CreateWorkgroupConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the DeleteRoleAssociation action. */
+	static readonly DeleteRoleAssociationConditionKeys: string[] = [
+		"redshift-serverless:roleType",
 	];
 	/** Condition keys applicable to the ListTagsForResource action. */
 	static readonly ListTagsForResourceConditionKeys: string[] = [
@@ -986,6 +1093,8 @@ export class RedshiftServerlessConditions {
 	static readonly NAMESPACE_ID = "redshift-serverless:namespaceId";
 	/** Condition key: redshift-serverless:recoveryPointId (String) */
 	static readonly RECOVERY_POINT_ID = "redshift-serverless:recoveryPointId";
+	/** Condition key: redshift-serverless:roleType (String) */
+	static readonly ROLE_TYPE = "redshift-serverless:roleType";
 	/** Condition key: redshift-serverless:snapshotId (String) */
 	static readonly SNAPSHOT_ID = "redshift-serverless:snapshotId";
 	/** Condition key: redshift-serverless:tableRestoreRequestId (String) */
@@ -1049,6 +1158,13 @@ export class RedshiftServerlessConditions {
 		value: string,
 	): Record<string, Record<string, string>> {
 		return { StringEquals: { "redshift-serverless:recoveryPointId": value } };
+	}
+
+	/**
+	 * Generates a condition block for `redshift-serverless:roleType`.
+	 */
+	static roleType(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "redshift-serverless:roleType": value } };
 	}
 
 	/**

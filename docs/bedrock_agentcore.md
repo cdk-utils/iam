@@ -5621,6 +5621,7 @@ new bedrock_agentcore.BedrockAgentcoreActions()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.ProcessPayment">ProcessPayment</a></code> | <code>string</code> | [Write] bedrock-agentcore:ProcessPayment. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [Write] bedrock-agentcore:PutResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.PutSystemLogEvents">PutSystemLogEvents</a></code> | <code>string</code> | [Write] bedrock-agentcore:PutSystemLogEvents. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.QuarantineAgentRuntime">QuarantineAgentRuntime</a></code> | <code>string</code> | [Write] bedrock-agentcore:QuarantineAgentRuntime. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.ResetTokenVaultKeyMaterial">ResetTokenVaultKeyMaterial</a></code> | <code>string</code> | [Write] bedrock-agentcore:ResetTokenVaultKeyMaterial. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.RetrieveMemoryRecords">RetrieveMemoryRecords</a></code> | <code>string</code> | [List] bedrock-agentcore:RetrieveMemoryRecords. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.RotatePaymentConnectorCredentials">RotatePaymentConnectorCredentials</a></code> | <code>string</code> | [Write] bedrock-agentcore:RotatePaymentConnectorCredentials. |
@@ -5641,6 +5642,7 @@ new bedrock_agentcore.BedrockAgentcoreActions()
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.SubmitRegistryRecordForApproval">SubmitRegistryRecordForApproval</a></code> | <code>string</code> | [Write] bedrock-agentcore:SubmitRegistryRecordForApproval. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.SynchronizeGatewayTargets">SynchronizeGatewayTargets</a></code> | <code>string</code> | [PermissionManagement] bedrock-agentcore:SynchronizeGatewayTargets. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] bedrock-agentcore:TagResource. |
+| <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.UnquarantineAgentRuntime">UnquarantineAgentRuntime</a></code> | <code>string</code> | [Write] bedrock-agentcore:UnquarantineAgentRuntime. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] bedrock-agentcore:UntagResource. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.UpdateABTest">UpdateABTest</a></code> | <code>string</code> | [Write] bedrock-agentcore:UpdateABTest. |
 | <code><a href="#@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.UpdateAgentInsight">UpdateAgentInsight</a></code> | <code>string</code> | [Write] bedrock-agentcore:UpdateAgentInsight. |
@@ -8437,6 +8439,18 @@ public readonly PutSystemLogEvents: string;
 
 ---
 
+##### `QuarantineAgentRuntime`<sup>Required</sup> <a name="QuarantineAgentRuntime" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.QuarantineAgentRuntime"></a>
+
+```typescript
+public readonly QuarantineAgentRuntime: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:QuarantineAgentRuntime.
+
+---
+
 ##### `ResetTokenVaultKeyMaterial`<sup>Required</sup> <a name="ResetTokenVaultKeyMaterial" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.ResetTokenVaultKeyMaterial"></a>
 
 ```typescript
@@ -8674,6 +8688,18 @@ public readonly TagResource: string;
 - *Type:* string
 
 [Tagging] bedrock-agentcore:TagResource.
+
+---
+
+##### `UnquarantineAgentRuntime`<sup>Required</sup> <a name="UnquarantineAgentRuntime" id="@cdk_utils/iam.bedrock_agentcore.BedrockAgentcoreActions.property.UnquarantineAgentRuntime"></a>
+
+```typescript
+public readonly UnquarantineAgentRuntime: string;
+```
+
+- *Type:* string
+
+[Write] bedrock-agentcore:UnquarantineAgentRuntime.
 
 ---
 

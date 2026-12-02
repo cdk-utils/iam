@@ -631,6 +631,26 @@
       ]
     },
     {
+      "Name": "DescribeBudgetSpend",
+      "SDK": [
+        {
+          "Name": "budgets",
+          "Method": "describe_budget_spend",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeBudgetSpendForPrincipal",
+      "SDK": [
+        {
+          "Name": "budgets",
+          "Method": "describe_budget_spend_for_principal",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DescribeBudgets",
       "AuthorizedActions": [
         {

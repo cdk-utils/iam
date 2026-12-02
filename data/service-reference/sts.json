@@ -291,6 +291,22 @@
       }
     },
     {
+      "Name": "GetCertificate",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetDelegatedAccessToken",
       "Annotations": {
         "Properties": {
@@ -386,6 +402,22 @@
       }
     },
     {
+      "Name": "GetTrustBundles",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetWebIdentityToken",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -394,7 +426,8 @@
         "sts:IdentityTokenAudience",
         "sts:IdentityTokenScope",
         "sts:SigningAlgorithm",
-        "sts:SubjectMode"
+        "sts:SubjectMode",
+        "sts:TokenType"
       ],
       "Annotations": {
         "Properties": {
@@ -408,6 +441,22 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "IssueWorkloadIdentityContext",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -1141,6 +1190,12 @@
       ]
     },
     {
+      "Name": "sts:TokenType",
+      "Types": [
+        "String"
+      ]
+    },
+    {
       "Name": "sts:TransitiveTagKeys",
       "Types": [
         "ArrayOfString"
@@ -1453,6 +1508,22 @@
       ]
     },
     {
+      "Name": "GetCertificate",
+      "AuthorizedActions": [
+        {
+          "Name": "GetCertificate",
+          "Service": "sts"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sts",
+          "Method": "get_certificate",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetDelegatedAccessToken",
       "AuthorizedActions": [
         {
@@ -1521,6 +1592,22 @@
       ]
     },
     {
+      "Name": "GetTrustBundles",
+      "AuthorizedActions": [
+        {
+          "Name": "GetTrustBundles",
+          "Service": "sts"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sts",
+          "Method": "get_trust_bundles",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetWebIdentityToken",
       "AuthorizedActions": [
         {
@@ -1540,6 +1627,22 @@
         {
           "Name": "sts",
           "Method": "get_web_identity_token",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "IssueWorkloadIdentityContext",
+      "AuthorizedActions": [
+        {
+          "Name": "IssueWorkloadIdentityContext",
+          "Service": "sts"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "sts",
+          "Method": "issue_workload_identity_context",
           "Package": "Boto3"
         }
       ]

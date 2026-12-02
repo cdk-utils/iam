@@ -6,6 +6,7 @@
       "Name": "AcceptInvitation",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -26,6 +27,7 @@
       "Name": "AssignPermissionSet",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -46,6 +48,7 @@
       "Name": "BatchGetComment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -66,6 +69,7 @@
       "Name": "BatchGetControl",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -86,6 +90,7 @@
       "Name": "BatchGetTask",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -106,6 +111,7 @@
       "Name": "Chat",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -146,6 +152,7 @@
       "Name": "CreateComment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -166,6 +173,7 @@
       "Name": "CreateControl",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -186,6 +194,7 @@
       "Name": "CreateControlGroup",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -210,6 +219,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -225,6 +235,7 @@
       "Name": "CreateEnvironmentConnection",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -240,6 +251,7 @@
       "Name": "CreateFramework",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -260,6 +272,7 @@
       "Name": "CreateInvitation",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -280,6 +293,7 @@
       "Name": "CreatePermissionSet",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -300,6 +314,7 @@
       "Name": "CreateProject",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -360,6 +375,7 @@
       "Name": "DeleteComment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -380,6 +396,7 @@
       "Name": "DeleteControl",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -400,6 +417,7 @@
       "Name": "DeleteControlGroup",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -420,6 +438,7 @@
       "Name": "DeleteEnvironment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -440,6 +459,7 @@
       "Name": "DeleteEnvironmentConnection",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -455,6 +475,7 @@
       "Name": "DeleteEvidence",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -475,6 +496,7 @@
       "Name": "DeleteFramework",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -495,6 +517,7 @@
       "Name": "DeleteInvitation",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -515,6 +538,7 @@
       "Name": "DeletePermissionSet",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -535,6 +559,7 @@
       "Name": "DeleteProject",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -555,6 +580,7 @@
       "Name": "DeregisterOrganizationDelegatedAdmin",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -570,6 +596,7 @@
       "Name": "DisableFramework",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -590,6 +617,7 @@
       "Name": "EnableFramework",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -610,6 +638,7 @@
       "Name": "GetAnnotation",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -630,6 +659,7 @@
       "Name": "GetAssessment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -650,6 +680,7 @@
       "Name": "GetAssessmentReportContent",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -670,6 +701,7 @@
       "Name": "GetAssessmentReportExport",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -690,6 +722,7 @@
       "Name": "GetChatMessages",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -710,6 +743,7 @@
       "Name": "GetComment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -730,6 +764,7 @@
       "Name": "GetControl",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -750,6 +785,7 @@
       "Name": "GetControlGroup",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -770,6 +806,7 @@
       "Name": "GetControlStatus",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -790,6 +827,7 @@
       "Name": "GetEnvironment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -810,6 +848,7 @@
       "Name": "GetEvidence",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -830,6 +869,7 @@
       "Name": "GetEvidenceContent",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -850,6 +890,7 @@
       "Name": "GetFramework",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -870,6 +911,7 @@
       "Name": "GetInvitation",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -890,6 +932,7 @@
       "Name": "GetPermissionSet",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -910,6 +953,7 @@
       "Name": "GetProject",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -930,6 +974,7 @@
       "Name": "GetResourceActivitiesQueryResults",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -950,6 +995,7 @@
       "Name": "GetTask",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -970,6 +1016,7 @@
       "Name": "ListAssessmentAnnotations",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -990,6 +1037,7 @@
       "Name": "ListAssessmentJournalRecords",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1010,6 +1058,7 @@
       "Name": "ListAssessmentOutcomes",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1030,6 +1079,7 @@
       "Name": "ListAssessments",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1050,6 +1100,7 @@
       "Name": "ListChatSessions",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1070,6 +1121,7 @@
       "Name": "ListComments",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1090,6 +1142,7 @@
       "Name": "ListConnectionItems",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1110,6 +1163,7 @@
       "Name": "ListControlGroups",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1130,6 +1184,7 @@
       "Name": "ListControlResources",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1150,6 +1205,7 @@
       "Name": "ListControls",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1170,6 +1226,7 @@
       "Name": "ListDiscoveredResources",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1190,6 +1247,7 @@
       "Name": "ListEnabledFrameworks",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1210,6 +1268,7 @@
       "Name": "ListEnvironmentConnections",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1225,6 +1284,7 @@
       "Name": "ListEnvironments",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1240,6 +1300,7 @@
       "Name": "ListEvidence",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1260,6 +1321,7 @@
       "Name": "ListEvidenceAnnotations",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1280,6 +1342,7 @@
       "Name": "ListFrameworks",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1300,6 +1363,7 @@
       "Name": "ListInboundInvitations",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1315,6 +1379,7 @@
       "Name": "ListOutboundInvitations",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1335,6 +1400,7 @@
       "Name": "ListPermissionSetAssignments",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1355,6 +1421,7 @@
       "Name": "ListPermissionSets",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1375,6 +1442,7 @@
       "Name": "ListProjects",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1395,6 +1463,7 @@
       "Name": "ListTagsForResource",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1415,6 +1484,7 @@
       "Name": "ListTaskHistory",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1435,6 +1505,7 @@
       "Name": "ListTasks",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1455,6 +1526,7 @@
       "Name": "PublishFramework",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1475,6 +1547,7 @@
       "Name": "PutControlStatusOverride",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1495,6 +1568,7 @@
       "Name": "PutEvidence",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1515,6 +1589,7 @@
       "Name": "RegisterOrganizationDelegatedAdmin",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1530,6 +1605,7 @@
       "Name": "RejectInvitation",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1550,6 +1626,7 @@
       "Name": "RevokePermissionSet",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1570,6 +1647,7 @@
       "Name": "StartAssessment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1590,6 +1668,7 @@
       "Name": "StartAssessmentReportExport",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1610,6 +1689,7 @@
       "Name": "StartResourceActivitiesQuery",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1634,6 +1714,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": true,
@@ -1657,6 +1738,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": true,
@@ -1717,6 +1799,7 @@
       "Name": "UpdateComment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1737,6 +1820,7 @@
       "Name": "UpdateControl",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1757,6 +1841,7 @@
       "Name": "UpdateControlGroup",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1777,6 +1862,7 @@
       "Name": "UpdateEnvironment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1797,6 +1883,7 @@
       "Name": "UpdateEvidence",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1817,6 +1904,7 @@
       "Name": "UpdateFramework",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1837,6 +1925,7 @@
       "Name": "UpdatePermissionSet",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1857,6 +1946,7 @@
       "Name": "UpdateProject",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1877,6 +1967,7 @@
       "Name": "UpdateTask",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1911,6 +2002,1495 @@
       "Name": "aws:TagKeys",
       "Types": [
         "ArrayOfString"
+      ]
+    }
+  ],
+  "Operations": [
+    {
+      "Name": "AcceptInvitation",
+      "AuthorizedActions": [
+        {
+          "Name": "AcceptInvitation",
+          "Service": "assurance"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "assurance.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "accept_invitation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AssignPermissionSet",
+      "AuthorizedActions": [
+        {
+          "Name": "AssignPermissionSet",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "assign_permission_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetComment",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetComment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "batch_get_comment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetControl",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetControl",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "batch_get_control",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetTask",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetTask",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "batch_get_task",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "Chat",
+      "AuthorizedActions": [
+        {
+          "Name": "Chat",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "chat",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateComment",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateComment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_comment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateControl",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateControl",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_control",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateControlGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateControlGroup",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_control_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateEnvironment",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateEnvironment",
+          "Service": "assurance"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "assurance.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_environment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateEnvironmentConnection",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateEnvironmentConnection",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_environment_connection",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateFramework",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateFramework",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_framework",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateInvitation",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateInvitation",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_invitation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreatePermissionSet",
+      "AuthorizedActions": [
+        {
+          "Name": "CreatePermissionSet",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_permission_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateProject",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateProject",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "create_project",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteComment",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteComment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_comment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteControl",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteControl",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_control",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteControlGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteControlGroup",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_control_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteEnvironment",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteEnvironment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_environment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteEnvironmentConnection",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteEnvironmentConnection",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_environment_connection",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteEvidence",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteEvidence",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_evidence",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteFramework",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteFramework",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_framework",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteInvitation",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteInvitation",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_invitation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeletePermissionSet",
+      "AuthorizedActions": [
+        {
+          "Name": "DeletePermissionSet",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_permission_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteProject",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteProject",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "delete_project",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeregisterOrganizationDelegatedAdmin",
+      "AuthorizedActions": [
+        {
+          "Name": "DeregisterOrganizationDelegatedAdmin",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "deregister_organization_delegated_admin",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DisableFramework",
+      "AuthorizedActions": [
+        {
+          "Name": "DisableFramework",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "disable_framework",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "EnableFramework",
+      "AuthorizedActions": [
+        {
+          "Name": "EnableFramework",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "enable_framework",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAnnotation",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAnnotation",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_annotation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAssessment",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAssessment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_assessment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAssessmentReportContent",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAssessmentReportContent",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_assessment_report_content",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAssessmentReportExport",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAssessmentReportExport",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_assessment_report_export",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetChatMessages",
+      "AuthorizedActions": [
+        {
+          "Name": "GetChatMessages",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_chat_messages",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetComment",
+      "AuthorizedActions": [
+        {
+          "Name": "GetComment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_comment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetControl",
+      "AuthorizedActions": [
+        {
+          "Name": "GetControl",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_control",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetControlGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "GetControlGroup",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_control_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetControlStatus",
+      "AuthorizedActions": [
+        {
+          "Name": "GetControlStatus",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_control_status",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetEnvironment",
+      "AuthorizedActions": [
+        {
+          "Name": "GetEnvironment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_environment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetEvidence",
+      "AuthorizedActions": [
+        {
+          "Name": "GetEvidence",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_evidence",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetEvidenceContent",
+      "AuthorizedActions": [
+        {
+          "Name": "GetEvidenceContent",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_evidence_content",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetFramework",
+      "AuthorizedActions": [
+        {
+          "Name": "GetFramework",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_framework",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetInvitation",
+      "AuthorizedActions": [
+        {
+          "Name": "GetInvitation",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_invitation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetPermissionSet",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPermissionSet",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_permission_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetProject",
+      "AuthorizedActions": [
+        {
+          "Name": "GetProject",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_project",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetResourceActivitiesQueryResults",
+      "AuthorizedActions": [
+        {
+          "Name": "GetResourceActivitiesQueryResults",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_resource_activities_query_results",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetTask",
+      "AuthorizedActions": [
+        {
+          "Name": "GetTask",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "get_task",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAssessmentAnnotations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAssessmentAnnotations",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_assessment_annotations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAssessmentJournalRecords",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAssessmentJournalRecords",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_assessment_journal_records",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAssessmentOutcomes",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAssessmentOutcomes",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_assessment_outcomes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAssessments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAssessments",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_assessments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListChatSessions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListChatSessions",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_chat_sessions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListComments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListComments",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_comments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListConnectionItems",
+      "AuthorizedActions": [
+        {
+          "Name": "ListConnectionItems",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_connection_items",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListControlGroups",
+      "AuthorizedActions": [
+        {
+          "Name": "ListControlGroups",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_control_groups",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListControlResources",
+      "AuthorizedActions": [
+        {
+          "Name": "ListControlResources",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_control_resources",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListControls",
+      "AuthorizedActions": [
+        {
+          "Name": "ListControls",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_controls",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListDiscoveredResources",
+      "AuthorizedActions": [
+        {
+          "Name": "ListDiscoveredResources",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_discovered_resources",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListEnabledFrameworks",
+      "AuthorizedActions": [
+        {
+          "Name": "ListEnabledFrameworks",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_enabled_frameworks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListEnvironmentConnections",
+      "AuthorizedActions": [
+        {
+          "Name": "ListEnvironmentConnections",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_environment_connections",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListEnvironments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListEnvironments",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_environments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListEvidence",
+      "AuthorizedActions": [
+        {
+          "Name": "ListEvidence",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_evidence",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListEvidenceAnnotations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListEvidenceAnnotations",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_evidence_annotations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListFrameworks",
+      "AuthorizedActions": [
+        {
+          "Name": "ListFrameworks",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_frameworks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListInboundInvitations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListInboundInvitations",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_inbound_invitations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListOutboundInvitations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListOutboundInvitations",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_outbound_invitations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPermissionSetAssignments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPermissionSetAssignments",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_permission_set_assignments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPermissionSets",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPermissionSets",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_permission_sets",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListProjects",
+      "AuthorizedActions": [
+        {
+          "Name": "ListProjects",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_projects",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListTagsForResource",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTagsForResource",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_tags_for_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListTaskHistory",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTaskHistory",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_task_history",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListTasks",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTasks",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "list_tasks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PublishFramework",
+      "AuthorizedActions": [
+        {
+          "Name": "PublishFramework",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "publish_framework",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutControlStatusOverride",
+      "AuthorizedActions": [
+        {
+          "Name": "PutControlStatusOverride",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "put_control_status_override",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutEvidence",
+      "AuthorizedActions": [
+        {
+          "Name": "PutEvidence",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "put_evidence",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RegisterOrganizationDelegatedAdmin",
+      "AuthorizedActions": [
+        {
+          "Name": "RegisterOrganizationDelegatedAdmin",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "register_organization_delegated_admin",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RejectInvitation",
+      "AuthorizedActions": [
+        {
+          "Name": "RejectInvitation",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "reject_invitation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RevokePermissionSet",
+      "AuthorizedActions": [
+        {
+          "Name": "RevokePermissionSet",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "revoke_permission_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartAssessment",
+      "AuthorizedActions": [
+        {
+          "Name": "StartAssessment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "start_assessment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartAssessmentReportExport",
+      "AuthorizedActions": [
+        {
+          "Name": "StartAssessmentReportExport",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "start_assessment_report_export",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartResourceActivitiesQuery",
+      "AuthorizedActions": [
+        {
+          "Name": "StartResourceActivitiesQuery",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "start_resource_activities_query",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "TagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "TagResource",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "tag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UntagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "UntagResource",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "untag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateComment",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateComment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_comment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateControl",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateControl",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_control",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateControlGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateControlGroup",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_control_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateEnvironment",
+      "AuthorizedActions": [
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "assurance.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "UpdateEnvironment",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_environment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateEvidence",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateEvidence",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_evidence",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateFramework",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateFramework",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_framework",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdatePermissionSet",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdatePermissionSet",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_permission_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateProject",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateProject",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_project",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateTask",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateTask",
+          "Service": "assurance"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "assurance",
+          "Method": "update_task",
+          "Package": "Boto3"
+        }
       ]
     }
   ],

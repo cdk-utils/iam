@@ -550,11 +550,14 @@ new agent_registry.AgentRegistryActions()
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.ListRegistries">ListRegistries</a></code> | <code>string</code> | [List] agent-registry:ListRegistries. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.ListRegistryRecords">ListRegistryRecords</a></code> | <code>string</code> | [List] agent-registry:ListRegistryRecords. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [List] agent-registry:ListTagsForResource. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.PutRecordVisibilityConfiguration">PutRecordVisibilityConfiguration</a></code> | <code>string</code> | [PermissionManagement] agent-registry:PutRecordVisibilityConfiguration. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [Write] agent-registry:PutResourcePolicy. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.QuarantineRegisteredWorkload">QuarantineRegisteredWorkload</a></code> | <code>string</code> | [Write] agent-registry:QuarantineRegisteredWorkload. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.SearchDiscoverableRegistryRecords">SearchDiscoverableRegistryRecords</a></code> | <code>string</code> | [Read] agent-registry:SearchDiscoverableRegistryRecords. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.SubmitRegistryRecordForApproval">SubmitRegistryRecordForApproval</a></code> | <code>string</code> | [Write] agent-registry:SubmitRegistryRecordForApproval. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] agent-registry:TagResource. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.UnquarantineRegisteredWorkload">UnquarantineRegisteredWorkload</a></code> | <code>string</code> | [Write] agent-registry:UnquarantineRegisteredWorkload. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] agent-registry:UntagResource. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.UpdatePublisherAssociationApprovalStatus">UpdatePublisherAssociationApprovalStatus</a></code> | <code>string</code> | [Write] agent-registry:UpdatePublisherAssociationApprovalStatus. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryActions.property.UpdateRegistry">UpdateRegistry</a></code> | <code>string</code> | [Write] agent-registry:UpdateRegistry. |
@@ -888,6 +891,18 @@ public readonly ListTagsForResource: string;
 
 ---
 
+##### `PutRecordVisibilityConfiguration`<sup>Required</sup> <a name="PutRecordVisibilityConfiguration" id="@cdk_utils/iam.agent_registry.AgentRegistryActions.property.PutRecordVisibilityConfiguration"></a>
+
+```typescript
+public readonly PutRecordVisibilityConfiguration: string;
+```
+
+- *Type:* string
+
+[PermissionManagement] agent-registry:PutRecordVisibilityConfiguration.
+
+---
+
 ##### `PutResourcePolicy`<sup>Required</sup> <a name="PutResourcePolicy" id="@cdk_utils/iam.agent_registry.AgentRegistryActions.property.PutResourcePolicy"></a>
 
 ```typescript
@@ -897,6 +912,18 @@ public readonly PutResourcePolicy: string;
 - *Type:* string
 
 [Write] agent-registry:PutResourcePolicy.
+
+---
+
+##### `QuarantineRegisteredWorkload`<sup>Required</sup> <a name="QuarantineRegisteredWorkload" id="@cdk_utils/iam.agent_registry.AgentRegistryActions.property.QuarantineRegisteredWorkload"></a>
+
+```typescript
+public readonly QuarantineRegisteredWorkload: string;
+```
+
+- *Type:* string
+
+[Write] agent-registry:QuarantineRegisteredWorkload.
 
 ---
 
@@ -945,6 +972,18 @@ public readonly TagResource: string;
 - *Type:* string
 
 [Tagging] agent-registry:TagResource.
+
+---
+
+##### `UnquarantineRegisteredWorkload`<sup>Required</sup> <a name="UnquarantineRegisteredWorkload" id="@cdk_utils/iam.agent_registry.AgentRegistryActions.property.UnquarantineRegisteredWorkload"></a>
+
+```typescript
+public readonly UnquarantineRegisteredWorkload: string;
+```
+
+- *Type:* string
+
+[Write] agent-registry:UnquarantineRegisteredWorkload.
 
 ---
 
@@ -1310,9 +1349,11 @@ new agent_registry.AgentRegistryOperations()
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.opGetPublisher">opGetPublisher</a></code> | <code>string[]</code> | IAM actions required for the GetPublisher API call. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.opGetRegistry">opGetRegistry</a></code> | <code>string[]</code> | IAM actions required for the GetRegistry API call. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.opGetRegistryRecord">opGetRegistryRecord</a></code> | <code>string[]</code> | IAM actions required for the GetRegistryRecord API call. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.QuarantineRegisteredWorkload">QuarantineRegisteredWorkload</a></code> | <code>string[]</code> | IAM actions required for the QuarantineRegisteredWorkload API call. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.SearchDiscoverableRegistryRecords">SearchDiscoverableRegistryRecords</a></code> | <code>string[]</code> | IAM actions required for the SearchDiscoverableRegistryRecords API call. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.SubmitRegistryRecordForApproval">SubmitRegistryRecordForApproval</a></code> | <code>string[]</code> | IAM actions required for the SubmitRegistryRecordForApproval API call. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.UnquarantineRegisteredWorkload">UnquarantineRegisteredWorkload</a></code> | <code>string[]</code> | IAM actions required for the UnquarantineRegisteredWorkload API call. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.UpdatePublisherAssociationApprovalStatus">UpdatePublisherAssociationApprovalStatus</a></code> | <code>string[]</code> | IAM actions required for the UpdatePublisherAssociationApprovalStatus API call. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.UpdateRegistry">UpdateRegistry</a></code> | <code>string[]</code> | IAM actions required for the UpdateRegistry API call. |
@@ -1538,6 +1579,18 @@ IAM actions required for the GetRegistryRecord API call.
 
 ---
 
+##### `QuarantineRegisteredWorkload`<sup>Required</sup> <a name="QuarantineRegisteredWorkload" id="@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.QuarantineRegisteredWorkload"></a>
+
+```typescript
+public readonly QuarantineRegisteredWorkload: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the QuarantineRegisteredWorkload API call.
+
+---
+
 ##### `SearchDiscoverableRegistryRecords`<sup>Required</sup> <a name="SearchDiscoverableRegistryRecords" id="@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.SearchDiscoverableRegistryRecords"></a>
 
 ```typescript
@@ -1571,6 +1624,18 @@ public readonly TagResource: string[];
 - *Type:* string[]
 
 IAM actions required for the TagResource API call.
+
+---
+
+##### `UnquarantineRegisteredWorkload`<sup>Required</sup> <a name="UnquarantineRegisteredWorkload" id="@cdk_utils/iam.agent_registry.AgentRegistryOperations.property.UnquarantineRegisteredWorkload"></a>
+
+```typescript
+public readonly UnquarantineRegisteredWorkload: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UnquarantineRegisteredWorkload API call.
 
 ---
 

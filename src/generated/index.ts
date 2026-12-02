@@ -212,6 +212,7 @@ export * as globalaccelerator from "./services/globalaccelerator";
 export * as glue from "./services/glue";
 export * as grafana from "./services/grafana";
 export * as greengrass from "./services/greengrass";
+export * as greenlight from "./services/greenlight";
 export * as groundstation from "./services/groundstation";
 export * as groundtruthlabeling from "./services/groundtruthlabeling";
 export * as guardduty from "./services/guardduty";

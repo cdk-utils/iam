@@ -1668,6 +1668,1216 @@ Condition keys applicable to the UntagResource action.
 
 ---
 
+### AssuranceOperations <a name="AssuranceOperations" id="@cdk_utils/iam.assurance.AssuranceOperations"></a>
+
+API operation to required IAM actions mapping for assurance.
+
+#### Initializers <a name="Initializers" id="@cdk_utils/iam.assurance.AssuranceOperations.Initializer"></a>
+
+```typescript
+import { assurance } from '@cdk_utils/iam'
+
+new assurance.AssuranceOperations()
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+
+---
+
+
+
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.AcceptInvitation">AcceptInvitation</a></code> | <code>string[]</code> | IAM actions required for the AcceptInvitation API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.AssignPermissionSet">AssignPermissionSet</a></code> | <code>string[]</code> | IAM actions required for the AssignPermissionSet API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.BatchGetComment">BatchGetComment</a></code> | <code>string[]</code> | IAM actions required for the BatchGetComment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.BatchGetControl">BatchGetControl</a></code> | <code>string[]</code> | IAM actions required for the BatchGetControl API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.BatchGetTask">BatchGetTask</a></code> | <code>string[]</code> | IAM actions required for the BatchGetTask API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.Chat">Chat</a></code> | <code>string[]</code> | IAM actions required for the Chat API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreateComment">CreateComment</a></code> | <code>string[]</code> | IAM actions required for the CreateComment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreateControl">CreateControl</a></code> | <code>string[]</code> | IAM actions required for the CreateControl API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreateControlGroup">CreateControlGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateControlGroup API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreateEnvironment">CreateEnvironment</a></code> | <code>string[]</code> | IAM actions required for the CreateEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreateEnvironmentConnection">CreateEnvironmentConnection</a></code> | <code>string[]</code> | IAM actions required for the CreateEnvironmentConnection API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreateFramework">CreateFramework</a></code> | <code>string[]</code> | IAM actions required for the CreateFramework API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreateInvitation">CreateInvitation</a></code> | <code>string[]</code> | IAM actions required for the CreateInvitation API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreatePermissionSet">CreatePermissionSet</a></code> | <code>string[]</code> | IAM actions required for the CreatePermissionSet API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.CreateProject">CreateProject</a></code> | <code>string[]</code> | IAM actions required for the CreateProject API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteComment">DeleteComment</a></code> | <code>string[]</code> | IAM actions required for the DeleteComment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteControl">DeleteControl</a></code> | <code>string[]</code> | IAM actions required for the DeleteControl API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteControlGroup">DeleteControlGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteControlGroup API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteEnvironment">DeleteEnvironment</a></code> | <code>string[]</code> | IAM actions required for the DeleteEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteEnvironmentConnection">DeleteEnvironmentConnection</a></code> | <code>string[]</code> | IAM actions required for the DeleteEnvironmentConnection API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteEvidence">DeleteEvidence</a></code> | <code>string[]</code> | IAM actions required for the DeleteEvidence API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteFramework">DeleteFramework</a></code> | <code>string[]</code> | IAM actions required for the DeleteFramework API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteInvitation">DeleteInvitation</a></code> | <code>string[]</code> | IAM actions required for the DeleteInvitation API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeletePermissionSet">DeletePermissionSet</a></code> | <code>string[]</code> | IAM actions required for the DeletePermissionSet API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteProject">DeleteProject</a></code> | <code>string[]</code> | IAM actions required for the DeleteProject API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DeregisterOrganizationDelegatedAdmin">DeregisterOrganizationDelegatedAdmin</a></code> | <code>string[]</code> | IAM actions required for the DeregisterOrganizationDelegatedAdmin API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.DisableFramework">DisableFramework</a></code> | <code>string[]</code> | IAM actions required for the DisableFramework API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.EnableFramework">EnableFramework</a></code> | <code>string[]</code> | IAM actions required for the EnableFramework API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListAssessmentAnnotations">ListAssessmentAnnotations</a></code> | <code>string[]</code> | IAM actions required for the ListAssessmentAnnotations API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListAssessmentJournalRecords">ListAssessmentJournalRecords</a></code> | <code>string[]</code> | IAM actions required for the ListAssessmentJournalRecords API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListAssessmentOutcomes">ListAssessmentOutcomes</a></code> | <code>string[]</code> | IAM actions required for the ListAssessmentOutcomes API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListAssessments">ListAssessments</a></code> | <code>string[]</code> | IAM actions required for the ListAssessments API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListChatSessions">ListChatSessions</a></code> | <code>string[]</code> | IAM actions required for the ListChatSessions API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListComments">ListComments</a></code> | <code>string[]</code> | IAM actions required for the ListComments API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListConnectionItems">ListConnectionItems</a></code> | <code>string[]</code> | IAM actions required for the ListConnectionItems API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListControlGroups">ListControlGroups</a></code> | <code>string[]</code> | IAM actions required for the ListControlGroups API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListControlResources">ListControlResources</a></code> | <code>string[]</code> | IAM actions required for the ListControlResources API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListControls">ListControls</a></code> | <code>string[]</code> | IAM actions required for the ListControls API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListDiscoveredResources">ListDiscoveredResources</a></code> | <code>string[]</code> | IAM actions required for the ListDiscoveredResources API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListEnabledFrameworks">ListEnabledFrameworks</a></code> | <code>string[]</code> | IAM actions required for the ListEnabledFrameworks API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListEnvironmentConnections">ListEnvironmentConnections</a></code> | <code>string[]</code> | IAM actions required for the ListEnvironmentConnections API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListEnvironments">ListEnvironments</a></code> | <code>string[]</code> | IAM actions required for the ListEnvironments API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListEvidence">ListEvidence</a></code> | <code>string[]</code> | IAM actions required for the ListEvidence API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListEvidenceAnnotations">ListEvidenceAnnotations</a></code> | <code>string[]</code> | IAM actions required for the ListEvidenceAnnotations API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListFrameworks">ListFrameworks</a></code> | <code>string[]</code> | IAM actions required for the ListFrameworks API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListInboundInvitations">ListInboundInvitations</a></code> | <code>string[]</code> | IAM actions required for the ListInboundInvitations API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListOutboundInvitations">ListOutboundInvitations</a></code> | <code>string[]</code> | IAM actions required for the ListOutboundInvitations API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListPermissionSetAssignments">ListPermissionSetAssignments</a></code> | <code>string[]</code> | IAM actions required for the ListPermissionSetAssignments API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListPermissionSets">ListPermissionSets</a></code> | <code>string[]</code> | IAM actions required for the ListPermissionSets API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListProjects">ListProjects</a></code> | <code>string[]</code> | IAM actions required for the ListProjects API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListTaskHistory">ListTaskHistory</a></code> | <code>string[]</code> | IAM actions required for the ListTaskHistory API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.ListTasks">ListTasks</a></code> | <code>string[]</code> | IAM actions required for the ListTasks API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetAnnotation">opGetAnnotation</a></code> | <code>string[]</code> | IAM actions required for the GetAnnotation API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetAssessment">opGetAssessment</a></code> | <code>string[]</code> | IAM actions required for the GetAssessment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetAssessmentReportContent">opGetAssessmentReportContent</a></code> | <code>string[]</code> | IAM actions required for the GetAssessmentReportContent API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetAssessmentReportExport">opGetAssessmentReportExport</a></code> | <code>string[]</code> | IAM actions required for the GetAssessmentReportExport API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetChatMessages">opGetChatMessages</a></code> | <code>string[]</code> | IAM actions required for the GetChatMessages API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetComment">opGetComment</a></code> | <code>string[]</code> | IAM actions required for the GetComment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetControl">opGetControl</a></code> | <code>string[]</code> | IAM actions required for the GetControl API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetControlGroup">opGetControlGroup</a></code> | <code>string[]</code> | IAM actions required for the GetControlGroup API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetControlStatus">opGetControlStatus</a></code> | <code>string[]</code> | IAM actions required for the GetControlStatus API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetEnvironment">opGetEnvironment</a></code> | <code>string[]</code> | IAM actions required for the GetEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetEvidence">opGetEvidence</a></code> | <code>string[]</code> | IAM actions required for the GetEvidence API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetEvidenceContent">opGetEvidenceContent</a></code> | <code>string[]</code> | IAM actions required for the GetEvidenceContent API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetFramework">opGetFramework</a></code> | <code>string[]</code> | IAM actions required for the GetFramework API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetInvitation">opGetInvitation</a></code> | <code>string[]</code> | IAM actions required for the GetInvitation API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetPermissionSet">opGetPermissionSet</a></code> | <code>string[]</code> | IAM actions required for the GetPermissionSet API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetProject">opGetProject</a></code> | <code>string[]</code> | IAM actions required for the GetProject API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetResourceActivitiesQueryResults">opGetResourceActivitiesQueryResults</a></code> | <code>string[]</code> | IAM actions required for the GetResourceActivitiesQueryResults API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.opGetTask">opGetTask</a></code> | <code>string[]</code> | IAM actions required for the GetTask API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.PublishFramework">PublishFramework</a></code> | <code>string[]</code> | IAM actions required for the PublishFramework API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.PutControlStatusOverride">PutControlStatusOverride</a></code> | <code>string[]</code> | IAM actions required for the PutControlStatusOverride API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.PutEvidence">PutEvidence</a></code> | <code>string[]</code> | IAM actions required for the PutEvidence API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.RegisterOrganizationDelegatedAdmin">RegisterOrganizationDelegatedAdmin</a></code> | <code>string[]</code> | IAM actions required for the RegisterOrganizationDelegatedAdmin API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.RejectInvitation">RejectInvitation</a></code> | <code>string[]</code> | IAM actions required for the RejectInvitation API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.RevokePermissionSet">RevokePermissionSet</a></code> | <code>string[]</code> | IAM actions required for the RevokePermissionSet API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.StartAssessment">StartAssessment</a></code> | <code>string[]</code> | IAM actions required for the StartAssessment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.StartAssessmentReportExport">StartAssessmentReportExport</a></code> | <code>string[]</code> | IAM actions required for the StartAssessmentReportExport API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.StartResourceActivitiesQuery">StartResourceActivitiesQuery</a></code> | <code>string[]</code> | IAM actions required for the StartResourceActivitiesQuery API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateComment">UpdateComment</a></code> | <code>string[]</code> | IAM actions required for the UpdateComment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateControl">UpdateControl</a></code> | <code>string[]</code> | IAM actions required for the UpdateControl API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateControlGroup">UpdateControlGroup</a></code> | <code>string[]</code> | IAM actions required for the UpdateControlGroup API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateEnvironment">UpdateEnvironment</a></code> | <code>string[]</code> | IAM actions required for the UpdateEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateEvidence">UpdateEvidence</a></code> | <code>string[]</code> | IAM actions required for the UpdateEvidence API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateFramework">UpdateFramework</a></code> | <code>string[]</code> | IAM actions required for the UpdateFramework API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdatePermissionSet">UpdatePermissionSet</a></code> | <code>string[]</code> | IAM actions required for the UpdatePermissionSet API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateProject">UpdateProject</a></code> | <code>string[]</code> | IAM actions required for the UpdateProject API call. |
+| <code><a href="#@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateTask">UpdateTask</a></code> | <code>string[]</code> | IAM actions required for the UpdateTask API call. |
+
+---
+
+##### `AcceptInvitation`<sup>Required</sup> <a name="AcceptInvitation" id="@cdk_utils/iam.assurance.AssuranceOperations.property.AcceptInvitation"></a>
+
+```typescript
+public readonly AcceptInvitation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AcceptInvitation API call.
+
+---
+
+##### `AssignPermissionSet`<sup>Required</sup> <a name="AssignPermissionSet" id="@cdk_utils/iam.assurance.AssuranceOperations.property.AssignPermissionSet"></a>
+
+```typescript
+public readonly AssignPermissionSet: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssignPermissionSet API call.
+
+---
+
+##### `BatchGetComment`<sup>Required</sup> <a name="BatchGetComment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.BatchGetComment"></a>
+
+```typescript
+public readonly BatchGetComment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetComment API call.
+
+---
+
+##### `BatchGetControl`<sup>Required</sup> <a name="BatchGetControl" id="@cdk_utils/iam.assurance.AssuranceOperations.property.BatchGetControl"></a>
+
+```typescript
+public readonly BatchGetControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetControl API call.
+
+---
+
+##### `BatchGetTask`<sup>Required</sup> <a name="BatchGetTask" id="@cdk_utils/iam.assurance.AssuranceOperations.property.BatchGetTask"></a>
+
+```typescript
+public readonly BatchGetTask: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetTask API call.
+
+---
+
+##### `Chat`<sup>Required</sup> <a name="Chat" id="@cdk_utils/iam.assurance.AssuranceOperations.property.Chat"></a>
+
+```typescript
+public readonly Chat: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the Chat API call.
+
+---
+
+##### `CreateComment`<sup>Required</sup> <a name="CreateComment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreateComment"></a>
+
+```typescript
+public readonly CreateComment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateComment API call.
+
+---
+
+##### `CreateControl`<sup>Required</sup> <a name="CreateControl" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreateControl"></a>
+
+```typescript
+public readonly CreateControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateControl API call.
+
+---
+
+##### `CreateControlGroup`<sup>Required</sup> <a name="CreateControlGroup" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreateControlGroup"></a>
+
+```typescript
+public readonly CreateControlGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateControlGroup API call.
+
+---
+
+##### `CreateEnvironment`<sup>Required</sup> <a name="CreateEnvironment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreateEnvironment"></a>
+
+```typescript
+public readonly CreateEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateEnvironment API call.
+
+---
+
+##### `CreateEnvironmentConnection`<sup>Required</sup> <a name="CreateEnvironmentConnection" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreateEnvironmentConnection"></a>
+
+```typescript
+public readonly CreateEnvironmentConnection: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateEnvironmentConnection API call.
+
+---
+
+##### `CreateFramework`<sup>Required</sup> <a name="CreateFramework" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreateFramework"></a>
+
+```typescript
+public readonly CreateFramework: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateFramework API call.
+
+---
+
+##### `CreateInvitation`<sup>Required</sup> <a name="CreateInvitation" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreateInvitation"></a>
+
+```typescript
+public readonly CreateInvitation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateInvitation API call.
+
+---
+
+##### `CreatePermissionSet`<sup>Required</sup> <a name="CreatePermissionSet" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreatePermissionSet"></a>
+
+```typescript
+public readonly CreatePermissionSet: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreatePermissionSet API call.
+
+---
+
+##### `CreateProject`<sup>Required</sup> <a name="CreateProject" id="@cdk_utils/iam.assurance.AssuranceOperations.property.CreateProject"></a>
+
+```typescript
+public readonly CreateProject: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateProject API call.
+
+---
+
+##### `DeleteComment`<sup>Required</sup> <a name="DeleteComment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteComment"></a>
+
+```typescript
+public readonly DeleteComment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteComment API call.
+
+---
+
+##### `DeleteControl`<sup>Required</sup> <a name="DeleteControl" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteControl"></a>
+
+```typescript
+public readonly DeleteControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteControl API call.
+
+---
+
+##### `DeleteControlGroup`<sup>Required</sup> <a name="DeleteControlGroup" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteControlGroup"></a>
+
+```typescript
+public readonly DeleteControlGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteControlGroup API call.
+
+---
+
+##### `DeleteEnvironment`<sup>Required</sup> <a name="DeleteEnvironment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteEnvironment"></a>
+
+```typescript
+public readonly DeleteEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteEnvironment API call.
+
+---
+
+##### `DeleteEnvironmentConnection`<sup>Required</sup> <a name="DeleteEnvironmentConnection" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteEnvironmentConnection"></a>
+
+```typescript
+public readonly DeleteEnvironmentConnection: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteEnvironmentConnection API call.
+
+---
+
+##### `DeleteEvidence`<sup>Required</sup> <a name="DeleteEvidence" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteEvidence"></a>
+
+```typescript
+public readonly DeleteEvidence: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteEvidence API call.
+
+---
+
+##### `DeleteFramework`<sup>Required</sup> <a name="DeleteFramework" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteFramework"></a>
+
+```typescript
+public readonly DeleteFramework: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteFramework API call.
+
+---
+
+##### `DeleteInvitation`<sup>Required</sup> <a name="DeleteInvitation" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteInvitation"></a>
+
+```typescript
+public readonly DeleteInvitation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteInvitation API call.
+
+---
+
+##### `DeletePermissionSet`<sup>Required</sup> <a name="DeletePermissionSet" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeletePermissionSet"></a>
+
+```typescript
+public readonly DeletePermissionSet: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeletePermissionSet API call.
+
+---
+
+##### `DeleteProject`<sup>Required</sup> <a name="DeleteProject" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeleteProject"></a>
+
+```typescript
+public readonly DeleteProject: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteProject API call.
+
+---
+
+##### `DeregisterOrganizationDelegatedAdmin`<sup>Required</sup> <a name="DeregisterOrganizationDelegatedAdmin" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DeregisterOrganizationDelegatedAdmin"></a>
+
+```typescript
+public readonly DeregisterOrganizationDelegatedAdmin: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeregisterOrganizationDelegatedAdmin API call.
+
+---
+
+##### `DisableFramework`<sup>Required</sup> <a name="DisableFramework" id="@cdk_utils/iam.assurance.AssuranceOperations.property.DisableFramework"></a>
+
+```typescript
+public readonly DisableFramework: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisableFramework API call.
+
+---
+
+##### `EnableFramework`<sup>Required</sup> <a name="EnableFramework" id="@cdk_utils/iam.assurance.AssuranceOperations.property.EnableFramework"></a>
+
+```typescript
+public readonly EnableFramework: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the EnableFramework API call.
+
+---
+
+##### `ListAssessmentAnnotations`<sup>Required</sup> <a name="ListAssessmentAnnotations" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListAssessmentAnnotations"></a>
+
+```typescript
+public readonly ListAssessmentAnnotations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAssessmentAnnotations API call.
+
+---
+
+##### `ListAssessmentJournalRecords`<sup>Required</sup> <a name="ListAssessmentJournalRecords" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListAssessmentJournalRecords"></a>
+
+```typescript
+public readonly ListAssessmentJournalRecords: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAssessmentJournalRecords API call.
+
+---
+
+##### `ListAssessmentOutcomes`<sup>Required</sup> <a name="ListAssessmentOutcomes" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListAssessmentOutcomes"></a>
+
+```typescript
+public readonly ListAssessmentOutcomes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAssessmentOutcomes API call.
+
+---
+
+##### `ListAssessments`<sup>Required</sup> <a name="ListAssessments" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListAssessments"></a>
+
+```typescript
+public readonly ListAssessments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAssessments API call.
+
+---
+
+##### `ListChatSessions`<sup>Required</sup> <a name="ListChatSessions" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListChatSessions"></a>
+
+```typescript
+public readonly ListChatSessions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListChatSessions API call.
+
+---
+
+##### `ListComments`<sup>Required</sup> <a name="ListComments" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListComments"></a>
+
+```typescript
+public readonly ListComments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListComments API call.
+
+---
+
+##### `ListConnectionItems`<sup>Required</sup> <a name="ListConnectionItems" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListConnectionItems"></a>
+
+```typescript
+public readonly ListConnectionItems: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListConnectionItems API call.
+
+---
+
+##### `ListControlGroups`<sup>Required</sup> <a name="ListControlGroups" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListControlGroups"></a>
+
+```typescript
+public readonly ListControlGroups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListControlGroups API call.
+
+---
+
+##### `ListControlResources`<sup>Required</sup> <a name="ListControlResources" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListControlResources"></a>
+
+```typescript
+public readonly ListControlResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListControlResources API call.
+
+---
+
+##### `ListControls`<sup>Required</sup> <a name="ListControls" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListControls"></a>
+
+```typescript
+public readonly ListControls: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListControls API call.
+
+---
+
+##### `ListDiscoveredResources`<sup>Required</sup> <a name="ListDiscoveredResources" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListDiscoveredResources"></a>
+
+```typescript
+public readonly ListDiscoveredResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDiscoveredResources API call.
+
+---
+
+##### `ListEnabledFrameworks`<sup>Required</sup> <a name="ListEnabledFrameworks" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListEnabledFrameworks"></a>
+
+```typescript
+public readonly ListEnabledFrameworks: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListEnabledFrameworks API call.
+
+---
+
+##### `ListEnvironmentConnections`<sup>Required</sup> <a name="ListEnvironmentConnections" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListEnvironmentConnections"></a>
+
+```typescript
+public readonly ListEnvironmentConnections: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListEnvironmentConnections API call.
+
+---
+
+##### `ListEnvironments`<sup>Required</sup> <a name="ListEnvironments" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListEnvironments"></a>
+
+```typescript
+public readonly ListEnvironments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListEnvironments API call.
+
+---
+
+##### `ListEvidence`<sup>Required</sup> <a name="ListEvidence" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListEvidence"></a>
+
+```typescript
+public readonly ListEvidence: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListEvidence API call.
+
+---
+
+##### `ListEvidenceAnnotations`<sup>Required</sup> <a name="ListEvidenceAnnotations" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListEvidenceAnnotations"></a>
+
+```typescript
+public readonly ListEvidenceAnnotations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListEvidenceAnnotations API call.
+
+---
+
+##### `ListFrameworks`<sup>Required</sup> <a name="ListFrameworks" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListFrameworks"></a>
+
+```typescript
+public readonly ListFrameworks: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListFrameworks API call.
+
+---
+
+##### `ListInboundInvitations`<sup>Required</sup> <a name="ListInboundInvitations" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListInboundInvitations"></a>
+
+```typescript
+public readonly ListInboundInvitations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListInboundInvitations API call.
+
+---
+
+##### `ListOutboundInvitations`<sup>Required</sup> <a name="ListOutboundInvitations" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListOutboundInvitations"></a>
+
+```typescript
+public readonly ListOutboundInvitations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListOutboundInvitations API call.
+
+---
+
+##### `ListPermissionSetAssignments`<sup>Required</sup> <a name="ListPermissionSetAssignments" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListPermissionSetAssignments"></a>
+
+```typescript
+public readonly ListPermissionSetAssignments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPermissionSetAssignments API call.
+
+---
+
+##### `ListPermissionSets`<sup>Required</sup> <a name="ListPermissionSets" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListPermissionSets"></a>
+
+```typescript
+public readonly ListPermissionSets: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPermissionSets API call.
+
+---
+
+##### `ListProjects`<sup>Required</sup> <a name="ListProjects" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListProjects"></a>
+
+```typescript
+public readonly ListProjects: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListProjects API call.
+
+---
+
+##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListTagsForResource"></a>
+
+```typescript
+public readonly ListTagsForResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTagsForResource API call.
+
+---
+
+##### `ListTaskHistory`<sup>Required</sup> <a name="ListTaskHistory" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListTaskHistory"></a>
+
+```typescript
+public readonly ListTaskHistory: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTaskHistory API call.
+
+---
+
+##### `ListTasks`<sup>Required</sup> <a name="ListTasks" id="@cdk_utils/iam.assurance.AssuranceOperations.property.ListTasks"></a>
+
+```typescript
+public readonly ListTasks: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTasks API call.
+
+---
+
+##### `opGetAnnotation`<sup>Required</sup> <a name="opGetAnnotation" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetAnnotation"></a>
+
+```typescript
+public readonly opGetAnnotation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAnnotation API call.
+
+---
+
+##### `opGetAssessment`<sup>Required</sup> <a name="opGetAssessment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetAssessment"></a>
+
+```typescript
+public readonly opGetAssessment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAssessment API call.
+
+---
+
+##### `opGetAssessmentReportContent`<sup>Required</sup> <a name="opGetAssessmentReportContent" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetAssessmentReportContent"></a>
+
+```typescript
+public readonly opGetAssessmentReportContent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAssessmentReportContent API call.
+
+---
+
+##### `opGetAssessmentReportExport`<sup>Required</sup> <a name="opGetAssessmentReportExport" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetAssessmentReportExport"></a>
+
+```typescript
+public readonly opGetAssessmentReportExport: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAssessmentReportExport API call.
+
+---
+
+##### `opGetChatMessages`<sup>Required</sup> <a name="opGetChatMessages" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetChatMessages"></a>
+
+```typescript
+public readonly opGetChatMessages: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetChatMessages API call.
+
+---
+
+##### `opGetComment`<sup>Required</sup> <a name="opGetComment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetComment"></a>
+
+```typescript
+public readonly opGetComment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetComment API call.
+
+---
+
+##### `opGetControl`<sup>Required</sup> <a name="opGetControl" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetControl"></a>
+
+```typescript
+public readonly opGetControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetControl API call.
+
+---
+
+##### `opGetControlGroup`<sup>Required</sup> <a name="opGetControlGroup" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetControlGroup"></a>
+
+```typescript
+public readonly opGetControlGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetControlGroup API call.
+
+---
+
+##### `opGetControlStatus`<sup>Required</sup> <a name="opGetControlStatus" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetControlStatus"></a>
+
+```typescript
+public readonly opGetControlStatus: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetControlStatus API call.
+
+---
+
+##### `opGetEnvironment`<sup>Required</sup> <a name="opGetEnvironment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetEnvironment"></a>
+
+```typescript
+public readonly opGetEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetEnvironment API call.
+
+---
+
+##### `opGetEvidence`<sup>Required</sup> <a name="opGetEvidence" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetEvidence"></a>
+
+```typescript
+public readonly opGetEvidence: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetEvidence API call.
+
+---
+
+##### `opGetEvidenceContent`<sup>Required</sup> <a name="opGetEvidenceContent" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetEvidenceContent"></a>
+
+```typescript
+public readonly opGetEvidenceContent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetEvidenceContent API call.
+
+---
+
+##### `opGetFramework`<sup>Required</sup> <a name="opGetFramework" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetFramework"></a>
+
+```typescript
+public readonly opGetFramework: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetFramework API call.
+
+---
+
+##### `opGetInvitation`<sup>Required</sup> <a name="opGetInvitation" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetInvitation"></a>
+
+```typescript
+public readonly opGetInvitation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetInvitation API call.
+
+---
+
+##### `opGetPermissionSet`<sup>Required</sup> <a name="opGetPermissionSet" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetPermissionSet"></a>
+
+```typescript
+public readonly opGetPermissionSet: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetPermissionSet API call.
+
+---
+
+##### `opGetProject`<sup>Required</sup> <a name="opGetProject" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetProject"></a>
+
+```typescript
+public readonly opGetProject: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetProject API call.
+
+---
+
+##### `opGetResourceActivitiesQueryResults`<sup>Required</sup> <a name="opGetResourceActivitiesQueryResults" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetResourceActivitiesQueryResults"></a>
+
+```typescript
+public readonly opGetResourceActivitiesQueryResults: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetResourceActivitiesQueryResults API call.
+
+---
+
+##### `opGetTask`<sup>Required</sup> <a name="opGetTask" id="@cdk_utils/iam.assurance.AssuranceOperations.property.opGetTask"></a>
+
+```typescript
+public readonly opGetTask: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetTask API call.
+
+---
+
+##### `PublishFramework`<sup>Required</sup> <a name="PublishFramework" id="@cdk_utils/iam.assurance.AssuranceOperations.property.PublishFramework"></a>
+
+```typescript
+public readonly PublishFramework: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PublishFramework API call.
+
+---
+
+##### `PutControlStatusOverride`<sup>Required</sup> <a name="PutControlStatusOverride" id="@cdk_utils/iam.assurance.AssuranceOperations.property.PutControlStatusOverride"></a>
+
+```typescript
+public readonly PutControlStatusOverride: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutControlStatusOverride API call.
+
+---
+
+##### `PutEvidence`<sup>Required</sup> <a name="PutEvidence" id="@cdk_utils/iam.assurance.AssuranceOperations.property.PutEvidence"></a>
+
+```typescript
+public readonly PutEvidence: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutEvidence API call.
+
+---
+
+##### `RegisterOrganizationDelegatedAdmin`<sup>Required</sup> <a name="RegisterOrganizationDelegatedAdmin" id="@cdk_utils/iam.assurance.AssuranceOperations.property.RegisterOrganizationDelegatedAdmin"></a>
+
+```typescript
+public readonly RegisterOrganizationDelegatedAdmin: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RegisterOrganizationDelegatedAdmin API call.
+
+---
+
+##### `RejectInvitation`<sup>Required</sup> <a name="RejectInvitation" id="@cdk_utils/iam.assurance.AssuranceOperations.property.RejectInvitation"></a>
+
+```typescript
+public readonly RejectInvitation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RejectInvitation API call.
+
+---
+
+##### `RevokePermissionSet`<sup>Required</sup> <a name="RevokePermissionSet" id="@cdk_utils/iam.assurance.AssuranceOperations.property.RevokePermissionSet"></a>
+
+```typescript
+public readonly RevokePermissionSet: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RevokePermissionSet API call.
+
+---
+
+##### `StartAssessment`<sup>Required</sup> <a name="StartAssessment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.StartAssessment"></a>
+
+```typescript
+public readonly StartAssessment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartAssessment API call.
+
+---
+
+##### `StartAssessmentReportExport`<sup>Required</sup> <a name="StartAssessmentReportExport" id="@cdk_utils/iam.assurance.AssuranceOperations.property.StartAssessmentReportExport"></a>
+
+```typescript
+public readonly StartAssessmentReportExport: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartAssessmentReportExport API call.
+
+---
+
+##### `StartResourceActivitiesQuery`<sup>Required</sup> <a name="StartResourceActivitiesQuery" id="@cdk_utils/iam.assurance.AssuranceOperations.property.StartResourceActivitiesQuery"></a>
+
+```typescript
+public readonly StartResourceActivitiesQuery: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartResourceActivitiesQuery API call.
+
+---
+
+##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.assurance.AssuranceOperations.property.TagResource"></a>
+
+```typescript
+public readonly TagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the TagResource API call.
+
+---
+
+##### `UntagResource`<sup>Required</sup> <a name="UntagResource" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UntagResource"></a>
+
+```typescript
+public readonly UntagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UntagResource API call.
+
+---
+
+##### `UpdateComment`<sup>Required</sup> <a name="UpdateComment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateComment"></a>
+
+```typescript
+public readonly UpdateComment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateComment API call.
+
+---
+
+##### `UpdateControl`<sup>Required</sup> <a name="UpdateControl" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateControl"></a>
+
+```typescript
+public readonly UpdateControl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateControl API call.
+
+---
+
+##### `UpdateControlGroup`<sup>Required</sup> <a name="UpdateControlGroup" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateControlGroup"></a>
+
+```typescript
+public readonly UpdateControlGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateControlGroup API call.
+
+---
+
+##### `UpdateEnvironment`<sup>Required</sup> <a name="UpdateEnvironment" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateEnvironment"></a>
+
+```typescript
+public readonly UpdateEnvironment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateEnvironment API call.
+
+---
+
+##### `UpdateEvidence`<sup>Required</sup> <a name="UpdateEvidence" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateEvidence"></a>
+
+```typescript
+public readonly UpdateEvidence: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateEvidence API call.
+
+---
+
+##### `UpdateFramework`<sup>Required</sup> <a name="UpdateFramework" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateFramework"></a>
+
+```typescript
+public readonly UpdateFramework: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateFramework API call.
+
+---
+
+##### `UpdatePermissionSet`<sup>Required</sup> <a name="UpdatePermissionSet" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdatePermissionSet"></a>
+
+```typescript
+public readonly UpdatePermissionSet: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdatePermissionSet API call.
+
+---
+
+##### `UpdateProject`<sup>Required</sup> <a name="UpdateProject" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateProject"></a>
+
+```typescript
+public readonly UpdateProject: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateProject API call.
+
+---
+
+##### `UpdateTask`<sup>Required</sup> <a name="UpdateTask" id="@cdk_utils/iam.assurance.AssuranceOperations.property.UpdateTask"></a>
+
+```typescript
+public readonly UpdateTask: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateTask API call.
+
+---
+
 ### AssuranceResources <a name="AssuranceResources" id="@cdk_utils/iam.assurance.AssuranceResources"></a>
 
 ARN builders, validators, and parsers for assurance resources.

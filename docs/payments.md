@@ -243,6 +243,126 @@ Defaults to "aws".
 
 ---
 
+### PaymentsPaymentsManagerIntegrationArnComponents <a name="PaymentsPaymentsManagerIntegrationArnComponents" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnComponents"></a>
+
+Parsed components of a payments-manager-integration ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnComponents.Initializer"></a>
+
+```typescript
+import { payments } from '@cdk_utils/iam'
+
+const paymentsPaymentsManagerIntegrationArnComponents: payments.PaymentsPaymentsManagerIntegrationArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnComponents.property.integrationId">integrationId</a></code> | <code>string</code> | The IntegrationId component. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `integrationId`<sup>Required</sup> <a name="integrationId" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnComponents.property.integrationId"></a>
+
+```typescript
+public readonly integrationId: string;
+```
+
+- *Type:* string
+
+The IntegrationId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+### PaymentsPaymentsManagerIntegrationArnProps <a name="PaymentsPaymentsManagerIntegrationArnProps" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps"></a>
+
+Properties for building a payments-manager-integration ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps.Initializer"></a>
+
+```typescript
+import { payments } from '@cdk_utils/iam'
+
+const paymentsPaymentsManagerIntegrationArnProps: payments.PaymentsPaymentsManagerIntegrationArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps.property.integrationId">integrationId</a></code> | <code>string</code> | The IntegrationId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+
+---
+
+##### `integrationId`<sup>Required</sup> <a name="integrationId" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps.property.integrationId"></a>
+
+```typescript
+public readonly integrationId: string;
+```
+
+- *Type:* string
+
+The IntegrationId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### PaymentsActions <a name="PaymentsActions" id="@cdk_utils/iam.payments.PaymentsActions"></a>
@@ -278,6 +398,7 @@ new payments.PaymentsActions()
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.actionGetFinancingLineWithdrawal">actionGetFinancingLineWithdrawal</a></code> | <code>string</code> | [Read] payments:GetFinancingLineWithdrawal. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.actionGetFinancingOption">actionGetFinancingOption</a></code> | <code>string</code> | [Read] payments:GetFinancingOption. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.actionGetPaymentInstrument">actionGetPaymentInstrument</a></code> | <code>string</code> | [Read] payments:GetPaymentInstrument. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.actionGetPaymentsManagerIntegration">actionGetPaymentsManagerIntegration</a></code> | <code>string</code> | [Read] payments:GetPaymentsManagerIntegration. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.actionGetPaymentStatus">actionGetPaymentStatus</a></code> | <code>string</code> | [Read] payments:GetPaymentStatus. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
@@ -288,8 +409,12 @@ new payments.PaymentsActions()
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.CreateConnectedAccount">CreateConnectedAccount</a></code> | <code>string</code> | [Write] payments:CreateConnectedAccount. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.CreateFinancingApplication">CreateFinancingApplication</a></code> | <code>string</code> | [Write] payments:CreateFinancingApplication. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.CreatePaymentInstrument">CreatePaymentInstrument</a></code> | <code>string</code> | [Write] payments:CreatePaymentInstrument. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.CreatePaymentsManagerIntegration">CreatePaymentsManagerIntegration</a></code> | <code>string</code> | [Write] payments:CreatePaymentsManagerIntegration. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.CreatePaymentsManagerIntegrationUser">CreatePaymentsManagerIntegrationUser</a></code> | <code>string</code> | [Write] payments:CreatePaymentsManagerIntegrationUser. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.DeleteConnectedAccount">DeleteConnectedAccount</a></code> | <code>string</code> | [Write] payments:DeleteConnectedAccount. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.DeletePaymentInstrument">DeletePaymentInstrument</a></code> | <code>string</code> | [Write] payments:DeletePaymentInstrument. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.DeletePaymentsManagerIntegration">DeletePaymentsManagerIntegration</a></code> | <code>string</code> | [Write] payments:DeletePaymentsManagerIntegration. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.DeletePaymentsManagerIntegrationUser">DeletePaymentsManagerIntegrationUser</a></code> | <code>string</code> | [Write] payments:DeletePaymentsManagerIntegrationUser. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListConnectedAccounts">ListConnectedAccounts</a></code> | <code>string</code> | [List] payments:ListConnectedAccounts. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListFinancialRecords">ListFinancialRecords</a></code> | <code>string</code> | [List] payments:ListFinancialRecords. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListFinancingApplications">ListFinancingApplications</a></code> | <code>string</code> | [List] payments:ListFinancingApplications. |
@@ -299,6 +424,8 @@ new payments.PaymentsActions()
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListPaymentPreferences">ListPaymentPreferences</a></code> | <code>string</code> | [List] payments:ListPaymentPreferences. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListPaymentProgramOptions">ListPaymentProgramOptions</a></code> | <code>string</code> | [List] payments:ListPaymentProgramOptions. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListPaymentProgramStatus">ListPaymentProgramStatus</a></code> | <code>string</code> | [List] payments:ListPaymentProgramStatus. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListPaymentsManagerIntegrations">ListPaymentsManagerIntegrations</a></code> | <code>string</code> | [List] payments:ListPaymentsManagerIntegrations. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListPaymentsManagerIntegrationUsers">ListPaymentsManagerIntegrationUsers</a></code> | <code>string</code> | [List] payments:ListPaymentsManagerIntegrationUsers. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [List] payments:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.MakePayment">MakePayment</a></code> | <code>string</code> | [Write] payments:MakePayment. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
@@ -307,6 +434,7 @@ new payments.PaymentsActions()
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.UpdateFinancingApplication">UpdateFinancingApplication</a></code> | <code>string</code> | [Write] payments:UpdateFinancingApplication. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.UpdatePaymentInstrument">UpdatePaymentInstrument</a></code> | <code>string</code> | [Write] payments:UpdatePaymentInstrument. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.UpdatePaymentPreferences">UpdatePaymentPreferences</a></code> | <code>string</code> | [Write] payments:UpdatePaymentPreferences. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsActions.property.UpdatePaymentsManagerIntegration">UpdatePaymentsManagerIntegration</a></code> | <code>string</code> | [Write] payments:UpdatePaymentsManagerIntegration. |
 
 ---
 
@@ -415,6 +543,18 @@ public readonly actionGetPaymentInstrument: string;
 - *Type:* string
 
 [Read] payments:GetPaymentInstrument.
+
+---
+
+##### `actionGetPaymentsManagerIntegration`<sup>Required</sup> <a name="actionGetPaymentsManagerIntegration" id="@cdk_utils/iam.payments.PaymentsActions.property.actionGetPaymentsManagerIntegration"></a>
+
+```typescript
+public readonly actionGetPaymentsManagerIntegration: string;
+```
+
+- *Type:* string
+
+[Read] payments:GetPaymentsManagerIntegration.
 
 ---
 
@@ -538,6 +678,30 @@ public readonly CreatePaymentInstrument: string;
 
 ---
 
+##### `CreatePaymentsManagerIntegration`<sup>Required</sup> <a name="CreatePaymentsManagerIntegration" id="@cdk_utils/iam.payments.PaymentsActions.property.CreatePaymentsManagerIntegration"></a>
+
+```typescript
+public readonly CreatePaymentsManagerIntegration: string;
+```
+
+- *Type:* string
+
+[Write] payments:CreatePaymentsManagerIntegration.
+
+---
+
+##### `CreatePaymentsManagerIntegrationUser`<sup>Required</sup> <a name="CreatePaymentsManagerIntegrationUser" id="@cdk_utils/iam.payments.PaymentsActions.property.CreatePaymentsManagerIntegrationUser"></a>
+
+```typescript
+public readonly CreatePaymentsManagerIntegrationUser: string;
+```
+
+- *Type:* string
+
+[Write] payments:CreatePaymentsManagerIntegrationUser.
+
+---
+
 ##### `DeleteConnectedAccount`<sup>Required</sup> <a name="DeleteConnectedAccount" id="@cdk_utils/iam.payments.PaymentsActions.property.DeleteConnectedAccount"></a>
 
 ```typescript
@@ -559,6 +723,30 @@ public readonly DeletePaymentInstrument: string;
 - *Type:* string
 
 [Write] payments:DeletePaymentInstrument.
+
+---
+
+##### `DeletePaymentsManagerIntegration`<sup>Required</sup> <a name="DeletePaymentsManagerIntegration" id="@cdk_utils/iam.payments.PaymentsActions.property.DeletePaymentsManagerIntegration"></a>
+
+```typescript
+public readonly DeletePaymentsManagerIntegration: string;
+```
+
+- *Type:* string
+
+[Write] payments:DeletePaymentsManagerIntegration.
+
+---
+
+##### `DeletePaymentsManagerIntegrationUser`<sup>Required</sup> <a name="DeletePaymentsManagerIntegrationUser" id="@cdk_utils/iam.payments.PaymentsActions.property.DeletePaymentsManagerIntegrationUser"></a>
+
+```typescript
+public readonly DeletePaymentsManagerIntegrationUser: string;
+```
+
+- *Type:* string
+
+[Write] payments:DeletePaymentsManagerIntegrationUser.
 
 ---
 
@@ -670,6 +858,30 @@ public readonly ListPaymentProgramStatus: string;
 
 ---
 
+##### `ListPaymentsManagerIntegrations`<sup>Required</sup> <a name="ListPaymentsManagerIntegrations" id="@cdk_utils/iam.payments.PaymentsActions.property.ListPaymentsManagerIntegrations"></a>
+
+```typescript
+public readonly ListPaymentsManagerIntegrations: string;
+```
+
+- *Type:* string
+
+[List] payments:ListPaymentsManagerIntegrations.
+
+---
+
+##### `ListPaymentsManagerIntegrationUsers`<sup>Required</sup> <a name="ListPaymentsManagerIntegrationUsers" id="@cdk_utils/iam.payments.PaymentsActions.property.ListPaymentsManagerIntegrationUsers"></a>
+
+```typescript
+public readonly ListPaymentsManagerIntegrationUsers: string;
+```
+
+- *Type:* string
+
+[List] payments:ListPaymentsManagerIntegrationUsers.
+
+---
+
 ##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.payments.PaymentsActions.property.ListTagsForResource"></a>
 
 ```typescript
@@ -766,6 +978,18 @@ public readonly UpdatePaymentPreferences: string;
 
 ---
 
+##### `UpdatePaymentsManagerIntegration`<sup>Required</sup> <a name="UpdatePaymentsManagerIntegration" id="@cdk_utils/iam.payments.PaymentsActions.property.UpdatePaymentsManagerIntegration"></a>
+
+```typescript
+public readonly UpdatePaymentsManagerIntegration: string;
+```
+
+- *Type:* string
+
+[Write] payments:UpdatePaymentsManagerIntegration.
+
+---
+
 ### PaymentsConditions <a name="PaymentsConditions" id="@cdk_utils/iam.payments.PaymentsConditions"></a>
 
 Condition key constants and builders for payments.
@@ -852,6 +1076,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.payments.PaymentsConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsConditions.property.CreateConnectedAccountConditionKeys">CreateConnectedAccountConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateConnectedAccount action. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsConditions.property.CreatePaymentInstrumentConditionKeys">CreatePaymentInstrumentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreatePaymentInstrument action. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsConditions.property.CreatePaymentsManagerIntegrationConditionKeys">CreatePaymentsManagerIntegrationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreatePaymentsManagerIntegration action. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 
@@ -914,6 +1139,18 @@ public readonly CreatePaymentInstrumentConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreatePaymentInstrument action.
+
+---
+
+##### `CreatePaymentsManagerIntegrationConditionKeys`<sup>Required</sup> <a name="CreatePaymentsManagerIntegrationConditionKeys" id="@cdk_utils/iam.payments.PaymentsConditions.property.CreatePaymentsManagerIntegrationConditionKeys"></a>
+
+```typescript
+public readonly CreatePaymentsManagerIntegrationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreatePaymentsManagerIntegration action.
 
 ---
 
@@ -1071,9 +1308,12 @@ new payments.PaymentsResources()
 | <code><a href="#@cdk_utils/iam.payments.PaymentsResources.connectedaccount">connectedaccount</a></code> | Builds an ARN for the connectedaccount resource. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsResources.isValidConnectedaccountArn">isValidConnectedaccountArn</a></code> | Validates whether a string is a valid ARN for the connectedaccount resource. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsResources.isValidPaymentInstrumentArn">isValidPaymentInstrumentArn</a></code> | Validates whether a string is a valid ARN for the payment-instrument resource. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsResources.isValidPaymentsManagerIntegrationArn">isValidPaymentsManagerIntegrationArn</a></code> | Validates whether a string is a valid ARN for the payments-manager-integration resource. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsResources.parseConnectedaccountArn">parseConnectedaccountArn</a></code> | Parses a connectedaccount ARN into its components. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsResources.parsePaymentInstrumentArn">parsePaymentInstrumentArn</a></code> | Parses a payment-instrument ARN into its components. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsResources.parsePaymentsManagerIntegrationArn">parsePaymentsManagerIntegrationArn</a></code> | Parses a payments-manager-integration ARN into its components. |
 | <code><a href="#@cdk_utils/iam.payments.PaymentsResources.paymentInstrument">paymentInstrument</a></code> | Builds an ARN for the payment-instrument resource. |
+| <code><a href="#@cdk_utils/iam.payments.PaymentsResources.paymentsManagerIntegration">paymentsManagerIntegration</a></code> | Builds an ARN for the payments-manager-integration resource. |
 
 ---
 
@@ -1125,6 +1365,22 @@ Validates whether a string is a valid ARN for the payment-instrument resource.
 
 ---
 
+##### `isValidPaymentsManagerIntegrationArn` <a name="isValidPaymentsManagerIntegrationArn" id="@cdk_utils/iam.payments.PaymentsResources.isValidPaymentsManagerIntegrationArn"></a>
+
+```typescript
+import { payments } from '@cdk_utils/iam'
+
+payments.PaymentsResources.isValidPaymentsManagerIntegrationArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the payments-manager-integration resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.payments.PaymentsResources.isValidPaymentsManagerIntegrationArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseConnectedaccountArn` <a name="parseConnectedaccountArn" id="@cdk_utils/iam.payments.PaymentsResources.parseConnectedaccountArn"></a>
 
 ```typescript
@@ -1157,6 +1413,22 @@ Parses a payment-instrument ARN into its components.
 
 ---
 
+##### `parsePaymentsManagerIntegrationArn` <a name="parsePaymentsManagerIntegrationArn" id="@cdk_utils/iam.payments.PaymentsResources.parsePaymentsManagerIntegrationArn"></a>
+
+```typescript
+import { payments } from '@cdk_utils/iam'
+
+payments.PaymentsResources.parsePaymentsManagerIntegrationArn(arn: string)
+```
+
+Parses a payments-manager-integration ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.payments.PaymentsResources.parsePaymentsManagerIntegrationArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `paymentInstrument` <a name="paymentInstrument" id="@cdk_utils/iam.payments.PaymentsResources.paymentInstrument"></a>
 
 ```typescript
@@ -1170,6 +1442,22 @@ Builds an ARN for the payment-instrument resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.payments.PaymentsResources.paymentInstrument.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.payments.PaymentsPaymentInstrumentArnProps">PaymentsPaymentInstrumentArnProps</a>
+
+---
+
+##### `paymentsManagerIntegration` <a name="paymentsManagerIntegration" id="@cdk_utils/iam.payments.PaymentsResources.paymentsManagerIntegration"></a>
+
+```typescript
+import { payments } from '@cdk_utils/iam'
+
+payments.PaymentsResources.paymentsManagerIntegration(props: PaymentsPaymentsManagerIntegrationArnProps)
+```
+
+Builds an ARN for the payments-manager-integration resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.payments.PaymentsResources.paymentsManagerIntegration.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.payments.PaymentsPaymentsManagerIntegrationArnProps">PaymentsPaymentsManagerIntegrationArnProps</a>
 
 ---
 

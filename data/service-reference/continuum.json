@@ -147,6 +147,71 @@
       }
     },
     {
+      "Name": "CreatePackageDecision",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateSupplyChainPolicy",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateSupplyChainPolicyException",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy-exception"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteCollector",
       "Annotations": {
         "Properties": {
@@ -202,6 +267,48 @@
       "Resources": [
         {
           "Name": "integrations"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteSupplyChainPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteSupplyChainPolicyException",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy-exception"
         }
       ],
       "SupportedBy": {
@@ -405,6 +512,21 @@
       }
     },
     {
+      "Name": "GetPackageDecision",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetResourcePolicy",
       "Annotations": {
         "Properties": {
@@ -420,6 +542,84 @@
           "Name": "collectors"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSupplyChainManagedPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-managed-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSupplyChainPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSupplyChainPolicyException",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy-exception"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetVulnerability",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -573,6 +773,21 @@
       }
     },
     {
+      "Name": "ListDecisionEvidence",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListEnvironments",
       "Annotations": {
         "Properties": {
@@ -615,6 +830,87 @@
       }
     },
     {
+      "Name": "ListPackageDecisions",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListSupplyChainPolicies",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListSupplyChainPolicyExceptions",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy-exception"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListTagsForResource",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy"
+        },
+        {
+          "Name": "supply-chain-policy-exception"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "PutResourcePolicy",
       "Annotations": {
         "Properties": {
@@ -646,6 +942,61 @@
           "IsWrite": true
         }
       },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "TagResource",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy"
+        },
+        {
+          "Name": "supply-chain-policy-exception"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UntagResource",
+      "ActionConditionKeys": [
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy"
+        },
+        {
+          "Name": "supply-chain-policy-exception"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -719,9 +1070,69 @@
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
       }
+    },
+    {
+      "Name": "UpdateSupplyChainPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateSupplyChainPolicyException",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "supply-chain-policy-exception"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
     }
   ],
   "ConditionKeys": [
+    {
+      "Name": "aws:RequestTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "aws:ResourceTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "aws:TagKeys",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
     {
       "Name": "continuum:CollectorArn",
       "Types": [
@@ -870,12 +1281,58 @@
             ]
           },
           "Service": "iam"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "continuum"
         }
       ],
       "SDK": [
         {
           "Name": "continuum",
           "Method": "create_integration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreatePackageDecision",
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "create_package_decision",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateSupplyChainPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateSupplyChainPolicy",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "create_supply_chain_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateSupplyChainPolicyException",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateSupplyChainPolicyException",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "create_supply_chain_policy_exception",
           "Package": "Boto3"
         }
       ]
@@ -924,6 +1381,38 @@
         {
           "Name": "continuum",
           "Method": "delete_integration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteSupplyChainPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteSupplyChainPolicy",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "delete_supply_chain_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteSupplyChainPolicyException",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteSupplyChainPolicyException",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "delete_supply_chain_policy_exception",
           "Package": "Boto3"
         }
       ]
@@ -1073,6 +1562,16 @@
       ]
     },
     {
+      "Name": "GetPackageDecision",
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "get_package_decision",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetResourcePolicy",
       "AuthorizedActions": [
         {
@@ -1084,6 +1583,64 @@
         {
           "Name": "continuum",
           "Method": "get_resource_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSupplyChainManagedPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSupplyChainManagedPolicy",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "get_supply_chain_managed_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSupplyChainPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSupplyChainPolicy",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "get_supply_chain_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSupplyChainPolicyException",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSupplyChainPolicyException",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "get_supply_chain_policy_exception",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetVulnerability",
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "get_vulnerability",
           "Package": "Boto3"
         }
       ]
@@ -1201,6 +1758,16 @@
       ]
     },
     {
+      "Name": "ListDecisionEvidence",
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_decision_evidence",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListEnvironments",
       "AuthorizedActions": [
         {
@@ -1233,6 +1800,64 @@
       ]
     },
     {
+      "Name": "ListPackageDecisions",
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_package_decisions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListSupplyChainPolicies",
+      "AuthorizedActions": [
+        {
+          "Name": "ListSupplyChainPolicies",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_supply_chain_policies",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListSupplyChainPolicyExceptions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListSupplyChainPolicyExceptions",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_supply_chain_policy_exceptions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListTagsForResource",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTagsForResource",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_tags_for_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "PutResourcePolicy",
       "AuthorizedActions": [
         {
@@ -1260,6 +1885,38 @@
         {
           "Name": "continuum",
           "Method": "start_integration_authorization",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "TagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "TagResource",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "tag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UntagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "UntagResource",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "untag_resource",
           "Package": "Boto3"
         }
       ]
@@ -1338,6 +1995,38 @@
           "Package": "Boto3"
         }
       ]
+    },
+    {
+      "Name": "UpdateSupplyChainPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateSupplyChainPolicy",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "update_supply_chain_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateSupplyChainPolicyException",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateSupplyChainPolicyException",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "update_supply_chain_policy_exception",
+          "Package": "Boto3"
+        }
+      ]
     }
   ],
   "Resources": [
@@ -1375,6 +2064,30 @@
       "Name": "integrations",
       "ARNFormats": [
         "arn:${Partition}:continuum:${Region}:${Account}:integrations/${IntegrationId}"
+      ]
+    },
+    {
+      "Name": "supply-chain-managed-policy",
+      "ARNFormats": [
+        "arn:${Partition}:continuum:${Region}:${Account}:supply-chain-managed-policy/${ManagedPolicyId}"
+      ]
+    },
+    {
+      "Name": "supply-chain-policy",
+      "ARNFormats": [
+        "arn:${Partition}:continuum:${Region}:${Account}:supply-chain-policy/${PolicyId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "supply-chain-policy-exception",
+      "ARNFormats": [
+        "arn:${Partition}:continuum:${Region}:${Account}:supply-chain-policy-exception/${PolicyExceptionId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
       ]
     }
   ],

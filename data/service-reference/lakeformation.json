@@ -18,6 +18,22 @@
       }
     },
     {
+      "Name": "AnalyzeAccess",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AttachRLSPolicy",
       "Annotations": {
         "Properties": {
@@ -585,6 +601,21 @@
       }
     },
     {
+      "Name": "GetTemporaryGlueFunctionCredentials",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetTemporaryGluePartitionCredentials",
       "Annotations": {
         "Properties": {
@@ -1094,6 +1125,22 @@
         {
           "Name": "lakeformation",
           "Method": "add_lf_tags_to_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AnalyzeAccess",
+      "AuthorizedActions": [
+        {
+          "Name": "AnalyzeAccess",
+          "Service": "lakeformation"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "lakeformation",
+          "Method": "analyze_access",
           "Package": "Boto3"
         }
       ]
@@ -1633,6 +1680,10 @@
       "AuthorizedActions": [
         {
           "Name": "GetDataAccess",
+          "Service": "lakeformation"
+        },
+        {
+          "Name": "GetTemporaryGlueFunctionCredentials",
           "Service": "lakeformation"
         }
       ],

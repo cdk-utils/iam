@@ -211,6 +211,7 @@ The following submodules are available:
 - [glue](./glue.md)
 - [grafana](./grafana.md)
 - [greengrass](./greengrass.md)
+- [greenlight](./greenlight.md)
 - [groundstation](./groundstation.md)
 - [groundtruthlabeling](./groundtruthlabeling.md)
 - [guardduty](./guardduty.md)

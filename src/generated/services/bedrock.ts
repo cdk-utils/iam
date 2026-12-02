@@ -19,6 +19,16 @@ export class BedrockActions {
 		"bedrock:AllowVendedLogDeliveryForResource";
 	/** [Read] bedrock:ApplyGuardrail */
 	static readonly ApplyGuardrail = "bedrock:ApplyGuardrail";
+	/** [Write] bedrock:ArchiveAnthropicAgent */
+	static readonly ArchiveAnthropicAgent = "bedrock:ArchiveAnthropicAgent";
+	/** [Write] bedrock:ArchiveAnthropicMemoryStore */
+	static readonly ArchiveAnthropicMemoryStore =
+		"bedrock:ArchiveAnthropicMemoryStore";
+	/** [Write] bedrock:ArchiveAnthropicSession */
+	static readonly ArchiveAnthropicSession = "bedrock:ArchiveAnthropicSession";
+	/** [Write] bedrock:ArchiveAnthropicSessionThread */
+	static readonly ArchiveAnthropicSessionThread =
+		"bedrock:ArchiveAnthropicSessionThread";
 	/** [Write] bedrock:ArchiveProject */
 	static readonly ArchiveProject = "bedrock:ArchiveProject";
 	/** [Write] bedrock:AssociateAgentCollaborator */
@@ -57,6 +67,21 @@ export class BedrockActions {
 	static readonly CreateAgentActionGroup = "bedrock:CreateAgentActionGroup";
 	/** [Write] bedrock:CreateAgentAlias */
 	static readonly CreateAgentAlias = "bedrock:CreateAgentAlias";
+	/** [Write] bedrock:CreateAnthropicAgent */
+	static readonly CreateAnthropicAgent = "bedrock:CreateAnthropicAgent";
+	/** [Write] bedrock:CreateAnthropicMemory */
+	static readonly CreateAnthropicMemory = "bedrock:CreateAnthropicMemory";
+	/** [Write] bedrock:CreateAnthropicMemoryStore */
+	static readonly CreateAnthropicMemoryStore =
+		"bedrock:CreateAnthropicMemoryStore";
+	/** [Write] bedrock:CreateAnthropicSession */
+	static readonly CreateAnthropicSession = "bedrock:CreateAnthropicSession";
+	/** [Write] bedrock:CreateAnthropicSessionAttachment */
+	static readonly CreateAnthropicSessionAttachment =
+		"bedrock:CreateAnthropicSessionAttachment";
+	/** [Write] bedrock:CreateAnthropicSessionConnection */
+	static readonly CreateAnthropicSessionConnection =
+		"bedrock:CreateAnthropicSessionConnection";
 	/** [Write] bedrock:CreateAutomatedReasoningPolicy */
 	static readonly CreateAutomatedReasoningPolicy =
 		"bedrock:CreateAutomatedReasoningPolicy";
@@ -139,6 +164,8 @@ export class BedrockActions {
 		"bedrock:CreateRetrievalInstructionVersion";
 	/** [Write] bedrock:CreateSession */
 	static readonly CreateSession = "bedrock:CreateSession";
+	/** [Write] bedrock:CreateSmartRouter */
+	static readonly CreateSmartRouter = "bedrock:CreateSmartRouter";
 	/** [Write] bedrock:DeleteAccountDataRetentionStorage */
 	static readonly DeleteAccountDataRetentionStorage =
 		"bedrock:DeleteAccountDataRetentionStorage";
@@ -152,6 +179,13 @@ export class BedrockActions {
 	static readonly DeleteAgentMemory = "bedrock:DeleteAgentMemory";
 	/** [Write] bedrock:DeleteAgentVersion */
 	static readonly DeleteAgentVersion = "bedrock:DeleteAgentVersion";
+	/** [Write] bedrock:DeleteAnthropicMemory */
+	static readonly DeleteAnthropicMemory = "bedrock:DeleteAnthropicMemory";
+	/** [Write] bedrock:DeleteAnthropicMemoryStore */
+	static readonly DeleteAnthropicMemoryStore =
+		"bedrock:DeleteAnthropicMemoryStore";
+	/** [Write] bedrock:DeleteAnthropicSession */
+	static readonly DeleteAnthropicSession = "bedrock:DeleteAnthropicSession";
 	/** [Write] bedrock:DeleteAutomatedReasoningPolicy */
 	static readonly DeleteAutomatedReasoningPolicy =
 		"bedrock:DeleteAutomatedReasoningPolicy";
@@ -230,6 +264,8 @@ export class BedrockActions {
 		"bedrock:DeleteRetrievalInstruction";
 	/** [Write] bedrock:DeleteSession */
 	static readonly DeleteSession = "bedrock:DeleteSession";
+	/** [Write] bedrock:DeleteSmartRouter */
+	static readonly DeleteSmartRouter = "bedrock:DeleteSmartRouter";
 	/** [Write] bedrock:DeregisterMarketplaceModelEndpoint */
 	static readonly DeregisterMarketplaceModelEndpoint =
 		"bedrock:DeregisterMarketplaceModelEndpoint";
@@ -271,6 +307,44 @@ export class BedrockActions {
 	static readonly actionGetAgentMemory = "bedrock:GetAgentMemory";
 	/** [Read] bedrock:GetAgentVersion */
 	static readonly actionGetAgentVersion = "bedrock:GetAgentVersion";
+	/** [Read] bedrock:GetAnthropicAgent */
+	static readonly actionGetAnthropicAgent = "bedrock:GetAnthropicAgent";
+	/** [Read] bedrock:GetAnthropicEncryptionConfiguration */
+	static readonly actionGetAnthropicEncryptionConfiguration =
+		"bedrock:GetAnthropicEncryptionConfiguration";
+	/** [Read] bedrock:GetAnthropicMemories */
+	static readonly actionGetAnthropicMemories = "bedrock:GetAnthropicMemories";
+	/** [Read] bedrock:GetAnthropicMemory */
+	static readonly actionGetAnthropicMemory = "bedrock:GetAnthropicMemory";
+	/** [Read] bedrock:GetAnthropicMemoryStore */
+	static readonly actionGetAnthropicMemoryStore =
+		"bedrock:GetAnthropicMemoryStore";
+	/** [Read] bedrock:GetAnthropicMemoryVersion */
+	static readonly actionGetAnthropicMemoryVersion =
+		"bedrock:GetAnthropicMemoryVersion";
+	/** [Read] bedrock:GetAnthropicMemoryVersions */
+	static readonly actionGetAnthropicMemoryVersions =
+		"bedrock:GetAnthropicMemoryVersions";
+	/** [Read] bedrock:GetAnthropicSession */
+	static readonly actionGetAnthropicSession = "bedrock:GetAnthropicSession";
+	/** [Read] bedrock:GetAnthropicSessionEvents */
+	static readonly actionGetAnthropicSessionEvents =
+		"bedrock:GetAnthropicSessionEvents";
+	/** [Read] bedrock:GetAnthropicSessionEventsWithResponseStream */
+	static readonly actionGetAnthropicSessionEventsWithResponseStream =
+		"bedrock:GetAnthropicSessionEventsWithResponseStream";
+	/** [Read] bedrock:GetAnthropicSessionThread */
+	static readonly actionGetAnthropicSessionThread =
+		"bedrock:GetAnthropicSessionThread";
+	/** [Read] bedrock:GetAnthropicSessionThreadEvents */
+	static readonly actionGetAnthropicSessionThreadEvents =
+		"bedrock:GetAnthropicSessionThreadEvents";
+	/** [Read] bedrock:GetAnthropicSessionThreadEventsWithResponseStream */
+	static readonly actionGetAnthropicSessionThreadEventsWithResponseStream =
+		"bedrock:GetAnthropicSessionThreadEventsWithResponseStream";
+	/** [Read] bedrock:GetAnthropicSessionThreads */
+	static readonly actionGetAnthropicSessionThreads =
+		"bedrock:GetAnthropicSessionThreads";
 	/** [Read] bedrock:GetAsyncInvoke */
 	static readonly actionGetAsyncInvoke = "bedrock:GetAsyncInvoke";
 	/** [Read] bedrock:GetAutomatedReasoningPolicy */
@@ -406,6 +480,8 @@ export class BedrockActions {
 		"bedrock:GetRetrievalInstruction";
 	/** [Read] bedrock:GetSession */
 	static readonly actionGetSession = "bedrock:GetSession";
+	/** [Read] bedrock:GetSmartRouter */
+	static readonly actionGetSmartRouter = "bedrock:GetSmartRouter";
 	/** [Read] bedrock:GetTrustedAccessProgram */
 	static readonly actionGetTrustedAccessProgram =
 		"bedrock:GetTrustedAccessProgram";
@@ -473,6 +549,16 @@ export class BedrockActions {
 	static readonly ListAgentVersions = "bedrock:ListAgentVersions";
 	/** [List] bedrock:ListAgents */
 	static readonly ListAgents = "bedrock:ListAgents";
+	/** [List] bedrock:ListAnthropicAgentVersions */
+	static readonly ListAnthropicAgentVersions =
+		"bedrock:ListAnthropicAgentVersions";
+	/** [List] bedrock:ListAnthropicAgents */
+	static readonly ListAnthropicAgents = "bedrock:ListAnthropicAgents";
+	/** [List] bedrock:ListAnthropicMemoryStores */
+	static readonly ListAnthropicMemoryStores =
+		"bedrock:ListAnthropicMemoryStores";
+	/** [List] bedrock:ListAnthropicSessions */
+	static readonly ListAnthropicSessions = "bedrock:ListAnthropicSessions";
 	/** [List] bedrock:ListAsyncInvokes */
 	static readonly ListAsyncInvokes = "bedrock:ListAsyncInvokes";
 	/** [List] bedrock:ListAutomatedReasoningPolicies */
@@ -576,6 +662,8 @@ export class BedrockActions {
 		"bedrock:ListRetrievalInstructions";
 	/** [List] bedrock:ListSessions */
 	static readonly ListSessions = "bedrock:ListSessions";
+	/** [List] bedrock:ListSmartRouters */
+	static readonly ListSmartRouters = "bedrock:ListSmartRouters";
 	/** [Read] bedrock:ListTagsForResource */
 	static readonly ListTagsForResource = "bedrock:ListTagsForResource";
 	/** [List] bedrock:ListTrustedAccessPrograms */
@@ -592,6 +680,9 @@ export class BedrockActions {
 	/** [Write] bedrock:PutAccountDataRetentionStorage */
 	static readonly PutAccountDataRetentionStorage =
 		"bedrock:PutAccountDataRetentionStorage";
+	/** [Write] bedrock:PutAnthropicEncryptionConfiguration */
+	static readonly PutAnthropicEncryptionConfiguration =
+		"bedrock:PutAnthropicEncryptionConfiguration";
 	/** [Write] bedrock:PutEnforcedGuardrailConfiguration */
 	static readonly PutEnforcedGuardrailConfiguration =
 		"bedrock:PutEnforcedGuardrailConfiguration";
@@ -622,6 +713,9 @@ export class BedrockActions {
 		"bedrock:PutTrustedAccessProgramProjectEnrollment";
 	/** [Write] bedrock:PutUseCaseForModelAccess */
 	static readonly PutUseCaseForModelAccess = "bedrock:PutUseCaseForModelAccess";
+	/** [Write] bedrock:RedactAnthropicMemoryVersion */
+	static readonly RedactAnthropicMemoryVersion =
+		"bedrock:RedactAnthropicMemoryVersion";
 	/** [Write] bedrock:RegisterMarketplaceModelEndpoint */
 	static readonly RegisterMarketplaceModelEndpoint =
 		"bedrock:RegisterMarketplaceModelEndpoint";
@@ -633,6 +727,14 @@ export class BedrockActions {
 	static readonly Retrieve = "bedrock:Retrieve";
 	/** [Write] bedrock:RetrieveAndGenerate */
 	static readonly RetrieveAndGenerate = "bedrock:RetrieveAndGenerate";
+	/** [Read] bedrock:SelectModel */
+	static readonly SelectModel = "bedrock:SelectModel";
+	/** [Write] bedrock:SendAnthropicSessionEvents */
+	static readonly SendAnthropicSessionEvents =
+		"bedrock:SendAnthropicSessionEvents";
+	/** [Write] bedrock:SendKnowledgeBaseEntities */
+	static readonly SendKnowledgeBaseEntities =
+		"bedrock:SendKnowledgeBaseEntities";
 	/** [Write] bedrock:StartAutomatedReasoningPolicyBuildWorkflow */
 	static readonly StartAutomatedReasoningPolicyBuildWorkflow =
 		"bedrock:StartAutomatedReasoningPolicyBuildWorkflow";
@@ -680,6 +782,15 @@ export class BedrockActions {
 	static readonly UpdateAgentCollaborator = "bedrock:UpdateAgentCollaborator";
 	/** [Write] bedrock:UpdateAgentKnowledgeBase */
 	static readonly UpdateAgentKnowledgeBase = "bedrock:UpdateAgentKnowledgeBase";
+	/** [Write] bedrock:UpdateAnthropicAgent */
+	static readonly UpdateAnthropicAgent = "bedrock:UpdateAnthropicAgent";
+	/** [Write] bedrock:UpdateAnthropicMemory */
+	static readonly UpdateAnthropicMemory = "bedrock:UpdateAnthropicMemory";
+	/** [Write] bedrock:UpdateAnthropicMemoryStore */
+	static readonly UpdateAnthropicMemoryStore =
+		"bedrock:UpdateAnthropicMemoryStore";
+	/** [Write] bedrock:UpdateAnthropicSession */
+	static readonly UpdateAnthropicSession = "bedrock:UpdateAnthropicSession";
 	/** [Write] bedrock:UpdateAutomatedReasoningPolicy */
 	static readonly UpdateAutomatedReasoningPolicy =
 		"bedrock:UpdateAutomatedReasoningPolicy";
@@ -725,6 +836,8 @@ export class BedrockActions {
 		"bedrock:UpdateRetrievalInstruction";
 	/** [Write] bedrock:UpdateSession */
 	static readonly UpdateSession = "bedrock:UpdateSession";
+	/** [Write] bedrock:UpdateSmartRouter */
+	static readonly UpdateSmartRouter = "bedrock:UpdateSmartRouter";
 	/** [Read] bedrock:ValidateFlowDefinition */
 	static readonly ValidateFlowDefinition = "bedrock:ValidateFlowDefinition";
 
@@ -748,6 +861,20 @@ export class BedrockActions {
 		BedrockActions.actionGetAgentKnowledgeBase,
 		BedrockActions.actionGetAgentMemory,
 		BedrockActions.actionGetAgentVersion,
+		BedrockActions.actionGetAnthropicAgent,
+		BedrockActions.actionGetAnthropicEncryptionConfiguration,
+		BedrockActions.actionGetAnthropicMemories,
+		BedrockActions.actionGetAnthropicMemory,
+		BedrockActions.actionGetAnthropicMemoryStore,
+		BedrockActions.actionGetAnthropicMemoryVersion,
+		BedrockActions.actionGetAnthropicMemoryVersions,
+		BedrockActions.actionGetAnthropicSession,
+		BedrockActions.actionGetAnthropicSessionEvents,
+		BedrockActions.actionGetAnthropicSessionEventsWithResponseStream,
+		BedrockActions.actionGetAnthropicSessionThread,
+		BedrockActions.actionGetAnthropicSessionThreadEvents,
+		BedrockActions.actionGetAnthropicSessionThreadEventsWithResponseStream,
+		BedrockActions.actionGetAnthropicSessionThreads,
 		BedrockActions.actionGetAsyncInvoke,
 		BedrockActions.actionGetAutomatedReasoningPolicy,
 		BedrockActions.actionGetAutomatedReasoningPolicyAnnotations,
@@ -802,6 +929,7 @@ export class BedrockActions {
 		BedrockActions.actionGetResourcePolicy,
 		BedrockActions.actionGetRetrievalInstruction,
 		BedrockActions.actionGetSession,
+		BedrockActions.actionGetSmartRouter,
 		BedrockActions.actionGetTrustedAccessProgram,
 		BedrockActions.actionGetTrustedAccessProgramAccountEnrollment,
 		BedrockActions.actionGetTrustedAccessProgramOrganizationEnrollment,
@@ -820,10 +948,15 @@ export class BedrockActions {
 		BedrockActions.OptimizePrompt,
 		BedrockActions.RenderPrompt,
 		BedrockActions.Retrieve,
+		BedrockActions.SelectModel,
 		BedrockActions.ValidateFlowDefinition,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
+		BedrockActions.ArchiveAnthropicAgent,
+		BedrockActions.ArchiveAnthropicMemoryStore,
+		BedrockActions.ArchiveAnthropicSession,
+		BedrockActions.ArchiveAnthropicSessionThread,
 		BedrockActions.ArchiveProject,
 		BedrockActions.AssociateAgentCollaborator,
 		BedrockActions.AssociateAgentKnowledgeBase,
@@ -837,6 +970,12 @@ export class BedrockActions {
 		BedrockActions.CreateAgent,
 		BedrockActions.CreateAgentActionGroup,
 		BedrockActions.CreateAgentAlias,
+		BedrockActions.CreateAnthropicAgent,
+		BedrockActions.CreateAnthropicMemory,
+		BedrockActions.CreateAnthropicMemoryStore,
+		BedrockActions.CreateAnthropicSession,
+		BedrockActions.CreateAnthropicSessionAttachment,
+		BedrockActions.CreateAnthropicSessionConnection,
 		BedrockActions.CreateAutomatedReasoningPolicy,
 		BedrockActions.CreateAutomatedReasoningPolicyTestCase,
 		BedrockActions.CreateAutomatedReasoningPolicyVersion,
@@ -872,12 +1011,16 @@ export class BedrockActions {
 		BedrockActions.CreateRetrievalInstruction,
 		BedrockActions.CreateRetrievalInstructionVersion,
 		BedrockActions.CreateSession,
+		BedrockActions.CreateSmartRouter,
 		BedrockActions.DeleteAccountDataRetentionStorage,
 		BedrockActions.DeleteAgent,
 		BedrockActions.DeleteAgentActionGroup,
 		BedrockActions.DeleteAgentAlias,
 		BedrockActions.DeleteAgentMemory,
 		BedrockActions.DeleteAgentVersion,
+		BedrockActions.DeleteAnthropicMemory,
+		BedrockActions.DeleteAnthropicMemoryStore,
+		BedrockActions.DeleteAnthropicSession,
 		BedrockActions.DeleteAutomatedReasoningPolicy,
 		BedrockActions.DeleteAutomatedReasoningPolicyBuildWorkflow,
 		BedrockActions.DeleteAutomatedReasoningPolicyTestCase,
@@ -909,6 +1052,7 @@ export class BedrockActions {
 		BedrockActions.DeleteResourcePolicy,
 		BedrockActions.DeleteRetrievalInstruction,
 		BedrockActions.DeleteSession,
+		BedrockActions.DeleteSmartRouter,
 		BedrockActions.DeregisterMarketplaceModelEndpoint,
 		BedrockActions.DisassociateAgentCollaborator,
 		BedrockActions.DisassociateAgentKnowledgeBase,
@@ -924,6 +1068,7 @@ export class BedrockActions {
 		BedrockActions.PrepareFlow,
 		BedrockActions.PutAccountDataRetention,
 		BedrockActions.PutAccountDataRetentionStorage,
+		BedrockActions.PutAnthropicEncryptionConfiguration,
 		BedrockActions.PutEnforcedGuardrailConfiguration,
 		BedrockActions.PutFoundationModelEntitlement,
 		BedrockActions.PutInvocationStep,
@@ -935,9 +1080,12 @@ export class BedrockActions {
 		BedrockActions.PutTrustedAccessProgramOrganizationEnrollment,
 		BedrockActions.PutTrustedAccessProgramProjectEnrollment,
 		BedrockActions.PutUseCaseForModelAccess,
+		BedrockActions.RedactAnthropicMemoryVersion,
 		BedrockActions.RegisterMarketplaceModelEndpoint,
 		BedrockActions.Rerank,
 		BedrockActions.RetrieveAndGenerate,
+		BedrockActions.SendAnthropicSessionEvents,
+		BedrockActions.SendKnowledgeBaseEntities,
 		BedrockActions.StartAutomatedReasoningPolicyBuildWorkflow,
 		BedrockActions.StartAutomatedReasoningPolicyTestWorkflow,
 		BedrockActions.StartFlowExecution,
@@ -956,6 +1104,10 @@ export class BedrockActions {
 		BedrockActions.UpdateAgentAlias,
 		BedrockActions.UpdateAgentCollaborator,
 		BedrockActions.UpdateAgentKnowledgeBase,
+		BedrockActions.UpdateAnthropicAgent,
+		BedrockActions.UpdateAnthropicMemory,
+		BedrockActions.UpdateAnthropicMemoryStore,
+		BedrockActions.UpdateAnthropicSession,
 		BedrockActions.UpdateAutomatedReasoningPolicy,
 		BedrockActions.UpdateAutomatedReasoningPolicyAnnotations,
 		BedrockActions.UpdateAutomatedReasoningPolicyTestCase,
@@ -974,6 +1126,7 @@ export class BedrockActions {
 		BedrockActions.UpdateProvisionedModelThroughput,
 		BedrockActions.UpdateRetrievalInstruction,
 		BedrockActions.UpdateSession,
+		BedrockActions.UpdateSmartRouter,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
@@ -984,6 +1137,10 @@ export class BedrockActions {
 		BedrockActions.ListAgentKnowledgeBases,
 		BedrockActions.ListAgentVersions,
 		BedrockActions.ListAgents,
+		BedrockActions.ListAnthropicAgentVersions,
+		BedrockActions.ListAnthropicAgents,
+		BedrockActions.ListAnthropicMemoryStores,
+		BedrockActions.ListAnthropicSessions,
 		BedrockActions.ListAsyncInvokes,
 		BedrockActions.ListAutomatedReasoningPolicies,
 		BedrockActions.ListAutomatedReasoningPolicyBuildWorkflows,
@@ -1026,6 +1183,7 @@ export class BedrockActions {
 		BedrockActions.ListRetrievalInstructionVersions,
 		BedrockActions.ListRetrievalInstructions,
 		BedrockActions.ListSessions,
+		BedrockActions.ListSmartRouters,
 		BedrockActions.ListTrustedAccessPrograms,
 	];
 	/** All permission-management-level actions. */
@@ -1125,6 +1283,214 @@ export interface BedrockAgentAliasArnComponents {
 	readonly agentId: string;
 	/** The AgentAliasId component. */
 	readonly agentAliasId: string;
+}
+
+/**
+ * Properties for building a agentcore-gateway ARN.
+ */
+export interface BedrockAgentcoreGatewayArnProps {
+	/** The GatewayId component of the ARN. */
+	readonly gatewayId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a agentcore-gateway ARN.
+ */
+export interface BedrockAgentcoreGatewayArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The GatewayId component. */
+	readonly gatewayId: string;
+}
+
+/**
+ * Properties for building a agentcore-runtime ARN.
+ */
+export interface BedrockAgentcoreRuntimeArnProps {
+	/** The RuntimeId component of the ARN. */
+	readonly runtimeId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a agentcore-runtime ARN.
+ */
+export interface BedrockAgentcoreRuntimeArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The RuntimeId component. */
+	readonly runtimeId: string;
+}
+
+/**
+ * Properties for building a anthropic-agent ARN.
+ */
+export interface BedrockAnthropicAgentArnProps {
+	/** The ProjectId component of the ARN. */
+	readonly projectId: string;
+	/** The AgentId component of the ARN. */
+	readonly agentId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a anthropic-agent ARN.
+ */
+export interface BedrockAnthropicAgentArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ProjectId component. */
+	readonly projectId: string;
+	/** The AgentId component. */
+	readonly agentId: string;
+}
+
+/**
+ * Properties for building a anthropic-encryption-configuration ARN.
+ */
+export interface BedrockAnthropicEncryptionConfigurationArnProps {
+	/** The ProjectId component of the ARN. */
+	readonly projectId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a anthropic-encryption-configuration ARN.
+ */
+export interface BedrockAnthropicEncryptionConfigurationArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ProjectId component. */
+	readonly projectId: string;
+}
+
+/**
+ * Properties for building a anthropic-memory-store ARN.
+ */
+export interface BedrockAnthropicMemoryStoreArnProps {
+	/** The ProjectId component of the ARN. */
+	readonly projectId: string;
+	/** The MemoryStoreId component of the ARN. */
+	readonly memoryStoreId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a anthropic-memory-store ARN.
+ */
+export interface BedrockAnthropicMemoryStoreArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ProjectId component. */
+	readonly projectId: string;
+	/** The MemoryStoreId component. */
+	readonly memoryStoreId: string;
+}
+
+/**
+ * Properties for building a anthropic-self-hosted ARN.
+ */
+export interface BedrockAnthropicSelfHostedArnProps {
+	/** The ProjectId component of the ARN. */
+	readonly projectId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a anthropic-self-hosted ARN.
+ */
+export interface BedrockAnthropicSelfHostedArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ProjectId component. */
+	readonly projectId: string;
+}
+
+/**
+ * Properties for building a anthropic-session ARN.
+ */
+export interface BedrockAnthropicSessionArnProps {
+	/** The ProjectId component of the ARN. */
+	readonly projectId: string;
+	/** The SessionId component of the ARN. */
+	readonly sessionId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a anthropic-session ARN.
+ */
+export interface BedrockAnthropicSessionArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ProjectId component. */
+	readonly projectId: string;
+	/** The SessionId component. */
+	readonly sessionId: string;
 }
 
 /**
@@ -2152,6 +2518,38 @@ export interface BedrockRetrievalInstructionArnComponents {
 }
 
 /**
+ * Properties for building a s3-object ARN.
+ */
+export interface BedrockS3ObjectArnProps {
+	/** The BucketName component of the ARN. */
+	readonly bucketName: string;
+	/** The ObjectName component of the ARN. */
+	readonly objectName: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a s3-object ARN.
+ */
+export interface BedrockS3ObjectArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The BucketName component. */
+	readonly bucketName: string;
+	/** The ObjectName component. */
+	readonly objectName: string;
+}
+
+/**
  * Properties for building a session ARN.
  */
 export interface BedrockSessionArnProps {
@@ -2177,6 +2575,34 @@ export interface BedrockSessionArnComponents {
 	readonly account: string;
 	/** The SessionId component. */
 	readonly sessionId: string;
+}
+
+/**
+ * Properties for building a smart-router ARN.
+ */
+export interface BedrockSmartRouterArnProps {
+	/** The ResourceId component of the ARN. */
+	readonly resourceId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a smart-router ARN.
+ */
+export interface BedrockSmartRouterArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ResourceId component. */
+	readonly resourceId: string;
 }
 
 /**
@@ -2237,6 +2663,20 @@ const AgentArnRegex =
 	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):agent\/(?<agentId>[^:/?]+)$/;
 const AgentAliasArnRegex =
 	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):agent-alias\/(?<agentId>[^:/?]+)\/(?<agentAliasId>[^:/?]+)$/;
+const AgentcoreGatewayArnRegex =
+	/^arn:(?<partition>[^:]+):bedrock-agentcore:(?<region>[^:]*):(?<account>[^:]*):gateway\/(?<gatewayId>[^:/?]+)$/;
+const AgentcoreRuntimeArnRegex =
+	/^arn:(?<partition>[^:]+):bedrock-agentcore:(?<region>[^:]*):(?<account>[^:]*):runtime\/(?<runtimeId>[^:/?]+)$/;
+const AnthropicAgentArnRegex =
+	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):project\/(?<projectId>[^:/?]+)\/anthropic-agent\/(?<agentId>[^:/?]+)$/;
+const AnthropicEncryptionConfigurationArnRegex =
+	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):project\/(?<projectId>[^:/?]+)\/anthropic-encryption-configuration\/default$/;
+const AnthropicMemoryStoreArnRegex =
+	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):project\/(?<projectId>[^:/?]+)\/anthropic-memory-store\/(?<memoryStoreId>[^:/?]+)$/;
+const AnthropicSelfHostedArnRegex =
+	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):project\/(?<projectId>[^:/?]+)\/anthropic-self-hosted$/;
+const AnthropicSessionArnRegex =
+	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):project\/(?<projectId>[^:/?]+)\/anthropic-session\/(?<sessionId>[^:/?]+)$/;
 const ApplicationInferenceProfileArnRegex =
 	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):application-inference-profile\/(?<resourceId>[^:/?]+)$/;
 const AsyncInvokeArnRegex =
@@ -2309,8 +2749,12 @@ const ProvisionedModelArnRegex =
 	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):provisioned-model\/(?<resourceId>[^:/?]+)$/;
 const RetrievalInstructionArnRegex =
 	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):retrieval-instruction\/(?<retrievalInstructionId>[^:/?]+)$/;
+const S3ObjectArnRegex =
+	/^arn:(?<partition>[^:]+):s3:::(?<bucketName>[^:/?]+)\/(?<objectName>[^:/?]+)$/;
 const SessionArnRegex =
 	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):session\/(?<sessionId>[^:/?]+)$/;
+const SmartRouterArnRegex =
+	/^arn:(?<partition>[^:]+):bedrock:(?<region>[^:]*):(?<account>[^:]*):smart-router\/(?<resourceId>[^:/?]+)$/;
 const SystemToolArnRegex =
 	/^arn:(?<partition>[^:]+):bedrock::(?<account>[^:]*):system-tool\/(?<resourceId>[^:/?]+)$/;
 const TrustedAccessProgramArnRegex =
@@ -2415,6 +2859,246 @@ export class BedrockResources {
 			account: match.groups.account,
 			agentId: match.groups!.agentId,
 			agentAliasId: match.groups!.agentAliasId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the agentcore-gateway resource.
+	 */
+	static agentcoreGateway(props: BedrockAgentcoreGatewayArnProps): string {
+		return `arn:${props.partition ?? "aws"}:bedrock-agentcore:${props.region ?? "*"}:${props.account ?? "*"}:gateway/${props.gatewayId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the agentcore-gateway resource.
+	 */
+	static isValidAgentcoreGatewayArn(arn: string): boolean {
+		return AgentcoreGatewayArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a agentcore-gateway ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAgentcoreGatewayArn(
+		arn: string,
+	): BedrockAgentcoreGatewayArnComponents {
+		const match = AgentcoreGatewayArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid agentcore-gateway ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			gatewayId: match.groups!.gatewayId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the agentcore-runtime resource.
+	 */
+	static agentcoreRuntime(props: BedrockAgentcoreRuntimeArnProps): string {
+		return `arn:${props.partition ?? "aws"}:bedrock-agentcore:${props.region ?? "*"}:${props.account ?? "*"}:runtime/${props.runtimeId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the agentcore-runtime resource.
+	 */
+	static isValidAgentcoreRuntimeArn(arn: string): boolean {
+		return AgentcoreRuntimeArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a agentcore-runtime ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAgentcoreRuntimeArn(
+		arn: string,
+	): BedrockAgentcoreRuntimeArnComponents {
+		const match = AgentcoreRuntimeArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid agentcore-runtime ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			runtimeId: match.groups!.runtimeId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the anthropic-agent resource.
+	 */
+	static anthropicAgent(props: BedrockAnthropicAgentArnProps): string {
+		return `arn:${props.partition ?? "aws"}:bedrock:${props.region ?? "*"}:${props.account ?? "*"}:project/${props.projectId}/anthropic-agent/${props.agentId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the anthropic-agent resource.
+	 */
+	static isValidAnthropicAgentArn(arn: string): boolean {
+		return AnthropicAgentArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a anthropic-agent ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAnthropicAgentArn(
+		arn: string,
+	): BedrockAnthropicAgentArnComponents {
+		const match = AnthropicAgentArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid anthropic-agent ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			projectId: match.groups!.projectId,
+			agentId: match.groups!.agentId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the anthropic-encryption-configuration resource.
+	 */
+	static anthropicEncryptionConfiguration(
+		props: BedrockAnthropicEncryptionConfigurationArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:bedrock:${props.region ?? "*"}:${props.account ?? "*"}:project/${props.projectId}/anthropic-encryption-configuration/default`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the anthropic-encryption-configuration resource.
+	 */
+	static isValidAnthropicEncryptionConfigurationArn(arn: string): boolean {
+		return AnthropicEncryptionConfigurationArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a anthropic-encryption-configuration ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAnthropicEncryptionConfigurationArn(
+		arn: string,
+	): BedrockAnthropicEncryptionConfigurationArnComponents {
+		const match = AnthropicEncryptionConfigurationArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid anthropic-encryption-configuration ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			projectId: match.groups!.projectId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the anthropic-memory-store resource.
+	 */
+	static anthropicMemoryStore(
+		props: BedrockAnthropicMemoryStoreArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:bedrock:${props.region ?? "*"}:${props.account ?? "*"}:project/${props.projectId}/anthropic-memory-store/${props.memoryStoreId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the anthropic-memory-store resource.
+	 */
+	static isValidAnthropicMemoryStoreArn(arn: string): boolean {
+		return AnthropicMemoryStoreArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a anthropic-memory-store ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAnthropicMemoryStoreArn(
+		arn: string,
+	): BedrockAnthropicMemoryStoreArnComponents {
+		const match = AnthropicMemoryStoreArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid anthropic-memory-store ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			projectId: match.groups!.projectId,
+			memoryStoreId: match.groups!.memoryStoreId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the anthropic-self-hosted resource.
+	 */
+	static anthropicSelfHosted(
+		props: BedrockAnthropicSelfHostedArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:bedrock:${props.region ?? "*"}:${props.account ?? "*"}:project/${props.projectId}/anthropic-self-hosted`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the anthropic-self-hosted resource.
+	 */
+	static isValidAnthropicSelfHostedArn(arn: string): boolean {
+		return AnthropicSelfHostedArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a anthropic-self-hosted ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAnthropicSelfHostedArn(
+		arn: string,
+	): BedrockAnthropicSelfHostedArnComponents {
+		const match = AnthropicSelfHostedArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid anthropic-self-hosted ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			projectId: match.groups!.projectId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the anthropic-session resource.
+	 */
+	static anthropicSession(props: BedrockAnthropicSessionArnProps): string {
+		return `arn:${props.partition ?? "aws"}:bedrock:${props.region ?? "*"}:${props.account ?? "*"}:project/${props.projectId}/anthropic-session/${props.sessionId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the anthropic-session resource.
+	 */
+	static isValidAnthropicSessionArn(arn: string): boolean {
+		return AnthropicSessionArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a anthropic-session ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAnthropicSessionArn(
+		arn: string,
+	): BedrockAnthropicSessionArnComponents {
+		const match = AnthropicSessionArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid anthropic-session ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			projectId: match.groups!.projectId,
+			sessionId: match.groups!.sessionId,
 		};
 	}
 
@@ -3612,6 +4296,38 @@ export class BedrockResources {
 	}
 
 	/**
+	 * Builds an ARN for the s3-object resource.
+	 */
+	static s3Object(props: BedrockS3ObjectArnProps): string {
+		return `arn:${props.partition ?? "aws"}:s3:::${props.bucketName}/${props.objectName}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the s3-object resource.
+	 */
+	static isValidS3ObjectArn(arn: string): boolean {
+		return S3ObjectArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a s3-object ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseS3ObjectArn(arn: string): BedrockS3ObjectArnComponents {
+		const match = S3ObjectArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid s3-object ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			bucketName: match.groups!.bucketName,
+			objectName: match.groups!.objectName,
+		};
+	}
+
+	/**
 	 * Builds an ARN for the session resource.
 	 */
 	static session(props: BedrockSessionArnProps): string {
@@ -3639,6 +4355,37 @@ export class BedrockResources {
 			region: match.groups.region,
 			account: match.groups.account,
 			sessionId: match.groups!.sessionId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the smart-router resource.
+	 */
+	static smartRouter(props: BedrockSmartRouterArnProps): string {
+		return `arn:${props.partition ?? "aws"}:bedrock:${props.region ?? "*"}:${props.account ?? "*"}:smart-router/${props.resourceId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the smart-router resource.
+	 */
+	static isValidSmartRouterArn(arn: string): boolean {
+		return SmartRouterArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a smart-router ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseSmartRouterArn(arn: string): BedrockSmartRouterArnComponents {
+		const match = SmartRouterArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid smart-router ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			resourceId: match.groups!.resourceId,
 		};
 	}
 
@@ -4580,7 +5327,6 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the ListModelInvocationJobs API call. */
 	static readonly ListModelInvocationJobs: string[] = [
-		"bedrock:CallWithBearerToken",
 		"bedrock:ListModelInvocationJobs",
 	];
 	/** IAM actions required for the ListProjects API call. */
@@ -4876,6 +5622,21 @@ export class BedrockConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the CreateAnthropicAgent action. */
+	static readonly CreateAnthropicAgentConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateAnthropicMemoryStore action. */
+	static readonly CreateAnthropicMemoryStoreConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateAnthropicSession action. */
+	static readonly CreateAnthropicSessionConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the CreateAutomatedReasoningPolicy action. */
 	static readonly CreateAutomatedReasoningPolicyConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -5000,6 +5761,11 @@ export class BedrockConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the CreateSmartRouter action. */
+	static readonly CreateSmartRouterConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the GetFoundationModel action. */
 	static readonly actionGetFoundationModelConditionKeys: string[] = [
 		"bedrock:ProjectArn",
@@ -5048,6 +5814,7 @@ export class BedrockConditions {
 		"bedrock:ProjectArn",
 		"bedrock:PromptRouterArn",
 		"bedrock:ServiceTier",
+		"bedrock:SmartRouterArn",
 	];
 	/** Condition keys applicable to the InvokeModelWithResponseStream action. */
 	static readonly InvokeModelWithResponseStreamConditionKeys: string[] = [
@@ -5057,6 +5824,7 @@ export class BedrockConditions {
 		"bedrock:ProjectArn",
 		"bedrock:PromptRouterArn",
 		"bedrock:ServiceTier",
+		"bedrock:SmartRouterArn",
 	];
 	/** Condition keys applicable to the ListFoundationModels action. */
 	static readonly ListFoundationModelsConditionKeys: string[] = [
@@ -5111,6 +5879,27 @@ export class BedrockConditions {
 	static readonly AWS_RESOURCE_TAG = "aws:ResourceTag/${TagKey}";
 	/** Condition key: aws:TagKeys (ArrayOfString) */
 	static readonly AWS_TAG_KEYS = "aws:TagKeys";
+	/** Condition key: bedrock:AnthropicAgentsCreatorRoleArn (ARN) */
+	static readonly ANTHROPIC_AGENTS_CREATOR_ROLE_ARN =
+		"bedrock:AnthropicAgentsCreatorRoleArn";
+	/** Condition key: bedrock:AnthropicAgentsOverrideMcpServers (Bool) */
+	static readonly ANTHROPIC_AGENTS_OVERRIDE_MCP_SERVERS =
+		"bedrock:AnthropicAgentsOverrideMcpServers";
+	/** Condition key: bedrock:AnthropicAgentsOverrideModel (Bool) */
+	static readonly ANTHROPIC_AGENTS_OVERRIDE_MODEL =
+		"bedrock:AnthropicAgentsOverrideModel";
+	/** Condition key: bedrock:AnthropicAgentsOverrideSkills (Bool) */
+	static readonly ANTHROPIC_AGENTS_OVERRIDE_SKILLS =
+		"bedrock:AnthropicAgentsOverrideSkills";
+	/** Condition key: bedrock:AnthropicAgentsOverrideSystem (Bool) */
+	static readonly ANTHROPIC_AGENTS_OVERRIDE_SYSTEM =
+		"bedrock:AnthropicAgentsOverrideSystem";
+	/** Condition key: bedrock:AnthropicAgentsOverrideTools (Bool) */
+	static readonly ANTHROPIC_AGENTS_OVERRIDE_TOOLS =
+		"bedrock:AnthropicAgentsOverrideTools";
+	/** Condition key: bedrock:AnthropicMemoryStoreAccess (String) */
+	static readonly ANTHROPIC_MEMORY_STORE_ACCESS =
+		"bedrock:AnthropicMemoryStoreAccess";
 	/** Condition key: bedrock:BearerTokenType (String) */
 	static readonly BEARER_TOKEN_TYPE = "bedrock:BearerTokenType";
 	/** Condition key: bedrock:DataRetentionMode (String) */
@@ -5131,6 +5920,8 @@ export class BedrockConditions {
 	static readonly PROVIDER = "bedrock:Provider";
 	/** Condition key: bedrock:ServiceTier (String) */
 	static readonly SERVICE_TIER = "bedrock:ServiceTier";
+	/** Condition key: bedrock:SmartRouterArn (ARN) */
+	static readonly SMART_ROUTER_ARN = "bedrock:SmartRouterArn";
 	/** Condition key: bedrock:ThirdPartyKnowledgeBaseCredentialsSecretArn (ARN) */
 	static readonly THIRD_PARTY_KNOWLEDGE_BASE_CREDENTIALS_SECRET_ARN =
 		"bedrock:ThirdPartyKnowledgeBaseCredentialsSecretArn";
@@ -5157,6 +5948,69 @@ export class BedrockConditions {
 	 */
 	static tagKeys(values: string[]): Record<string, Record<string, string[]>> {
 		return { "ForAllValues:StringEquals": { "aws:TagKeys": values } };
+	}
+
+	/**
+	 * Generates a condition block for `bedrock:AnthropicAgentsCreatorRoleArn`.
+	 */
+	static anthropicAgentsCreatorRoleARN(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { ArnEquals: { "bedrock:AnthropicAgentsCreatorRoleArn": value } };
+	}
+
+	/**
+	 * Generates a condition block for `bedrock:AnthropicAgentsOverrideMcpServers`.
+	 */
+	static anthropicAgentsOverrideMcpServers(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "bedrock:AnthropicAgentsOverrideMcpServers": value } };
+	}
+
+	/**
+	 * Generates a condition block for `bedrock:AnthropicAgentsOverrideModel`.
+	 */
+	static anthropicAgentsOverrideModel(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "bedrock:AnthropicAgentsOverrideModel": value } };
+	}
+
+	/**
+	 * Generates a condition block for `bedrock:AnthropicAgentsOverrideSkills`.
+	 */
+	static anthropicAgentsOverrideSkills(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "bedrock:AnthropicAgentsOverrideSkills": value } };
+	}
+
+	/**
+	 * Generates a condition block for `bedrock:AnthropicAgentsOverrideSystem`.
+	 */
+	static anthropicAgentsOverrideSystem(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "bedrock:AnthropicAgentsOverrideSystem": value } };
+	}
+
+	/**
+	 * Generates a condition block for `bedrock:AnthropicAgentsOverrideTools`.
+	 */
+	static anthropicAgentsOverrideTools(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "bedrock:AnthropicAgentsOverrideTools": value } };
+	}
+
+	/**
+	 * Generates a condition block for `bedrock:AnthropicMemoryStoreAccess`.
+	 */
+	static anthropicMemoryStoreAccess(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { StringEquals: { "bedrock:AnthropicMemoryStoreAccess": value } };
 	}
 
 	/**
@@ -5239,6 +6093,13 @@ export class BedrockConditions {
 	 */
 	static serviceTier(value: string): Record<string, Record<string, string>> {
 		return { StringEquals: { "bedrock:ServiceTier": value } };
+	}
+
+	/**
+	 * Generates a condition block for `bedrock:SmartRouterArn`.
+	 */
+	static smartRouterARN(value: string): Record<string, Record<string, string>> {
+		return { ArnEquals: { "bedrock:SmartRouterArn": value } };
 	}
 
 	/**

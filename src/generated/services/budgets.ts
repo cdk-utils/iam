@@ -275,6 +275,10 @@ export class BudgetsOperations {
 		"aws-portal:ViewBilling",
 		"budgets:ViewBudget",
 	];
+	/** IAM actions required for the DescribeBudgetSpend API call. */
+	static readonly DescribeBudgetSpend: string[] = [];
+	/** IAM actions required for the DescribeBudgetSpendForPrincipal API call. */
+	static readonly DescribeBudgetSpendForPrincipal: string[] = [];
 	/** IAM actions required for the DescribeBudgets API call. */
 	static readonly DescribeBudgets: string[] = [
 		"aws-portal:ViewBilling",
