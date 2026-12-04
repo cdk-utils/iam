@@ -1952,6 +1952,7 @@
       "Name": "UpdateThemeForStack",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2150,6 +2151,15 @@
         {
           "Name": "CreateAppBlockBuilder",
           "Service": "appstream"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "appstream.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
         },
         {
           "Name": "TagResource",
@@ -3483,6 +3493,12 @@
     },
     {
       "Name": "UpdateThemeForStack",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateThemeForStack",
+          "Service": "appstream"
+        }
+      ],
       "SDK": [
         {
           "Name": "appstream",

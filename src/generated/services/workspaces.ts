@@ -1526,14 +1526,17 @@ export class WorkSpacesOperations {
 	/** IAM actions required for the CreateAgentEnforcedPolicy API call. */
 	static readonly CreateAgentEnforcedPolicy: string[] = [
 		"workspaces:CreateAgentEnforcedPolicy",
+		"workspaces:CreateTags",
 	];
 	/** IAM actions required for the CreateAgenticContext API call. */
 	static readonly CreateAgenticContext: string[] = [
 		"workspaces:CreateAgenticContext",
+		"workspaces:CreateTags",
 	];
 	/** IAM actions required for the CreateAgenticPersonaConfiguration API call. */
 	static readonly CreateAgenticPersonaConfiguration: string[] = [
 		"workspaces:CreateAgenticPersonaConfiguration",
+		"workspaces:CreateTags",
 	];
 	/** IAM actions required for the CreateConnectClientAddIn API call. */
 	static readonly CreateConnectClientAddIn: string[] = [
@@ -1569,6 +1572,7 @@ export class WorkSpacesOperations {
 	];
 	/** IAM actions required for the CreateWorkspaceEnforcedPolicy API call. */
 	static readonly CreateWorkspaceEnforcedPolicy: string[] = [
+		"workspaces:CreateTags",
 		"workspaces:CreateWorkspaceEnforcedPolicy",
 	];
 	/** IAM actions required for the CreateWorkspaceImage API call. */

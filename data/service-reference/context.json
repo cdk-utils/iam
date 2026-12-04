@@ -1,0 +1,2382 @@
+{
+  "Name": "context",
+  "ServiceName": "Context",
+  "Actions": [
+    {
+      "Name": "AcceptCurationProposal",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AgenticRetrieve",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AgenticRetrieveStream",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AllowVendedLogDeliveryForResource",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": true,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "AssociateCurationPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        },
+        {
+          "Name": "curation-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CancelOntologyInduction",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ontology-induction"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CancelTask",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "task"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateAgentContext",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateChangeSet",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateConnection",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "connection"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateCurationPolicy",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "curation-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateCurationPolicyVersion",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "curation-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateOntology",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ontology"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteAgentContext",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteConnection",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "connection"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteCurationPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "curation-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteEvaluation",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "evaluation"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteOntology",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ontology"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteOntologyInduction",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ontology-induction"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteResourcePolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": true,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DisassociateCurationPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        },
+        {
+          "Name": "curation-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ExecuteSql",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgentContext",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgentContextData",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgentContextGraph",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgentContextStatistics",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgentContextTraceStatistics",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetChangeSet",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetConnection",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "connection"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetCurationPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "curation-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetCurationProposal",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetEvaluation",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "evaluation"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetOntology",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ontology"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetOntologyInduction",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ontology-induction"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetResourcePolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSampleAgentContextJob",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetTask",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "task"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "IngestAgentContext",
+      "ActionConditionKeys": [
+        "context:SourceArn"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListAgentContexts",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListChangeSetOperations",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListChangeSets",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListConnections",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListCurationPolicies",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListCurationProposals",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListEvaluations",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListOntologies",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListOntologyInductions",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListTagsForResource",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        },
+        {
+          "Name": "connection"
+        },
+        {
+          "Name": "curation-policy"
+        },
+        {
+          "Name": "ontology"
+        },
+        {
+          "Name": "ontology-induction"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListTasks",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PassConnection",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "connection"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutResourcePolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": true,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutTrace",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "RejectCurationProposal",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "SearchAgentContext",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartEvaluation",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartOntologyInduction",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ontology-induction"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartSampleAgentContextJob",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartTask",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "TagResource",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        },
+        {
+          "Name": "connection"
+        },
+        {
+          "Name": "curation-policy"
+        },
+        {
+          "Name": "ontology"
+        },
+        {
+          "Name": "ontology-induction"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "TraverseAgentContext",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UntagResource",
+      "ActionConditionKeys": [
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        },
+        {
+          "Name": "connection"
+        },
+        {
+          "Name": "curation-policy"
+        },
+        {
+          "Name": "ontology"
+        },
+        {
+          "Name": "ontology-induction"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateAgentContext",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateChangeSet",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agent-context"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateConnection",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "connection"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateCurationPolicy",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "curation-policy"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateOntology",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "ontology"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    }
+  ],
+  "ConditionKeys": [
+    {
+      "Name": "aws:RequestTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "aws:ResourceTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "aws:TagKeys",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "context:SourceArn",
+      "Types": [
+        "ARN"
+      ]
+    }
+  ],
+  "Operations": [
+    {
+      "Name": "AcceptCurationProposal",
+      "AuthorizedActions": [
+        {
+          "Name": "AcceptCurationProposal",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "accept_curation_proposal",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AgenticRetrieve",
+      "AuthorizedActions": [
+        {
+          "Name": "AgenticRetrieve",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "agentic_retrieve",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AgenticRetrieveStream",
+      "AuthorizedActions": [
+        {
+          "Name": "AgenticRetrieveStream",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "agentic_retrieve_stream",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "AssociateCurationPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateCurationPolicy",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "associate_curation_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CancelOntologyInduction",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelOntologyInduction",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "cancel_ontology_induction",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CancelTask",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelTask",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "cancel_task",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateAgentContext",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAgentContext",
+          "Service": "context"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "create_agent_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateChangeSet",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateChangeSet",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "create_change_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateConnection",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateConnection",
+          "Service": "context"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "create_connection",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateCurationPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateCurationPolicy",
+          "Service": "context"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "create_curation_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateCurationPolicyVersion",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateCurationPolicyVersion",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "create_curation_policy_version",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateOntology",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateOntology",
+          "Service": "context"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "create_ontology",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteAgentContext",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAgentContext",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "delete_agent_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteConnection",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteConnection",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "delete_connection",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteCurationPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteCurationPolicy",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "delete_curation_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteOntology",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteOntology",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "delete_ontology",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteOntologyInduction",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteOntologyInduction",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "delete_ontology_induction",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteResourcePolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteResourcePolicy",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "delete_resource_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DisassociateCurationPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateCurationPolicy",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "disassociate_curation_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ExecuteSql",
+      "AuthorizedActions": [
+        {
+          "Name": "ExecuteSql",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "execute_sql",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAgentContext",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAgentContext",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_agent_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetChangeSet",
+      "AuthorizedActions": [
+        {
+          "Name": "GetChangeSet",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_change_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetConnection",
+      "AuthorizedActions": [
+        {
+          "Name": "GetConnection",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_connection",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetCurationPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "GetCurationPolicy",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_curation_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetCurationProposal",
+      "AuthorizedActions": [
+        {
+          "Name": "GetCurationProposal",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_curation_proposal",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetOntology",
+      "AuthorizedActions": [
+        {
+          "Name": "GetOntology",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_ontology",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetOntologyInduction",
+      "AuthorizedActions": [
+        {
+          "Name": "GetOntologyInduction",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_ontology_induction",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetResourcePolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "GetResourcePolicy",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_resource_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetTask",
+      "AuthorizedActions": [
+        {
+          "Name": "GetTask",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "get_task",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAgentContexts",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAgentContexts",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_agent_contexts",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListChangeSetOperations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListChangeSetOperations",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_change_set_operations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListChangeSets",
+      "AuthorizedActions": [
+        {
+          "Name": "ListChangeSets",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_change_sets",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListConnections",
+      "AuthorizedActions": [
+        {
+          "Name": "ListConnections",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_connections",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListCurationPolicies",
+      "AuthorizedActions": [
+        {
+          "Name": "ListCurationPolicies",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_curation_policies",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListCurationProposals",
+      "AuthorizedActions": [
+        {
+          "Name": "ListCurationProposals",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_curation_proposals",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListOntologies",
+      "AuthorizedActions": [
+        {
+          "Name": "ListOntologies",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_ontologies",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListOntologyInductions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListOntologyInductions",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_ontology_inductions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListTagsForResource",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTagsForResource",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_tags_for_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListTasks",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTasks",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "list_tasks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutResourcePolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "PutResourcePolicy",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "put_resource_policy",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutTrace",
+      "AuthorizedActions": [
+        {
+          "Name": "PutTrace",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "put_trace",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RejectCurationProposal",
+      "AuthorizedActions": [
+        {
+          "Name": "RejectCurationProposal",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "reject_curation_proposal",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "SearchAgentContext",
+      "AuthorizedActions": [
+        {
+          "Name": "SearchAgentContext",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "search_agent_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartOntologyInduction",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateOntology",
+          "Service": "context"
+        },
+        {
+          "Name": "GetOntology",
+          "Service": "context"
+        },
+        {
+          "Name": "StartOntologyInduction",
+          "Service": "context"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "start_ontology_induction",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartTask",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateChangeSet",
+          "Service": "context"
+        },
+        {
+          "Name": "StartTask",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "start_task",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "TagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "TagResource",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "tag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "TraverseAgentContext",
+      "AuthorizedActions": [
+        {
+          "Name": "TraverseAgentContext",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "traverse_agent_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UntagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "UntagResource",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "untag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateAgentContext",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAgentContext",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "update_agent_context",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateChangeSet",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateChangeSet",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "update_change_set",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateConnection",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateConnection",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "update_connection",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateCurationPolicy",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateCurationPolicy",
+          "Service": "context"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "context",
+          "Method": "update_curation_policy",
+          "Package": "Boto3"
+        }
+      ]
+    }
+  ],
+  "Resources": [
+    {
+      "Name": "agent-context",
+      "ARNFormats": [
+        "arn:${Partition}:context:${Region}:${Account}:agent-context/${AgentContextId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "connection",
+      "ARNFormats": [
+        "arn:${Partition}:context:${Region}:${Account}:connection/${ConnectionId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "curation-policy",
+      "ARNFormats": [
+        "arn:${Partition}:context:${Region}:${Account}:curation-policy/${CurationPolicyId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "evaluation",
+      "ARNFormats": [
+        "arn:${Partition}:context:${Region}:${Account}:agent-context/${AgentContextId}/evaluation/${EvaluationId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "ontology",
+      "ARNFormats": [
+        "arn:${Partition}:context:${Region}:${Account}:ontology/${OntologyId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "ontology-induction",
+      "ARNFormats": [
+        "arn:${Partition}:context:${Region}:${Account}:ontology-induction/${OntologyInductionId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "task",
+      "ARNFormats": [
+        "arn:${Partition}:context:${Region}:${Account}:agent-context/${AgentContextId}/task/${TaskId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    }
+  ],
+  "Version": "v1.5"
+}

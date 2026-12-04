@@ -467,7 +467,9 @@ export class ECRPublicOperations {
 		"ecr-public:DeleteRepositoryPolicy",
 	];
 	/** IAM actions required for the DescribeEntitledImageTags API call. */
-	static readonly DescribeEntitledImageTags: string[] = [];
+	static readonly DescribeEntitledImageTags: string[] = [
+		"ecr-public:DescribeEntitledImageTags",
+	];
 	/** IAM actions required for the DescribeEntitledImages API call. */
 	static readonly DescribeEntitledImages: string[] = [
 		"ecr-public:DescribeEntitledImages",

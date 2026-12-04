@@ -797,6 +797,7 @@ export class AppstreamOperations {
 	/** IAM actions required for the CreateAppBlockBuilder API call. */
 	static readonly CreateAppBlockBuilder: string[] = [
 		"appstream:CreateAppBlockBuilder",
+		"iam:PassRole",
 		"appstream:TagResource",
 	];
 	/** IAM actions required for the CreateAppBlockBuilderStreamingURL API call. */
@@ -1066,7 +1067,9 @@ export class AppstreamOperations {
 	/** IAM actions required for the UpdateStack API call. */
 	static readonly UpdateStack: string[] = ["appstream:UpdateStack"];
 	/** IAM actions required for the UpdateThemeForStack API call. */
-	static readonly UpdateThemeForStack: string[] = [];
+	static readonly UpdateThemeForStack: string[] = [
+		"appstream:UpdateThemeForStack",
+	];
 }
 
 /**

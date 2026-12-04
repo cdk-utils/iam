@@ -4581,6 +4581,7 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.AssociateContextStore">AssociateContextStore</a></code> | <code>string[]</code> | IAM actions required for the AssociateContextStore API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.AssociateCustomerGateway">AssociateCustomerGateway</a></code> | <code>string[]</code> | IAM actions required for the AssociateCustomerGateway API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.AssociateLink">AssociateLink</a></code> | <code>string[]</code> | IAM actions required for the AssociateLink API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.AssociateNetworkScopePrincipal">AssociateNetworkScopePrincipal</a></code> | <code>string[]</code> | IAM actions required for the AssociateNetworkScopePrincipal API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.AssociateTransitGatewayConnectPeer">AssociateTransitGatewayConnectPeer</a></code> | <code>string[]</code> | IAM actions required for the AssociateTransitGatewayConnectPeer API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateConnectAttachment">CreateConnectAttachment</a></code> | <code>string[]</code> | IAM actions required for the CreateConnectAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateConnection">CreateConnection</a></code> | <code>string[]</code> | IAM actions required for the CreateConnection API call. |
@@ -4592,6 +4593,7 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateDirectConnectGatewayAttachment">CreateDirectConnectGatewayAttachment</a></code> | <code>string[]</code> | IAM actions required for the CreateDirectConnectGatewayAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateGlobalNetwork">CreateGlobalNetwork</a></code> | <code>string[]</code> | IAM actions required for the CreateGlobalNetwork API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateLink">CreateLink</a></code> | <code>string[]</code> | IAM actions required for the CreateLink API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateNetworkScope">CreateNetworkScope</a></code> | <code>string[]</code> | IAM actions required for the CreateNetworkScope API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSite">CreateSite</a></code> | <code>string[]</code> | IAM actions required for the CreateSite API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSiteToSiteVpnAttachment">CreateSiteToSiteVpnAttachment</a></code> | <code>string[]</code> | IAM actions required for the CreateSiteToSiteVpnAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateSseConnect">CreateSseConnect</a></code> | <code>string[]</code> | IAM actions required for the CreateSseConnect API call. |
@@ -4610,6 +4612,7 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteDevice">DeleteDevice</a></code> | <code>string[]</code> | IAM actions required for the DeleteDevice API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteGlobalNetwork">DeleteGlobalNetwork</a></code> | <code>string[]</code> | IAM actions required for the DeleteGlobalNetwork API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteLink">DeleteLink</a></code> | <code>string[]</code> | IAM actions required for the DeleteLink API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteNetworkScope">DeleteNetworkScope</a></code> | <code>string[]</code> | IAM actions required for the DeleteNetworkScope API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeletePeering">DeletePeering</a></code> | <code>string[]</code> | IAM actions required for the DeletePeering API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteResourcePolicy">DeleteResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteResourcePolicy API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteSite">DeleteSite</a></code> | <code>string[]</code> | IAM actions required for the DeleteSite API call. |
@@ -4621,6 +4624,7 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DisassociateContextStore">DisassociateContextStore</a></code> | <code>string[]</code> | IAM actions required for the DisassociateContextStore API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DisassociateCustomerGateway">DisassociateCustomerGateway</a></code> | <code>string[]</code> | IAM actions required for the DisassociateCustomerGateway API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DisassociateLink">DisassociateLink</a></code> | <code>string[]</code> | IAM actions required for the DisassociateLink API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DisassociateNetworkScopePrincipal">DisassociateNetworkScopePrincipal</a></code> | <code>string[]</code> | IAM actions required for the DisassociateNetworkScopePrincipal API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DisassociateTransitGatewayConnectPeer">DisassociateTransitGatewayConnectPeer</a></code> | <code>string[]</code> | IAM actions required for the DisassociateTransitGatewayConnectPeer API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ExecuteCoreNetworkChangeSet">ExecuteCoreNetworkChangeSet</a></code> | <code>string[]</code> | IAM actions required for the ExecuteCoreNetworkChangeSet API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListAttachmentNatConfigurations">ListAttachmentNatConfigurations</a></code> | <code>string[]</code> | IAM actions required for the ListAttachmentNatConfigurations API call. |
@@ -4631,10 +4635,13 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListContexts">ListContexts</a></code> | <code>string[]</code> | IAM actions required for the ListContexts API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListContextStoreAssociations">ListContextStoreAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListContextStoreAssociations API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListContextStores">ListContextStores</a></code> | <code>string[]</code> | IAM actions required for the ListContextStores API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListCoreNetworkDryRunRoutes">ListCoreNetworkDryRunRoutes</a></code> | <code>string[]</code> | IAM actions required for the ListCoreNetworkDryRunRoutes API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListCoreNetworkPolicyVersions">ListCoreNetworkPolicyVersions</a></code> | <code>string[]</code> | IAM actions required for the ListCoreNetworkPolicyVersions API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListCoreNetworkPrefixListAssociations">ListCoreNetworkPrefixListAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListCoreNetworkPrefixListAssociations API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListCoreNetworkRoutingInformation">ListCoreNetworkRoutingInformation</a></code> | <code>string[]</code> | IAM actions required for the ListCoreNetworkRoutingInformation API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListCoreNetworks">ListCoreNetworks</a></code> | <code>string[]</code> | IAM actions required for the ListCoreNetworks API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListNetworkScopePrincipals">ListNetworkScopePrincipals</a></code> | <code>string[]</code> | IAM actions required for the ListNetworkScopePrincipals API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListNetworkScopes">ListNetworkScopes</a></code> | <code>string[]</code> | IAM actions required for the ListNetworkScopes API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListOrganizationServiceAccessStatus">ListOrganizationServiceAccessStatus</a></code> | <code>string[]</code> | IAM actions required for the ListOrganizationServiceAccessStatus API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListPeerings">ListPeerings</a></code> | <code>string[]</code> | IAM actions required for the ListPeerings API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListSseConnects">ListSseConnects</a></code> | <code>string[]</code> | IAM actions required for the ListSseConnects API call. |
@@ -4661,6 +4668,7 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetNetworkResourceRelationships">opGetNetworkResourceRelationships</a></code> | <code>string[]</code> | IAM actions required for the GetNetworkResourceRelationships API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetNetworkResources">opGetNetworkResources</a></code> | <code>string[]</code> | IAM actions required for the GetNetworkResources API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetNetworkRoutes">opGetNetworkRoutes</a></code> | <code>string[]</code> | IAM actions required for the GetNetworkRoutes API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetNetworkScope">opGetNetworkScope</a></code> | <code>string[]</code> | IAM actions required for the GetNetworkScope API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetNetworkTelemetry">opGetNetworkTelemetry</a></code> | <code>string[]</code> | IAM actions required for the GetNetworkTelemetry API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetResourcePolicy">opGetResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the GetResourcePolicy API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetRouteAnalysis">opGetRouteAnalysis</a></code> | <code>string[]</code> | IAM actions required for the GetRouteAnalysis API call. |
@@ -4682,6 +4690,7 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.RejectAttachment">RejectAttachment</a></code> | <code>string[]</code> | IAM actions required for the RejectAttachment API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.RemoveAttachmentRoutingPolicyLabel">RemoveAttachmentRoutingPolicyLabel</a></code> | <code>string[]</code> | IAM actions required for the RemoveAttachmentRoutingPolicyLabel API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.RestoreCoreNetworkPolicyVersion">RestoreCoreNetworkPolicyVersion</a></code> | <code>string[]</code> | IAM actions required for the RestoreCoreNetworkPolicyVersion API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.StartCoreNetworkPolicyDryRun">StartCoreNetworkPolicyDryRun</a></code> | <code>string[]</code> | IAM actions required for the StartCoreNetworkPolicyDryRun API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.StartOrganizationServiceAccessUpdate">StartOrganizationServiceAccessUpdate</a></code> | <code>string[]</code> | IAM actions required for the StartOrganizationServiceAccessUpdate API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.StartRouteAnalysis">StartRouteAnalysis</a></code> | <code>string[]</code> | IAM actions required for the StartRouteAnalysis API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
@@ -4695,6 +4704,7 @@ new networkmanager.NetworkManagerOperations()
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateGlobalNetwork">UpdateGlobalNetwork</a></code> | <code>string[]</code> | IAM actions required for the UpdateGlobalNetwork API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateLink">UpdateLink</a></code> | <code>string[]</code> | IAM actions required for the UpdateLink API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateNetworkResourceMetadata">UpdateNetworkResourceMetadata</a></code> | <code>string[]</code> | IAM actions required for the UpdateNetworkResourceMetadata API call. |
+| <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateNetworkScope">UpdateNetworkScope</a></code> | <code>string[]</code> | IAM actions required for the UpdateNetworkScope API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateSite">UpdateSite</a></code> | <code>string[]</code> | IAM actions required for the UpdateSite API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateSseConnect">UpdateSseConnect</a></code> | <code>string[]</code> | IAM actions required for the UpdateSseConnect API call. |
 | <code><a href="#@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateVpcAttachment">UpdateVpcAttachment</a></code> | <code>string[]</code> | IAM actions required for the UpdateVpcAttachment API call. |
@@ -4758,6 +4768,18 @@ public readonly AssociateLink: string[];
 - *Type:* string[]
 
 IAM actions required for the AssociateLink API call.
+
+---
+
+##### `AssociateNetworkScopePrincipal`<sup>Required</sup> <a name="AssociateNetworkScopePrincipal" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.AssociateNetworkScopePrincipal"></a>
+
+```typescript
+public readonly AssociateNetworkScopePrincipal: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateNetworkScopePrincipal API call.
 
 ---
 
@@ -4890,6 +4912,18 @@ public readonly CreateLink: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateLink API call.
+
+---
+
+##### `CreateNetworkScope`<sup>Required</sup> <a name="CreateNetworkScope" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.CreateNetworkScope"></a>
+
+```typescript
+public readonly CreateNetworkScope: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateNetworkScope API call.
 
 ---
 
@@ -5109,6 +5143,18 @@ IAM actions required for the DeleteLink API call.
 
 ---
 
+##### `DeleteNetworkScope`<sup>Required</sup> <a name="DeleteNetworkScope" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeleteNetworkScope"></a>
+
+```typescript
+public readonly DeleteNetworkScope: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteNetworkScope API call.
+
+---
+
 ##### `DeletePeering`<sup>Required</sup> <a name="DeletePeering" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DeletePeering"></a>
 
 ```typescript
@@ -5241,6 +5287,18 @@ IAM actions required for the DisassociateLink API call.
 
 ---
 
+##### `DisassociateNetworkScopePrincipal`<sup>Required</sup> <a name="DisassociateNetworkScopePrincipal" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DisassociateNetworkScopePrincipal"></a>
+
+```typescript
+public readonly DisassociateNetworkScopePrincipal: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateNetworkScopePrincipal API call.
+
+---
+
 ##### `DisassociateTransitGatewayConnectPeer`<sup>Required</sup> <a name="DisassociateTransitGatewayConnectPeer" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.DisassociateTransitGatewayConnectPeer"></a>
 
 ```typescript
@@ -5361,6 +5419,18 @@ IAM actions required for the ListContextStores API call.
 
 ---
 
+##### `ListCoreNetworkDryRunRoutes`<sup>Required</sup> <a name="ListCoreNetworkDryRunRoutes" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListCoreNetworkDryRunRoutes"></a>
+
+```typescript
+public readonly ListCoreNetworkDryRunRoutes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListCoreNetworkDryRunRoutes API call.
+
+---
+
 ##### `ListCoreNetworkPolicyVersions`<sup>Required</sup> <a name="ListCoreNetworkPolicyVersions" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListCoreNetworkPolicyVersions"></a>
 
 ```typescript
@@ -5406,6 +5476,30 @@ public readonly ListCoreNetworks: string[];
 - *Type:* string[]
 
 IAM actions required for the ListCoreNetworks API call.
+
+---
+
+##### `ListNetworkScopePrincipals`<sup>Required</sup> <a name="ListNetworkScopePrincipals" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListNetworkScopePrincipals"></a>
+
+```typescript
+public readonly ListNetworkScopePrincipals: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListNetworkScopePrincipals API call.
+
+---
+
+##### `ListNetworkScopes`<sup>Required</sup> <a name="ListNetworkScopes" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.ListNetworkScopes"></a>
+
+```typescript
+public readonly ListNetworkScopes: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListNetworkScopes API call.
 
 ---
 
@@ -5721,6 +5815,18 @@ IAM actions required for the GetNetworkRoutes API call.
 
 ---
 
+##### `opGetNetworkScope`<sup>Required</sup> <a name="opGetNetworkScope" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetNetworkScope"></a>
+
+```typescript
+public readonly opGetNetworkScope: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetNetworkScope API call.
+
+---
+
 ##### `opGetNetworkTelemetry`<sup>Required</sup> <a name="opGetNetworkTelemetry" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.opGetNetworkTelemetry"></a>
 
 ```typescript
@@ -5973,6 +6079,18 @@ IAM actions required for the RestoreCoreNetworkPolicyVersion API call.
 
 ---
 
+##### `StartCoreNetworkPolicyDryRun`<sup>Required</sup> <a name="StartCoreNetworkPolicyDryRun" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.StartCoreNetworkPolicyDryRun"></a>
+
+```typescript
+public readonly StartCoreNetworkPolicyDryRun: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartCoreNetworkPolicyDryRun API call.
+
+---
+
 ##### `StartOrganizationServiceAccessUpdate`<sup>Required</sup> <a name="StartOrganizationServiceAccessUpdate" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.StartOrganizationServiceAccessUpdate"></a>
 
 ```typescript
@@ -6126,6 +6244,18 @@ public readonly UpdateNetworkResourceMetadata: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateNetworkResourceMetadata API call.
+
+---
+
+##### `UpdateNetworkScope`<sup>Required</sup> <a name="UpdateNetworkScope" id="@cdk_utils/iam.networkmanager.NetworkManagerOperations.property.UpdateNetworkScope"></a>
+
+```typescript
+public readonly UpdateNetworkScope: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateNetworkScope API call.
 
 ---
 

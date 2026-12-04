@@ -137,6 +137,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -440,6 +441,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -530,7 +532,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -885,6 +886,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1159,6 +1161,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1673,6 +1676,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2167,6 +2171,7 @@
       "Name": "ListCoreNetworkDryRunRoutes",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2285,6 +2290,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2305,6 +2311,7 @@
       "Name": "ListNetworkScopes",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2635,6 +2642,7 @@
       "Name": "StartCoreNetworkPolicyDryRun",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3024,6 +3032,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3274,6 +3283,22 @@
       ]
     },
     {
+      "Name": "AssociateNetworkScopePrincipal",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateNetworkScopePrincipal",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "associate_network_scope_principal",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "AssociateTransitGatewayConnectPeer",
       "AuthorizedActions": [
         {
@@ -3502,6 +3527,26 @@
       ]
     },
     {
+      "Name": "CreateNetworkScope",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateNetworkScope",
+          "Service": "networkmanager"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "create_network_scope",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateSite",
       "AuthorizedActions": [
         {
@@ -3571,12 +3616,6 @@
     },
     {
       "Name": "CreateSseConnectAttachment",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateSseConnectAttachment",
-          "Service": "networkmanager"
-        }
-      ],
       "SDK": [
         {
           "Name": "networkmanager",
@@ -3838,6 +3877,22 @@
       ]
     },
     {
+      "Name": "DeleteNetworkScope",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteNetworkScope",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "delete_network_scope",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeletePeering",
       "AuthorizedActions": [
         {
@@ -4009,6 +4064,22 @@
         {
           "Name": "networkmanager",
           "Method": "disassociate_link",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DisassociateNetworkScopePrincipal",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateNetworkScopePrincipal",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "disassociate_network_scope_principal",
           "Package": "Boto3"
         }
       ]
@@ -4361,6 +4432,22 @@
         {
           "Name": "networkmanager",
           "Method": "get_network_routes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetNetworkScope",
+      "AuthorizedActions": [
+        {
+          "Name": "GetNetworkScope",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "get_network_scope",
           "Package": "Boto3"
         }
       ]
@@ -4726,6 +4813,22 @@
       ]
     },
     {
+      "Name": "ListCoreNetworkDryRunRoutes",
+      "AuthorizedActions": [
+        {
+          "Name": "ListCoreNetworkDryRunRoutes",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "list_core_network_dry_run_routes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListCoreNetworkPolicyVersions",
       "AuthorizedActions": [
         {
@@ -4785,6 +4888,38 @@
         {
           "Name": "networkmanager",
           "Method": "list_core_networks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListNetworkScopePrincipals",
+      "AuthorizedActions": [
+        {
+          "Name": "ListNetworkScopePrincipals",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "list_network_scope_principals",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListNetworkScopes",
+      "AuthorizedActions": [
+        {
+          "Name": "ListNetworkScopes",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "list_network_scopes",
           "Package": "Boto3"
         }
       ]
@@ -5006,6 +5141,22 @@
       ]
     },
     {
+      "Name": "StartCoreNetworkPolicyDryRun",
+      "AuthorizedActions": [
+        {
+          "Name": "StartCoreNetworkPolicyDryRun",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "start_core_network_policy_dry_run",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "StartOrganizationServiceAccessUpdate",
       "AuthorizedActions": [
         {
@@ -5209,6 +5360,22 @@
         {
           "Name": "networkmanager",
           "Method": "update_network_resource_metadata",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateNetworkScope",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateNetworkScope",
+          "Service": "networkmanager"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "networkmanager",
+          "Method": "update_network_scope",
           "Package": "Boto3"
         }
       ]

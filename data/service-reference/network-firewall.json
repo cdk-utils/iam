@@ -3404,6 +3404,10 @@
       "Name": "UpdateRuleGroup",
       "AuthorizedActions": [
         {
+          "Name": "ListContainerAssociations",
+          "Service": "network-firewall"
+        },
+        {
           "Name": "UpdateRuleGroup",
           "Service": "network-firewall"
         }

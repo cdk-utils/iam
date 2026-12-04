@@ -1311,6 +1311,10 @@
         {
           "Name": "CreateSupplyChainPolicy",
           "Service": "continuum"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "continuum"
         }
       ],
       "SDK": [
@@ -1326,6 +1330,10 @@
       "AuthorizedActions": [
         {
           "Name": "CreateSupplyChainPolicyException",
+          "Service": "continuum"
+        },
+        {
+          "Name": "TagResource",
           "Service": "continuum"
         }
       ],

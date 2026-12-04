@@ -29,6 +29,8 @@ export class AidevopsActions {
 	/** [Write] aidevops:BatchPutAccessProfileEntitlement */
 	static readonly BatchPutAccessProfileEntitlement =
 		"aidevops:BatchPutAccessProfileEntitlement";
+	/** [Write] aidevops:CompleteUserAssociation */
+	static readonly CompleteUserAssociation = "aidevops:CompleteUserAssociation";
 	/** [Write] aidevops:CreateAccessProfile */
 	static readonly CreateAccessProfile = "aidevops:CreateAccessProfile";
 	/** [Write] aidevops:CreateAccessToken */
@@ -66,6 +68,8 @@ export class AidevopsActions {
 	static readonly DeletePrivateConnection = "aidevops:DeletePrivateConnection";
 	/** [Write] aidevops:DeleteTrigger */
 	static readonly DeleteTrigger = "aidevops:DeleteTrigger";
+	/** [Write] aidevops:DeleteUserAssociation */
+	static readonly DeleteUserAssociation = "aidevops:DeleteUserAssociation";
 	/** [Write] aidevops:DeregisterService */
 	static readonly DeregisterService = "aidevops:DeregisterService";
 	/** [Read] aidevops:DescribePrivateConnection */
@@ -121,8 +125,15 @@ export class AidevopsActions {
 	static readonly actionGetService = "aidevops:GetService";
 	/** [Read] aidevops:GetTrigger */
 	static readonly actionGetTrigger = "aidevops:GetTrigger";
+	/** [Read] aidevops:GetUserAssociation */
+	static readonly actionGetUserAssociation = "aidevops:GetUserAssociation";
 	/** [Write] aidevops:InitiateChatForCase */
 	static readonly InitiateChatForCase = "aidevops:InitiateChatForCase";
+	/** [Write] aidevops:InitiateServiceRegistration */
+	static readonly InitiateServiceRegistration =
+		"aidevops:InitiateServiceRegistration";
+	/** [Write] aidevops:InitiateUserAssociation */
+	static readonly InitiateUserAssociation = "aidevops:InitiateUserAssociation";
 	/** [List] aidevops:ListAccessProfileAssignments */
 	static readonly ListAccessProfileAssignments =
 		"aidevops:ListAccessProfileAssignments";
@@ -184,6 +195,8 @@ export class AidevopsActions {
 	static readonly ListTagsForResource = "aidevops:ListTagsForResource";
 	/** [List] aidevops:ListTriggers */
 	static readonly ListTriggers = "aidevops:ListTriggers";
+	/** [List] aidevops:ListUserAssociations */
+	static readonly ListUserAssociations = "aidevops:ListUserAssociations";
 	/** [List] aidevops:ListWebhooks */
 	static readonly ListWebhooks = "aidevops:ListWebhooks";
 	/** [Write] aidevops:RegisterService */
@@ -238,6 +251,8 @@ export class AidevopsActions {
 	static readonly UpdateRecommendation = "aidevops:UpdateRecommendation";
 	/** [Write] aidevops:UpdateTrigger */
 	static readonly UpdateTrigger = "aidevops:UpdateTrigger";
+	/** [Write] aidevops:UpdateUserAssociation */
+	static readonly UpdateUserAssociation = "aidevops:UpdateUserAssociation";
 	/** [Write] aidevops:ValidateAwsAssociations */
 	static readonly ValidateAwsAssociations = "aidevops:ValidateAwsAssociations";
 
@@ -263,6 +278,7 @@ export class AidevopsActions {
 		AidevopsActions.actionGetRecommendation,
 		AidevopsActions.actionGetService,
 		AidevopsActions.actionGetTrigger,
+		AidevopsActions.actionGetUserAssociation,
 		AidevopsActions.ListAgentSpaceMetrics,
 		AidevopsActions.ListTagsForResource,
 		AidevopsActions.SearchAssets,
@@ -275,6 +291,7 @@ export class AidevopsActions {
 		AidevopsActions.BatchDeleteAccessProfileAssignment,
 		AidevopsActions.BatchDeleteAccessProfileEntitlement,
 		AidevopsActions.BatchPutAccessProfileEntitlement,
+		AidevopsActions.CompleteUserAssociation,
 		AidevopsActions.CreateAccessProfile,
 		AidevopsActions.CreateAccessToken,
 		AidevopsActions.CreateAgentSpace,
@@ -293,6 +310,7 @@ export class AidevopsActions {
 		AidevopsActions.DeleteKnowledgeItem,
 		AidevopsActions.DeletePrivateConnection,
 		AidevopsActions.DeleteTrigger,
+		AidevopsActions.DeleteUserAssociation,
 		AidevopsActions.DeregisterService,
 		AidevopsActions.DescribeSupportLevel,
 		AidevopsActions.DisableOperatorApp,
@@ -301,6 +319,8 @@ export class AidevopsActions {
 		AidevopsActions.EnableOperatorApp,
 		AidevopsActions.EndChatForCase,
 		AidevopsActions.InitiateChatForCase,
+		AidevopsActions.InitiateServiceRegistration,
+		AidevopsActions.InitiateUserAssociation,
 		AidevopsActions.RegisterService,
 		AidevopsActions.RevokeAccessToken,
 		AidevopsActions.RotateAccessToken,
@@ -321,6 +341,7 @@ export class AidevopsActions {
 		AidevopsActions.UpdatePrivateConnectionCertificate,
 		AidevopsActions.UpdateRecommendation,
 		AidevopsActions.UpdateTrigger,
+		AidevopsActions.UpdateUserAssociation,
 		AidevopsActions.ValidateAwsAssociations,
 	];
 	/** All list-level actions. */
@@ -351,6 +372,7 @@ export class AidevopsActions {
 		AidevopsActions.ListRecommendations,
 		AidevopsActions.ListServices,
 		AidevopsActions.ListTriggers,
+		AidevopsActions.ListUserAssociations,
 		AidevopsActions.ListWebhooks,
 	];
 	/** All permission-management-level actions. */

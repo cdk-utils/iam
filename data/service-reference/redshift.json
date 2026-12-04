@@ -2647,6 +2647,7 @@
       "Name": "ModifyAccountAttributes",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": true,
           "IsTaggingOnly": false,
@@ -5423,6 +5424,12 @@
     },
     {
       "Name": "ModifyAccountAttributes",
+      "AuthorizedActions": [
+        {
+          "Name": "ModifyAccountAttributes",
+          "Service": "redshift"
+        }
+      ],
       "SDK": [
         {
           "Name": "redshift",

@@ -3448,6 +3448,10 @@
         {
           "Name": "CreateAgentEnforcedPolicy",
           "Service": "workspaces"
+        },
+        {
+          "Name": "CreateTags",
+          "Service": "workspaces"
         }
       ],
       "SDK": [
@@ -3464,6 +3468,10 @@
         {
           "Name": "CreateAgenticContext",
           "Service": "workspaces"
+        },
+        {
+          "Name": "CreateTags",
+          "Service": "workspaces"
         }
       ],
       "SDK": [
@@ -3479,6 +3487,10 @@
       "AuthorizedActions": [
         {
           "Name": "CreateAgenticPersonaConfiguration",
+          "Service": "workspaces"
+        },
+        {
+          "Name": "CreateTags",
           "Service": "workspaces"
         }
       ],
@@ -3629,6 +3641,10 @@
     {
       "Name": "CreateWorkspaceEnforcedPolicy",
       "AuthorizedActions": [
+        {
+          "Name": "CreateTags",
+          "Service": "workspaces"
+        },
         {
           "Name": "CreateWorkspaceEnforcedPolicy",
           "Service": "workspaces"

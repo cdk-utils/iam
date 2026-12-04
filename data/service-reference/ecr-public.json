@@ -236,6 +236,7 @@
       "Name": "DescribeEntitledImageTags",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1159,6 +1160,12 @@
     },
     {
       "Name": "DescribeEntitledImageTags",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeEntitledImageTags",
+          "Service": "ecr-public"
+        }
+      ],
       "SDK": [
         {
           "Name": "ecr-public",

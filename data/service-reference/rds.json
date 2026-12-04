@@ -3,6 +3,30 @@
   "ServiceName": "RDS",
   "Actions": [
     {
+      "Name": "AddDBClusterToDBClusterGroup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        },
+        {
+          "Name": "cluster-group"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AddRoleToDBCluster",
       "Annotations": {
         "Properties": {
@@ -66,6 +90,22 @@
       }
     },
     {
+      "Name": "AddTagsToDataGroup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AddTagsToResource",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -87,6 +127,9 @@
           "Name": "auto-backup"
         },
         {
+          "Name": "branch"
+        },
+        {
           "Name": "cev"
         },
         {
@@ -99,10 +142,22 @@
           "Name": "cluster-endpoint"
         },
         {
+          "Name": "cluster-group"
+        },
+        {
+          "Name": "cluster-group-auto-backup"
+        },
+        {
+          "Name": "cluster-group-snapshot"
+        },
+        {
           "Name": "cluster-pg"
         },
         {
           "Name": "cluster-snapshot"
+        },
+        {
+          "Name": "data-group"
         },
         {
           "Name": "db"
@@ -471,6 +526,35 @@
       }
     },
     {
+      "Name": "CreateBranch",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "rds:req-tag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "branch"
+        },
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateCustomDBEngineVersion",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -598,6 +682,84 @@
       ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateDBClusterGroup",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "rds:BackupRetentionPeriod",
+        "rds:DeletionProtection",
+        "rds:req-tag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateDBClusterGroupAutomatedBackup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group-auto-backup"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateDBClusterGroupSnapshot",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "rds:req-tag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group"
+        },
+        {
+          "Name": "cluster-group-snapshot"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
       }
     },
@@ -932,6 +1094,32 @@
       }
     },
     {
+      "Name": "CreateDataGroup",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "rds:req-tag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateEventSubscription",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -1126,6 +1314,30 @@
       }
     },
     {
+      "Name": "DeleteBranch",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "branch"
+        },
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteCustomDBEngineVersion",
       "Annotations": {
         "Properties": {
@@ -1209,6 +1421,69 @@
       ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteDBClusterGroup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteDBClusterGroupAutomatedBackup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group-auto-backup"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteDBClusterGroupSnapshot",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group-snapshot"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
       }
     },
@@ -1444,6 +1719,27 @@
       }
     },
     {
+      "Name": "DeleteDataGroup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteEventSubscription",
       "Annotations": {
         "Properties": {
@@ -1619,6 +1915,30 @@
       }
     },
     {
+      "Name": "DescribeBranches",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "branch"
+        },
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DescribeCertificates",
       "Annotations": {
         "Properties": {
@@ -1725,6 +2045,93 @@
       }
     },
     {
+      "Name": "DescribeDBClusterGroupAutomatedBackupMembers",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group-auto-backup"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeDBClusterGroupAutomatedBackups",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group-auto-backup"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeDBClusterGroupSnapshots",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group"
+        },
+        {
+          "Name": "cluster-group-snapshot"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeDBClusterGroups",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DescribeDBClusterParameterGroups",
       "Annotations": {
         "Properties": {
@@ -1785,6 +2192,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DescribeDBClusterSnapshotDataGroups",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-snapshot"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2211,6 +2639,51 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DescribeDataGroupRestoreWindows",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        },
+        {
+          "Name": "cluster-auto-backup"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeDataGroups",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2821,6 +3294,9 @@
           "Name": "auto-backup"
         },
         {
+          "Name": "branch"
+        },
+        {
           "Name": "cev"
         },
         {
@@ -2833,10 +3309,22 @@
           "Name": "cluster-endpoint"
         },
         {
+          "Name": "cluster-group"
+        },
+        {
+          "Name": "cluster-group-auto-backup"
+        },
+        {
+          "Name": "cluster-group-snapshot"
+        },
+        {
           "Name": "cluster-pg"
         },
         {
           "Name": "cluster-snapshot"
+        },
+        {
+          "Name": "data-group"
         },
         {
           "Name": "db"
@@ -3053,6 +3541,32 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "ModifyDBClusterGroup",
+      "ActionConditionKeys": [
+        "rds:BackupRetentionPeriod",
+        "rds:DeletionProtection",
+        "rds:EngineVersion"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -3324,6 +3838,27 @@
       }
     },
     {
+      "Name": "ModifyDataGroup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ModifyEventSubscription",
       "Annotations": {
         "Properties": {
@@ -3448,6 +3983,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "MoveDataGroup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -3606,6 +4162,30 @@
       }
     },
     {
+      "Name": "RemoveDBClusterFromDBClusterGroup",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster"
+        },
+        {
+          "Name": "cluster-group"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "RemoveFromGlobalCluster",
       "Annotations": {
         "Properties": {
@@ -3693,6 +4273,21 @@
       }
     },
     {
+      "Name": "RemoveTagsFromDataGroup",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "RemoveTagsFromResource",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -3713,6 +4308,9 @@
           "Name": "auto-backup"
         },
         {
+          "Name": "branch"
+        },
+        {
           "Name": "cev"
         },
         {
@@ -3725,10 +4323,22 @@
           "Name": "cluster-endpoint"
         },
         {
+          "Name": "cluster-group"
+        },
+        {
+          "Name": "cluster-group-auto-backup"
+        },
+        {
+          "Name": "cluster-group-snapshot"
+        },
+        {
           "Name": "cluster-pg"
         },
         {
           "Name": "cluster-snapshot"
+        },
+        {
+          "Name": "data-group"
         },
         {
           "Name": "db"
@@ -3897,6 +4507,9 @@
           "Name": "cluster"
         },
         {
+          "Name": "cluster-group-snapshot"
+        },
+        {
           "Name": "cluster-pg"
         },
         {
@@ -3915,6 +4528,65 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "RestoreDBClusterGroupFromSnapshot",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "rds:DeletionProtection",
+        "rds:req-tag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group"
+        },
+        {
+          "Name": "cluster-group-snapshot"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "RestoreDBClusterGroupToPointInTime",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "rds:DeletionProtection",
+        "rds:req-tag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "cluster-group"
+        },
+        {
+          "Name": "cluster-group-auto-backup"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -3943,6 +4615,9 @@
         },
         {
           "Name": "cluster-auto-backup"
+        },
+        {
+          "Name": "cluster-group-auto-backup"
         },
         {
           "Name": "cluster-pg"
@@ -4091,6 +4766,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "ResyncIntegration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "integration"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -4419,6 +5115,12 @@
       ]
     },
     {
+      "Name": "rds:BackupRetentionPeriod",
+      "Types": [
+        "Numeric"
+      ]
+    },
+    {
       "Name": "rds:BackupTarget",
       "Types": [
         "String"
@@ -4449,7 +5151,19 @@
       ]
     },
     {
+      "Name": "rds:DeletionProtection",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
       "Name": "rds:EndpointType",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "rds:EngineVersion",
       "Types": [
         "String"
       ]
@@ -4588,6 +5302,22 @@
     }
   ],
   "Operations": [
+    {
+      "Name": "AddDBClusterToDBClusterGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "AddDBClusterToDBClusterGroup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "add_db_cluster_to_db_cluster_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
     {
       "Name": "AddRoleToDBCluster",
       "AuthorizedActions": [
@@ -4965,6 +5695,26 @@
       ]
     },
     {
+      "Name": "CreateBranch",
+      "AuthorizedActions": [
+        {
+          "Name": "AddTagsToResource",
+          "Service": "rds"
+        },
+        {
+          "Name": "CreateBranch",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "create_branch",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateCustomDBEngineVersion",
       "AuthorizedActions": [
         {
@@ -5081,6 +5831,50 @@
         {
           "Name": "rds",
           "Method": "create_db_cluster_endpoint",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateDBClusterGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "AddTagsToResource",
+          "Service": "rds"
+        },
+        {
+          "Name": "CreateDBClusterGroup",
+          "Service": "rds"
+        },
+        {
+          "Name": "CreateDBClusterGroupAutomatedBackup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "create_db_cluster_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateDBClusterGroupSnapshot",
+      "AuthorizedActions": [
+        {
+          "Name": "AddTagsToResource",
+          "Service": "rds"
+        },
+        {
+          "Name": "CreateDBClusterGroupSnapshot",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "create_db_cluster_group_snapshot",
           "Package": "Boto3"
         }
       ]
@@ -5388,6 +6182,30 @@
       ]
     },
     {
+      "Name": "CreateDataGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "AddTagsToDataGroup",
+          "Service": "rds"
+        },
+        {
+          "Name": "AddTagsToResource",
+          "Service": "rds"
+        },
+        {
+          "Name": "CreateDataGroup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "create_data_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateEventSubscription",
       "AuthorizedActions": [
         {
@@ -5552,6 +6370,22 @@
       ]
     },
     {
+      "Name": "DeleteBranch",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteBranch",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "delete_branch",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteCustomDBEngineVersion",
       "AuthorizedActions": [
         {
@@ -5638,6 +6472,58 @@
         {
           "Name": "rds",
           "Method": "delete_db_cluster_endpoint",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteDBClusterGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteDBClusterGroup",
+          "Service": "rds"
+        },
+        {
+          "Name": "DeleteDBClusterGroupAutomatedBackup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "delete_db_cluster_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteDBClusterGroupAutomatedBackup",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteDBClusterGroupAutomatedBackup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "delete_db_cluster_group_automated_backup",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteDBClusterGroupSnapshot",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteDBClusterGroupSnapshot",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "delete_db_cluster_group_snapshot",
           "Package": "Boto3"
         }
       ]
@@ -5876,6 +6762,22 @@
       ]
     },
     {
+      "Name": "DeleteDataGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteDataGroup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "delete_data_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteEventSubscription",
       "AuthorizedActions": [
         {
@@ -6032,6 +6934,22 @@
       ]
     },
     {
+      "Name": "DescribeBranches",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeBranches",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "describe_branches",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DescribeCertificates",
       "AuthorizedActions": [
         {
@@ -6122,6 +7040,70 @@
       ]
     },
     {
+      "Name": "DescribeDBClusterGroupAutomatedBackupMembers",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeDBClusterGroupAutomatedBackupMembers",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "describe_db_cluster_group_automated_backup_members",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeDBClusterGroupAutomatedBackups",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeDBClusterGroupAutomatedBackups",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "describe_db_cluster_group_automated_backups",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeDBClusterGroupSnapshots",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeDBClusterGroupSnapshots",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "describe_db_cluster_group_snapshots",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeDBClusterGroups",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeDBClusterGroups",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "describe_db_cluster_groups",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DescribeDBClusterParameterGroups",
       "AuthorizedActions": [
         {
@@ -6195,6 +7177,22 @@
         {
           "Name": "rds",
           "Method": "describe_db_cluster_snapshot_attributes",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeDBClusterSnapshotDataGroups",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeDBClusterSnapshotDataGroups",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "describe_db_cluster_snapshot_data_groups",
           "Package": "Boto3"
         }
       ]
@@ -6575,6 +7573,38 @@
         {
           "Name": "rds",
           "Method": "describe_db_subnet_groups",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeDataGroupRestoreWindows",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeDataGroupRestoreWindows",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "describe_data_group_restore_windows",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeDataGroups",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeDataGroups",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "describe_data_groups",
           "Package": "Boto3"
         }
       ]
@@ -7227,6 +8257,22 @@
       ]
     },
     {
+      "Name": "ModifyDBClusterGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "ModifyDBClusterGroup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "modify_db_cluster_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ModifyDBClusterParameterGroup",
       "AuthorizedActions": [
         {
@@ -7491,6 +8537,22 @@
       ]
     },
     {
+      "Name": "ModifyDataGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "ModifyDataGroup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "modify_data_group",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ModifyEventSubscription",
       "AuthorizedActions": [
         {
@@ -7595,6 +8657,22 @@
         {
           "Name": "rds",
           "Method": "modify_tenant_database",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "MoveDataGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "MoveDataGroup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "move_data_group",
           "Package": "Boto3"
         }
       ]
@@ -7734,6 +8812,22 @@
         {
           "Name": "rds",
           "Method": "register_db_proxy_targets",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RemoveDBClusterFromDBClusterGroup",
+      "AuthorizedActions": [
+        {
+          "Name": "RemoveDBClusterFromDBClusterGroup",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "remove_db_cluster_from_db_cluster_group",
           "Package": "Boto3"
         }
       ]
@@ -8011,6 +9105,44 @@
       ]
     },
     {
+      "Name": "RestoreDBClusterGroupFromSnapshot",
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "restore_db_cluster_group_from_snapshot",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RestoreDBClusterGroupToPointInTime",
+      "AuthorizedActions": [
+        {
+          "Name": "AddTagsToResource",
+          "Service": "rds"
+        },
+        {
+          "Name": "CreateDBClusterGroupAutomatedBackup",
+          "Service": "rds"
+        },
+        {
+          "Name": "RestoreDBClusterGroupToPointInTime",
+          "Service": "rds"
+        },
+        {
+          "Name": "RestoreDBClusterToPointInTime",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "restore_db_cluster_group_to_point_in_time",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "RestoreDBClusterToPointInTime",
       "AuthorizedActions": [
         {
@@ -8162,6 +9294,22 @@
         {
           "Name": "rds",
           "Method": "restore_db_instance_to_point_in_time",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ResyncIntegration",
+      "AuthorizedActions": [
+        {
+          "Name": "ResyncIntegration",
+          "Service": "rds"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "rds",
+          "Method": "resync_integration",
           "Package": "Boto3"
         }
       ]
@@ -8457,6 +9605,15 @@
       ]
     },
     {
+      "Name": "branch",
+      "ARNFormats": [
+        "arn:${Partition}:rds:${Region}:${Account}:branch:${DbClusterResourceId}/${BranchResourceId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
       "Name": "cev",
       "ARNFormats": [
         "arn:${Partition}:rds:${Region}:${Account}:cev:${Engine}/${EngineVersion}/${CustomDbEngineVersionId}"
@@ -8494,6 +9651,33 @@
       ]
     },
     {
+      "Name": "cluster-group",
+      "ARNFormats": [
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-group:${DbClusterGroupResourceId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "cluster-group-auto-backup",
+      "ARNFormats": [
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-group-auto-backup:${DbClusterGroupAutomatedBackupId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "cluster-group-snapshot",
+      "ARNFormats": [
+        "arn:${Partition}:rds:${Region}:${Account}:cluster-group-snapshot:${DbClusterGroupSnapshotResourceId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
       "Name": "cluster-pg",
       "ARNFormats": [
         "arn:${Partition}:rds:${Region}:${Account}:cluster-pg:${ClusterParameterGroupName}"
@@ -8511,6 +9695,12 @@
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}",
         "rds:cluster-snapshot-tag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "data-group",
+      "ARNFormats": [
+        "arn:${Partition}:rds:${Region}:${Account}:data-group:${DataGroupId}"
       ]
     },
     {

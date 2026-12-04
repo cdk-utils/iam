@@ -2199,7 +2199,9 @@ export class CloudWatchOperations {
 	/** IAM actions required for the AssociateDatasetKmsKey API call. */
 	static readonly AssociateDatasetKmsKey: string[] = [];
 	/** IAM actions required for the BatchGetOmniSloReport API call. */
-	static readonly BatchGetOmniSloReport: string[] = [];
+	static readonly BatchGetOmniSloReport: string[] = [
+		"cloudwatch:BatchGetOmniSloReport",
+	];
 	/** IAM actions required for the CompleteExperimentRun API call. */
 	static readonly CompleteExperimentRun: string[] = [
 		"cloudwatch:CompleteExperimentRun",
@@ -2242,6 +2244,7 @@ export class CloudWatchOperations {
 	static readonly CreateIntegration: string[] = [
 		"cloudwatch:CreateIntegration",
 		"iam:PassRole",
+		"cloudwatch:PutRecords",
 		"cloudwatch:TagResource",
 	];
 	/** IAM actions required for the CreateLookup API call. */

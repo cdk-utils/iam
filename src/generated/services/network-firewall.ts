@@ -1486,6 +1486,7 @@ export class NetworkFirewallOperations {
 	static readonly UpdateProxySettings: string[] = [];
 	/** IAM actions required for the UpdateRuleGroup API call. */
 	static readonly UpdateRuleGroup: string[] = [
+		"network-firewall:ListContainerAssociations",
 		"network-firewall:UpdateRuleGroup",
 	];
 	/** IAM actions required for the UpdateSubnetChangeProtection API call. */
