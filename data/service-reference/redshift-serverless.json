@@ -120,6 +120,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -353,6 +354,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1667,6 +1669,12 @@
     },
     {
       "Name": "CreateRoleAssociation",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateRoleAssociation",
+          "Service": "redshift-serverless"
+        }
+      ],
       "SDK": [
         {
           "Name": "redshift-serverless",
@@ -1842,6 +1850,12 @@
     },
     {
       "Name": "DeleteRoleAssociation",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteRoleAssociation",
+          "Service": "redshift-serverless"
+        }
+      ],
       "SDK": [
         {
           "Name": "redshift-serverless",

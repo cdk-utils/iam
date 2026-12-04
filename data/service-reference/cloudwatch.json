@@ -27,6 +27,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3359,6 +3360,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4346,6 +4348,12 @@
     },
     {
       "Name": "BatchGetOmniSloReport",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetOmniSloReport",
+          "Service": "cloudwatch"
+        }
+      ],
       "SDK": [
         {
           "Name": "cloudwatchomni",
@@ -4533,6 +4541,10 @@
             ]
           },
           "Service": "iam"
+        },
+        {
+          "Name": "PutRecords",
+          "Service": "cloudwatch"
         },
         {
           "Name": "TagResource",

@@ -1296,6 +1296,10 @@ export class NetworkManagerOperations {
 	];
 	/** IAM actions required for the AssociateLink API call. */
 	static readonly AssociateLink: string[] = ["networkmanager:AssociateLink"];
+	/** IAM actions required for the AssociateNetworkScopePrincipal API call. */
+	static readonly AssociateNetworkScopePrincipal: string[] = [
+		"networkmanager:AssociateNetworkScopePrincipal",
+	];
 	/** IAM actions required for the AssociateTransitGatewayConnectPeer API call. */
 	static readonly AssociateTransitGatewayConnectPeer: string[] = [
 		"networkmanager:AssociateTransitGatewayConnectPeer",
@@ -1353,6 +1357,11 @@ export class NetworkManagerOperations {
 		"networkmanager:CreateLink",
 		"networkmanager:TagResource",
 	];
+	/** IAM actions required for the CreateNetworkScope API call. */
+	static readonly CreateNetworkScope: string[] = [
+		"networkmanager:CreateNetworkScope",
+		"networkmanager:TagResource",
+	];
 	/** IAM actions required for the CreateSite API call. */
 	static readonly CreateSite: string[] = [
 		"networkmanager:CreateSite",
@@ -1371,9 +1380,7 @@ export class NetworkManagerOperations {
 		"networkmanager:TagResource",
 	];
 	/** IAM actions required for the CreateSseConnectAttachment API call. */
-	static readonly CreateSseConnectAttachment: string[] = [
-		"networkmanager:CreateSseConnectAttachment",
-	];
+	static readonly CreateSseConnectAttachment: string[] = [];
 	/** IAM actions required for the CreateSseConnectTransitGatewayAttachment API call. */
 	static readonly CreateSseConnectTransitGatewayAttachment: string[] = [
 		"networkmanager:CreateSseConnectTransitGatewayAttachment",
@@ -1433,6 +1440,10 @@ export class NetworkManagerOperations {
 	];
 	/** IAM actions required for the DeleteLink API call. */
 	static readonly DeleteLink: string[] = ["networkmanager:DeleteLink"];
+	/** IAM actions required for the DeleteNetworkScope API call. */
+	static readonly DeleteNetworkScope: string[] = [
+		"networkmanager:DeleteNetworkScope",
+	];
 	/** IAM actions required for the DeletePeering API call. */
 	static readonly DeletePeering: string[] = ["networkmanager:DeletePeering"];
 	/** IAM actions required for the DeleteResourcePolicy API call. */
@@ -1472,6 +1483,10 @@ export class NetworkManagerOperations {
 	/** IAM actions required for the DisassociateLink API call. */
 	static readonly DisassociateLink: string[] = [
 		"networkmanager:DisassociateLink",
+	];
+	/** IAM actions required for the DisassociateNetworkScopePrincipal API call. */
+	static readonly DisassociateNetworkScopePrincipal: string[] = [
+		"networkmanager:DisassociateNetworkScopePrincipal",
 	];
 	/** IAM actions required for the DisassociateTransitGatewayConnectPeer API call. */
 	static readonly DisassociateTransitGatewayConnectPeer: string[] = [
@@ -1556,6 +1571,10 @@ export class NetworkManagerOperations {
 	/** IAM actions required for the GetNetworkRoutes API call. */
 	static readonly opGetNetworkRoutes: string[] = [
 		"networkmanager:GetNetworkRoutes",
+	];
+	/** IAM actions required for the GetNetworkScope API call. */
+	static readonly opGetNetworkScope: string[] = [
+		"networkmanager:GetNetworkScope",
 	];
 	/** IAM actions required for the GetNetworkTelemetry API call. */
 	static readonly opGetNetworkTelemetry: string[] = [
@@ -1643,6 +1662,10 @@ export class NetworkManagerOperations {
 	];
 	/** IAM actions required for the ListContexts API call. */
 	static readonly ListContexts: string[] = ["networkmanager:ListContexts"];
+	/** IAM actions required for the ListCoreNetworkDryRunRoutes API call. */
+	static readonly ListCoreNetworkDryRunRoutes: string[] = [
+		"networkmanager:ListCoreNetworkDryRunRoutes",
+	];
 	/** IAM actions required for the ListCoreNetworkPolicyVersions API call. */
 	static readonly ListCoreNetworkPolicyVersions: string[] = [
 		"networkmanager:ListCoreNetworkPolicyVersions",
@@ -1658,6 +1681,14 @@ export class NetworkManagerOperations {
 	/** IAM actions required for the ListCoreNetworks API call. */
 	static readonly ListCoreNetworks: string[] = [
 		"networkmanager:ListCoreNetworks",
+	];
+	/** IAM actions required for the ListNetworkScopePrincipals API call. */
+	static readonly ListNetworkScopePrincipals: string[] = [
+		"networkmanager:ListNetworkScopePrincipals",
+	];
+	/** IAM actions required for the ListNetworkScopes API call. */
+	static readonly ListNetworkScopes: string[] = [
+		"networkmanager:ListNetworkScopes",
 	];
 	/** IAM actions required for the ListOrganizationServiceAccessStatus API call. */
 	static readonly ListOrganizationServiceAccessStatus: string[] = [
@@ -1709,6 +1740,10 @@ export class NetworkManagerOperations {
 	static readonly RestoreCoreNetworkPolicyVersion: string[] = [
 		"networkmanager:RestoreCoreNetworkPolicyVersion",
 	];
+	/** IAM actions required for the StartCoreNetworkPolicyDryRun API call. */
+	static readonly StartCoreNetworkPolicyDryRun: string[] = [
+		"networkmanager:StartCoreNetworkPolicyDryRun",
+	];
 	/** IAM actions required for the StartOrganizationServiceAccessUpdate API call. */
 	static readonly StartOrganizationServiceAccessUpdate: string[] = [
 		"networkmanager:StartOrganizationServiceAccessUpdate",
@@ -1752,6 +1787,10 @@ export class NetworkManagerOperations {
 	/** IAM actions required for the UpdateNetworkResourceMetadata API call. */
 	static readonly UpdateNetworkResourceMetadata: string[] = [
 		"networkmanager:UpdateNetworkResourceMetadata",
+	];
+	/** IAM actions required for the UpdateNetworkScope API call. */
+	static readonly UpdateNetworkScope: string[] = [
+		"networkmanager:UpdateNetworkScope",
 	];
 	/** IAM actions required for the UpdateSite API call. */
 	static readonly UpdateSite: string[] = ["networkmanager:UpdateSite"];

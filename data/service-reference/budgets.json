@@ -632,6 +632,12 @@
     },
     {
       "Name": "DescribeBudgetSpend",
+      "AuthorizedActions": [
+        {
+          "Name": "ViewBilling",
+          "Service": "aws-portal"
+        }
+      ],
       "SDK": [
         {
           "Name": "budgets",
@@ -642,6 +648,16 @@
     },
     {
       "Name": "DescribeBudgetSpendForPrincipal",
+      "AuthorizedActions": [
+        {
+          "Name": "ViewBilling",
+          "Service": "aws-portal"
+        },
+        {
+          "Name": "ViewBudget",
+          "Service": "budgets"
+        }
+      ],
       "SDK": [
         {
           "Name": "budgets",

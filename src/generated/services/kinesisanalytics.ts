@@ -337,10 +337,7 @@ export class KinesisanalyticsOperations {
 		"iam:PassRole",
 	];
 	/** IAM actions required for the AddApplicationReferenceDataSource API call. */
-	static readonly AddApplicationReferenceDataSource: string[] = [
-		"kinesisanalytics:AddApplicationReferenceDataSource",
-		"iam:PassRole",
-	];
+	static readonly AddApplicationReferenceDataSource: string[] = [];
 	/** IAM actions required for the AddApplicationVpcConfiguration API call. */
 	static readonly AddApplicationVpcConfiguration: string[] = [
 		"kinesisanalytics:AddApplicationVpcConfiguration",

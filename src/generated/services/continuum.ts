@@ -809,10 +809,12 @@ export class ContinuumOperations {
 	/** IAM actions required for the CreateSupplyChainPolicy API call. */
 	static readonly CreateSupplyChainPolicy: string[] = [
 		"continuum:CreateSupplyChainPolicy",
+		"continuum:TagResource",
 	];
 	/** IAM actions required for the CreateSupplyChainPolicyException API call. */
 	static readonly CreateSupplyChainPolicyException: string[] = [
 		"continuum:CreateSupplyChainPolicyException",
+		"continuum:TagResource",
 	];
 	/** IAM actions required for the DeleteCollector API call. */
 	static readonly DeleteCollector: string[] = ["continuum:DeleteCollector"];

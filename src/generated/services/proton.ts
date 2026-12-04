@@ -1489,7 +1489,6 @@ export class ProtonOperations {
 	static readonly CreateRepository: string[] = [
 		"proton:CreateRepository",
 		"codestar-connections:PassConnection",
-		"proton:TagResource",
 	];
 	/** IAM actions required for the CreateService API call. */
 	static readonly CreateService: string[] = [
@@ -1766,9 +1765,7 @@ export class ProtonOperations {
 		"proton:UpdateServiceTemplateVersion",
 	];
 	/** IAM actions required for the UpdateTemplateSyncConfig API call. */
-	static readonly UpdateTemplateSyncConfig: string[] = [
-		"proton:UpdateTemplateSyncConfig",
-	];
+	static readonly UpdateTemplateSyncConfig: string[] = [];
 }
 
 /**

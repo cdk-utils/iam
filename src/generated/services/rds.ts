@@ -12,6 +12,9 @@ export class RDSActions {
 	/** The IAM service prefix. */
 	static readonly SERVICE_PREFIX = "rds";
 
+	/** [Write] rds:AddDBClusterToDBClusterGroup */
+	static readonly AddDBClusterToDBClusterGroup =
+		"rds:AddDBClusterToDBClusterGroup";
 	/** [Write] rds:AddRoleToDBCluster */
 	static readonly AddRoleToDBCluster = "rds:AddRoleToDBCluster";
 	/** [Write] rds:AddRoleToDBInstance */
@@ -19,6 +22,8 @@ export class RDSActions {
 	/** [Write] rds:AddSourceIdentifierToSubscription */
 	static readonly AddSourceIdentifierToSubscription =
 		"rds:AddSourceIdentifierToSubscription";
+	/** [Tagging] rds:AddTagsToDataGroup */
+	static readonly AddTagsToDataGroup = "rds:AddTagsToDataGroup";
 	/** [Tagging] rds:AddTagsToResource */
 	static readonly AddTagsToResource = "rds:AddTagsToResource";
 	/** [Write] rds:ApplyPendingMaintenanceAction */
@@ -49,6 +54,8 @@ export class RDSActions {
 	static readonly CopyOptionGroup = "rds:CopyOptionGroup";
 	/** [Write] rds:CreateBlueGreenDeployment */
 	static readonly CreateBlueGreenDeployment = "rds:CreateBlueGreenDeployment";
+	/** [Write] rds:CreateBranch */
+	static readonly CreateBranch = "rds:CreateBranch";
 	/** [Write] rds:CreateCustomDBEngineVersion */
 	static readonly CreateCustomDBEngineVersion =
 		"rds:CreateCustomDBEngineVersion";
@@ -59,6 +66,14 @@ export class RDSActions {
 	static readonly CreateDBCluster = "rds:CreateDBCluster";
 	/** [Write] rds:CreateDBClusterEndpoint */
 	static readonly CreateDBClusterEndpoint = "rds:CreateDBClusterEndpoint";
+	/** [Write] rds:CreateDBClusterGroup */
+	static readonly CreateDBClusterGroup = "rds:CreateDBClusterGroup";
+	/** [Write] rds:CreateDBClusterGroupAutomatedBackup */
+	static readonly CreateDBClusterGroupAutomatedBackup =
+		"rds:CreateDBClusterGroupAutomatedBackup";
+	/** [Write] rds:CreateDBClusterGroupSnapshot */
+	static readonly CreateDBClusterGroupSnapshot =
+		"rds:CreateDBClusterGroupSnapshot";
 	/** [Write] rds:CreateDBClusterParameterGroup */
 	static readonly CreateDBClusterParameterGroup =
 		"rds:CreateDBClusterParameterGroup";
@@ -83,6 +98,8 @@ export class RDSActions {
 	static readonly CreateDBSnapshot = "rds:CreateDBSnapshot";
 	/** [Write] rds:CreateDBSubnetGroup */
 	static readonly CreateDBSubnetGroup = "rds:CreateDBSubnetGroup";
+	/** [Write] rds:CreateDataGroup */
+	static readonly CreateDataGroup = "rds:CreateDataGroup";
 	/** [Write] rds:CreateEventSubscription */
 	static readonly CreateEventSubscription = "rds:CreateEventSubscription";
 	/** [Write] rds:CreateGlobalCluster */
@@ -97,6 +114,8 @@ export class RDSActions {
 	static readonly CrossRegionCommunication = "rds:CrossRegionCommunication";
 	/** [Write] rds:DeleteBlueGreenDeployment */
 	static readonly DeleteBlueGreenDeployment = "rds:DeleteBlueGreenDeployment";
+	/** [Write] rds:DeleteBranch */
+	static readonly DeleteBranch = "rds:DeleteBranch";
 	/** [Write] rds:DeleteCustomDBEngineVersion */
 	static readonly DeleteCustomDBEngineVersion =
 		"rds:DeleteCustomDBEngineVersion";
@@ -107,6 +126,14 @@ export class RDSActions {
 		"rds:DeleteDBClusterAutomatedBackup";
 	/** [Write] rds:DeleteDBClusterEndpoint */
 	static readonly DeleteDBClusterEndpoint = "rds:DeleteDBClusterEndpoint";
+	/** [Write] rds:DeleteDBClusterGroup */
+	static readonly DeleteDBClusterGroup = "rds:DeleteDBClusterGroup";
+	/** [Write] rds:DeleteDBClusterGroupAutomatedBackup */
+	static readonly DeleteDBClusterGroupAutomatedBackup =
+		"rds:DeleteDBClusterGroupAutomatedBackup";
+	/** [Write] rds:DeleteDBClusterGroupSnapshot */
+	static readonly DeleteDBClusterGroupSnapshot =
+		"rds:DeleteDBClusterGroupSnapshot";
 	/** [Write] rds:DeleteDBClusterParameterGroup */
 	static readonly DeleteDBClusterParameterGroup =
 		"rds:DeleteDBClusterParameterGroup";
@@ -131,6 +158,8 @@ export class RDSActions {
 	static readonly DeleteDBSnapshot = "rds:DeleteDBSnapshot";
 	/** [Write] rds:DeleteDBSubnetGroup */
 	static readonly DeleteDBSubnetGroup = "rds:DeleteDBSubnetGroup";
+	/** [Write] rds:DeleteDataGroup */
+	static readonly DeleteDataGroup = "rds:DeleteDataGroup";
 	/** [Write] rds:DeleteEventSubscription */
 	static readonly DeleteEventSubscription = "rds:DeleteEventSubscription";
 	/** [Write] rds:DeleteGlobalCluster */
@@ -148,6 +177,8 @@ export class RDSActions {
 	/** [List] rds:DescribeBlueGreenDeployments */
 	static readonly DescribeBlueGreenDeployments =
 		"rds:DescribeBlueGreenDeployments";
+	/** [List] rds:DescribeBranches */
+	static readonly DescribeBranches = "rds:DescribeBranches";
 	/** [List] rds:DescribeCertificates */
 	static readonly DescribeCertificates = "rds:DescribeCertificates";
 	/** [List] rds:DescribeDBCapacityReservations */
@@ -161,6 +192,17 @@ export class RDSActions {
 		"rds:DescribeDBClusterBacktracks";
 	/** [List] rds:DescribeDBClusterEndpoints */
 	static readonly DescribeDBClusterEndpoints = "rds:DescribeDBClusterEndpoints";
+	/** [List] rds:DescribeDBClusterGroupAutomatedBackupMembers */
+	static readonly DescribeDBClusterGroupAutomatedBackupMembers =
+		"rds:DescribeDBClusterGroupAutomatedBackupMembers";
+	/** [List] rds:DescribeDBClusterGroupAutomatedBackups */
+	static readonly DescribeDBClusterGroupAutomatedBackups =
+		"rds:DescribeDBClusterGroupAutomatedBackups";
+	/** [List] rds:DescribeDBClusterGroupSnapshots */
+	static readonly DescribeDBClusterGroupSnapshots =
+		"rds:DescribeDBClusterGroupSnapshots";
+	/** [List] rds:DescribeDBClusterGroups */
+	static readonly DescribeDBClusterGroups = "rds:DescribeDBClusterGroups";
 	/** [List] rds:DescribeDBClusterParameterGroups */
 	static readonly DescribeDBClusterParameterGroups =
 		"rds:DescribeDBClusterParameterGroups";
@@ -170,6 +212,9 @@ export class RDSActions {
 	/** [List] rds:DescribeDBClusterSnapshotAttributes */
 	static readonly DescribeDBClusterSnapshotAttributes =
 		"rds:DescribeDBClusterSnapshotAttributes";
+	/** [List] rds:DescribeDBClusterSnapshotDataGroups */
+	static readonly DescribeDBClusterSnapshotDataGroups =
+		"rds:DescribeDBClusterSnapshotDataGroups";
 	/** [List] rds:DescribeDBClusterSnapshots */
 	static readonly DescribeDBClusterSnapshots = "rds:DescribeDBClusterSnapshots";
 	/** [List] rds:DescribeDBClusters */
@@ -215,6 +260,11 @@ export class RDSActions {
 	static readonly DescribeDBSnapshots = "rds:DescribeDBSnapshots";
 	/** [List] rds:DescribeDBSubnetGroups */
 	static readonly DescribeDBSubnetGroups = "rds:DescribeDBSubnetGroups";
+	/** [List] rds:DescribeDataGroupRestoreWindows */
+	static readonly DescribeDataGroupRestoreWindows =
+		"rds:DescribeDataGroupRestoreWindows";
+	/** [List] rds:DescribeDataGroups */
+	static readonly DescribeDataGroups = "rds:DescribeDataGroups";
 	/** [List] rds:DescribeEngineDefaultClusterParameters */
 	static readonly DescribeEngineDefaultClusterParameters =
 		"rds:DescribeEngineDefaultClusterParameters";
@@ -304,6 +354,8 @@ export class RDSActions {
 	static readonly ModifyDBCluster = "rds:ModifyDBCluster";
 	/** [Write] rds:ModifyDBClusterEndpoint */
 	static readonly ModifyDBClusterEndpoint = "rds:ModifyDBClusterEndpoint";
+	/** [Write] rds:ModifyDBClusterGroup */
+	static readonly ModifyDBClusterGroup = "rds:ModifyDBClusterGroup";
 	/** [Write] rds:ModifyDBClusterParameterGroup */
 	static readonly ModifyDBClusterParameterGroup =
 		"rds:ModifyDBClusterParameterGroup";
@@ -330,6 +382,8 @@ export class RDSActions {
 	static readonly ModifyDBSnapshotAttribute = "rds:ModifyDBSnapshotAttribute";
 	/** [Write] rds:ModifyDBSubnetGroup */
 	static readonly ModifyDBSubnetGroup = "rds:ModifyDBSubnetGroup";
+	/** [Write] rds:ModifyDataGroup */
+	static readonly ModifyDataGroup = "rds:ModifyDataGroup";
 	/** [Write] rds:ModifyEventSubscription */
 	static readonly ModifyEventSubscription = "rds:ModifyEventSubscription";
 	/** [Write] rds:ModifyGlobalCluster */
@@ -342,6 +396,8 @@ export class RDSActions {
 	static readonly ModifyRecommendation = "rds:ModifyRecommendation";
 	/** [Write] rds:ModifyTenantDatabase */
 	static readonly ModifyTenantDatabase = "rds:ModifyTenantDatabase";
+	/** [Write] rds:MoveDataGroup */
+	static readonly MoveDataGroup = "rds:MoveDataGroup";
 	/** [Write] rds:PromoteReadReplica */
 	static readonly PromoteReadReplica = "rds:PromoteReadReplica";
 	/** [Write] rds:PromoteReadReplicaDBCluster */
@@ -358,6 +414,9 @@ export class RDSActions {
 	static readonly RebootDBShardGroup = "rds:RebootDBShardGroup";
 	/** [Write] rds:RegisterDBProxyTargets */
 	static readonly RegisterDBProxyTargets = "rds:RegisterDBProxyTargets";
+	/** [Write] rds:RemoveDBClusterFromDBClusterGroup */
+	static readonly RemoveDBClusterFromDBClusterGroup =
+		"rds:RemoveDBClusterFromDBClusterGroup";
 	/** [Write] rds:RemoveFromGlobalCluster */
 	static readonly RemoveFromGlobalCluster = "rds:RemoveFromGlobalCluster";
 	/** [Write] rds:RemoveRoleFromDBCluster */
@@ -367,6 +426,8 @@ export class RDSActions {
 	/** [Write] rds:RemoveSourceIdentifierFromSubscription */
 	static readonly RemoveSourceIdentifierFromSubscription =
 		"rds:RemoveSourceIdentifierFromSubscription";
+	/** [Tagging] rds:RemoveTagsFromDataGroup */
+	static readonly RemoveTagsFromDataGroup = "rds:RemoveTagsFromDataGroup";
 	/** [Tagging] rds:RemoveTagsFromResource */
 	static readonly RemoveTagsFromResource = "rds:RemoveTagsFromResource";
 	/** [Write] rds:ResetDBClusterParameterGroup */
@@ -379,6 +440,12 @@ export class RDSActions {
 	/** [Write] rds:RestoreDBClusterFromSnapshot */
 	static readonly RestoreDBClusterFromSnapshot =
 		"rds:RestoreDBClusterFromSnapshot";
+	/** [Write] rds:RestoreDBClusterGroupFromSnapshot */
+	static readonly RestoreDBClusterGroupFromSnapshot =
+		"rds:RestoreDBClusterGroupFromSnapshot";
+	/** [Write] rds:RestoreDBClusterGroupToPointInTime */
+	static readonly RestoreDBClusterGroupToPointInTime =
+		"rds:RestoreDBClusterGroupToPointInTime";
 	/** [Write] rds:RestoreDBClusterToPointInTime */
 	static readonly RestoreDBClusterToPointInTime =
 		"rds:RestoreDBClusterToPointInTime";
@@ -390,6 +457,8 @@ export class RDSActions {
 	/** [Write] rds:RestoreDBInstanceToPointInTime */
 	static readonly RestoreDBInstanceToPointInTime =
 		"rds:RestoreDBInstanceToPointInTime";
+	/** [Write] rds:ResyncIntegration */
+	static readonly ResyncIntegration = "rds:ResyncIntegration";
 	/** [Write] rds:RevokeDBSecurityGroupIngress */
 	static readonly RevokeDBSecurityGroupIngress =
 		"rds:RevokeDBSecurityGroupIngress";
@@ -432,6 +501,7 @@ export class RDSActions {
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
+		RDSActions.AddDBClusterToDBClusterGroup,
 		RDSActions.AddRoleToDBCluster,
 		RDSActions.AddRoleToDBInstance,
 		RDSActions.AddSourceIdentifierToSubscription,
@@ -446,10 +516,14 @@ export class RDSActions {
 		RDSActions.CopyDBSnapshot,
 		RDSActions.CopyOptionGroup,
 		RDSActions.CreateBlueGreenDeployment,
+		RDSActions.CreateBranch,
 		RDSActions.CreateCustomDBEngineVersion,
 		RDSActions.CreateDBCapacityReservation,
 		RDSActions.CreateDBCluster,
 		RDSActions.CreateDBClusterEndpoint,
+		RDSActions.CreateDBClusterGroup,
+		RDSActions.CreateDBClusterGroupAutomatedBackup,
+		RDSActions.CreateDBClusterGroupSnapshot,
 		RDSActions.CreateDBClusterParameterGroup,
 		RDSActions.CreateDBClusterSnapshot,
 		RDSActions.CreateDBInstance,
@@ -461,6 +535,7 @@ export class RDSActions {
 		RDSActions.CreateDBShardGroup,
 		RDSActions.CreateDBSnapshot,
 		RDSActions.CreateDBSubnetGroup,
+		RDSActions.CreateDataGroup,
 		RDSActions.CreateEventSubscription,
 		RDSActions.CreateGlobalCluster,
 		RDSActions.CreateIntegration,
@@ -468,10 +543,14 @@ export class RDSActions {
 		RDSActions.CreateTenantDatabase,
 		RDSActions.CrossRegionCommunication,
 		RDSActions.DeleteBlueGreenDeployment,
+		RDSActions.DeleteBranch,
 		RDSActions.DeleteCustomDBEngineVersion,
 		RDSActions.DeleteDBCluster,
 		RDSActions.DeleteDBClusterAutomatedBackup,
 		RDSActions.DeleteDBClusterEndpoint,
+		RDSActions.DeleteDBClusterGroup,
+		RDSActions.DeleteDBClusterGroupAutomatedBackup,
+		RDSActions.DeleteDBClusterGroupSnapshot,
 		RDSActions.DeleteDBClusterParameterGroup,
 		RDSActions.DeleteDBClusterSnapshot,
 		RDSActions.DeleteDBInstance,
@@ -483,6 +562,7 @@ export class RDSActions {
 		RDSActions.DeleteDBShardGroup,
 		RDSActions.DeleteDBSnapshot,
 		RDSActions.DeleteDBSubnetGroup,
+		RDSActions.DeleteDataGroup,
 		RDSActions.DeleteEventSubscription,
 		RDSActions.DeleteGlobalCluster,
 		RDSActions.DeleteIntegration,
@@ -504,6 +584,7 @@ export class RDSActions {
 		RDSActions.ModifyDBCapacityReservation,
 		RDSActions.ModifyDBCluster,
 		RDSActions.ModifyDBClusterEndpoint,
+		RDSActions.ModifyDBClusterGroup,
 		RDSActions.ModifyDBClusterParameterGroup,
 		RDSActions.ModifyDBClusterSnapshotAttribute,
 		RDSActions.ModifyDBInstance,
@@ -516,12 +597,14 @@ export class RDSActions {
 		RDSActions.ModifyDBSnapshot,
 		RDSActions.ModifyDBSnapshotAttribute,
 		RDSActions.ModifyDBSubnetGroup,
+		RDSActions.ModifyDataGroup,
 		RDSActions.ModifyEventSubscription,
 		RDSActions.ModifyGlobalCluster,
 		RDSActions.ModifyIntegration,
 		RDSActions.ModifyOptionGroup,
 		RDSActions.ModifyRecommendation,
 		RDSActions.ModifyTenantDatabase,
+		RDSActions.MoveDataGroup,
 		RDSActions.PromoteReadReplica,
 		RDSActions.PromoteReadReplicaDBCluster,
 		RDSActions.PurchaseReservedDBInstancesOffering,
@@ -529,6 +612,7 @@ export class RDSActions {
 		RDSActions.RebootDBInstance,
 		RDSActions.RebootDBShardGroup,
 		RDSActions.RegisterDBProxyTargets,
+		RDSActions.RemoveDBClusterFromDBClusterGroup,
 		RDSActions.RemoveFromGlobalCluster,
 		RDSActions.RemoveRoleFromDBCluster,
 		RDSActions.RemoveRoleFromDBInstance,
@@ -537,10 +621,13 @@ export class RDSActions {
 		RDSActions.ResetDBParameterGroup,
 		RDSActions.RestoreDBClusterFromS3,
 		RDSActions.RestoreDBClusterFromSnapshot,
+		RDSActions.RestoreDBClusterGroupFromSnapshot,
+		RDSActions.RestoreDBClusterGroupToPointInTime,
 		RDSActions.RestoreDBClusterToPointInTime,
 		RDSActions.RestoreDBInstanceFromDBSnapshot,
 		RDSActions.RestoreDBInstanceFromS3,
 		RDSActions.RestoreDBInstanceToPointInTime,
+		RDSActions.ResyncIntegration,
 		RDSActions.RevokeDBSecurityGroupIngress,
 		RDSActions.StartActivityStream,
 		RDSActions.StartDBCluster,
@@ -559,14 +646,20 @@ export class RDSActions {
 	static readonly AllListActions: string[] = [
 		RDSActions.DescribeAccountAttributes,
 		RDSActions.DescribeBlueGreenDeployments,
+		RDSActions.DescribeBranches,
 		RDSActions.DescribeCertificates,
 		RDSActions.DescribeDBCapacityReservations,
 		RDSActions.DescribeDBClusterAutomatedBackups,
 		RDSActions.DescribeDBClusterBacktracks,
 		RDSActions.DescribeDBClusterEndpoints,
+		RDSActions.DescribeDBClusterGroupAutomatedBackupMembers,
+		RDSActions.DescribeDBClusterGroupAutomatedBackups,
+		RDSActions.DescribeDBClusterGroupSnapshots,
+		RDSActions.DescribeDBClusterGroups,
 		RDSActions.DescribeDBClusterParameterGroups,
 		RDSActions.DescribeDBClusterParameters,
 		RDSActions.DescribeDBClusterSnapshotAttributes,
+		RDSActions.DescribeDBClusterSnapshotDataGroups,
 		RDSActions.DescribeDBClusterSnapshots,
 		RDSActions.DescribeDBClusters,
 		RDSActions.DescribeDBEngineVersions,
@@ -587,6 +680,8 @@ export class RDSActions {
 		RDSActions.DescribeDBSnapshotTenantDatabases,
 		RDSActions.DescribeDBSnapshots,
 		RDSActions.DescribeDBSubnetGroups,
+		RDSActions.DescribeDataGroupRestoreWindows,
+		RDSActions.DescribeDataGroups,
 		RDSActions.DescribeEngineDefaultClusterParameters,
 		RDSActions.DescribeEngineDefaultParameters,
 		RDSActions.DescribeEventCategories,
@@ -611,7 +706,9 @@ export class RDSActions {
 	];
 	/** All tagging-level actions. */
 	static readonly AllTaggingActions: string[] = [
+		RDSActions.AddTagsToDataGroup,
 		RDSActions.AddTagsToResource,
+		RDSActions.RemoveTagsFromDataGroup,
 		RDSActions.RemoveTagsFromResource,
 	];
 }
@@ -642,6 +739,38 @@ export interface RDSAutoBackupArnComponents {
 	readonly account: string;
 	/** The DbInstanceAutomatedBackupId component. */
 	readonly dbInstanceAutomatedBackupId: string;
+}
+
+/**
+ * Properties for building a branch ARN.
+ */
+export interface RDSBranchArnProps {
+	/** The DbClusterResourceId component of the ARN. */
+	readonly dbClusterResourceId: string;
+	/** The BranchResourceId component of the ARN. */
+	readonly branchResourceId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a branch ARN.
+ */
+export interface RDSBranchArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DbClusterResourceId component. */
+	readonly dbClusterResourceId: string;
+	/** The BranchResourceId component. */
+	readonly branchResourceId: string;
 }
 
 /**
@@ -765,6 +894,90 @@ export interface RDSClusterEndpointArnComponents {
 }
 
 /**
+ * Properties for building a cluster-group ARN.
+ */
+export interface RDSClusterGroupArnProps {
+	/** The DbClusterGroupResourceId component of the ARN. */
+	readonly dbClusterGroupResourceId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a cluster-group ARN.
+ */
+export interface RDSClusterGroupArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DbClusterGroupResourceId component. */
+	readonly dbClusterGroupResourceId: string;
+}
+
+/**
+ * Properties for building a cluster-group-auto-backup ARN.
+ */
+export interface RDSClusterGroupAutoBackupArnProps {
+	/** The DbClusterGroupAutomatedBackupId component of the ARN. */
+	readonly dbClusterGroupAutomatedBackupId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a cluster-group-auto-backup ARN.
+ */
+export interface RDSClusterGroupAutoBackupArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DbClusterGroupAutomatedBackupId component. */
+	readonly dbClusterGroupAutomatedBackupId: string;
+}
+
+/**
+ * Properties for building a cluster-group-snapshot ARN.
+ */
+export interface RDSClusterGroupSnapshotArnProps {
+	/** The DbClusterGroupSnapshotResourceId component of the ARN. */
+	readonly dbClusterGroupSnapshotResourceId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a cluster-group-snapshot ARN.
+ */
+export interface RDSClusterGroupSnapshotArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DbClusterGroupSnapshotResourceId component. */
+	readonly dbClusterGroupSnapshotResourceId: string;
+}
+
+/**
  * Properties for building a cluster-pg ARN.
  */
 export interface RDSClusterPgArnProps {
@@ -818,6 +1031,34 @@ export interface RDSClusterSnapshotArnComponents {
 	readonly account: string;
 	/** The ClusterSnapshotName component. */
 	readonly clusterSnapshotName: string;
+}
+
+/**
+ * Properties for building a data-group ARN.
+ */
+export interface RDSDataGroupArnProps {
+	/** The DataGroupId component of the ARN. */
+	readonly dataGroupId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a data-group ARN.
+ */
+export interface RDSDataGroupArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DataGroupId component. */
+	readonly dataGroupId: string;
 }
 
 /**
@@ -1326,6 +1567,8 @@ export interface RDSTenantDatabaseArnComponents {
 
 const AutoBackupArnRegex =
 	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):auto-backup:(?<dbInstanceAutomatedBackupId>[^:/?]+)$/;
+const BranchArnRegex =
+	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):branch:(?<dbClusterResourceId>[^:/?]+)\/(?<branchResourceId>[^:/?]+)$/;
 const CevArnRegex =
 	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):cev:(?<engine>[^:/?]+)\/(?<engineVersion>[^:/?]+)\/(?<customDBEngineVersionId>[^:/?]+)$/;
 const ClusterArnRegex =
@@ -1334,10 +1577,18 @@ const ClusterAutoBackupArnRegex =
 	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):cluster-auto-backup:(?<dbClusterAutomatedBackupId>[^:/?]+)$/;
 const ClusterEndpointArnRegex =
 	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):cluster-endpoint:(?<dbClusterEndpoint>[^:/?]+)$/;
+const ClusterGroupArnRegex =
+	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):cluster-group:(?<dbClusterGroupResourceId>[^:/?]+)$/;
+const ClusterGroupAutoBackupArnRegex =
+	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):cluster-group-auto-backup:(?<dbClusterGroupAutomatedBackupId>[^:/?]+)$/;
+const ClusterGroupSnapshotArnRegex =
+	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):cluster-group-snapshot:(?<dbClusterGroupSnapshotResourceId>[^:/?]+)$/;
 const ClusterPgArnRegex =
 	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):cluster-pg:(?<clusterParameterGroupName>[^:/?]+)$/;
 const ClusterSnapshotArnRegex =
 	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):cluster-snapshot:(?<clusterSnapshotName>[^:/?]+)$/;
+const DataGroupArnRegex =
+	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):data-group:(?<dataGroupId>[^:/?]+)$/;
 const DBArnRegex =
 	/^arn:(?<partition>[^:]+):rds:(?<region>[^:]*):(?<account>[^:]*):db:(?<dbInstanceName>[^:/?]+)$/;
 const DBCapacityReservationArnRegex =
@@ -1407,6 +1658,38 @@ export class RDSResources {
 			region: match.groups.region,
 			account: match.groups.account,
 			dbInstanceAutomatedBackupId: match.groups!.dbInstanceAutomatedBackupId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the branch resource.
+	 */
+	static branch(props: RDSBranchArnProps): string {
+		return `arn:${props.partition ?? "aws"}:rds:${props.region ?? "*"}:${props.account ?? "*"}:branch:${props.dbClusterResourceId}/${props.branchResourceId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the branch resource.
+	 */
+	static isValidBranchArn(arn: string): boolean {
+		return BranchArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a branch ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseBranchArn(arn: string): RDSBranchArnComponents {
+		const match = BranchArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid branch ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			dbClusterResourceId: match.groups!.dbClusterResourceId,
+			branchResourceId: match.groups!.branchResourceId,
 		};
 	}
 
@@ -1539,6 +1822,107 @@ export class RDSResources {
 	}
 
 	/**
+	 * Builds an ARN for the cluster-group resource.
+	 */
+	static clusterGroup(props: RDSClusterGroupArnProps): string {
+		return `arn:${props.partition ?? "aws"}:rds:${props.region ?? "*"}:${props.account ?? "*"}:cluster-group:${props.dbClusterGroupResourceId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the cluster-group resource.
+	 */
+	static isValidClusterGroupArn(arn: string): boolean {
+		return ClusterGroupArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a cluster-group ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseClusterGroupArn(arn: string): RDSClusterGroupArnComponents {
+		const match = ClusterGroupArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid cluster-group ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			dbClusterGroupResourceId: match.groups!.dbClusterGroupResourceId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the cluster-group-auto-backup resource.
+	 */
+	static clusterGroupAutoBackup(
+		props: RDSClusterGroupAutoBackupArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:rds:${props.region ?? "*"}:${props.account ?? "*"}:cluster-group-auto-backup:${props.dbClusterGroupAutomatedBackupId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the cluster-group-auto-backup resource.
+	 */
+	static isValidClusterGroupAutoBackupArn(arn: string): boolean {
+		return ClusterGroupAutoBackupArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a cluster-group-auto-backup ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseClusterGroupAutoBackupArn(
+		arn: string,
+	): RDSClusterGroupAutoBackupArnComponents {
+		const match = ClusterGroupAutoBackupArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid cluster-group-auto-backup ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			dbClusterGroupAutomatedBackupId:
+				match.groups!.dbClusterGroupAutomatedBackupId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the cluster-group-snapshot resource.
+	 */
+	static clusterGroupSnapshot(props: RDSClusterGroupSnapshotArnProps): string {
+		return `arn:${props.partition ?? "aws"}:rds:${props.region ?? "*"}:${props.account ?? "*"}:cluster-group-snapshot:${props.dbClusterGroupSnapshotResourceId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the cluster-group-snapshot resource.
+	 */
+	static isValidClusterGroupSnapshotArn(arn: string): boolean {
+		return ClusterGroupSnapshotArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a cluster-group-snapshot ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseClusterGroupSnapshotArn(
+		arn: string,
+	): RDSClusterGroupSnapshotArnComponents {
+		const match = ClusterGroupSnapshotArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid cluster-group-snapshot ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			dbClusterGroupSnapshotResourceId:
+				match.groups!.dbClusterGroupSnapshotResourceId,
+		};
+	}
+
+	/**
 	 * Builds an ARN for the cluster-pg resource.
 	 */
 	static clusterPg(props: RDSClusterPgArnProps): string {
@@ -1597,6 +1981,37 @@ export class RDSResources {
 			region: match.groups.region,
 			account: match.groups.account,
 			clusterSnapshotName: match.groups!.clusterSnapshotName,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the data-group resource.
+	 */
+	static dataGroup(props: RDSDataGroupArnProps): string {
+		return `arn:${props.partition ?? "aws"}:rds:${props.region ?? "*"}:${props.account ?? "*"}:data-group:${props.dataGroupId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the data-group resource.
+	 */
+	static isValidDataGroupArn(arn: string): boolean {
+		return DataGroupArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a data-group ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseDataGroupArn(arn: string): RDSDataGroupArnComponents {
+		const match = DataGroupArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid data-group ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			dataGroupId: match.groups!.dataGroupId,
 		};
 	}
 
@@ -2173,6 +2588,10 @@ export class RDSResources {
  * API operation to required IAM actions mapping for rds.
  */
 export class RDSOperations {
+	/** IAM actions required for the AddDBClusterToDBClusterGroup API call. */
+	static readonly AddDBClusterToDBClusterGroup: string[] = [
+		"rds:AddDBClusterToDBClusterGroup",
+	];
 	/** IAM actions required for the AddRoleToDBCluster API call. */
 	static readonly AddRoleToDBCluster: string[] = [
 		"rds:AddRoleToDBCluster",
@@ -2242,6 +2661,11 @@ export class RDSOperations {
 		"rds:CreateGlobalCluster",
 		"iam:PassRole",
 	];
+	/** IAM actions required for the CreateBranch API call. */
+	static readonly CreateBranch: string[] = [
+		"rds:AddTagsToResource",
+		"rds:CreateBranch",
+	];
 	/** IAM actions required for the CreateCustomDBEngineVersion API call. */
 	static readonly CreateCustomDBEngineVersion: string[] = [
 		"rds:AddTagsToResource",
@@ -2266,6 +2690,17 @@ export class RDSOperations {
 	static readonly CreateDBClusterEndpoint: string[] = [
 		"rds:AddTagsToResource",
 		"rds:CreateDBClusterEndpoint",
+	];
+	/** IAM actions required for the CreateDBClusterGroup API call. */
+	static readonly CreateDBClusterGroup: string[] = [
+		"rds:AddTagsToResource",
+		"rds:CreateDBClusterGroup",
+		"rds:CreateDBClusterGroupAutomatedBackup",
+	];
+	/** IAM actions required for the CreateDBClusterGroupSnapshot API call. */
+	static readonly CreateDBClusterGroupSnapshot: string[] = [
+		"rds:AddTagsToResource",
+		"rds:CreateDBClusterGroupSnapshot",
 	];
 	/** IAM actions required for the CreateDBClusterParameterGroup API call. */
 	static readonly CreateDBClusterParameterGroup: string[] = [
@@ -2327,6 +2762,12 @@ export class RDSOperations {
 		"rds:AddTagsToResource",
 		"rds:CreateDBSubnetGroup",
 	];
+	/** IAM actions required for the CreateDataGroup API call. */
+	static readonly CreateDataGroup: string[] = [
+		"rds:AddTagsToDataGroup",
+		"rds:AddTagsToResource",
+		"rds:CreateDataGroup",
+	];
 	/** IAM actions required for the CreateEventSubscription API call. */
 	static readonly CreateEventSubscription: string[] = [
 		"rds:AddTagsToResource",
@@ -2363,6 +2804,8 @@ export class RDSOperations {
 		"rds:PromoteReadReplicaDBCluster",
 		"rds:RemoveFromGlobalCluster",
 	];
+	/** IAM actions required for the DeleteBranch API call. */
+	static readonly DeleteBranch: string[] = ["rds:DeleteBranch"];
 	/** IAM actions required for the DeleteCustomDBEngineVersion API call. */
 	static readonly DeleteCustomDBEngineVersion: string[] = [
 		"rds:DeleteCustomDBEngineVersion",
@@ -2381,6 +2824,19 @@ export class RDSOperations {
 	/** IAM actions required for the DeleteDBClusterEndpoint API call. */
 	static readonly DeleteDBClusterEndpoint: string[] = [
 		"rds:DeleteDBClusterEndpoint",
+	];
+	/** IAM actions required for the DeleteDBClusterGroup API call. */
+	static readonly DeleteDBClusterGroup: string[] = [
+		"rds:DeleteDBClusterGroup",
+		"rds:DeleteDBClusterGroupAutomatedBackup",
+	];
+	/** IAM actions required for the DeleteDBClusterGroupAutomatedBackup API call. */
+	static readonly DeleteDBClusterGroupAutomatedBackup: string[] = [
+		"rds:DeleteDBClusterGroupAutomatedBackup",
+	];
+	/** IAM actions required for the DeleteDBClusterGroupSnapshot API call. */
+	static readonly DeleteDBClusterGroupSnapshot: string[] = [
+		"rds:DeleteDBClusterGroupSnapshot",
 	];
 	/** IAM actions required for the DeleteDBClusterParameterGroup API call. */
 	static readonly DeleteDBClusterParameterGroup: string[] = [
@@ -2421,6 +2877,8 @@ export class RDSOperations {
 	static readonly DeleteDBSnapshot: string[] = ["rds:DeleteDBSnapshot"];
 	/** IAM actions required for the DeleteDBSubnetGroup API call. */
 	static readonly DeleteDBSubnetGroup: string[] = ["rds:DeleteDBSubnetGroup"];
+	/** IAM actions required for the DeleteDataGroup API call. */
+	static readonly DeleteDataGroup: string[] = ["rds:DeleteDataGroup"];
 	/** IAM actions required for the DeleteEventSubscription API call. */
 	static readonly DeleteEventSubscription: string[] = [
 		"rds:DeleteEventSubscription",
@@ -2449,6 +2907,8 @@ export class RDSOperations {
 	static readonly DescribeBlueGreenDeployments: string[] = [
 		"rds:DescribeBlueGreenDeployments",
 	];
+	/** IAM actions required for the DescribeBranches API call. */
+	static readonly DescribeBranches: string[] = ["rds:DescribeBranches"];
 	/** IAM actions required for the DescribeCertificates API call. */
 	static readonly DescribeCertificates: string[] = ["rds:DescribeCertificates"];
 	/** IAM actions required for the DescribeDBCapacityReservations API call. */
@@ -2467,6 +2927,22 @@ export class RDSOperations {
 	static readonly DescribeDBClusterEndpoints: string[] = [
 		"rds:DescribeDBClusterEndpoints",
 	];
+	/** IAM actions required for the DescribeDBClusterGroupAutomatedBackupMembers API call. */
+	static readonly DescribeDBClusterGroupAutomatedBackupMembers: string[] = [
+		"rds:DescribeDBClusterGroupAutomatedBackupMembers",
+	];
+	/** IAM actions required for the DescribeDBClusterGroupAutomatedBackups API call. */
+	static readonly DescribeDBClusterGroupAutomatedBackups: string[] = [
+		"rds:DescribeDBClusterGroupAutomatedBackups",
+	];
+	/** IAM actions required for the DescribeDBClusterGroupSnapshots API call. */
+	static readonly DescribeDBClusterGroupSnapshots: string[] = [
+		"rds:DescribeDBClusterGroupSnapshots",
+	];
+	/** IAM actions required for the DescribeDBClusterGroups API call. */
+	static readonly DescribeDBClusterGroups: string[] = [
+		"rds:DescribeDBClusterGroups",
+	];
 	/** IAM actions required for the DescribeDBClusterParameterGroups API call. */
 	static readonly DescribeDBClusterParameterGroups: string[] = [
 		"rds:DescribeDBClusterParameterGroups",
@@ -2478,6 +2954,10 @@ export class RDSOperations {
 	/** IAM actions required for the DescribeDBClusterSnapshotAttributes API call. */
 	static readonly DescribeDBClusterSnapshotAttributes: string[] = [
 		"rds:DescribeDBClusterSnapshotAttributes",
+	];
+	/** IAM actions required for the DescribeDBClusterSnapshotDataGroups API call. */
+	static readonly DescribeDBClusterSnapshotDataGroups: string[] = [
+		"rds:DescribeDBClusterSnapshotDataGroups",
 	];
 	/** IAM actions required for the DescribeDBClusterSnapshots API call. */
 	static readonly DescribeDBClusterSnapshots: string[] = [
@@ -2547,6 +3027,12 @@ export class RDSOperations {
 	static readonly DescribeDBSubnetGroups: string[] = [
 		"rds:DescribeDBSubnetGroups",
 	];
+	/** IAM actions required for the DescribeDataGroupRestoreWindows API call. */
+	static readonly DescribeDataGroupRestoreWindows: string[] = [
+		"rds:DescribeDataGroupRestoreWindows",
+	];
+	/** IAM actions required for the DescribeDataGroups API call. */
+	static readonly DescribeDataGroups: string[] = ["rds:DescribeDataGroups"];
 	/** IAM actions required for the DescribeEngineDefaultClusterParameters API call. */
 	static readonly DescribeEngineDefaultClusterParameters: string[] = [
 		"rds:DescribeEngineDefaultClusterParameters",
@@ -2653,6 +3139,8 @@ export class RDSOperations {
 	static readonly ModifyDBClusterEndpoint: string[] = [
 		"rds:ModifyDBClusterEndpoint",
 	];
+	/** IAM actions required for the ModifyDBClusterGroup API call. */
+	static readonly ModifyDBClusterGroup: string[] = ["rds:ModifyDBClusterGroup"];
 	/** IAM actions required for the ModifyDBClusterParameterGroup API call. */
 	static readonly ModifyDBClusterParameterGroup: string[] = [
 		"rds:ModifyDBClusterParameterGroup",
@@ -2699,6 +3187,8 @@ export class RDSOperations {
 	];
 	/** IAM actions required for the ModifyDBSubnetGroup API call. */
 	static readonly ModifyDBSubnetGroup: string[] = ["rds:ModifyDBSubnetGroup"];
+	/** IAM actions required for the ModifyDataGroup API call. */
+	static readonly ModifyDataGroup: string[] = ["rds:ModifyDataGroup"];
 	/** IAM actions required for the ModifyEventSubscription API call. */
 	static readonly ModifyEventSubscription: string[] = [
 		"rds:ModifyEventSubscription",
@@ -2714,6 +3204,8 @@ export class RDSOperations {
 	];
 	/** IAM actions required for the ModifyTenantDatabase API call. */
 	static readonly ModifyTenantDatabase: string[] = ["rds:ModifyTenantDatabase"];
+	/** IAM actions required for the MoveDataGroup API call. */
+	static readonly MoveDataGroup: string[] = ["rds:MoveDataGroup"];
 	/** IAM actions required for the PromoteReadReplica API call. */
 	static readonly PromoteReadReplica: string[] = [
 		"rds:AddTagsToResource",
@@ -2740,6 +3232,10 @@ export class RDSOperations {
 	/** IAM actions required for the RegisterDBProxyTargets API call. */
 	static readonly RegisterDBProxyTargets: string[] = [
 		"rds:RegisterDBProxyTargets",
+	];
+	/** IAM actions required for the RemoveDBClusterFromDBClusterGroup API call. */
+	static readonly RemoveDBClusterFromDBClusterGroup: string[] = [
+		"rds:RemoveDBClusterFromDBClusterGroup",
 	];
 	/** IAM actions required for the RemoveFromGlobalCluster API call. */
 	static readonly RemoveFromGlobalCluster: string[] = [
@@ -2789,6 +3285,15 @@ export class RDSOperations {
 		"iam:PassRole",
 		"rds:RestoreDBClusterFromSnapshot",
 	];
+	/** IAM actions required for the RestoreDBClusterGroupFromSnapshot API call. */
+	static readonly RestoreDBClusterGroupFromSnapshot: string[] = [];
+	/** IAM actions required for the RestoreDBClusterGroupToPointInTime API call. */
+	static readonly RestoreDBClusterGroupToPointInTime: string[] = [
+		"rds:AddTagsToResource",
+		"rds:CreateDBClusterGroupAutomatedBackup",
+		"rds:RestoreDBClusterGroupToPointInTime",
+		"rds:RestoreDBClusterToPointInTime",
+	];
 	/** IAM actions required for the RestoreDBClusterToPointInTime API call. */
 	static readonly RestoreDBClusterToPointInTime: string[] = [
 		"rds:AddRoleToDBCluster",
@@ -2820,6 +3325,8 @@ export class RDSOperations {
 		"iam:PassRole",
 		"rds:RestoreDBInstanceToPointInTime",
 	];
+	/** IAM actions required for the ResyncIntegration API call. */
+	static readonly ResyncIntegration: string[] = ["rds:ResyncIntegration"];
 	/** IAM actions required for the RevokeDBSecurityGroupIngress API call. */
 	static readonly RevokeDBSecurityGroupIngress: string[] = [
 		"rds:RevokeDBSecurityGroupIngress",
@@ -2934,6 +3441,12 @@ export class RDSConditions {
 		"rds:pg-tag/${TagKey}",
 		"rds:req-tag/${TagKey}",
 	];
+	/** Condition keys applicable to the CreateBranch action. */
+	static readonly CreateBranchConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"rds:req-tag/${TagKey}",
+	];
 	/** Condition keys applicable to the CreateCustomDBEngineVersion action. */
 	static readonly CreateCustomDBEngineVersionConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -2965,6 +3478,20 @@ export class RDSConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 		"rds:EndpointType",
+		"rds:req-tag/${TagKey}",
+	];
+	/** Condition keys applicable to the CreateDBClusterGroup action. */
+	static readonly CreateDBClusterGroupConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"rds:BackupRetentionPeriod",
+		"rds:DeletionProtection",
+		"rds:req-tag/${TagKey}",
+	];
+	/** Condition keys applicable to the CreateDBClusterGroupSnapshot action. */
+	static readonly CreateDBClusterGroupSnapshotConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
 		"rds:req-tag/${TagKey}",
 	];
 	/** Condition keys applicable to the CreateDBClusterParameterGroup action. */
@@ -3037,6 +3564,12 @@ export class RDSConditions {
 		"aws:TagKeys",
 		"rds:req-tag/${TagKey}",
 	];
+	/** Condition keys applicable to the CreateDataGroup action. */
+	static readonly CreateDataGroupConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"rds:req-tag/${TagKey}",
+	];
 	/** Condition keys applicable to the CreateEventSubscription action. */
 	static readonly CreateEventSubscriptionConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -3084,6 +3617,12 @@ export class RDSConditions {
 		"rds:Piops",
 		"rds:StorageSize",
 	];
+	/** Condition keys applicable to the ModifyDBClusterGroup action. */
+	static readonly ModifyDBClusterGroupConditionKeys: string[] = [
+		"rds:BackupRetentionPeriod",
+		"rds:DeletionProtection",
+		"rds:EngineVersion",
+	];
 	/** Condition keys applicable to the ModifyDBInstance action. */
 	static readonly ModifyDBInstanceConditionKeys: string[] = [
 		"rds:ManageMasterUserPassword",
@@ -3124,6 +3663,20 @@ export class RDSConditions {
 		"rds:Piops",
 		"rds:StorageSize",
 		"rds:VpcNetworkingEnabled",
+		"rds:req-tag/${TagKey}",
+	];
+	/** Condition keys applicable to the RestoreDBClusterGroupFromSnapshot action. */
+	static readonly RestoreDBClusterGroupFromSnapshotConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"rds:DeletionProtection",
+		"rds:req-tag/${TagKey}",
+	];
+	/** Condition keys applicable to the RestoreDBClusterGroupToPointInTime action. */
+	static readonly RestoreDBClusterGroupToPointInTimeConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"rds:DeletionProtection",
 		"rds:req-tag/${TagKey}",
 	];
 	/** Condition keys applicable to the RestoreDBClusterToPointInTime action. */
@@ -3176,6 +3729,8 @@ export class RDSConditions {
 	static readonly AWS_RESOURCE_TAG = "aws:ResourceTag/${TagKey}";
 	/** Condition key: aws:TagKeys (ArrayOfString) */
 	static readonly AWS_TAG_KEYS = "aws:TagKeys";
+	/** Condition key: rds:BackupRetentionPeriod (Numeric) */
+	static readonly BACKUP_RETENTION_PERIOD = "rds:BackupRetentionPeriod";
 	/** Condition key: rds:BackupTarget (String) */
 	static readonly BACKUP_TARGET = "rds:BackupTarget";
 	/** Condition key: rds:CopyOptionGroup (Bool) */
@@ -3186,8 +3741,12 @@ export class RDSConditions {
 	static readonly DATABASE_ENGINE = "rds:DatabaseEngine";
 	/** Condition key: rds:DatabaseName (String) */
 	static readonly DATABASE_NAME = "rds:DatabaseName";
+	/** Condition key: rds:DeletionProtection (Bool) */
+	static readonly DELETION_PROTECTION = "rds:DeletionProtection";
 	/** Condition key: rds:EndpointType (String) */
 	static readonly ENDPOINT_TYPE = "rds:EndpointType";
+	/** Condition key: rds:EngineVersion (String) */
+	static readonly ENGINE_VERSION = "rds:EngineVersion";
 	/** Condition key: rds:ManageMasterUserPassword (Bool) */
 	static readonly MANAGE_MASTER_USER_PASSWORD = "rds:ManageMasterUserPassword";
 	/** Condition key: rds:MultiAz (Bool) */
@@ -3255,6 +3814,15 @@ export class RDSConditions {
 	}
 
 	/**
+	 * Generates a condition block for `rds:BackupRetentionPeriod`.
+	 */
+	static backupRetentionPeriod(
+		value: number,
+	): Record<string, Record<string, number>> {
+		return { NumericEquals: { "rds:BackupRetentionPeriod": value } };
+	}
+
+	/**
 	 * Generates a condition block for `rds:BackupTarget`.
 	 */
 	static backupTarget(value: string): Record<string, Record<string, string>> {
@@ -3292,10 +3860,26 @@ export class RDSConditions {
 	}
 
 	/**
+	 * Generates a condition block for `rds:DeletionProtection`.
+	 */
+	static deletionProtection(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "rds:DeletionProtection": value } };
+	}
+
+	/**
 	 * Generates a condition block for `rds:EndpointType`.
 	 */
 	static endpointType(value: string): Record<string, Record<string, string>> {
 		return { StringEquals: { "rds:EndpointType": value } };
+	}
+
+	/**
+	 * Generates a condition block for `rds:EngineVersion`.
+	 */
+	static engineVersion(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "rds:EngineVersion": value } };
 	}
 
 	/**

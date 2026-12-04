@@ -10350,6 +10350,10 @@
           "Service": "iam"
         },
         {
+          "Name": "PassWorkloadIdentityTemplate",
+          "Service": "iam"
+        },
+        {
           "Name": "UpdateAgentRuntime",
           "Service": "bedrock-agentcore"
         }
@@ -10520,6 +10524,10 @@
               "bedrock-agentcore.amazonaws.com"
             ]
           },
+          "Service": "iam"
+        },
+        {
+          "Name": "PassWorkloadIdentityTemplate",
           "Service": "iam"
         },
         {

@@ -4185,6 +4185,7 @@ export class BedrockAgentcoreOperations {
 	static readonly UpdateAgentRuntime: string[] = [
 		"bedrock-agentcore:PassCapacityProvider",
 		"iam:PassRole",
+		"iam:PassWorkloadIdentityTemplate",
 		"bedrock-agentcore:UpdateAgentRuntime",
 	];
 	/** IAM actions required for the UpdateAgentRuntimeEndpoint API call. */
@@ -4225,6 +4226,7 @@ export class BedrockAgentcoreOperations {
 	static readonly UpdateGateway: string[] = [
 		"bedrock-agentcore:CreateGateway",
 		"iam:PassRole",
+		"iam:PassWorkloadIdentityTemplate",
 		"bedrock-agentcore:UpdateGateway",
 	];
 	/** IAM actions required for the UpdateGatewayRateLimit API call. */

@@ -873,7 +873,9 @@ export class Amplifygen3Resources {
  */
 export class Amplifygen3Operations {
 	/** IAM actions required for the AcceptForkPullRequestDeployment API call. */
-	static readonly AcceptForkPullRequestDeployment: string[] = [];
+	static readonly AcceptForkPullRequestDeployment: string[] = [
+		"amplifygen3:AcceptForkPullRequestDeployment",
+	];
 	/** IAM actions required for the CancelGradualRollout API call. */
 	static readonly CancelGradualRollout: string[] = [];
 	/** IAM actions required for the CreateApp API call. */
@@ -942,7 +944,9 @@ export class Amplifygen3Operations {
 		"amplifygen3:DeleteEnvironmentVariables",
 	];
 	/** IAM actions required for the DeleteGitConnection API call. */
-	static readonly DeleteGitConnection: string[] = [];
+	static readonly DeleteGitConnection: string[] = [
+		"amplifygen3:DeleteGitConnection",
+	];
 	/** IAM actions required for the DeleteIdentityProviderConfig API call. */
 	static readonly DeleteIdentityProviderConfig: string[] = [
 		"amplifygen3:DeleteIdentityProviderConfig",
@@ -960,7 +964,9 @@ export class Amplifygen3Operations {
 		"amplifygen3:DeleteNetworkConnector",
 	];
 	/** IAM actions required for the DeleteSourceUpload API call. */
-	static readonly DeleteSourceUpload: string[] = [];
+	static readonly DeleteSourceUpload: string[] = [
+		"amplifygen3:DeleteSourceUpload",
+	];
 	/** IAM actions required for the DisableAccessControl API call. */
 	static readonly DisableAccessControl: string[] = [
 		"amplifygen3:DisableAccessControl",
@@ -988,7 +994,9 @@ export class Amplifygen3Operations {
 		"amplifygen3:GetDomainAssociation",
 	];
 	/** IAM actions required for the GetDomainConnectUrl API call. */
-	static readonly opGetDomainConnectUrl: string[] = [];
+	static readonly opGetDomainConnectUrl: string[] = [
+		"amplifygen3:GetDomainConnectUrl",
+	];
 	/** IAM actions required for the GetEnvironment API call. */
 	static readonly opGetEnvironment: string[] = ["amplifygen3:GetEnvironment"];
 	/** IAM actions required for the GetEnvironmentsForNetworkConnector API call. */
@@ -1122,7 +1130,9 @@ export class Amplifygen3Operations {
 	/** IAM actions required for the UntagResource API call. */
 	static readonly UntagResource: string[] = ["amplifygen3:UntagResource"];
 	/** IAM actions required for the UpdateAccessControl API call. */
-	static readonly UpdateAccessControl: string[] = [];
+	static readonly UpdateAccessControl: string[] = [
+		"amplifygen3:UpdateAccessControl",
+	];
 	/** IAM actions required for the UpdateAliasRouting API call. */
 	static readonly UpdateAliasRouting: string[] = [
 		"amplifygen3:UpdateAliasRouting",

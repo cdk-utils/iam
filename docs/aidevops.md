@@ -1187,6 +1187,7 @@ new aidevops.AidevopsActions()
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.actionGetRecommendation">actionGetRecommendation</a></code> | <code>string</code> | [Read] aidevops:GetRecommendation. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.actionGetService">actionGetService</a></code> | <code>string</code> | [Read] aidevops:GetService. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.actionGetTrigger">actionGetTrigger</a></code> | <code>string</code> | [Read] aidevops:GetTrigger. |
+| <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.actionGetUserAssociation">actionGetUserAssociation</a></code> | <code>string</code> | [Read] aidevops:GetUserAssociation. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.AllowVendedLogDeliveryForResource">AllowVendedLogDeliveryForResource</a></code> | <code>string</code> | [PermissionManagement] aidevops:AllowVendedLogDeliveryForResource. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
@@ -1198,6 +1199,7 @@ new aidevops.AidevopsActions()
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.BatchDeleteAccessProfileAssignment">BatchDeleteAccessProfileAssignment</a></code> | <code>string</code> | [Write] aidevops:BatchDeleteAccessProfileAssignment. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.BatchDeleteAccessProfileEntitlement">BatchDeleteAccessProfileEntitlement</a></code> | <code>string</code> | [Write] aidevops:BatchDeleteAccessProfileEntitlement. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.BatchPutAccessProfileEntitlement">BatchPutAccessProfileEntitlement</a></code> | <code>string</code> | [Write] aidevops:BatchPutAccessProfileEntitlement. |
+| <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.CompleteUserAssociation">CompleteUserAssociation</a></code> | <code>string</code> | [Write] aidevops:CompleteUserAssociation. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.CreateAccessProfile">CreateAccessProfile</a></code> | <code>string</code> | [Write] aidevops:CreateAccessProfile. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.CreateAccessToken">CreateAccessToken</a></code> | <code>string</code> | [Write] aidevops:CreateAccessToken. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.CreateAgentSpace">CreateAgentSpace</a></code> | <code>string</code> | [Write] aidevops:CreateAgentSpace. |
@@ -1216,6 +1218,7 @@ new aidevops.AidevopsActions()
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.DeleteKnowledgeItem">DeleteKnowledgeItem</a></code> | <code>string</code> | [Write] aidevops:DeleteKnowledgeItem. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.DeletePrivateConnection">DeletePrivateConnection</a></code> | <code>string</code> | [Write] aidevops:DeletePrivateConnection. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.DeleteTrigger">DeleteTrigger</a></code> | <code>string</code> | [Write] aidevops:DeleteTrigger. |
+| <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.DeleteUserAssociation">DeleteUserAssociation</a></code> | <code>string</code> | [Write] aidevops:DeleteUserAssociation. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.DeregisterService">DeregisterService</a></code> | <code>string</code> | [Write] aidevops:DeregisterService. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.DescribePrivateConnection">DescribePrivateConnection</a></code> | <code>string</code> | [Read] aidevops:DescribePrivateConnection. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.DescribeServices">DescribeServices</a></code> | <code>string</code> | [Read] aidevops:DescribeServices. |
@@ -1226,6 +1229,8 @@ new aidevops.AidevopsActions()
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.EnableOperatorApp">EnableOperatorApp</a></code> | <code>string</code> | [Write] aidevops:EnableOperatorApp. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.EndChatForCase">EndChatForCase</a></code> | <code>string</code> | [Write] aidevops:EndChatForCase. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.InitiateChatForCase">InitiateChatForCase</a></code> | <code>string</code> | [Write] aidevops:InitiateChatForCase. |
+| <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.InitiateServiceRegistration">InitiateServiceRegistration</a></code> | <code>string</code> | [Write] aidevops:InitiateServiceRegistration. |
+| <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.InitiateUserAssociation">InitiateUserAssociation</a></code> | <code>string</code> | [Write] aidevops:InitiateUserAssociation. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ListAccessProfileAssignments">ListAccessProfileAssignments</a></code> | <code>string</code> | [List] aidevops:ListAccessProfileAssignments. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ListAccessProfileEntitlements">ListAccessProfileEntitlements</a></code> | <code>string</code> | [List] aidevops:ListAccessProfileEntitlements. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ListAccessProfiles">ListAccessProfiles</a></code> | <code>string</code> | [List] aidevops:ListAccessProfiles. |
@@ -1254,6 +1259,7 @@ new aidevops.AidevopsActions()
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ListServices">ListServices</a></code> | <code>string</code> | [List] aidevops:ListServices. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] aidevops:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ListTriggers">ListTriggers</a></code> | <code>string</code> | [List] aidevops:ListTriggers. |
+| <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ListUserAssociations">ListUserAssociations</a></code> | <code>string</code> | [List] aidevops:ListUserAssociations. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ListWebhooks">ListWebhooks</a></code> | <code>string</code> | [List] aidevops:ListWebhooks. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.RegisterService">RegisterService</a></code> | <code>string</code> | [Write] aidevops:RegisterService. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.RevokeAccessToken">RevokeAccessToken</a></code> | <code>string</code> | [Write] aidevops:RevokeAccessToken. |
@@ -1280,6 +1286,7 @@ new aidevops.AidevopsActions()
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.UpdatePrivateConnectionCertificate">UpdatePrivateConnectionCertificate</a></code> | <code>string</code> | [Write] aidevops:UpdatePrivateConnectionCertificate. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.UpdateRecommendation">UpdateRecommendation</a></code> | <code>string</code> | [Write] aidevops:UpdateRecommendation. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.UpdateTrigger">UpdateTrigger</a></code> | <code>string</code> | [Write] aidevops:UpdateTrigger. |
+| <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.UpdateUserAssociation">UpdateUserAssociation</a></code> | <code>string</code> | [Write] aidevops:UpdateUserAssociation. |
 | <code><a href="#@cdk_utils/iam.aidevops.AidevopsActions.property.ValidateAwsAssociations">ValidateAwsAssociations</a></code> | <code>string</code> | [Write] aidevops:ValidateAwsAssociations. |
 
 ---
@@ -1500,6 +1507,18 @@ public readonly actionGetTrigger: string;
 
 ---
 
+##### `actionGetUserAssociation`<sup>Required</sup> <a name="actionGetUserAssociation" id="@cdk_utils/iam.aidevops.AidevopsActions.property.actionGetUserAssociation"></a>
+
+```typescript
+public readonly actionGetUserAssociation: string;
+```
+
+- *Type:* string
+
+[Read] aidevops:GetUserAssociation.
+
+---
+
 ##### `AllListActions`<sup>Required</sup> <a name="AllListActions" id="@cdk_utils/iam.aidevops.AidevopsActions.property.AllListActions"></a>
 
 ```typescript
@@ -1629,6 +1648,18 @@ public readonly BatchPutAccessProfileEntitlement: string;
 - *Type:* string
 
 [Write] aidevops:BatchPutAccessProfileEntitlement.
+
+---
+
+##### `CompleteUserAssociation`<sup>Required</sup> <a name="CompleteUserAssociation" id="@cdk_utils/iam.aidevops.AidevopsActions.property.CompleteUserAssociation"></a>
+
+```typescript
+public readonly CompleteUserAssociation: string;
+```
+
+- *Type:* string
+
+[Write] aidevops:CompleteUserAssociation.
 
 ---
 
@@ -1848,6 +1879,18 @@ public readonly DeleteTrigger: string;
 
 ---
 
+##### `DeleteUserAssociation`<sup>Required</sup> <a name="DeleteUserAssociation" id="@cdk_utils/iam.aidevops.AidevopsActions.property.DeleteUserAssociation"></a>
+
+```typescript
+public readonly DeleteUserAssociation: string;
+```
+
+- *Type:* string
+
+[Write] aidevops:DeleteUserAssociation.
+
+---
+
 ##### `DeregisterService`<sup>Required</sup> <a name="DeregisterService" id="@cdk_utils/iam.aidevops.AidevopsActions.property.DeregisterService"></a>
 
 ```typescript
@@ -1965,6 +2008,30 @@ public readonly InitiateChatForCase: string;
 - *Type:* string
 
 [Write] aidevops:InitiateChatForCase.
+
+---
+
+##### `InitiateServiceRegistration`<sup>Required</sup> <a name="InitiateServiceRegistration" id="@cdk_utils/iam.aidevops.AidevopsActions.property.InitiateServiceRegistration"></a>
+
+```typescript
+public readonly InitiateServiceRegistration: string;
+```
+
+- *Type:* string
+
+[Write] aidevops:InitiateServiceRegistration.
+
+---
+
+##### `InitiateUserAssociation`<sup>Required</sup> <a name="InitiateUserAssociation" id="@cdk_utils/iam.aidevops.AidevopsActions.property.InitiateUserAssociation"></a>
+
+```typescript
+public readonly InitiateUserAssociation: string;
+```
+
+- *Type:* string
+
+[Write] aidevops:InitiateUserAssociation.
 
 ---
 
@@ -2304,6 +2371,18 @@ public readonly ListTriggers: string;
 
 ---
 
+##### `ListUserAssociations`<sup>Required</sup> <a name="ListUserAssociations" id="@cdk_utils/iam.aidevops.AidevopsActions.property.ListUserAssociations"></a>
+
+```typescript
+public readonly ListUserAssociations: string;
+```
+
+- *Type:* string
+
+[List] aidevops:ListUserAssociations.
+
+---
+
 ##### `ListWebhooks`<sup>Required</sup> <a name="ListWebhooks" id="@cdk_utils/iam.aidevops.AidevopsActions.property.ListWebhooks"></a>
 
 ```typescript
@@ -2613,6 +2692,18 @@ public readonly UpdateTrigger: string;
 - *Type:* string
 
 [Write] aidevops:UpdateTrigger.
+
+---
+
+##### `UpdateUserAssociation`<sup>Required</sup> <a name="UpdateUserAssociation" id="@cdk_utils/iam.aidevops.AidevopsActions.property.UpdateUserAssociation"></a>
+
+```typescript
+public readonly UpdateUserAssociation: string;
+```
+
+- *Type:* string
+
+[Write] aidevops:UpdateUserAssociation.
 
 ---
 

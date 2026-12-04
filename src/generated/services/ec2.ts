@@ -10734,7 +10734,9 @@ export class EC2Operations {
 	/** IAM actions required for the CreateSecondaryNetworkAcl API call. */
 	static readonly CreateSecondaryNetworkAcl: string[] = ["ec2:CreateTags"];
 	/** IAM actions required for the CreateSecondaryNetworkAclAssociation API call. */
-	static readonly CreateSecondaryNetworkAclAssociation: string[] = [];
+	static readonly CreateSecondaryNetworkAclAssociation: string[] = [
+		"ec2:CreateTags",
+	];
 	/** IAM actions required for the CreateSecondaryNetworkAclEntries API call. */
 	static readonly CreateSecondaryNetworkAclEntries: string[] = [];
 	/** IAM actions required for the CreateSecondarySubnet API call. */

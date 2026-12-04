@@ -5459,6 +5459,7 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the StartTrustedAccessProgramAccountApplication API call. */
 	static readonly StartTrustedAccessProgramAccountApplication: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:StartTrustedAccessProgramAccountApplication",
 	];
 	/** IAM actions required for the StartTrustedAccessProgramOrganizationApplication API call. */
@@ -5570,7 +5571,10 @@ export class BedrockOperations {
 		"bedrock:UpdateMarketplaceModelEndpoint",
 	];
 	/** IAM actions required for the UpdateProject API call. */
-	static readonly UpdateProject: string[] = [];
+	static readonly UpdateProject: string[] = [
+		"bedrock:CallWithBearerToken",
+		"bedrock:UpdateProject",
+	];
 	/** IAM actions required for the UpdatePrompt API call. */
 	static readonly UpdatePrompt: string[] = ["bedrock:UpdatePrompt"];
 	/** IAM actions required for the UpdateProvisionedModelThroughput API call. */

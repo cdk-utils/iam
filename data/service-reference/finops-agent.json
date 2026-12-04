@@ -1,6 +1,6 @@
 {
   "Name": "finops-agent",
-  "ServiceName": "FinOps Agent",
+  "ServiceName": "Ops Agent for FinOps",
   "Actions": [
     {
       "Name": "AcceptAgentRequest",

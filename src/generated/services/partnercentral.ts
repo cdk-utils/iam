@@ -3159,7 +3159,9 @@ export class PartnercentralOperations {
 		"partnercentral:CancelBenefitApplication",
 	];
 	/** IAM actions required for the CancelChannelContract API call. */
-	static readonly CancelChannelContract: string[] = [];
+	static readonly CancelChannelContract: string[] = [
+		"partnercentral:CancelChannelContract",
+	];
 	/** IAM actions required for the CancelChannelHandshake API call. */
 	static readonly CancelChannelHandshake: string[] = [
 		"partnercentral:CancelChannelHandshake",

@@ -151,6 +151,180 @@ Defaults to "*".
 
 ---
 
+### RDSBranchArnComponents <a name="RDSBranchArnComponents" id="@cdk_utils/iam.rds.RDSBranchArnComponents"></a>
+
+Parsed components of a branch ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSBranchArnComponents.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSBranchArnComponents: rds.RDSBranchArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnComponents.property.branchResourceId">branchResourceId</a></code> | <code>string</code> | The BranchResourceId component. |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnComponents.property.dbClusterResourceId">dbClusterResourceId</a></code> | <code>string</code> | The DbClusterResourceId component. |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.rds.RDSBranchArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `branchResourceId`<sup>Required</sup> <a name="branchResourceId" id="@cdk_utils/iam.rds.RDSBranchArnComponents.property.branchResourceId"></a>
+
+```typescript
+public readonly branchResourceId: string;
+```
+
+- *Type:* string
+
+The BranchResourceId component.
+
+---
+
+##### `dbClusterResourceId`<sup>Required</sup> <a name="dbClusterResourceId" id="@cdk_utils/iam.rds.RDSBranchArnComponents.property.dbClusterResourceId"></a>
+
+```typescript
+public readonly dbClusterResourceId: string;
+```
+
+- *Type:* string
+
+The DbClusterResourceId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSBranchArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.rds.RDSBranchArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### RDSBranchArnProps <a name="RDSBranchArnProps" id="@cdk_utils/iam.rds.RDSBranchArnProps"></a>
+
+Properties for building a branch ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSBranchArnProps.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSBranchArnProps: rds.RDSBranchArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnProps.property.branchResourceId">branchResourceId</a></code> | <code>string</code> | The BranchResourceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnProps.property.dbClusterResourceId">dbClusterResourceId</a></code> | <code>string</code> | The DbClusterResourceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSBranchArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `branchResourceId`<sup>Required</sup> <a name="branchResourceId" id="@cdk_utils/iam.rds.RDSBranchArnProps.property.branchResourceId"></a>
+
+```typescript
+public readonly branchResourceId: string;
+```
+
+- *Type:* string
+
+The BranchResourceId component of the ARN.
+
+---
+
+##### `dbClusterResourceId`<sup>Required</sup> <a name="dbClusterResourceId" id="@cdk_utils/iam.rds.RDSBranchArnProps.property.dbClusterResourceId"></a>
+
+```typescript
+public readonly dbClusterResourceId: string;
+```
+
+- *Type:* string
+
+The DbClusterResourceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.rds.RDSBranchArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSBranchArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.rds.RDSBranchArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### RDSCevArnComponents <a name="RDSCevArnComponents" id="@cdk_utils/iam.rds.RDSCevArnComponents"></a>
 
 Parsed components of a cev ARN.
@@ -795,6 +969,450 @@ Defaults to "*".
 
 ---
 
+### RDSClusterGroupArnComponents <a name="RDSClusterGroupArnComponents" id="@cdk_utils/iam.rds.RDSClusterGroupArnComponents"></a>
+
+Parsed components of a cluster-group ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSClusterGroupArnComponents.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSClusterGroupArnComponents: rds.RDSClusterGroupArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupArnComponents.property.dbClusterGroupResourceId">dbClusterGroupResourceId</a></code> | <code>string</code> | The DbClusterGroupResourceId component. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.rds.RDSClusterGroupArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `dbClusterGroupResourceId`<sup>Required</sup> <a name="dbClusterGroupResourceId" id="@cdk_utils/iam.rds.RDSClusterGroupArnComponents.property.dbClusterGroupResourceId"></a>
+
+```typescript
+public readonly dbClusterGroupResourceId: string;
+```
+
+- *Type:* string
+
+The DbClusterGroupResourceId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSClusterGroupArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.rds.RDSClusterGroupArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### RDSClusterGroupArnProps <a name="RDSClusterGroupArnProps" id="@cdk_utils/iam.rds.RDSClusterGroupArnProps"></a>
+
+Properties for building a cluster-group ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSClusterGroupArnProps.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSClusterGroupArnProps: rds.RDSClusterGroupArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupArnProps.property.dbClusterGroupResourceId">dbClusterGroupResourceId</a></code> | <code>string</code> | The DbClusterGroupResourceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `dbClusterGroupResourceId`<sup>Required</sup> <a name="dbClusterGroupResourceId" id="@cdk_utils/iam.rds.RDSClusterGroupArnProps.property.dbClusterGroupResourceId"></a>
+
+```typescript
+public readonly dbClusterGroupResourceId: string;
+```
+
+- *Type:* string
+
+The DbClusterGroupResourceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.rds.RDSClusterGroupArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSClusterGroupArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.rds.RDSClusterGroupArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### RDSClusterGroupAutoBackupArnComponents <a name="RDSClusterGroupAutoBackupArnComponents" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents"></a>
+
+Parsed components of a cluster-group-auto-backup ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSClusterGroupAutoBackupArnComponents: rds.RDSClusterGroupAutoBackupArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.property.dbClusterGroupAutomatedBackupId">dbClusterGroupAutomatedBackupId</a></code> | <code>string</code> | The DbClusterGroupAutomatedBackupId component. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `dbClusterGroupAutomatedBackupId`<sup>Required</sup> <a name="dbClusterGroupAutomatedBackupId" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.property.dbClusterGroupAutomatedBackupId"></a>
+
+```typescript
+public readonly dbClusterGroupAutomatedBackupId: string;
+```
+
+- *Type:* string
+
+The DbClusterGroupAutomatedBackupId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### RDSClusterGroupAutoBackupArnProps <a name="RDSClusterGroupAutoBackupArnProps" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps"></a>
+
+Properties for building a cluster-group-auto-backup ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSClusterGroupAutoBackupArnProps: rds.RDSClusterGroupAutoBackupArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.property.dbClusterGroupAutomatedBackupId">dbClusterGroupAutomatedBackupId</a></code> | <code>string</code> | The DbClusterGroupAutomatedBackupId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `dbClusterGroupAutomatedBackupId`<sup>Required</sup> <a name="dbClusterGroupAutomatedBackupId" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.property.dbClusterGroupAutomatedBackupId"></a>
+
+```typescript
+public readonly dbClusterGroupAutomatedBackupId: string;
+```
+
+- *Type:* string
+
+The DbClusterGroupAutomatedBackupId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### RDSClusterGroupSnapshotArnComponents <a name="RDSClusterGroupSnapshotArnComponents" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents"></a>
+
+Parsed components of a cluster-group-snapshot ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSClusterGroupSnapshotArnComponents: rds.RDSClusterGroupSnapshotArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.property.dbClusterGroupSnapshotResourceId">dbClusterGroupSnapshotResourceId</a></code> | <code>string</code> | The DbClusterGroupSnapshotResourceId component. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `dbClusterGroupSnapshotResourceId`<sup>Required</sup> <a name="dbClusterGroupSnapshotResourceId" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.property.dbClusterGroupSnapshotResourceId"></a>
+
+```typescript
+public readonly dbClusterGroupSnapshotResourceId: string;
+```
+
+- *Type:* string
+
+The DbClusterGroupSnapshotResourceId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### RDSClusterGroupSnapshotArnProps <a name="RDSClusterGroupSnapshotArnProps" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps"></a>
+
+Properties for building a cluster-group-snapshot ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSClusterGroupSnapshotArnProps: rds.RDSClusterGroupSnapshotArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.property.dbClusterGroupSnapshotResourceId">dbClusterGroupSnapshotResourceId</a></code> | <code>string</code> | The DbClusterGroupSnapshotResourceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `dbClusterGroupSnapshotResourceId`<sup>Required</sup> <a name="dbClusterGroupSnapshotResourceId" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.property.dbClusterGroupSnapshotResourceId"></a>
+
+```typescript
+public readonly dbClusterGroupSnapshotResourceId: string;
+```
+
+- *Type:* string
+
+The DbClusterGroupSnapshotResourceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### RDSClusterPgArnComponents <a name="RDSClusterPgArnComponents" id="@cdk_utils/iam.rds.RDSClusterPgArnComponents"></a>
 
 Parsed components of a cluster-pg ARN.
@@ -1078,6 +1696,154 @@ Defaults to "aws".
 ---
 
 ##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.rds.RDSClusterSnapshotArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### RDSDataGroupArnComponents <a name="RDSDataGroupArnComponents" id="@cdk_utils/iam.rds.RDSDataGroupArnComponents"></a>
+
+Parsed components of a data-group ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSDataGroupArnComponents.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSDataGroupArnComponents: rds.RDSDataGroupArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSDataGroupArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSDataGroupArnComponents.property.dataGroupId">dataGroupId</a></code> | <code>string</code> | The DataGroupId component. |
+| <code><a href="#@cdk_utils/iam.rds.RDSDataGroupArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSDataGroupArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.rds.RDSDataGroupArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `dataGroupId`<sup>Required</sup> <a name="dataGroupId" id="@cdk_utils/iam.rds.RDSDataGroupArnComponents.property.dataGroupId"></a>
+
+```typescript
+public readonly dataGroupId: string;
+```
+
+- *Type:* string
+
+The DataGroupId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSDataGroupArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.rds.RDSDataGroupArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### RDSDataGroupArnProps <a name="RDSDataGroupArnProps" id="@cdk_utils/iam.rds.RDSDataGroupArnProps"></a>
+
+Properties for building a data-group ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.rds.RDSDataGroupArnProps.Initializer"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+const rDSDataGroupArnProps: rds.RDSDataGroupArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSDataGroupArnProps.property.dataGroupId">dataGroupId</a></code> | <code>string</code> | The DataGroupId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.rds.RDSDataGroupArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.rds.RDSDataGroupArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.rds.RDSDataGroupArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `dataGroupId`<sup>Required</sup> <a name="dataGroupId" id="@cdk_utils/iam.rds.RDSDataGroupArnProps.property.dataGroupId"></a>
+
+```typescript
+public readonly dataGroupId: string;
+```
+
+- *Type:* string
+
+The DataGroupId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.rds.RDSDataGroupArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.rds.RDSDataGroupArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.rds.RDSDataGroupArnProps.property.region"></a>
 
 ```typescript
 public readonly region: string;
@@ -3779,9 +4545,11 @@ new rds.RDSActions()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.AddDBClusterToDBClusterGroup">AddDBClusterToDBClusterGroup</a></code> | <code>string</code> | [Write] rds:AddDBClusterToDBClusterGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.AddRoleToDBCluster">AddRoleToDBCluster</a></code> | <code>string</code> | [Write] rds:AddRoleToDBCluster. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.AddRoleToDBInstance">AddRoleToDBInstance</a></code> | <code>string</code> | [Write] rds:AddRoleToDBInstance. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.AddSourceIdentifierToSubscription">AddSourceIdentifierToSubscription</a></code> | <code>string</code> | [Write] rds:AddSourceIdentifierToSubscription. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.AddTagsToDataGroup">AddTagsToDataGroup</a></code> | <code>string</code> | [Tagging] rds:AddTagsToDataGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.AddTagsToResource">AddTagsToResource</a></code> | <code>string</code> | [Tagging] rds:AddTagsToResource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
@@ -3800,10 +4568,15 @@ new rds.RDSActions()
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CopyDBSnapshot">CopyDBSnapshot</a></code> | <code>string</code> | [Write] rds:CopyDBSnapshot. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CopyOptionGroup">CopyOptionGroup</a></code> | <code>string</code> | [Write] rds:CopyOptionGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateBlueGreenDeployment">CreateBlueGreenDeployment</a></code> | <code>string</code> | [Write] rds:CreateBlueGreenDeployment. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateBranch">CreateBranch</a></code> | <code>string</code> | [Write] rds:CreateBranch. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateCustomDBEngineVersion">CreateCustomDBEngineVersion</a></code> | <code>string</code> | [Write] rds:CreateCustomDBEngineVersion. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDataGroup">CreateDataGroup</a></code> | <code>string</code> | [Write] rds:CreateDataGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBCapacityReservation">CreateDBCapacityReservation</a></code> | <code>string</code> | [Write] rds:CreateDBCapacityReservation. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBCluster">CreateDBCluster</a></code> | <code>string</code> | [Write] rds:CreateDBCluster. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterEndpoint">CreateDBClusterEndpoint</a></code> | <code>string</code> | [Write] rds:CreateDBClusterEndpoint. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterGroup">CreateDBClusterGroup</a></code> | <code>string</code> | [Write] rds:CreateDBClusterGroup. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterGroupAutomatedBackup">CreateDBClusterGroupAutomatedBackup</a></code> | <code>string</code> | [Write] rds:CreateDBClusterGroupAutomatedBackup. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterGroupSnapshot">CreateDBClusterGroupSnapshot</a></code> | <code>string</code> | [Write] rds:CreateDBClusterGroupSnapshot. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterParameterGroup">CreateDBClusterParameterGroup</a></code> | <code>string</code> | [Write] rds:CreateDBClusterParameterGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterSnapshot">CreateDBClusterSnapshot</a></code> | <code>string</code> | [Write] rds:CreateDBClusterSnapshot. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateDBInstance">CreateDBInstance</a></code> | <code>string</code> | [Write] rds:CreateDBInstance. |
@@ -3822,10 +4595,15 @@ new rds.RDSActions()
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CreateTenantDatabase">CreateTenantDatabase</a></code> | <code>string</code> | [Write] rds:CreateTenantDatabase. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.CrossRegionCommunication">CrossRegionCommunication</a></code> | <code>string</code> | [Write] rds:CrossRegionCommunication. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteBlueGreenDeployment">DeleteBlueGreenDeployment</a></code> | <code>string</code> | [Write] rds:DeleteBlueGreenDeployment. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteBranch">DeleteBranch</a></code> | <code>string</code> | [Write] rds:DeleteBranch. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteCustomDBEngineVersion">DeleteCustomDBEngineVersion</a></code> | <code>string</code> | [Write] rds:DeleteCustomDBEngineVersion. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDataGroup">DeleteDataGroup</a></code> | <code>string</code> | [Write] rds:DeleteDataGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBCluster">DeleteDBCluster</a></code> | <code>string</code> | [Write] rds:DeleteDBCluster. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterAutomatedBackup">DeleteDBClusterAutomatedBackup</a></code> | <code>string</code> | [Write] rds:DeleteDBClusterAutomatedBackup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterEndpoint">DeleteDBClusterEndpoint</a></code> | <code>string</code> | [Write] rds:DeleteDBClusterEndpoint. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterGroup">DeleteDBClusterGroup</a></code> | <code>string</code> | [Write] rds:DeleteDBClusterGroup. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterGroupAutomatedBackup">DeleteDBClusterGroupAutomatedBackup</a></code> | <code>string</code> | [Write] rds:DeleteDBClusterGroupAutomatedBackup. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterGroupSnapshot">DeleteDBClusterGroupSnapshot</a></code> | <code>string</code> | [Write] rds:DeleteDBClusterGroupSnapshot. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterParameterGroup">DeleteDBClusterParameterGroup</a></code> | <code>string</code> | [Write] rds:DeleteDBClusterParameterGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterSnapshot">DeleteDBClusterSnapshot</a></code> | <code>string</code> | [Write] rds:DeleteDBClusterSnapshot. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeleteDBInstance">DeleteDBInstance</a></code> | <code>string</code> | [Write] rds:DeleteDBInstance. |
@@ -3845,15 +4623,23 @@ new rds.RDSActions()
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DeregisterDBProxyTargets">DeregisterDBProxyTargets</a></code> | <code>string</code> | [Write] rds:DeregisterDBProxyTargets. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeAccountAttributes">DescribeAccountAttributes</a></code> | <code>string</code> | [List] rds:DescribeAccountAttributes. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeBlueGreenDeployments">DescribeBlueGreenDeployments</a></code> | <code>string</code> | [List] rds:DescribeBlueGreenDeployments. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeBranches">DescribeBranches</a></code> | <code>string</code> | [List] rds:DescribeBranches. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeCertificates">DescribeCertificates</a></code> | <code>string</code> | [List] rds:DescribeCertificates. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDataGroupRestoreWindows">DescribeDataGroupRestoreWindows</a></code> | <code>string</code> | [List] rds:DescribeDataGroupRestoreWindows. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDataGroups">DescribeDataGroups</a></code> | <code>string</code> | [List] rds:DescribeDataGroups. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBCapacityReservations">DescribeDBCapacityReservations</a></code> | <code>string</code> | [List] rds:DescribeDBCapacityReservations. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterAutomatedBackups">DescribeDBClusterAutomatedBackups</a></code> | <code>string</code> | [List] rds:DescribeDBClusterAutomatedBackups. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterBacktracks">DescribeDBClusterBacktracks</a></code> | <code>string</code> | [List] rds:DescribeDBClusterBacktracks. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterEndpoints">DescribeDBClusterEndpoints</a></code> | <code>string</code> | [List] rds:DescribeDBClusterEndpoints. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterGroupAutomatedBackupMembers">DescribeDBClusterGroupAutomatedBackupMembers</a></code> | <code>string</code> | [List] rds:DescribeDBClusterGroupAutomatedBackupMembers. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterGroupAutomatedBackups">DescribeDBClusterGroupAutomatedBackups</a></code> | <code>string</code> | [List] rds:DescribeDBClusterGroupAutomatedBackups. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterGroups">DescribeDBClusterGroups</a></code> | <code>string</code> | [List] rds:DescribeDBClusterGroups. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterGroupSnapshots">DescribeDBClusterGroupSnapshots</a></code> | <code>string</code> | [List] rds:DescribeDBClusterGroupSnapshots. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterParameterGroups">DescribeDBClusterParameterGroups</a></code> | <code>string</code> | [List] rds:DescribeDBClusterParameterGroups. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterParameters">DescribeDBClusterParameters</a></code> | <code>string</code> | [List] rds:DescribeDBClusterParameters. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusters">DescribeDBClusters</a></code> | <code>string</code> | [List] rds:DescribeDBClusters. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterSnapshotAttributes">DescribeDBClusterSnapshotAttributes</a></code> | <code>string</code> | [List] rds:DescribeDBClusterSnapshotAttributes. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterSnapshotDataGroups">DescribeDBClusterSnapshotDataGroups</a></code> | <code>string</code> | [List] rds:DescribeDBClusterSnapshotDataGroups. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterSnapshots">DescribeDBClusterSnapshots</a></code> | <code>string</code> | [List] rds:DescribeDBClusterSnapshots. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBEngineVersions">DescribeDBEngineVersions</a></code> | <code>string</code> | [List] rds:DescribeDBEngineVersions. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.DescribeDBInstanceAutomatedBackups">DescribeDBInstanceAutomatedBackups</a></code> | <code>string</code> | [List] rds:DescribeDBInstanceAutomatedBackups. |
@@ -3908,9 +4694,11 @@ new rds.RDSActions()
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyCertificates">ModifyCertificates</a></code> | <code>string</code> | [Write] rds:ModifyCertificates. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyCurrentDBClusterCapacity">ModifyCurrentDBClusterCapacity</a></code> | <code>string</code> | [Write] rds:ModifyCurrentDBClusterCapacity. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyCustomDBEngineVersion">ModifyCustomDBEngineVersion</a></code> | <code>string</code> | [Write] rds:ModifyCustomDBEngineVersion. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyDataGroup">ModifyDataGroup</a></code> | <code>string</code> | [Write] rds:ModifyDataGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyDBCapacityReservation">ModifyDBCapacityReservation</a></code> | <code>string</code> | [Write] rds:ModifyDBCapacityReservation. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyDBCluster">ModifyDBCluster</a></code> | <code>string</code> | [Write] rds:ModifyDBCluster. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyDBClusterEndpoint">ModifyDBClusterEndpoint</a></code> | <code>string</code> | [Write] rds:ModifyDBClusterEndpoint. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyDBClusterGroup">ModifyDBClusterGroup</a></code> | <code>string</code> | [Write] rds:ModifyDBClusterGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyDBClusterParameterGroup">ModifyDBClusterParameterGroup</a></code> | <code>string</code> | [Write] rds:ModifyDBClusterParameterGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyDBClusterSnapshotAttribute">ModifyDBClusterSnapshotAttribute</a></code> | <code>string</code> | [Write] rds:ModifyDBClusterSnapshotAttribute. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyDBInstance">ModifyDBInstance</a></code> | <code>string</code> | [Write] rds:ModifyDBInstance. |
@@ -3929,6 +4717,7 @@ new rds.RDSActions()
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyOptionGroup">ModifyOptionGroup</a></code> | <code>string</code> | [Write] rds:ModifyOptionGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyRecommendation">ModifyRecommendation</a></code> | <code>string</code> | [Write] rds:ModifyRecommendation. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ModifyTenantDatabase">ModifyTenantDatabase</a></code> | <code>string</code> | [Write] rds:ModifyTenantDatabase. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.MoveDataGroup">MoveDataGroup</a></code> | <code>string</code> | [Write] rds:MoveDataGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.PromoteReadReplica">PromoteReadReplica</a></code> | <code>string</code> | [Write] rds:PromoteReadReplica. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.PromoteReadReplicaDBCluster">PromoteReadReplicaDBCluster</a></code> | <code>string</code> | [Write] rds:PromoteReadReplicaDBCluster. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.PurchaseReservedDBInstancesOffering">PurchaseReservedDBInstancesOffering</a></code> | <code>string</code> | [Write] rds:PurchaseReservedDBInstancesOffering. |
@@ -3936,19 +4725,24 @@ new rds.RDSActions()
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RebootDBInstance">RebootDBInstance</a></code> | <code>string</code> | [Write] rds:RebootDBInstance. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RebootDBShardGroup">RebootDBShardGroup</a></code> | <code>string</code> | [Write] rds:RebootDBShardGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RegisterDBProxyTargets">RegisterDBProxyTargets</a></code> | <code>string</code> | [Write] rds:RegisterDBProxyTargets. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RemoveDBClusterFromDBClusterGroup">RemoveDBClusterFromDBClusterGroup</a></code> | <code>string</code> | [Write] rds:RemoveDBClusterFromDBClusterGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RemoveFromGlobalCluster">RemoveFromGlobalCluster</a></code> | <code>string</code> | [Write] rds:RemoveFromGlobalCluster. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RemoveRoleFromDBCluster">RemoveRoleFromDBCluster</a></code> | <code>string</code> | [Write] rds:RemoveRoleFromDBCluster. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RemoveRoleFromDBInstance">RemoveRoleFromDBInstance</a></code> | <code>string</code> | [Write] rds:RemoveRoleFromDBInstance. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RemoveSourceIdentifierFromSubscription">RemoveSourceIdentifierFromSubscription</a></code> | <code>string</code> | [Write] rds:RemoveSourceIdentifierFromSubscription. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RemoveTagsFromDataGroup">RemoveTagsFromDataGroup</a></code> | <code>string</code> | [Tagging] rds:RemoveTagsFromDataGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RemoveTagsFromResource">RemoveTagsFromResource</a></code> | <code>string</code> | [Tagging] rds:RemoveTagsFromResource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ResetDBClusterParameterGroup">ResetDBClusterParameterGroup</a></code> | <code>string</code> | [Write] rds:ResetDBClusterParameterGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ResetDBParameterGroup">ResetDBParameterGroup</a></code> | <code>string</code> | [Write] rds:ResetDBParameterGroup. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RestoreDBClusterFromS3">RestoreDBClusterFromS3</a></code> | <code>string</code> | [Write] rds:RestoreDBClusterFromS3. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RestoreDBClusterFromSnapshot">RestoreDBClusterFromSnapshot</a></code> | <code>string</code> | [Write] rds:RestoreDBClusterFromSnapshot. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RestoreDBClusterGroupFromSnapshot">RestoreDBClusterGroupFromSnapshot</a></code> | <code>string</code> | [Write] rds:RestoreDBClusterGroupFromSnapshot. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RestoreDBClusterGroupToPointInTime">RestoreDBClusterGroupToPointInTime</a></code> | <code>string</code> | [Write] rds:RestoreDBClusterGroupToPointInTime. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RestoreDBClusterToPointInTime">RestoreDBClusterToPointInTime</a></code> | <code>string</code> | [Write] rds:RestoreDBClusterToPointInTime. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RestoreDBInstanceFromDBSnapshot">RestoreDBInstanceFromDBSnapshot</a></code> | <code>string</code> | [Write] rds:RestoreDBInstanceFromDBSnapshot. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RestoreDBInstanceFromS3">RestoreDBInstanceFromS3</a></code> | <code>string</code> | [Write] rds:RestoreDBInstanceFromS3. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RestoreDBInstanceToPointInTime">RestoreDBInstanceToPointInTime</a></code> | <code>string</code> | [Write] rds:RestoreDBInstanceToPointInTime. |
+| <code><a href="#@cdk_utils/iam.rds.RDSActions.property.ResyncIntegration">ResyncIntegration</a></code> | <code>string</code> | [Write] rds:ResyncIntegration. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.RevokeDBSecurityGroupIngress">RevokeDBSecurityGroupIngress</a></code> | <code>string</code> | [Write] rds:RevokeDBSecurityGroupIngress. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.StartActivityStream">StartActivityStream</a></code> | <code>string</code> | [Write] rds:StartActivityStream. |
@@ -3963,6 +4757,18 @@ new rds.RDSActions()
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.SwitchoverBlueGreenDeployment">SwitchoverBlueGreenDeployment</a></code> | <code>string</code> | [Write] rds:SwitchoverBlueGreenDeployment. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.SwitchoverGlobalCluster">SwitchoverGlobalCluster</a></code> | <code>string</code> | [Write] rds:SwitchoverGlobalCluster. |
 | <code><a href="#@cdk_utils/iam.rds.RDSActions.property.SwitchoverReadReplica">SwitchoverReadReplica</a></code> | <code>string</code> | [Write] rds:SwitchoverReadReplica. |
+
+---
+
+##### `AddDBClusterToDBClusterGroup`<sup>Required</sup> <a name="AddDBClusterToDBClusterGroup" id="@cdk_utils/iam.rds.RDSActions.property.AddDBClusterToDBClusterGroup"></a>
+
+```typescript
+public readonly AddDBClusterToDBClusterGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:AddDBClusterToDBClusterGroup.
 
 ---
 
@@ -3999,6 +4805,18 @@ public readonly AddSourceIdentifierToSubscription: string;
 - *Type:* string
 
 [Write] rds:AddSourceIdentifierToSubscription.
+
+---
+
+##### `AddTagsToDataGroup`<sup>Required</sup> <a name="AddTagsToDataGroup" id="@cdk_utils/iam.rds.RDSActions.property.AddTagsToDataGroup"></a>
+
+```typescript
+public readonly AddTagsToDataGroup: string;
+```
+
+- *Type:* string
+
+[Tagging] rds:AddTagsToDataGroup.
 
 ---
 
@@ -4218,6 +5036,18 @@ public readonly CreateBlueGreenDeployment: string;
 
 ---
 
+##### `CreateBranch`<sup>Required</sup> <a name="CreateBranch" id="@cdk_utils/iam.rds.RDSActions.property.CreateBranch"></a>
+
+```typescript
+public readonly CreateBranch: string;
+```
+
+- *Type:* string
+
+[Write] rds:CreateBranch.
+
+---
+
 ##### `CreateCustomDBEngineVersion`<sup>Required</sup> <a name="CreateCustomDBEngineVersion" id="@cdk_utils/iam.rds.RDSActions.property.CreateCustomDBEngineVersion"></a>
 
 ```typescript
@@ -4227,6 +5057,18 @@ public readonly CreateCustomDBEngineVersion: string;
 - *Type:* string
 
 [Write] rds:CreateCustomDBEngineVersion.
+
+---
+
+##### `CreateDataGroup`<sup>Required</sup> <a name="CreateDataGroup" id="@cdk_utils/iam.rds.RDSActions.property.CreateDataGroup"></a>
+
+```typescript
+public readonly CreateDataGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:CreateDataGroup.
 
 ---
 
@@ -4263,6 +5105,42 @@ public readonly CreateDBClusterEndpoint: string;
 - *Type:* string
 
 [Write] rds:CreateDBClusterEndpoint.
+
+---
+
+##### `CreateDBClusterGroup`<sup>Required</sup> <a name="CreateDBClusterGroup" id="@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterGroup"></a>
+
+```typescript
+public readonly CreateDBClusterGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:CreateDBClusterGroup.
+
+---
+
+##### `CreateDBClusterGroupAutomatedBackup`<sup>Required</sup> <a name="CreateDBClusterGroupAutomatedBackup" id="@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterGroupAutomatedBackup"></a>
+
+```typescript
+public readonly CreateDBClusterGroupAutomatedBackup: string;
+```
+
+- *Type:* string
+
+[Write] rds:CreateDBClusterGroupAutomatedBackup.
+
+---
+
+##### `CreateDBClusterGroupSnapshot`<sup>Required</sup> <a name="CreateDBClusterGroupSnapshot" id="@cdk_utils/iam.rds.RDSActions.property.CreateDBClusterGroupSnapshot"></a>
+
+```typescript
+public readonly CreateDBClusterGroupSnapshot: string;
+```
+
+- *Type:* string
+
+[Write] rds:CreateDBClusterGroupSnapshot.
 
 ---
 
@@ -4482,6 +5360,18 @@ public readonly DeleteBlueGreenDeployment: string;
 
 ---
 
+##### `DeleteBranch`<sup>Required</sup> <a name="DeleteBranch" id="@cdk_utils/iam.rds.RDSActions.property.DeleteBranch"></a>
+
+```typescript
+public readonly DeleteBranch: string;
+```
+
+- *Type:* string
+
+[Write] rds:DeleteBranch.
+
+---
+
 ##### `DeleteCustomDBEngineVersion`<sup>Required</sup> <a name="DeleteCustomDBEngineVersion" id="@cdk_utils/iam.rds.RDSActions.property.DeleteCustomDBEngineVersion"></a>
 
 ```typescript
@@ -4491,6 +5381,18 @@ public readonly DeleteCustomDBEngineVersion: string;
 - *Type:* string
 
 [Write] rds:DeleteCustomDBEngineVersion.
+
+---
+
+##### `DeleteDataGroup`<sup>Required</sup> <a name="DeleteDataGroup" id="@cdk_utils/iam.rds.RDSActions.property.DeleteDataGroup"></a>
+
+```typescript
+public readonly DeleteDataGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:DeleteDataGroup.
 
 ---
 
@@ -4527,6 +5429,42 @@ public readonly DeleteDBClusterEndpoint: string;
 - *Type:* string
 
 [Write] rds:DeleteDBClusterEndpoint.
+
+---
+
+##### `DeleteDBClusterGroup`<sup>Required</sup> <a name="DeleteDBClusterGroup" id="@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterGroup"></a>
+
+```typescript
+public readonly DeleteDBClusterGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:DeleteDBClusterGroup.
+
+---
+
+##### `DeleteDBClusterGroupAutomatedBackup`<sup>Required</sup> <a name="DeleteDBClusterGroupAutomatedBackup" id="@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterGroupAutomatedBackup"></a>
+
+```typescript
+public readonly DeleteDBClusterGroupAutomatedBackup: string;
+```
+
+- *Type:* string
+
+[Write] rds:DeleteDBClusterGroupAutomatedBackup.
+
+---
+
+##### `DeleteDBClusterGroupSnapshot`<sup>Required</sup> <a name="DeleteDBClusterGroupSnapshot" id="@cdk_utils/iam.rds.RDSActions.property.DeleteDBClusterGroupSnapshot"></a>
+
+```typescript
+public readonly DeleteDBClusterGroupSnapshot: string;
+```
+
+- *Type:* string
+
+[Write] rds:DeleteDBClusterGroupSnapshot.
 
 ---
 
@@ -4758,6 +5696,18 @@ public readonly DescribeBlueGreenDeployments: string;
 
 ---
 
+##### `DescribeBranches`<sup>Required</sup> <a name="DescribeBranches" id="@cdk_utils/iam.rds.RDSActions.property.DescribeBranches"></a>
+
+```typescript
+public readonly DescribeBranches: string;
+```
+
+- *Type:* string
+
+[List] rds:DescribeBranches.
+
+---
+
 ##### `DescribeCertificates`<sup>Required</sup> <a name="DescribeCertificates" id="@cdk_utils/iam.rds.RDSActions.property.DescribeCertificates"></a>
 
 ```typescript
@@ -4767,6 +5717,30 @@ public readonly DescribeCertificates: string;
 - *Type:* string
 
 [List] rds:DescribeCertificates.
+
+---
+
+##### `DescribeDataGroupRestoreWindows`<sup>Required</sup> <a name="DescribeDataGroupRestoreWindows" id="@cdk_utils/iam.rds.RDSActions.property.DescribeDataGroupRestoreWindows"></a>
+
+```typescript
+public readonly DescribeDataGroupRestoreWindows: string;
+```
+
+- *Type:* string
+
+[List] rds:DescribeDataGroupRestoreWindows.
+
+---
+
+##### `DescribeDataGroups`<sup>Required</sup> <a name="DescribeDataGroups" id="@cdk_utils/iam.rds.RDSActions.property.DescribeDataGroups"></a>
+
+```typescript
+public readonly DescribeDataGroups: string;
+```
+
+- *Type:* string
+
+[List] rds:DescribeDataGroups.
 
 ---
 
@@ -4818,6 +5792,54 @@ public readonly DescribeDBClusterEndpoints: string;
 
 ---
 
+##### `DescribeDBClusterGroupAutomatedBackupMembers`<sup>Required</sup> <a name="DescribeDBClusterGroupAutomatedBackupMembers" id="@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterGroupAutomatedBackupMembers"></a>
+
+```typescript
+public readonly DescribeDBClusterGroupAutomatedBackupMembers: string;
+```
+
+- *Type:* string
+
+[List] rds:DescribeDBClusterGroupAutomatedBackupMembers.
+
+---
+
+##### `DescribeDBClusterGroupAutomatedBackups`<sup>Required</sup> <a name="DescribeDBClusterGroupAutomatedBackups" id="@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterGroupAutomatedBackups"></a>
+
+```typescript
+public readonly DescribeDBClusterGroupAutomatedBackups: string;
+```
+
+- *Type:* string
+
+[List] rds:DescribeDBClusterGroupAutomatedBackups.
+
+---
+
+##### `DescribeDBClusterGroups`<sup>Required</sup> <a name="DescribeDBClusterGroups" id="@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterGroups"></a>
+
+```typescript
+public readonly DescribeDBClusterGroups: string;
+```
+
+- *Type:* string
+
+[List] rds:DescribeDBClusterGroups.
+
+---
+
+##### `DescribeDBClusterGroupSnapshots`<sup>Required</sup> <a name="DescribeDBClusterGroupSnapshots" id="@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterGroupSnapshots"></a>
+
+```typescript
+public readonly DescribeDBClusterGroupSnapshots: string;
+```
+
+- *Type:* string
+
+[List] rds:DescribeDBClusterGroupSnapshots.
+
+---
+
 ##### `DescribeDBClusterParameterGroups`<sup>Required</sup> <a name="DescribeDBClusterParameterGroups" id="@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterParameterGroups"></a>
 
 ```typescript
@@ -4863,6 +5885,18 @@ public readonly DescribeDBClusterSnapshotAttributes: string;
 - *Type:* string
 
 [List] rds:DescribeDBClusterSnapshotAttributes.
+
+---
+
+##### `DescribeDBClusterSnapshotDataGroups`<sup>Required</sup> <a name="DescribeDBClusterSnapshotDataGroups" id="@cdk_utils/iam.rds.RDSActions.property.DescribeDBClusterSnapshotDataGroups"></a>
+
+```typescript
+public readonly DescribeDBClusterSnapshotDataGroups: string;
+```
+
+- *Type:* string
+
+[List] rds:DescribeDBClusterSnapshotDataGroups.
 
 ---
 
@@ -5514,6 +6548,18 @@ public readonly ModifyCustomDBEngineVersion: string;
 
 ---
 
+##### `ModifyDataGroup`<sup>Required</sup> <a name="ModifyDataGroup" id="@cdk_utils/iam.rds.RDSActions.property.ModifyDataGroup"></a>
+
+```typescript
+public readonly ModifyDataGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:ModifyDataGroup.
+
+---
+
 ##### `ModifyDBCapacityReservation`<sup>Required</sup> <a name="ModifyDBCapacityReservation" id="@cdk_utils/iam.rds.RDSActions.property.ModifyDBCapacityReservation"></a>
 
 ```typescript
@@ -5547,6 +6593,18 @@ public readonly ModifyDBClusterEndpoint: string;
 - *Type:* string
 
 [Write] rds:ModifyDBClusterEndpoint.
+
+---
+
+##### `ModifyDBClusterGroup`<sup>Required</sup> <a name="ModifyDBClusterGroup" id="@cdk_utils/iam.rds.RDSActions.property.ModifyDBClusterGroup"></a>
+
+```typescript
+public readonly ModifyDBClusterGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:ModifyDBClusterGroup.
 
 ---
 
@@ -5766,6 +6824,18 @@ public readonly ModifyTenantDatabase: string;
 
 ---
 
+##### `MoveDataGroup`<sup>Required</sup> <a name="MoveDataGroup" id="@cdk_utils/iam.rds.RDSActions.property.MoveDataGroup"></a>
+
+```typescript
+public readonly MoveDataGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:MoveDataGroup.
+
+---
+
 ##### `PromoteReadReplica`<sup>Required</sup> <a name="PromoteReadReplica" id="@cdk_utils/iam.rds.RDSActions.property.PromoteReadReplica"></a>
 
 ```typescript
@@ -5850,6 +6920,18 @@ public readonly RegisterDBProxyTargets: string;
 
 ---
 
+##### `RemoveDBClusterFromDBClusterGroup`<sup>Required</sup> <a name="RemoveDBClusterFromDBClusterGroup" id="@cdk_utils/iam.rds.RDSActions.property.RemoveDBClusterFromDBClusterGroup"></a>
+
+```typescript
+public readonly RemoveDBClusterFromDBClusterGroup: string;
+```
+
+- *Type:* string
+
+[Write] rds:RemoveDBClusterFromDBClusterGroup.
+
+---
+
 ##### `RemoveFromGlobalCluster`<sup>Required</sup> <a name="RemoveFromGlobalCluster" id="@cdk_utils/iam.rds.RDSActions.property.RemoveFromGlobalCluster"></a>
 
 ```typescript
@@ -5895,6 +6977,18 @@ public readonly RemoveSourceIdentifierFromSubscription: string;
 - *Type:* string
 
 [Write] rds:RemoveSourceIdentifierFromSubscription.
+
+---
+
+##### `RemoveTagsFromDataGroup`<sup>Required</sup> <a name="RemoveTagsFromDataGroup" id="@cdk_utils/iam.rds.RDSActions.property.RemoveTagsFromDataGroup"></a>
+
+```typescript
+public readonly RemoveTagsFromDataGroup: string;
+```
+
+- *Type:* string
+
+[Tagging] rds:RemoveTagsFromDataGroup.
 
 ---
 
@@ -5958,6 +7052,30 @@ public readonly RestoreDBClusterFromSnapshot: string;
 
 ---
 
+##### `RestoreDBClusterGroupFromSnapshot`<sup>Required</sup> <a name="RestoreDBClusterGroupFromSnapshot" id="@cdk_utils/iam.rds.RDSActions.property.RestoreDBClusterGroupFromSnapshot"></a>
+
+```typescript
+public readonly RestoreDBClusterGroupFromSnapshot: string;
+```
+
+- *Type:* string
+
+[Write] rds:RestoreDBClusterGroupFromSnapshot.
+
+---
+
+##### `RestoreDBClusterGroupToPointInTime`<sup>Required</sup> <a name="RestoreDBClusterGroupToPointInTime" id="@cdk_utils/iam.rds.RDSActions.property.RestoreDBClusterGroupToPointInTime"></a>
+
+```typescript
+public readonly RestoreDBClusterGroupToPointInTime: string;
+```
+
+- *Type:* string
+
+[Write] rds:RestoreDBClusterGroupToPointInTime.
+
+---
+
 ##### `RestoreDBClusterToPointInTime`<sup>Required</sup> <a name="RestoreDBClusterToPointInTime" id="@cdk_utils/iam.rds.RDSActions.property.RestoreDBClusterToPointInTime"></a>
 
 ```typescript
@@ -6003,6 +7121,18 @@ public readonly RestoreDBInstanceToPointInTime: string;
 - *Type:* string
 
 [Write] rds:RestoreDBInstanceToPointInTime.
+
+---
+
+##### `ResyncIntegration`<sup>Required</sup> <a name="ResyncIntegration" id="@cdk_utils/iam.rds.RDSActions.property.ResyncIntegration"></a>
+
+```typescript
+public readonly ResyncIntegration: string;
+```
+
+- *Type:* string
+
+[Write] rds:ResyncIntegration.
 
 ---
 
@@ -6196,6 +7326,7 @@ new rds.RDSConditions()
 
 | **Name** | **Description** |
 | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.backupRetentionPeriod">backupRetentionPeriod</a></code> | Generates a condition block for `rds:BackupRetentionPeriod`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.backupTarget">backupTarget</a></code> | Generates a condition block for `rds:BackupTarget`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.clusterPgTag">clusterPgTag</a></code> | Generates a condition block for `rds:cluster-pg-tag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.clusterSnapshotTag">clusterSnapshotTag</a></code> | Generates a condition block for `rds:cluster-snapshot-tag/${TagKey}`. |
@@ -6205,7 +7336,9 @@ new rds.RDSConditions()
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.databaseEngine">databaseEngine</a></code> | Generates a condition block for `rds:DatabaseEngine`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.databaseName">databaseName</a></code> | Generates a condition block for `rds:DatabaseName`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.dbTag">dbTag</a></code> | Generates a condition block for `rds:db-tag/${TagKey}`. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.deletionProtection">deletionProtection</a></code> | Generates a condition block for `rds:DeletionProtection`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.endpointType">endpointType</a></code> | Generates a condition block for `rds:EndpointType`. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.engineVersion">engineVersion</a></code> | Generates a condition block for `rds:EngineVersion`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.esTag">esTag</a></code> | Generates a condition block for `rds:es-tag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.manageMasterUserPassword">manageMasterUserPassword</a></code> | Generates a condition block for `rds:ManageMasterUserPassword`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.multiAz">multiAz</a></code> | Generates a condition block for `rds:MultiAz`. |
@@ -6227,6 +7360,22 @@ new rds.RDSConditions()
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.tenantDatabaseName">tenantDatabaseName</a></code> | Generates a condition block for `rds:TenantDatabaseName`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.vpc">vpc</a></code> | Generates a condition block for `rds:Vpc`. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.vpcNetworkingEnabled">vpcNetworkingEnabled</a></code> | Generates a condition block for `rds:VpcNetworkingEnabled`. |
+
+---
+
+##### `backupRetentionPeriod` <a name="backupRetentionPeriod" id="@cdk_utils/iam.rds.RDSConditions.backupRetentionPeriod"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSConditions.backupRetentionPeriod(value: number)
+```
+
+Generates a condition block for `rds:BackupRetentionPeriod`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.rds.RDSConditions.backupRetentionPeriod.parameter.value"></a>
+
+- *Type:* number
 
 ---
 
@@ -6374,6 +7523,22 @@ Generates a condition block for `rds:db-tag/${TagKey}`.
 
 ---
 
+##### `deletionProtection` <a name="deletionProtection" id="@cdk_utils/iam.rds.RDSConditions.deletionProtection"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSConditions.deletionProtection(value: boolean)
+```
+
+Generates a condition block for `rds:DeletionProtection`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.rds.RDSConditions.deletionProtection.parameter.value"></a>
+
+- *Type:* boolean
+
+---
+
 ##### `endpointType` <a name="endpointType" id="@cdk_utils/iam.rds.RDSConditions.endpointType"></a>
 
 ```typescript
@@ -6385,6 +7550,22 @@ rds.RDSConditions.endpointType(value: string)
 Generates a condition block for `rds:EndpointType`.
 
 ###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.rds.RDSConditions.endpointType.parameter.value"></a>
+
+- *Type:* string
+
+---
+
+##### `engineVersion` <a name="engineVersion" id="@cdk_utils/iam.rds.RDSConditions.engineVersion"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSConditions.engineVersion(value: string)
+```
+
+Generates a condition block for `rds:EngineVersion`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.rds.RDSConditions.engineVersion.parameter.value"></a>
 
 - *Type:* string
 
@@ -6735,6 +7916,7 @@ Generates a condition block for `rds:VpcNetworkingEnabled`.
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.BACKUP_RETENTION_PERIOD">BACKUP_RETENTION_PERIOD</a></code> | <code>string</code> | Condition key: rds:BackupRetentionPeriod (Numeric). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.BACKUP_TARGET">BACKUP_TARGET</a></code> | <code>string</code> | Condition key: rds:BackupTarget (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CLUSTER_PG_TAG">CLUSTER_PG_TAG</a></code> | <code>string</code> | Condition key: rds:cluster-pg-tag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CLUSTER_SNAPSHOT_TAG">CLUSTER_SNAPSHOT_TAG</a></code> | <code>string</code> | Condition key: rds:cluster-snapshot-tag/${TagKey} (String). |
@@ -6746,10 +7928,14 @@ Generates a condition block for `rds:VpcNetworkingEnabled`.
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CopyDBSnapshotConditionKeys">CopyDBSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CopyDBSnapshot action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CopyOptionGroupConditionKeys">CopyOptionGroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CopyOptionGroup action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateBlueGreenDeploymentConditionKeys">CreateBlueGreenDeploymentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateBlueGreenDeployment action. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateBranchConditionKeys">CreateBranchConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateBranch action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateCustomDBEngineVersionConditionKeys">CreateCustomDBEngineVersionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateCustomDBEngineVersion action. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDataGroupConditionKeys">CreateDataGroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDataGroup action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDBCapacityReservationConditionKeys">CreateDBCapacityReservationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDBCapacityReservation action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDBClusterConditionKeys">CreateDBClusterConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDBCluster action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDBClusterEndpointConditionKeys">CreateDBClusterEndpointConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDBClusterEndpoint action. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDBClusterGroupConditionKeys">CreateDBClusterGroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDBClusterGroup action. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDBClusterGroupSnapshotConditionKeys">CreateDBClusterGroupSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDBClusterGroupSnapshot action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDBClusterParameterGroupConditionKeys">CreateDBClusterParameterGroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDBClusterParameterGroup action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDBClusterSnapshotConditionKeys">CreateDBClusterSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDBClusterSnapshot action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.CreateDBInstanceConditionKeys">CreateDBInstanceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDBInstance action. |
@@ -6771,11 +7957,14 @@ Generates a condition block for `rds:VpcNetworkingEnabled`.
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.DATABASE_NAME">DATABASE_NAME</a></code> | <code>string</code> | Condition key: rds:DatabaseName (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.DB_TAG">DB_TAG</a></code> | <code>string</code> | Condition key: rds:db-tag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.DeleteBlueGreenDeploymentConditionKeys">DeleteBlueGreenDeploymentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteBlueGreenDeployment action. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.DELETION_PROTECTION">DELETION_PROTECTION</a></code> | <code>string</code> | Condition key: rds:DeletionProtection (Bool). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.DescribeIntegrationsConditionKeys">DescribeIntegrationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeIntegrations action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.ENDPOINT_TYPE">ENDPOINT_TYPE</a></code> | <code>string</code> | Condition key: rds:EndpointType (String). |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.ENGINE_VERSION">ENGINE_VERSION</a></code> | <code>string</code> | Condition key: rds:EngineVersion (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.ES_TAG">ES_TAG</a></code> | <code>string</code> | Condition key: rds:es-tag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.MANAGE_MASTER_USER_PASSWORD">MANAGE_MASTER_USER_PASSWORD</a></code> | <code>string</code> | Condition key: rds:ManageMasterUserPassword (Bool). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.ModifyDBClusterConditionKeys">ModifyDBClusterConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyDBCluster action. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.ModifyDBClusterGroupConditionKeys">ModifyDBClusterGroupConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyDBClusterGroup action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.ModifyDBInstanceConditionKeys">ModifyDBInstanceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyDBInstance action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.ModifyTenantDatabaseConditionKeys">ModifyTenantDatabaseConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyTenantDatabase action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.MULTI_AZ">MULTI_AZ</a></code> | <code>string</code> | Condition key: rds:MultiAz (Bool). |
@@ -6788,6 +7977,8 @@ Generates a condition block for `rds:VpcNetworkingEnabled`.
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.REQ_TAG">REQ_TAG</a></code> | <code>string</code> | Condition key: rds:req-tag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.RestoreDBClusterFromS3ConditionKeys">RestoreDBClusterFromS3ConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RestoreDBClusterFromS3 action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.RestoreDBClusterFromSnapshotConditionKeys">RestoreDBClusterFromSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RestoreDBClusterFromSnapshot action. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.RestoreDBClusterGroupFromSnapshotConditionKeys">RestoreDBClusterGroupFromSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RestoreDBClusterGroupFromSnapshot action. |
+| <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.RestoreDBClusterGroupToPointInTimeConditionKeys">RestoreDBClusterGroupToPointInTimeConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RestoreDBClusterGroupToPointInTime action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.RestoreDBClusterToPointInTimeConditionKeys">RestoreDBClusterToPointInTimeConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RestoreDBClusterToPointInTime action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.RestoreDBInstanceFromDBSnapshotConditionKeys">RestoreDBInstanceFromDBSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RestoreDBInstanceFromDBSnapshot action. |
 | <code><a href="#@cdk_utils/iam.rds.RDSConditions.property.RestoreDBInstanceFromS3ConditionKeys">RestoreDBInstanceFromS3ConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RestoreDBInstanceFromS3 action. |
@@ -6852,6 +8043,18 @@ public readonly AWS_TAG_KEYS: string;
 - *Type:* string
 
 Condition key: aws:TagKeys (ArrayOfString).
+
+---
+
+##### `BACKUP_RETENTION_PERIOD`<sup>Required</sup> <a name="BACKUP_RETENTION_PERIOD" id="@cdk_utils/iam.rds.RDSConditions.property.BACKUP_RETENTION_PERIOD"></a>
+
+```typescript
+public readonly BACKUP_RETENTION_PERIOD: string;
+```
+
+- *Type:* string
+
+Condition key: rds:BackupRetentionPeriod (Numeric).
 
 ---
 
@@ -6987,6 +8190,18 @@ Condition keys applicable to the CreateBlueGreenDeployment action.
 
 ---
 
+##### `CreateBranchConditionKeys`<sup>Required</sup> <a name="CreateBranchConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.CreateBranchConditionKeys"></a>
+
+```typescript
+public readonly CreateBranchConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateBranch action.
+
+---
+
 ##### `CreateCustomDBEngineVersionConditionKeys`<sup>Required</sup> <a name="CreateCustomDBEngineVersionConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.CreateCustomDBEngineVersionConditionKeys"></a>
 
 ```typescript
@@ -6996,6 +8211,18 @@ public readonly CreateCustomDBEngineVersionConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateCustomDBEngineVersion action.
+
+---
+
+##### `CreateDataGroupConditionKeys`<sup>Required</sup> <a name="CreateDataGroupConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.CreateDataGroupConditionKeys"></a>
+
+```typescript
+public readonly CreateDataGroupConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateDataGroup action.
 
 ---
 
@@ -7032,6 +8259,30 @@ public readonly CreateDBClusterEndpointConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateDBClusterEndpoint action.
+
+---
+
+##### `CreateDBClusterGroupConditionKeys`<sup>Required</sup> <a name="CreateDBClusterGroupConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.CreateDBClusterGroupConditionKeys"></a>
+
+```typescript
+public readonly CreateDBClusterGroupConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateDBClusterGroup action.
+
+---
+
+##### `CreateDBClusterGroupSnapshotConditionKeys`<sup>Required</sup> <a name="CreateDBClusterGroupSnapshotConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.CreateDBClusterGroupSnapshotConditionKeys"></a>
+
+```typescript
+public readonly CreateDBClusterGroupSnapshotConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateDBClusterGroupSnapshot action.
 
 ---
 
@@ -7287,6 +8538,18 @@ Condition keys applicable to the DeleteBlueGreenDeployment action.
 
 ---
 
+##### `DELETION_PROTECTION`<sup>Required</sup> <a name="DELETION_PROTECTION" id="@cdk_utils/iam.rds.RDSConditions.property.DELETION_PROTECTION"></a>
+
+```typescript
+public readonly DELETION_PROTECTION: string;
+```
+
+- *Type:* string
+
+Condition key: rds:DeletionProtection (Bool).
+
+---
+
 ##### `DescribeIntegrationsConditionKeys`<sup>Required</sup> <a name="DescribeIntegrationsConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.DescribeIntegrationsConditionKeys"></a>
 
 ```typescript
@@ -7308,6 +8571,18 @@ public readonly ENDPOINT_TYPE: string;
 - *Type:* string
 
 Condition key: rds:EndpointType (String).
+
+---
+
+##### `ENGINE_VERSION`<sup>Required</sup> <a name="ENGINE_VERSION" id="@cdk_utils/iam.rds.RDSConditions.property.ENGINE_VERSION"></a>
+
+```typescript
+public readonly ENGINE_VERSION: string;
+```
+
+- *Type:* string
+
+Condition key: rds:EngineVersion (String).
 
 ---
 
@@ -7344,6 +8619,18 @@ public readonly ModifyDBClusterConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the ModifyDBCluster action.
+
+---
+
+##### `ModifyDBClusterGroupConditionKeys`<sup>Required</sup> <a name="ModifyDBClusterGroupConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.ModifyDBClusterGroupConditionKeys"></a>
+
+```typescript
+public readonly ModifyDBClusterGroupConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ModifyDBClusterGroup action.
 
 ---
 
@@ -7488,6 +8775,30 @@ public readonly RestoreDBClusterFromSnapshotConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the RestoreDBClusterFromSnapshot action.
+
+---
+
+##### `RestoreDBClusterGroupFromSnapshotConditionKeys`<sup>Required</sup> <a name="RestoreDBClusterGroupFromSnapshotConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.RestoreDBClusterGroupFromSnapshotConditionKeys"></a>
+
+```typescript
+public readonly RestoreDBClusterGroupFromSnapshotConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the RestoreDBClusterGroupFromSnapshot action.
+
+---
+
+##### `RestoreDBClusterGroupToPointInTimeConditionKeys`<sup>Required</sup> <a name="RestoreDBClusterGroupToPointInTimeConditionKeys" id="@cdk_utils/iam.rds.RDSConditions.property.RestoreDBClusterGroupToPointInTimeConditionKeys"></a>
+
+```typescript
+public readonly RestoreDBClusterGroupToPointInTimeConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the RestoreDBClusterGroupToPointInTime action.
 
 ---
 
@@ -7707,6 +9018,7 @@ new rds.RDSOperations()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.AddDBClusterToDBClusterGroup">AddDBClusterToDBClusterGroup</a></code> | <code>string[]</code> | IAM actions required for the AddDBClusterToDBClusterGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.AddRoleToDBCluster">AddRoleToDBCluster</a></code> | <code>string[]</code> | IAM actions required for the AddRoleToDBCluster API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.AddRoleToDBInstance">AddRoleToDBInstance</a></code> | <code>string[]</code> | IAM actions required for the AddRoleToDBInstance API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.AddSourceIdentifierToSubscription">AddSourceIdentifierToSubscription</a></code> | <code>string[]</code> | IAM actions required for the AddSourceIdentifierToSubscription API call. |
@@ -7722,10 +9034,14 @@ new rds.RDSOperations()
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CopyDBSnapshot">CopyDBSnapshot</a></code> | <code>string[]</code> | IAM actions required for the CopyDBSnapshot API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CopyOptionGroup">CopyOptionGroup</a></code> | <code>string[]</code> | IAM actions required for the CopyOptionGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateBlueGreenDeployment">CreateBlueGreenDeployment</a></code> | <code>string[]</code> | IAM actions required for the CreateBlueGreenDeployment API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateBranch">CreateBranch</a></code> | <code>string[]</code> | IAM actions required for the CreateBranch API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateCustomDBEngineVersion">CreateCustomDBEngineVersion</a></code> | <code>string[]</code> | IAM actions required for the CreateCustomDBEngineVersion API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDataGroup">CreateDataGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateDataGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDBCapacityReservation">CreateDBCapacityReservation</a></code> | <code>string[]</code> | IAM actions required for the CreateDBCapacityReservation API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDBCluster">CreateDBCluster</a></code> | <code>string[]</code> | IAM actions required for the CreateDBCluster API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDBClusterEndpoint">CreateDBClusterEndpoint</a></code> | <code>string[]</code> | IAM actions required for the CreateDBClusterEndpoint API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDBClusterGroup">CreateDBClusterGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateDBClusterGroup API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDBClusterGroupSnapshot">CreateDBClusterGroupSnapshot</a></code> | <code>string[]</code> | IAM actions required for the CreateDBClusterGroupSnapshot API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDBClusterParameterGroup">CreateDBClusterParameterGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateDBClusterParameterGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDBClusterSnapshot">CreateDBClusterSnapshot</a></code> | <code>string[]</code> | IAM actions required for the CreateDBClusterSnapshot API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateDBInstance">CreateDBInstance</a></code> | <code>string[]</code> | IAM actions required for the CreateDBInstance API call. |
@@ -7743,10 +9059,15 @@ new rds.RDSOperations()
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateOptionGroup">CreateOptionGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateOptionGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.CreateTenantDatabase">CreateTenantDatabase</a></code> | <code>string[]</code> | IAM actions required for the CreateTenantDatabase API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteBlueGreenDeployment">DeleteBlueGreenDeployment</a></code> | <code>string[]</code> | IAM actions required for the DeleteBlueGreenDeployment API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteBranch">DeleteBranch</a></code> | <code>string[]</code> | IAM actions required for the DeleteBranch API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteCustomDBEngineVersion">DeleteCustomDBEngineVersion</a></code> | <code>string[]</code> | IAM actions required for the DeleteCustomDBEngineVersion API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDataGroup">DeleteDataGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteDataGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBCluster">DeleteDBCluster</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBCluster API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterAutomatedBackup">DeleteDBClusterAutomatedBackup</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBClusterAutomatedBackup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterEndpoint">DeleteDBClusterEndpoint</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBClusterEndpoint API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterGroup">DeleteDBClusterGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBClusterGroup API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterGroupAutomatedBackup">DeleteDBClusterGroupAutomatedBackup</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBClusterGroupAutomatedBackup API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterGroupSnapshot">DeleteDBClusterGroupSnapshot</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBClusterGroupSnapshot API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterParameterGroup">DeleteDBClusterParameterGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBClusterParameterGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterSnapshot">DeleteDBClusterSnapshot</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBClusterSnapshot API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeleteDBInstance">DeleteDBInstance</a></code> | <code>string[]</code> | IAM actions required for the DeleteDBInstance API call. |
@@ -7766,15 +9087,23 @@ new rds.RDSOperations()
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DeregisterDBProxyTargets">DeregisterDBProxyTargets</a></code> | <code>string[]</code> | IAM actions required for the DeregisterDBProxyTargets API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeAccountAttributes">DescribeAccountAttributes</a></code> | <code>string[]</code> | IAM actions required for the DescribeAccountAttributes API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeBlueGreenDeployments">DescribeBlueGreenDeployments</a></code> | <code>string[]</code> | IAM actions required for the DescribeBlueGreenDeployments API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeBranches">DescribeBranches</a></code> | <code>string[]</code> | IAM actions required for the DescribeBranches API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeCertificates">DescribeCertificates</a></code> | <code>string[]</code> | IAM actions required for the DescribeCertificates API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDataGroupRestoreWindows">DescribeDataGroupRestoreWindows</a></code> | <code>string[]</code> | IAM actions required for the DescribeDataGroupRestoreWindows API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDataGroups">DescribeDataGroups</a></code> | <code>string[]</code> | IAM actions required for the DescribeDataGroups API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBCapacityReservations">DescribeDBCapacityReservations</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBCapacityReservations API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterAutomatedBackups">DescribeDBClusterAutomatedBackups</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterAutomatedBackups API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterBacktracks">DescribeDBClusterBacktracks</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterBacktracks API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterEndpoints">DescribeDBClusterEndpoints</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterEndpoints API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterGroupAutomatedBackupMembers">DescribeDBClusterGroupAutomatedBackupMembers</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterGroupAutomatedBackupMembers API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterGroupAutomatedBackups">DescribeDBClusterGroupAutomatedBackups</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterGroupAutomatedBackups API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterGroups">DescribeDBClusterGroups</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterGroups API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterGroupSnapshots">DescribeDBClusterGroupSnapshots</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterGroupSnapshots API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterParameterGroups">DescribeDBClusterParameterGroups</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterParameterGroups API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterParameters">DescribeDBClusterParameters</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterParameters API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusters">DescribeDBClusters</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusters API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterSnapshotAttributes">DescribeDBClusterSnapshotAttributes</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterSnapshotAttributes API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterSnapshotDataGroups">DescribeDBClusterSnapshotDataGroups</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterSnapshotDataGroups API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterSnapshots">DescribeDBClusterSnapshots</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBClusterSnapshots API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBEngineVersions">DescribeDBEngineVersions</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBEngineVersions API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.DescribeDBInstanceAutomatedBackups">DescribeDBInstanceAutomatedBackups</a></code> | <code>string[]</code> | IAM actions required for the DescribeDBInstanceAutomatedBackups API call. |
@@ -7822,9 +9151,11 @@ new rds.RDSOperations()
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyCertificates">ModifyCertificates</a></code> | <code>string[]</code> | IAM actions required for the ModifyCertificates API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyCurrentDBClusterCapacity">ModifyCurrentDBClusterCapacity</a></code> | <code>string[]</code> | IAM actions required for the ModifyCurrentDBClusterCapacity API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyCustomDBEngineVersion">ModifyCustomDBEngineVersion</a></code> | <code>string[]</code> | IAM actions required for the ModifyCustomDBEngineVersion API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyDataGroup">ModifyDataGroup</a></code> | <code>string[]</code> | IAM actions required for the ModifyDataGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyDBCapacityReservation">ModifyDBCapacityReservation</a></code> | <code>string[]</code> | IAM actions required for the ModifyDBCapacityReservation API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyDBCluster">ModifyDBCluster</a></code> | <code>string[]</code> | IAM actions required for the ModifyDBCluster API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyDBClusterEndpoint">ModifyDBClusterEndpoint</a></code> | <code>string[]</code> | IAM actions required for the ModifyDBClusterEndpoint API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyDBClusterGroup">ModifyDBClusterGroup</a></code> | <code>string[]</code> | IAM actions required for the ModifyDBClusterGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyDBClusterParameterGroup">ModifyDBClusterParameterGroup</a></code> | <code>string[]</code> | IAM actions required for the ModifyDBClusterParameterGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyDBClusterSnapshotAttribute">ModifyDBClusterSnapshotAttribute</a></code> | <code>string[]</code> | IAM actions required for the ModifyDBClusterSnapshotAttribute API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyDBInstance">ModifyDBInstance</a></code> | <code>string[]</code> | IAM actions required for the ModifyDBInstance API call. |
@@ -7842,6 +9173,7 @@ new rds.RDSOperations()
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyIntegration">ModifyIntegration</a></code> | <code>string[]</code> | IAM actions required for the ModifyIntegration API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyOptionGroup">ModifyOptionGroup</a></code> | <code>string[]</code> | IAM actions required for the ModifyOptionGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ModifyTenantDatabase">ModifyTenantDatabase</a></code> | <code>string[]</code> | IAM actions required for the ModifyTenantDatabase API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.MoveDataGroup">MoveDataGroup</a></code> | <code>string[]</code> | IAM actions required for the MoveDataGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.PromoteReadReplica">PromoteReadReplica</a></code> | <code>string[]</code> | IAM actions required for the PromoteReadReplica API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.PromoteReadReplicaDBCluster">PromoteReadReplicaDBCluster</a></code> | <code>string[]</code> | IAM actions required for the PromoteReadReplicaDBCluster API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.PurchaseReservedDBInstancesOffering">PurchaseReservedDBInstancesOffering</a></code> | <code>string[]</code> | IAM actions required for the PurchaseReservedDBInstancesOffering API call. |
@@ -7849,6 +9181,7 @@ new rds.RDSOperations()
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RebootDBInstance">RebootDBInstance</a></code> | <code>string[]</code> | IAM actions required for the RebootDBInstance API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RebootDBShardGroup">RebootDBShardGroup</a></code> | <code>string[]</code> | IAM actions required for the RebootDBShardGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RegisterDBProxyTargets">RegisterDBProxyTargets</a></code> | <code>string[]</code> | IAM actions required for the RegisterDBProxyTargets API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RemoveDBClusterFromDBClusterGroup">RemoveDBClusterFromDBClusterGroup</a></code> | <code>string[]</code> | IAM actions required for the RemoveDBClusterFromDBClusterGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RemoveFromGlobalCluster">RemoveFromGlobalCluster</a></code> | <code>string[]</code> | IAM actions required for the RemoveFromGlobalCluster API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RemoveRoleFromDBCluster">RemoveRoleFromDBCluster</a></code> | <code>string[]</code> | IAM actions required for the RemoveRoleFromDBCluster API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RemoveRoleFromDBInstance">RemoveRoleFromDBInstance</a></code> | <code>string[]</code> | IAM actions required for the RemoveRoleFromDBInstance API call. |
@@ -7858,10 +9191,13 @@ new rds.RDSOperations()
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ResetDBParameterGroup">ResetDBParameterGroup</a></code> | <code>string[]</code> | IAM actions required for the ResetDBParameterGroup API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RestoreDBClusterFromS3">RestoreDBClusterFromS3</a></code> | <code>string[]</code> | IAM actions required for the RestoreDBClusterFromS3 API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RestoreDBClusterFromSnapshot">RestoreDBClusterFromSnapshot</a></code> | <code>string[]</code> | IAM actions required for the RestoreDBClusterFromSnapshot API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RestoreDBClusterGroupFromSnapshot">RestoreDBClusterGroupFromSnapshot</a></code> | <code>string[]</code> | IAM actions required for the RestoreDBClusterGroupFromSnapshot API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RestoreDBClusterGroupToPointInTime">RestoreDBClusterGroupToPointInTime</a></code> | <code>string[]</code> | IAM actions required for the RestoreDBClusterGroupToPointInTime API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RestoreDBClusterToPointInTime">RestoreDBClusterToPointInTime</a></code> | <code>string[]</code> | IAM actions required for the RestoreDBClusterToPointInTime API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RestoreDBInstanceFromDBSnapshot">RestoreDBInstanceFromDBSnapshot</a></code> | <code>string[]</code> | IAM actions required for the RestoreDBInstanceFromDBSnapshot API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RestoreDBInstanceFromS3">RestoreDBInstanceFromS3</a></code> | <code>string[]</code> | IAM actions required for the RestoreDBInstanceFromS3 API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RestoreDBInstanceToPointInTime">RestoreDBInstanceToPointInTime</a></code> | <code>string[]</code> | IAM actions required for the RestoreDBInstanceToPointInTime API call. |
+| <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.ResyncIntegration">ResyncIntegration</a></code> | <code>string[]</code> | IAM actions required for the ResyncIntegration API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.RevokeDBSecurityGroupIngress">RevokeDBSecurityGroupIngress</a></code> | <code>string[]</code> | IAM actions required for the RevokeDBSecurityGroupIngress API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.StartActivityStream">StartActivityStream</a></code> | <code>string[]</code> | IAM actions required for the StartActivityStream API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.StartDBCluster">StartDBCluster</a></code> | <code>string[]</code> | IAM actions required for the StartDBCluster API call. |
@@ -7875,6 +9211,18 @@ new rds.RDSOperations()
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.SwitchoverBlueGreenDeployment">SwitchoverBlueGreenDeployment</a></code> | <code>string[]</code> | IAM actions required for the SwitchoverBlueGreenDeployment API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.SwitchoverGlobalCluster">SwitchoverGlobalCluster</a></code> | <code>string[]</code> | IAM actions required for the SwitchoverGlobalCluster API call. |
 | <code><a href="#@cdk_utils/iam.rds.RDSOperations.property.SwitchoverReadReplica">SwitchoverReadReplica</a></code> | <code>string[]</code> | IAM actions required for the SwitchoverReadReplica API call. |
+
+---
+
+##### `AddDBClusterToDBClusterGroup`<sup>Required</sup> <a name="AddDBClusterToDBClusterGroup" id="@cdk_utils/iam.rds.RDSOperations.property.AddDBClusterToDBClusterGroup"></a>
+
+```typescript
+public readonly AddDBClusterToDBClusterGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AddDBClusterToDBClusterGroup API call.
 
 ---
 
@@ -8058,6 +9406,18 @@ IAM actions required for the CreateBlueGreenDeployment API call.
 
 ---
 
+##### `CreateBranch`<sup>Required</sup> <a name="CreateBranch" id="@cdk_utils/iam.rds.RDSOperations.property.CreateBranch"></a>
+
+```typescript
+public readonly CreateBranch: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateBranch API call.
+
+---
+
 ##### `CreateCustomDBEngineVersion`<sup>Required</sup> <a name="CreateCustomDBEngineVersion" id="@cdk_utils/iam.rds.RDSOperations.property.CreateCustomDBEngineVersion"></a>
 
 ```typescript
@@ -8067,6 +9427,18 @@ public readonly CreateCustomDBEngineVersion: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateCustomDBEngineVersion API call.
+
+---
+
+##### `CreateDataGroup`<sup>Required</sup> <a name="CreateDataGroup" id="@cdk_utils/iam.rds.RDSOperations.property.CreateDataGroup"></a>
+
+```typescript
+public readonly CreateDataGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDataGroup API call.
 
 ---
 
@@ -8103,6 +9475,30 @@ public readonly CreateDBClusterEndpoint: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateDBClusterEndpoint API call.
+
+---
+
+##### `CreateDBClusterGroup`<sup>Required</sup> <a name="CreateDBClusterGroup" id="@cdk_utils/iam.rds.RDSOperations.property.CreateDBClusterGroup"></a>
+
+```typescript
+public readonly CreateDBClusterGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDBClusterGroup API call.
+
+---
+
+##### `CreateDBClusterGroupSnapshot`<sup>Required</sup> <a name="CreateDBClusterGroupSnapshot" id="@cdk_utils/iam.rds.RDSOperations.property.CreateDBClusterGroupSnapshot"></a>
+
+```typescript
+public readonly CreateDBClusterGroupSnapshot: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDBClusterGroupSnapshot API call.
 
 ---
 
@@ -8310,6 +9706,18 @@ IAM actions required for the DeleteBlueGreenDeployment API call.
 
 ---
 
+##### `DeleteBranch`<sup>Required</sup> <a name="DeleteBranch" id="@cdk_utils/iam.rds.RDSOperations.property.DeleteBranch"></a>
+
+```typescript
+public readonly DeleteBranch: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteBranch API call.
+
+---
+
 ##### `DeleteCustomDBEngineVersion`<sup>Required</sup> <a name="DeleteCustomDBEngineVersion" id="@cdk_utils/iam.rds.RDSOperations.property.DeleteCustomDBEngineVersion"></a>
 
 ```typescript
@@ -8319,6 +9727,18 @@ public readonly DeleteCustomDBEngineVersion: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteCustomDBEngineVersion API call.
+
+---
+
+##### `DeleteDataGroup`<sup>Required</sup> <a name="DeleteDataGroup" id="@cdk_utils/iam.rds.RDSOperations.property.DeleteDataGroup"></a>
+
+```typescript
+public readonly DeleteDataGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteDataGroup API call.
 
 ---
 
@@ -8355,6 +9775,42 @@ public readonly DeleteDBClusterEndpoint: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteDBClusterEndpoint API call.
+
+---
+
+##### `DeleteDBClusterGroup`<sup>Required</sup> <a name="DeleteDBClusterGroup" id="@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterGroup"></a>
+
+```typescript
+public readonly DeleteDBClusterGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteDBClusterGroup API call.
+
+---
+
+##### `DeleteDBClusterGroupAutomatedBackup`<sup>Required</sup> <a name="DeleteDBClusterGroupAutomatedBackup" id="@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterGroupAutomatedBackup"></a>
+
+```typescript
+public readonly DeleteDBClusterGroupAutomatedBackup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteDBClusterGroupAutomatedBackup API call.
+
+---
+
+##### `DeleteDBClusterGroupSnapshot`<sup>Required</sup> <a name="DeleteDBClusterGroupSnapshot" id="@cdk_utils/iam.rds.RDSOperations.property.DeleteDBClusterGroupSnapshot"></a>
+
+```typescript
+public readonly DeleteDBClusterGroupSnapshot: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteDBClusterGroupSnapshot API call.
 
 ---
 
@@ -8586,6 +10042,18 @@ IAM actions required for the DescribeBlueGreenDeployments API call.
 
 ---
 
+##### `DescribeBranches`<sup>Required</sup> <a name="DescribeBranches" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeBranches"></a>
+
+```typescript
+public readonly DescribeBranches: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeBranches API call.
+
+---
+
 ##### `DescribeCertificates`<sup>Required</sup> <a name="DescribeCertificates" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeCertificates"></a>
 
 ```typescript
@@ -8595,6 +10063,30 @@ public readonly DescribeCertificates: string[];
 - *Type:* string[]
 
 IAM actions required for the DescribeCertificates API call.
+
+---
+
+##### `DescribeDataGroupRestoreWindows`<sup>Required</sup> <a name="DescribeDataGroupRestoreWindows" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeDataGroupRestoreWindows"></a>
+
+```typescript
+public readonly DescribeDataGroupRestoreWindows: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeDataGroupRestoreWindows API call.
+
+---
+
+##### `DescribeDataGroups`<sup>Required</sup> <a name="DescribeDataGroups" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeDataGroups"></a>
+
+```typescript
+public readonly DescribeDataGroups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeDataGroups API call.
 
 ---
 
@@ -8646,6 +10138,54 @@ IAM actions required for the DescribeDBClusterEndpoints API call.
 
 ---
 
+##### `DescribeDBClusterGroupAutomatedBackupMembers`<sup>Required</sup> <a name="DescribeDBClusterGroupAutomatedBackupMembers" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterGroupAutomatedBackupMembers"></a>
+
+```typescript
+public readonly DescribeDBClusterGroupAutomatedBackupMembers: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeDBClusterGroupAutomatedBackupMembers API call.
+
+---
+
+##### `DescribeDBClusterGroupAutomatedBackups`<sup>Required</sup> <a name="DescribeDBClusterGroupAutomatedBackups" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterGroupAutomatedBackups"></a>
+
+```typescript
+public readonly DescribeDBClusterGroupAutomatedBackups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeDBClusterGroupAutomatedBackups API call.
+
+---
+
+##### `DescribeDBClusterGroups`<sup>Required</sup> <a name="DescribeDBClusterGroups" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterGroups"></a>
+
+```typescript
+public readonly DescribeDBClusterGroups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeDBClusterGroups API call.
+
+---
+
+##### `DescribeDBClusterGroupSnapshots`<sup>Required</sup> <a name="DescribeDBClusterGroupSnapshots" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterGroupSnapshots"></a>
+
+```typescript
+public readonly DescribeDBClusterGroupSnapshots: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeDBClusterGroupSnapshots API call.
+
+---
+
 ##### `DescribeDBClusterParameterGroups`<sup>Required</sup> <a name="DescribeDBClusterParameterGroups" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterParameterGroups"></a>
 
 ```typescript
@@ -8691,6 +10231,18 @@ public readonly DescribeDBClusterSnapshotAttributes: string[];
 - *Type:* string[]
 
 IAM actions required for the DescribeDBClusterSnapshotAttributes API call.
+
+---
+
+##### `DescribeDBClusterSnapshotDataGroups`<sup>Required</sup> <a name="DescribeDBClusterSnapshotDataGroups" id="@cdk_utils/iam.rds.RDSOperations.property.DescribeDBClusterSnapshotDataGroups"></a>
+
+```typescript
+public readonly DescribeDBClusterSnapshotDataGroups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeDBClusterSnapshotDataGroups API call.
 
 ---
 
@@ -9258,6 +10810,18 @@ IAM actions required for the ModifyCustomDBEngineVersion API call.
 
 ---
 
+##### `ModifyDataGroup`<sup>Required</sup> <a name="ModifyDataGroup" id="@cdk_utils/iam.rds.RDSOperations.property.ModifyDataGroup"></a>
+
+```typescript
+public readonly ModifyDataGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ModifyDataGroup API call.
+
+---
+
 ##### `ModifyDBCapacityReservation`<sup>Required</sup> <a name="ModifyDBCapacityReservation" id="@cdk_utils/iam.rds.RDSOperations.property.ModifyDBCapacityReservation"></a>
 
 ```typescript
@@ -9291,6 +10855,18 @@ public readonly ModifyDBClusterEndpoint: string[];
 - *Type:* string[]
 
 IAM actions required for the ModifyDBClusterEndpoint API call.
+
+---
+
+##### `ModifyDBClusterGroup`<sup>Required</sup> <a name="ModifyDBClusterGroup" id="@cdk_utils/iam.rds.RDSOperations.property.ModifyDBClusterGroup"></a>
+
+```typescript
+public readonly ModifyDBClusterGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ModifyDBClusterGroup API call.
 
 ---
 
@@ -9498,6 +11074,18 @@ IAM actions required for the ModifyTenantDatabase API call.
 
 ---
 
+##### `MoveDataGroup`<sup>Required</sup> <a name="MoveDataGroup" id="@cdk_utils/iam.rds.RDSOperations.property.MoveDataGroup"></a>
+
+```typescript
+public readonly MoveDataGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the MoveDataGroup API call.
+
+---
+
 ##### `PromoteReadReplica`<sup>Required</sup> <a name="PromoteReadReplica" id="@cdk_utils/iam.rds.RDSOperations.property.PromoteReadReplica"></a>
 
 ```typescript
@@ -9579,6 +11167,18 @@ public readonly RegisterDBProxyTargets: string[];
 - *Type:* string[]
 
 IAM actions required for the RegisterDBProxyTargets API call.
+
+---
+
+##### `RemoveDBClusterFromDBClusterGroup`<sup>Required</sup> <a name="RemoveDBClusterFromDBClusterGroup" id="@cdk_utils/iam.rds.RDSOperations.property.RemoveDBClusterFromDBClusterGroup"></a>
+
+```typescript
+public readonly RemoveDBClusterFromDBClusterGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RemoveDBClusterFromDBClusterGroup API call.
 
 ---
 
@@ -9690,6 +11290,30 @@ IAM actions required for the RestoreDBClusterFromSnapshot API call.
 
 ---
 
+##### `RestoreDBClusterGroupFromSnapshot`<sup>Required</sup> <a name="RestoreDBClusterGroupFromSnapshot" id="@cdk_utils/iam.rds.RDSOperations.property.RestoreDBClusterGroupFromSnapshot"></a>
+
+```typescript
+public readonly RestoreDBClusterGroupFromSnapshot: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RestoreDBClusterGroupFromSnapshot API call.
+
+---
+
+##### `RestoreDBClusterGroupToPointInTime`<sup>Required</sup> <a name="RestoreDBClusterGroupToPointInTime" id="@cdk_utils/iam.rds.RDSOperations.property.RestoreDBClusterGroupToPointInTime"></a>
+
+```typescript
+public readonly RestoreDBClusterGroupToPointInTime: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RestoreDBClusterGroupToPointInTime API call.
+
+---
+
 ##### `RestoreDBClusterToPointInTime`<sup>Required</sup> <a name="RestoreDBClusterToPointInTime" id="@cdk_utils/iam.rds.RDSOperations.property.RestoreDBClusterToPointInTime"></a>
 
 ```typescript
@@ -9735,6 +11359,18 @@ public readonly RestoreDBInstanceToPointInTime: string[];
 - *Type:* string[]
 
 IAM actions required for the RestoreDBInstanceToPointInTime API call.
+
+---
+
+##### `ResyncIntegration`<sup>Required</sup> <a name="ResyncIntegration" id="@cdk_utils/iam.rds.RDSOperations.property.ResyncIntegration"></a>
+
+```typescript
+public readonly ResyncIntegration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ResyncIntegration API call.
 
 ---
 
@@ -9917,12 +11553,17 @@ new rds.RDSResources()
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.autoBackup">autoBackup</a></code> | Builds an ARN for the auto-backup resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.branch">branch</a></code> | Builds an ARN for the branch resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.cev">cev</a></code> | Builds an ARN for the cev resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.cluster">cluster</a></code> | Builds an ARN for the cluster resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.clusterAutoBackup">clusterAutoBackup</a></code> | Builds an ARN for the cluster-auto-backup resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.clusterEndpoint">clusterEndpoint</a></code> | Builds an ARN for the cluster-endpoint resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.clusterGroup">clusterGroup</a></code> | Builds an ARN for the cluster-group resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.clusterGroupAutoBackup">clusterGroupAutoBackup</a></code> | Builds an ARN for the cluster-group-auto-backup resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.clusterGroupSnapshot">clusterGroupSnapshot</a></code> | Builds an ARN for the cluster-group-snapshot resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.clusterPg">clusterPg</a></code> | Builds an ARN for the cluster-pg resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.clusterSnapshot">clusterSnapshot</a></code> | Builds an ARN for the cluster-snapshot resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.dataGroup">dataGroup</a></code> | Builds an ARN for the data-group resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.db">db</a></code> | Builds an ARN for the db resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.dbCapacityReservation">dbCapacityReservation</a></code> | Builds an ARN for the db-capacity-reservation resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.deployment">deployment</a></code> | Builds an ARN for the deployment resource. |
@@ -9930,12 +11571,17 @@ new rds.RDSResources()
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.globalCluster">globalCluster</a></code> | Builds an ARN for the global-cluster resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.integration">integration</a></code> | Builds an ARN for the integration resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidAutoBackupArn">isValidAutoBackupArn</a></code> | Validates whether a string is a valid ARN for the auto-backup resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidBranchArn">isValidBranchArn</a></code> | Validates whether a string is a valid ARN for the branch resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidCevArn">isValidCevArn</a></code> | Validates whether a string is a valid ARN for the cev resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidClusterArn">isValidClusterArn</a></code> | Validates whether a string is a valid ARN for the cluster resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidClusterAutoBackupArn">isValidClusterAutoBackupArn</a></code> | Validates whether a string is a valid ARN for the cluster-auto-backup resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidClusterEndpointArn">isValidClusterEndpointArn</a></code> | Validates whether a string is a valid ARN for the cluster-endpoint resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidClusterGroupArn">isValidClusterGroupArn</a></code> | Validates whether a string is a valid ARN for the cluster-group resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidClusterGroupAutoBackupArn">isValidClusterGroupAutoBackupArn</a></code> | Validates whether a string is a valid ARN for the cluster-group-auto-backup resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidClusterGroupSnapshotArn">isValidClusterGroupSnapshotArn</a></code> | Validates whether a string is a valid ARN for the cluster-group-snapshot resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidClusterPgArn">isValidClusterPgArn</a></code> | Validates whether a string is a valid ARN for the cluster-pg resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidClusterSnapshotArn">isValidClusterSnapshotArn</a></code> | Validates whether a string is a valid ARN for the cluster-snapshot resource. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidDataGroupArn">isValidDataGroupArn</a></code> | Validates whether a string is a valid ARN for the data-group resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidDBArn">isValidDBArn</a></code> | Validates whether a string is a valid ARN for the db resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidDBCapacityReservationArn">isValidDBCapacityReservationArn</a></code> | Validates whether a string is a valid ARN for the db-capacity-reservation resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidDeploymentArn">isValidDeploymentArn</a></code> | Validates whether a string is a valid ARN for the deployment resource. |
@@ -9956,12 +11602,17 @@ new rds.RDSResources()
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.isValidTenantDatabaseArn">isValidTenantDatabaseArn</a></code> | Validates whether a string is a valid ARN for the tenant-database resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.og">og</a></code> | Builds an ARN for the og resource. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseAutoBackupArn">parseAutoBackupArn</a></code> | Parses a auto-backup ARN into its components. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.parseBranchArn">parseBranchArn</a></code> | Parses a branch ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseCevArn">parseCevArn</a></code> | Parses a cev ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseClusterArn">parseClusterArn</a></code> | Parses a cluster ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseClusterAutoBackupArn">parseClusterAutoBackupArn</a></code> | Parses a cluster-auto-backup ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseClusterEndpointArn">parseClusterEndpointArn</a></code> | Parses a cluster-endpoint ARN into its components. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.parseClusterGroupArn">parseClusterGroupArn</a></code> | Parses a cluster-group ARN into its components. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.parseClusterGroupAutoBackupArn">parseClusterGroupAutoBackupArn</a></code> | Parses a cluster-group-auto-backup ARN into its components. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.parseClusterGroupSnapshotArn">parseClusterGroupSnapshotArn</a></code> | Parses a cluster-group-snapshot ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseClusterPgArn">parseClusterPgArn</a></code> | Parses a cluster-pg ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseClusterSnapshotArn">parseClusterSnapshotArn</a></code> | Parses a cluster-snapshot ARN into its components. |
+| <code><a href="#@cdk_utils/iam.rds.RDSResources.parseDataGroupArn">parseDataGroupArn</a></code> | Parses a data-group ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseDBArn">parseDBArn</a></code> | Parses a db ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseDBCapacityReservationArn">parseDBCapacityReservationArn</a></code> | Parses a db-capacity-reservation ARN into its components. |
 | <code><a href="#@cdk_utils/iam.rds.RDSResources.parseDeploymentArn">parseDeploymentArn</a></code> | Parses a deployment ARN into its components. |
@@ -10007,6 +11658,22 @@ Builds an ARN for the auto-backup resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.rds.RDSResources.autoBackup.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.rds.RDSAutoBackupArnProps">RDSAutoBackupArnProps</a>
+
+---
+
+##### `branch` <a name="branch" id="@cdk_utils/iam.rds.RDSResources.branch"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.branch(props: RDSBranchArnProps)
+```
+
+Builds an ARN for the branch resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.rds.RDSResources.branch.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.rds.RDSBranchArnProps">RDSBranchArnProps</a>
 
 ---
 
@@ -10074,6 +11741,54 @@ Builds an ARN for the cluster-endpoint resource.
 
 ---
 
+##### `clusterGroup` <a name="clusterGroup" id="@cdk_utils/iam.rds.RDSResources.clusterGroup"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.clusterGroup(props: RDSClusterGroupArnProps)
+```
+
+Builds an ARN for the cluster-group resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.rds.RDSResources.clusterGroup.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.rds.RDSClusterGroupArnProps">RDSClusterGroupArnProps</a>
+
+---
+
+##### `clusterGroupAutoBackup` <a name="clusterGroupAutoBackup" id="@cdk_utils/iam.rds.RDSResources.clusterGroupAutoBackup"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.clusterGroupAutoBackup(props: RDSClusterGroupAutoBackupArnProps)
+```
+
+Builds an ARN for the cluster-group-auto-backup resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.rds.RDSResources.clusterGroupAutoBackup.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.rds.RDSClusterGroupAutoBackupArnProps">RDSClusterGroupAutoBackupArnProps</a>
+
+---
+
+##### `clusterGroupSnapshot` <a name="clusterGroupSnapshot" id="@cdk_utils/iam.rds.RDSResources.clusterGroupSnapshot"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.clusterGroupSnapshot(props: RDSClusterGroupSnapshotArnProps)
+```
+
+Builds an ARN for the cluster-group-snapshot resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.rds.RDSResources.clusterGroupSnapshot.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.rds.RDSClusterGroupSnapshotArnProps">RDSClusterGroupSnapshotArnProps</a>
+
+---
+
 ##### `clusterPg` <a name="clusterPg" id="@cdk_utils/iam.rds.RDSResources.clusterPg"></a>
 
 ```typescript
@@ -10103,6 +11818,22 @@ Builds an ARN for the cluster-snapshot resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.rds.RDSResources.clusterSnapshot.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.rds.RDSClusterSnapshotArnProps">RDSClusterSnapshotArnProps</a>
+
+---
+
+##### `dataGroup` <a name="dataGroup" id="@cdk_utils/iam.rds.RDSResources.dataGroup"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.dataGroup(props: RDSDataGroupArnProps)
+```
+
+Builds an ARN for the data-group resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.rds.RDSResources.dataGroup.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.rds.RDSDataGroupArnProps">RDSDataGroupArnProps</a>
 
 ---
 
@@ -10218,6 +11949,22 @@ Validates whether a string is a valid ARN for the auto-backup resource.
 
 ---
 
+##### `isValidBranchArn` <a name="isValidBranchArn" id="@cdk_utils/iam.rds.RDSResources.isValidBranchArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.isValidBranchArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the branch resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.isValidBranchArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `isValidCevArn` <a name="isValidCevArn" id="@cdk_utils/iam.rds.RDSResources.isValidCevArn"></a>
 
 ```typescript
@@ -10282,6 +12029,54 @@ Validates whether a string is a valid ARN for the cluster-endpoint resource.
 
 ---
 
+##### `isValidClusterGroupArn` <a name="isValidClusterGroupArn" id="@cdk_utils/iam.rds.RDSResources.isValidClusterGroupArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.isValidClusterGroupArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the cluster-group resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.isValidClusterGroupArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidClusterGroupAutoBackupArn` <a name="isValidClusterGroupAutoBackupArn" id="@cdk_utils/iam.rds.RDSResources.isValidClusterGroupAutoBackupArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.isValidClusterGroupAutoBackupArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the cluster-group-auto-backup resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.isValidClusterGroupAutoBackupArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidClusterGroupSnapshotArn` <a name="isValidClusterGroupSnapshotArn" id="@cdk_utils/iam.rds.RDSResources.isValidClusterGroupSnapshotArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.isValidClusterGroupSnapshotArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the cluster-group-snapshot resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.isValidClusterGroupSnapshotArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `isValidClusterPgArn` <a name="isValidClusterPgArn" id="@cdk_utils/iam.rds.RDSResources.isValidClusterPgArn"></a>
 
 ```typescript
@@ -10309,6 +12104,22 @@ rds.RDSResources.isValidClusterSnapshotArn(arn: string)
 Validates whether a string is a valid ARN for the cluster-snapshot resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.isValidClusterSnapshotArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidDataGroupArn` <a name="isValidDataGroupArn" id="@cdk_utils/iam.rds.RDSResources.isValidDataGroupArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.isValidDataGroupArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the data-group resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.isValidDataGroupArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -10634,6 +12445,22 @@ Parses a auto-backup ARN into its components.
 
 ---
 
+##### `parseBranchArn` <a name="parseBranchArn" id="@cdk_utils/iam.rds.RDSResources.parseBranchArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.parseBranchArn(arn: string)
+```
+
+Parses a branch ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.parseBranchArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseCevArn` <a name="parseCevArn" id="@cdk_utils/iam.rds.RDSResources.parseCevArn"></a>
 
 ```typescript
@@ -10698,6 +12525,54 @@ Parses a cluster-endpoint ARN into its components.
 
 ---
 
+##### `parseClusterGroupArn` <a name="parseClusterGroupArn" id="@cdk_utils/iam.rds.RDSResources.parseClusterGroupArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.parseClusterGroupArn(arn: string)
+```
+
+Parses a cluster-group ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.parseClusterGroupArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseClusterGroupAutoBackupArn` <a name="parseClusterGroupAutoBackupArn" id="@cdk_utils/iam.rds.RDSResources.parseClusterGroupAutoBackupArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.parseClusterGroupAutoBackupArn(arn: string)
+```
+
+Parses a cluster-group-auto-backup ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.parseClusterGroupAutoBackupArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseClusterGroupSnapshotArn` <a name="parseClusterGroupSnapshotArn" id="@cdk_utils/iam.rds.RDSResources.parseClusterGroupSnapshotArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.parseClusterGroupSnapshotArn(arn: string)
+```
+
+Parses a cluster-group-snapshot ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.parseClusterGroupSnapshotArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseClusterPgArn` <a name="parseClusterPgArn" id="@cdk_utils/iam.rds.RDSResources.parseClusterPgArn"></a>
 
 ```typescript
@@ -10725,6 +12600,22 @@ rds.RDSResources.parseClusterSnapshotArn(arn: string)
 Parses a cluster-snapshot ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.parseClusterSnapshotArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseDataGroupArn` <a name="parseDataGroupArn" id="@cdk_utils/iam.rds.RDSResources.parseDataGroupArn"></a>
+
+```typescript
+import { rds } from '@cdk_utils/iam'
+
+rds.RDSResources.parseDataGroupArn(arn: string)
+```
+
+Parses a data-group ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.rds.RDSResources.parseDataGroupArn.parameter.arn"></a>
 
 - *Type:* string
 

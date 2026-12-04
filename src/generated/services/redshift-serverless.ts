@@ -773,7 +773,9 @@ export class RedshiftServerlessOperations {
 		"redshift-serverless:CreateReservation",
 	];
 	/** IAM actions required for the CreateRoleAssociation API call. */
-	static readonly CreateRoleAssociation: string[] = [];
+	static readonly CreateRoleAssociation: string[] = [
+		"redshift-serverless:CreateRoleAssociation",
+	];
 	/** IAM actions required for the CreateScheduledAction API call. */
 	static readonly CreateScheduledAction: string[] = [
 		"redshift-serverless:CreateScheduledAction",
@@ -815,7 +817,9 @@ export class RedshiftServerlessOperations {
 		"redshift-serverless:DeleteResourcePolicy",
 	];
 	/** IAM actions required for the DeleteRoleAssociation API call. */
-	static readonly DeleteRoleAssociation: string[] = [];
+	static readonly DeleteRoleAssociation: string[] = [
+		"redshift-serverless:DeleteRoleAssociation",
+	];
 	/** IAM actions required for the DeleteScheduledAction API call. */
 	static readonly DeleteScheduledAction: string[] = [
 		"redshift-serverless:DeleteScheduledAction",

@@ -7474,6 +7474,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -12356,6 +12357,10 @@
       "Name": "StartTrustedAccessProgramAccountApplication",
       "AuthorizedActions": [
         {
+          "Name": "CallWithBearerToken",
+          "Service": "bedrock"
+        },
+        {
           "Name": "StartTrustedAccessProgramAccountApplication",
           "Service": "bedrock"
         }
@@ -12930,6 +12935,16 @@
     },
     {
       "Name": "UpdateProject",
+      "AuthorizedActions": [
+        {
+          "Name": "CallWithBearerToken",
+          "Service": "bedrock"
+        },
+        {
+          "Name": "UpdateProject",
+          "Service": "bedrock"
+        }
+      ],
       "SDK": [
         {
           "Name": "bedrock",
