@@ -6,8 +6,8 @@ queue_rules:
     queue_conditions:
       - "#approved-reviews-by>=1"
       - -label~=(do-not-merge)
-      - check-success=build
-      - check-success=package-js
+      - status-success=build
+      - status-success=package-js
     merge_method: squash
     commit_message_format:
       title: pr-title
@@ -20,8 +20,8 @@ pull_request_rules:
     conditions:
       - "#approved-reviews-by>=1"
       - -label~=(do-not-merge)
-      - check-success=build
-      - check-success=package-js
+      - status-success=build
+      - status-success=package-js
   - name: Add Blocking label on default PRs
     actions:
       label:
@@ -48,8 +48,8 @@ pull_request_rules:
       - "title=feat: update AWS service reference data"
       - author=Lorenzohidalgo
       - -label~=(do-not-merge)
-      - check-success=build
-      - check-success=package-js
+      - status-success=build
+      - status-success=package-js
     actions:
       review:
         type: APPROVE
