@@ -186,6 +186,9 @@ export class PartnercentralActions {
 	/** [Read] partnercentral:GetBenefitApplication */
 	static readonly actionGetBenefitApplication =
 		"partnercentral:GetBenefitApplication";
+	/** [Read] partnercentral:GetBenefitQualification */
+	static readonly actionGetBenefitQualification =
+		"partnercentral:GetBenefitQualification";
 	/** [Read] partnercentral:GetBusinessPlan */
 	static readonly actionGetBusinessPlan = "partnercentral:GetBusinessPlan";
 	/** [Read] partnercentral:GetBusinessPlanAttachment */
@@ -597,6 +600,7 @@ export class PartnercentralActions {
 		PartnercentralActions.actionGetBenefit,
 		PartnercentralActions.actionGetBenefitAllocation,
 		PartnercentralActions.actionGetBenefitApplication,
+		PartnercentralActions.actionGetBenefitQualification,
 		PartnercentralActions.actionGetBusinessPlan,
 		PartnercentralActions.actionGetBusinessPlanAttachment,
 		PartnercentralActions.actionGetBusinessPlanAttachmentImportTask,
@@ -4125,6 +4129,13 @@ export class PartnercentralConditions {
 	];
 	/** Condition keys applicable to the GetBenefitApplication action. */
 	static readonly actionGetBenefitApplicationConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"partnercentral:Catalog",
+		"partnercentral:FulfillmentTypes",
+		"partnercentral:Programs",
+	];
+	/** Condition keys applicable to the GetBenefitQualification action. */
+	static readonly actionGetBenefitQualificationConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 		"partnercentral:Catalog",
 		"partnercentral:FulfillmentTypes",

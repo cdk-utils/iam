@@ -5877,6 +5877,7 @@ new partnercentral.PartnercentralActions()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralActions.property.actionGetBenefit">actionGetBenefit</a></code> | <code>string</code> | [Read] partnercentral:GetBenefit. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralActions.property.actionGetBenefitAllocation">actionGetBenefitAllocation</a></code> | <code>string</code> | [Read] partnercentral:GetBenefitAllocation. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralActions.property.actionGetBenefitApplication">actionGetBenefitApplication</a></code> | <code>string</code> | [Read] partnercentral:GetBenefitApplication. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralActions.property.actionGetBenefitQualification">actionGetBenefitQualification</a></code> | <code>string</code> | [Read] partnercentral:GetBenefitQualification. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralActions.property.actionGetBusinessPlan">actionGetBusinessPlan</a></code> | <code>string</code> | [Read] partnercentral:GetBusinessPlan. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralActions.property.actionGetBusinessPlanAttachment">actionGetBusinessPlanAttachment</a></code> | <code>string</code> | [Read] partnercentral:GetBusinessPlanAttachment. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralActions.property.actionGetBusinessPlanAttachmentImportTask">actionGetBusinessPlanAttachmentImportTask</a></code> | <code>string</code> | [Read] partnercentral:GetBusinessPlanAttachmentImportTask. |
@@ -6181,6 +6182,18 @@ public readonly actionGetBenefitApplication: string;
 - *Type:* string
 
 [Read] partnercentral:GetBenefitApplication.
+
+---
+
+##### `actionGetBenefitQualification`<sup>Required</sup> <a name="actionGetBenefitQualification" id="@cdk_utils/iam.partnercentral.PartnercentralActions.property.actionGetBenefitQualification"></a>
+
+```typescript
+public readonly actionGetBenefitQualification: string;
+```
+
+- *Type:* string
+
+[Read] partnercentral:GetBenefitQualification.
 
 ---
 
@@ -8939,6 +8952,7 @@ Generates a condition block for `partnercentral:VerificationType`.
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralConditions.property.actionGetBenefitAllocationConditionKeys">actionGetBenefitAllocationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetBenefitAllocation action. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralConditions.property.actionGetBenefitApplicationConditionKeys">actionGetBenefitApplicationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetBenefitApplication action. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralConditions.property.actionGetBenefitConditionKeys">actionGetBenefitConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetBenefit action. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralConditions.property.actionGetBenefitQualificationConditionKeys">actionGetBenefitQualificationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetBenefitQualification action. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralConditions.property.actionGetBusinessPlanAttachmentConditionKeys">actionGetBusinessPlanAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetBusinessPlanAttachment action. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralConditions.property.actionGetBusinessPlanAttachmentImportTaskConditionKeys">actionGetBusinessPlanAttachmentImportTaskConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetBusinessPlanAttachmentImportTask action. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralConditions.property.actionGetBusinessPlanConditionKeys">actionGetBusinessPlanConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetBusinessPlan action. |
@@ -9241,6 +9255,18 @@ public readonly actionGetBenefitConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the GetBenefit action.
+
+---
+
+##### `actionGetBenefitQualificationConditionKeys`<sup>Required</sup> <a name="actionGetBenefitQualificationConditionKeys" id="@cdk_utils/iam.partnercentral.PartnercentralConditions.property.actionGetBenefitQualificationConditionKeys"></a>
+
+```typescript
+public readonly actionGetBenefitQualificationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetBenefitQualification action.
 
 ---
 
