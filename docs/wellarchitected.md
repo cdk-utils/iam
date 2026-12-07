@@ -983,6 +983,7 @@ new wellarchitected.WellArchitectedActions()
 | <code><a href="#@cdk_utils/iam.wellarchitected.WellArchitectedActions.property.ExportLens">ExportLens</a></code> | <code>string</code> | [Read] wellarchitected:ExportLens. |
 | <code><a href="#@cdk_utils/iam.wellarchitected.WellArchitectedActions.property.ImportLens">ImportLens</a></code> | <code>string</code> | [Write] wellarchitected:ImportLens. |
 | <code><a href="#@cdk_utils/iam.wellarchitected.WellArchitectedActions.property.ListAgentContexts">ListAgentContexts</a></code> | <code>string</code> | [List] wellarchitected:ListAgentContexts. |
+| <code><a href="#@cdk_utils/iam.wellarchitected.WellArchitectedActions.property.ListAgentContextSuggestions">ListAgentContextSuggestions</a></code> | <code>string</code> | [List] wellarchitected:ListAgentContextSuggestions. |
 | <code><a href="#@cdk_utils/iam.wellarchitected.WellArchitectedActions.property.ListAgentGoals">ListAgentGoals</a></code> | <code>string</code> | [List] wellarchitected:ListAgentGoals. |
 | <code><a href="#@cdk_utils/iam.wellarchitected.WellArchitectedActions.property.ListAgentOrganizationalReports">ListAgentOrganizationalReports</a></code> | <code>string</code> | [List] wellarchitected:ListAgentOrganizationalReports. |
 | <code><a href="#@cdk_utils/iam.wellarchitected.WellArchitectedActions.property.ListAgentProfiles">ListAgentProfiles</a></code> | <code>string</code> | [List] wellarchitected:ListAgentProfiles. |
@@ -1828,6 +1829,18 @@ public readonly ListAgentContexts: string;
 - *Type:* string
 
 [List] wellarchitected:ListAgentContexts.
+
+---
+
+##### `ListAgentContextSuggestions`<sup>Required</sup> <a name="ListAgentContextSuggestions" id="@cdk_utils/iam.wellarchitected.WellArchitectedActions.property.ListAgentContextSuggestions"></a>
+
+```typescript
+public readonly ListAgentContextSuggestions: string;
+```
+
+- *Type:* string
+
+[List] wellarchitected:ListAgentContextSuggestions.
 
 ---
 

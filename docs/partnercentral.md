@@ -11761,6 +11761,7 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateChannelHandshake">CreateChannelHandshake</a></code> | <code>string[]</code> | IAM actions required for the CreateChannelHandshake API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateConnectionInvitation">CreateConnectionInvitation</a></code> | <code>string[]</code> | IAM actions required for the CreateConnectionInvitation API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateCustomerAccount">CreateCustomerAccount</a></code> | <code>string[]</code> | IAM actions required for the CreateCustomerAccount API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateDataSubscription">CreateDataSubscription</a></code> | <code>string[]</code> | IAM actions required for the CreateDataSubscription API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateEngagement">CreateEngagement</a></code> | <code>string[]</code> | IAM actions required for the CreateEngagement API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateEngagementContext">CreateEngagementContext</a></code> | <code>string[]</code> | IAM actions required for the CreateEngagementContext API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateEngagementInvitation">CreateEngagementInvitation</a></code> | <code>string[]</code> | IAM actions required for the CreateEngagementInvitation API call. |
@@ -11778,6 +11779,7 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteCampaign">DeleteCampaign</a></code> | <code>string[]</code> | IAM actions required for the DeleteCampaign API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteCampaignAsset">DeleteCampaignAsset</a></code> | <code>string[]</code> | IAM actions required for the DeleteCampaignAsset API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteCustomerAccount">DeleteCustomerAccount</a></code> | <code>string[]</code> | IAM actions required for the DeleteCustomerAccount API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteDataSubscription">DeleteDataSubscription</a></code> | <code>string[]</code> | IAM actions required for the DeleteDataSubscription API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteProgramManagementAccount">DeleteProgramManagementAccount</a></code> | <code>string[]</code> | IAM actions required for the DeleteProgramManagementAccount API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteRelationship">DeleteRelationship</a></code> | <code>string[]</code> | IAM actions required for the DeleteRelationship API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteResourceSnapshotJob">DeleteResourceSnapshotJob</a></code> | <code>string[]</code> | IAM actions required for the DeleteResourceSnapshotJob API call. |
@@ -11796,6 +11798,7 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListConnections">ListConnections</a></code> | <code>string[]</code> | IAM actions required for the ListConnections API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListCustomerAccountBulkJobResults">ListCustomerAccountBulkJobResults</a></code> | <code>string[]</code> | IAM actions required for the ListCustomerAccountBulkJobResults API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListCustomerAccountBulkJobs">ListCustomerAccountBulkJobs</a></code> | <code>string[]</code> | IAM actions required for the ListCustomerAccountBulkJobs API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListDataSubscriptions">ListDataSubscriptions</a></code> | <code>string[]</code> | IAM actions required for the ListDataSubscriptions API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListEngagementByAcceptingInvitationTasks">ListEngagementByAcceptingInvitationTasks</a></code> | <code>string[]</code> | IAM actions required for the ListEngagementByAcceptingInvitationTasks API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListEngagementFromOpportunityTasks">ListEngagementFromOpportunityTasks</a></code> | <code>string[]</code> | IAM actions required for the ListEngagementFromOpportunityTasks API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListEngagementGroups">ListEngagementGroups</a></code> | <code>string[]</code> | IAM actions required for the ListEngagementGroups API call. |
@@ -11838,6 +11841,7 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetCustomerAccountBulkJob">opGetCustomerAccountBulkJob</a></code> | <code>string[]</code> | IAM actions required for the GetCustomerAccountBulkJob API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetCustomerAccountBulkJobReportUrl">opGetCustomerAccountBulkJobReportUrl</a></code> | <code>string[]</code> | IAM actions required for the GetCustomerAccountBulkJobReportUrl API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetCustomerAccountStatistics">opGetCustomerAccountStatistics</a></code> | <code>string[]</code> | IAM actions required for the GetCustomerAccountStatistics API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetDataSubscription">opGetDataSubscription</a></code> | <code>string[]</code> | IAM actions required for the GetDataSubscription API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetEngagement">opGetEngagement</a></code> | <code>string[]</code> | IAM actions required for the GetEngagement API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetEngagementInvitation">opGetEngagementInvitation</a></code> | <code>string[]</code> | IAM actions required for the GetEngagementInvitation API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetMarketplaceRevenueShare">opGetMarketplaceRevenueShare</a></code> | <code>string[]</code> | IAM actions required for the GetMarketplaceRevenueShare API call. |
@@ -12157,6 +12161,18 @@ IAM actions required for the CreateCustomerAccount API call.
 
 ---
 
+##### `CreateDataSubscription`<sup>Required</sup> <a name="CreateDataSubscription" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateDataSubscription"></a>
+
+```typescript
+public readonly CreateDataSubscription: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDataSubscription API call.
+
+---
+
 ##### `CreateEngagement`<sup>Required</sup> <a name="CreateEngagement" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateEngagement"></a>
 
 ```typescript
@@ -12358,6 +12374,18 @@ public readonly DeleteCustomerAccount: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteCustomerAccount API call.
+
+---
+
+##### `DeleteDataSubscription`<sup>Required</sup> <a name="DeleteDataSubscription" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteDataSubscription"></a>
+
+```typescript
+public readonly DeleteDataSubscription: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteDataSubscription API call.
 
 ---
 
@@ -12574,6 +12602,18 @@ public readonly ListCustomerAccountBulkJobs: string[];
 - *Type:* string[]
 
 IAM actions required for the ListCustomerAccountBulkJobs API call.
+
+---
+
+##### `ListDataSubscriptions`<sup>Required</sup> <a name="ListDataSubscriptions" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListDataSubscriptions"></a>
+
+```typescript
+public readonly ListDataSubscriptions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDataSubscriptions API call.
 
 ---
 
@@ -13078,6 +13118,18 @@ public readonly opGetCustomerAccountStatistics: string[];
 - *Type:* string[]
 
 IAM actions required for the GetCustomerAccountStatistics API call.
+
+---
+
+##### `opGetDataSubscription`<sup>Required</sup> <a name="opGetDataSubscription" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetDataSubscription"></a>
+
+```typescript
+public readonly opGetDataSubscription: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetDataSubscription API call.
 
 ---
 

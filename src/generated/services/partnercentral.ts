@@ -3205,6 +3205,10 @@ export class PartnercentralOperations {
 	static readonly CreateCustomerAccount: string[] = [
 		"partnercentral:CreateCustomerAccount",
 	];
+	/** IAM actions required for the CreateDataSubscription API call. */
+	static readonly CreateDataSubscription: string[] = [
+		"partnercentral:CreateDataSubscription",
+	];
 	/** IAM actions required for the CreateEngagement API call. */
 	static readonly CreateEngagement: string[] = [
 		"partnercentral:CreateEngagement",
@@ -3284,6 +3288,10 @@ export class PartnercentralOperations {
 	/** IAM actions required for the DeleteCustomerAccount API call. */
 	static readonly DeleteCustomerAccount: string[] = [
 		"partnercentral:DeleteCustomerAccount",
+	];
+	/** IAM actions required for the DeleteDataSubscription API call. */
+	static readonly DeleteDataSubscription: string[] = [
+		"partnercentral:DeleteDataSubscription",
 	];
 	/** IAM actions required for the DeleteProgramManagementAccount API call. */
 	static readonly DeleteProgramManagementAccount: string[] = [
@@ -3378,6 +3386,10 @@ export class PartnercentralOperations {
 	/** IAM actions required for the GetCustomerAccountStatistics API call. */
 	static readonly opGetCustomerAccountStatistics: string[] = [
 		"partnercentral:GetCustomerAccountStatistics",
+	];
+	/** IAM actions required for the GetDataSubscription API call. */
+	static readonly opGetDataSubscription: string[] = [
+		"partnercentral:GetDataSubscription",
 	];
 	/** IAM actions required for the GetEngagement API call. */
 	static readonly opGetEngagement: string[] = ["partnercentral:GetEngagement"];
@@ -3498,6 +3510,10 @@ export class PartnercentralOperations {
 	/** IAM actions required for the ListCustomerAccountBulkJobs API call. */
 	static readonly ListCustomerAccountBulkJobs: string[] = [
 		"partnercentral:ListCustomerAccountBulkJobs",
+	];
+	/** IAM actions required for the ListDataSubscriptions API call. */
+	static readonly ListDataSubscriptions: string[] = [
+		"partnercentral:ListDataSubscriptions",
 	];
 	/** IAM actions required for the ListEngagementByAcceptingInvitationTasks API call. */
 	static readonly ListEngagementByAcceptingInvitationTasks: string[] = [

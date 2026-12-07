@@ -1939,6 +1939,14 @@ export class AWSMarketplaceOperations {
 		"aws-marketplace:CreateAgreementRequest",
 		"aws-marketplace:Subscribe",
 	];
+	/** IAM actions required for the CreateDataSubscription API call. */
+	static readonly CreateDataSubscription: string[] = [
+		"aws-marketplace:CreateDataSubscription",
+	];
+	/** IAM actions required for the DeleteDataSubscription API call. */
+	static readonly DeleteDataSubscription: string[] = [
+		"aws-marketplace:DeleteDataSubscription",
+	];
 	/** IAM actions required for the DeleteResourcePolicy API call. */
 	static readonly DeleteResourcePolicy: string[] = [
 		"aws-marketplace:DeleteResourcePolicy",
@@ -2004,6 +2012,11 @@ export class AWSMarketplaceOperations {
 	static readonly opGetBuyerDashboard: string[] = [
 		"aws-marketplace:GetBuyerDashboard",
 	];
+	/** IAM actions required for the GetDataSubscription API call. */
+	static readonly opGetDataSubscription: string[] = [
+		"aws-marketplace:GetDataSubscription",
+		"aws-marketplace:GetSellerReportingData",
+	];
 	/** IAM actions required for the GetDeploymentConfiguration API call. */
 	static readonly opGetDeploymentConfiguration: string[] = [
 		"aws-marketplace:GetDeploymentConfiguration",
@@ -2064,6 +2077,10 @@ export class AWSMarketplaceOperations {
 	];
 	/** IAM actions required for the ListChangeSets API call. */
 	static readonly ListChangeSets: string[] = ["aws-marketplace:ListChangeSets"];
+	/** IAM actions required for the ListDataSubscriptions API call. */
+	static readonly ListDataSubscriptions: string[] = [
+		"aws-marketplace:ListDataSubscriptions",
+	];
 	/** IAM actions required for the ListDeploymentConfigurationJobs API call. */
 	static readonly ListDeploymentConfigurationJobs: string[] = [
 		"aws-marketplace:ListDeploymentConfigurationJobs",

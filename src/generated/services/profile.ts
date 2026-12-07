@@ -31,6 +31,9 @@ export class ProfileActions {
 	static readonly CreateDomain = "profile:CreateDomain";
 	/** [Write] profile:CreateDomainLayout */
 	static readonly CreateDomainLayout = "profile:CreateDomainLayout";
+	/** [Write] profile:CreateDomainReplicaDefinition */
+	static readonly CreateDomainReplicaDefinition =
+		"profile:CreateDomainReplicaDefinition";
 	/** [Write] profile:CreateEventStream */
 	static readonly CreateEventStream = "profile:CreateEventStream";
 	/** [Write] profile:CreateEventTrigger */
@@ -113,6 +116,9 @@ export class ProfileActions {
 	static readonly actionGetDomainLayout = "profile:GetDomainLayout";
 	/** [Read] profile:GetDomainObjectType */
 	static readonly actionGetDomainObjectType = "profile:GetDomainObjectType";
+	/** [Read] profile:GetDomainReplicaDefinition */
+	static readonly actionGetDomainReplicaDefinition =
+		"profile:GetDomainReplicaDefinition";
 	/** [Read] profile:GetEventStream */
 	static readonly actionGetEventStream = "profile:GetEventStream";
 	/** [Read] profile:GetEventTrigger */
@@ -187,6 +193,9 @@ export class ProfileActions {
 	static readonly ListDomainObjectTypes = "profile:ListDomainObjectTypes";
 	/** [List] profile:ListDomainObjects */
 	static readonly ListDomainObjects = "profile:ListDomainObjects";
+	/** [List] profile:ListDomainReplicaDefinitions */
+	static readonly ListDomainReplicaDefinitions =
+		"profile:ListDomainReplicaDefinitions";
 	/** [List] profile:ListDomains */
 	static readonly ListDomains = "profile:ListDomains";
 	/** [List] profile:ListEventStreams */
@@ -274,6 +283,9 @@ export class ProfileActions {
 	static readonly UpdateDomain = "profile:UpdateDomain";
 	/** [Write] profile:UpdateDomainLayout */
 	static readonly UpdateDomainLayout = "profile:UpdateDomainLayout";
+	/** [Write] profile:UpdateDomainReplicaDefinition */
+	static readonly UpdateDomainReplicaDefinition =
+		"profile:UpdateDomainReplicaDefinition";
 	/** [Write] profile:UpdateEventTrigger */
 	static readonly UpdateEventTrigger = "profile:UpdateEventTrigger";
 	/** [Write] profile:UpdateProfile */
@@ -293,6 +305,7 @@ export class ProfileActions {
 		ProfileActions.actionGetDomain,
 		ProfileActions.actionGetDomainLayout,
 		ProfileActions.actionGetDomainObjectType,
+		ProfileActions.actionGetDomainReplicaDefinition,
 		ProfileActions.actionGetEventStream,
 		ProfileActions.actionGetEventTrigger,
 		ProfileActions.actionGetIdentityResolutionJob,
@@ -329,6 +342,7 @@ export class ProfileActions {
 		ProfileActions.CreateCalculatedAttributeDefinition,
 		ProfileActions.CreateDomain,
 		ProfileActions.CreateDomainLayout,
+		ProfileActions.CreateDomainReplicaDefinition,
 		ProfileActions.CreateEventStream,
 		ProfileActions.CreateEventTrigger,
 		ProfileActions.CreateIntegrationWorkflow,
@@ -374,6 +388,7 @@ export class ProfileActions {
 		ProfileActions.UpdateCalculatedAttributeDefinition,
 		ProfileActions.UpdateDomain,
 		ProfileActions.UpdateDomainLayout,
+		ProfileActions.UpdateDomainReplicaDefinition,
 		ProfileActions.UpdateEventTrigger,
 		ProfileActions.UpdateProfile,
 		ProfileActions.UpdateRecommender,
@@ -388,6 +403,7 @@ export class ProfileActions {
 		ProfileActions.ListDomainLayouts,
 		ProfileActions.ListDomainObjectTypes,
 		ProfileActions.ListDomainObjects,
+		ProfileActions.ListDomainReplicaDefinitions,
 		ProfileActions.ListDomains,
 		ProfileActions.ListEventStreams,
 		ProfileActions.ListEventTriggers,
@@ -1327,6 +1343,10 @@ export class ProfileOperations {
 		"profile:CreateDomainLayout",
 		"profile:TagResource",
 	];
+	/** IAM actions required for the CreateDomainReplicaDefinition API call. */
+	static readonly CreateDomainReplicaDefinition: string[] = [
+		"profile:CreateDomainReplicaDefinition",
+	];
 	/** IAM actions required for the CreateEventStream API call. */
 	static readonly CreateEventStream: string[] = [
 		"profile:CreateEventStream",
@@ -1457,6 +1477,10 @@ export class ProfileOperations {
 	static readonly opGetDomainObjectType: string[] = [
 		"profile:GetDomainObjectType",
 	];
+	/** IAM actions required for the GetDomainReplicaDefinition API call. */
+	static readonly opGetDomainReplicaDefinition: string[] = [
+		"profile:GetDomainReplicaDefinition",
+	];
 	/** IAM actions required for the GetEventStream API call. */
 	static readonly opGetEventStream: string[] = ["profile:GetEventStream"];
 	/** IAM actions required for the GetEventTrigger API call. */
@@ -1556,6 +1580,10 @@ export class ProfileOperations {
 	/** IAM actions required for the ListDomainObjectTypes API call. */
 	static readonly ListDomainObjectTypes: string[] = [
 		"profile:ListDomainObjectTypes",
+	];
+	/** IAM actions required for the ListDomainReplicaDefinitions API call. */
+	static readonly ListDomainReplicaDefinitions: string[] = [
+		"profile:ListDomainReplicaDefinitions",
 	];
 	/** IAM actions required for the ListDomains API call. */
 	static readonly ListDomains: string[] = ["profile:ListDomains"];
@@ -1683,6 +1711,10 @@ export class ProfileOperations {
 	static readonly UpdateDomain: string[] = ["profile:UpdateDomain"];
 	/** IAM actions required for the UpdateDomainLayout API call. */
 	static readonly UpdateDomainLayout: string[] = ["profile:UpdateDomainLayout"];
+	/** IAM actions required for the UpdateDomainReplicaDefinition API call. */
+	static readonly UpdateDomainReplicaDefinition: string[] = [
+		"profile:UpdateDomainReplicaDefinition",
+	];
 	/** IAM actions required for the UpdateEventTrigger API call. */
 	static readonly UpdateEventTrigger: string[] = ["profile:UpdateEventTrigger"];
 	/** IAM actions required for the UpdateProfile API call. */

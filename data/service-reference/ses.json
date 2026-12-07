@@ -819,8 +819,7 @@
     {
       "Name": "CreateTenantResourceAssociation",
       "ActionConditionKeys": [
-        "aws:RequestTag/${TagKey}",
-        "aws:TagKeys",
+        "aws:ResourceTag/${TagKey}",
         "ses:ApiVersion"
       ],
       "Annotations": {
@@ -3483,6 +3482,9 @@
           "Name": "mailmanager-traffic-policy"
         },
         {
+          "Name": "multi-region-endpoint"
+        },
+        {
           "Name": "template"
         },
         {
@@ -4391,7 +4393,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4425,7 +4426,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4816,6 +4816,9 @@
           "Name": "mailmanager-traffic-policy"
         },
         {
+          "Name": "multi-region-endpoint"
+        },
+        {
           "Name": "template"
         },
         {
@@ -4927,6 +4930,9 @@
         },
         {
           "Name": "mailmanager-traffic-policy"
+        },
+        {
+          "Name": "multi-region-endpoint"
         },
         {
           "Name": "template"
@@ -8932,20 +8938,6 @@
     },
     {
       "Name": "SendEmail",
-      "AuthorizedActions": [
-        {
-          "Name": "SendEmail",
-          "Service": "ses"
-        },
-        {
-          "Name": "SendRawEmail",
-          "Service": "ses"
-        },
-        {
-          "Name": "SendTemplatedEmail",
-          "Service": "ses"
-        }
-      ],
       "SDK": [
         {
           "Name": "pinpoint-email",
@@ -9853,6 +9845,9 @@
       "Name": "multi-region-endpoint",
       "ARNFormats": [
         "arn:${Partition}:ses:${Region}:${Account}:multi-region-endpoint/${EndpointName}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
       ]
     },
     {

@@ -1090,6 +1090,7 @@ new wickr.WickrOperations()
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.ListNetworks">ListNetworks</a></code> | <code>string[]</code> | IAM actions required for the ListNetworks API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.ListSecurityGroups">ListSecurityGroups</a></code> | <code>string[]</code> | IAM actions required for the ListSecurityGroups API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.ListSecurityGroupUsers">ListSecurityGroupUsers</a></code> | <code>string[]</code> | IAM actions required for the ListSecurityGroupUsers API call. |
+| <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.ListUsers">ListUsers</a></code> | <code>string[]</code> | IAM actions required for the ListUsers API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.opGetBot">opGetBot</a></code> | <code>string[]</code> | IAM actions required for the GetBot API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.opGetBotsCount">opGetBotsCount</a></code> | <code>string[]</code> | IAM actions required for the GetBotsCount API call. |
@@ -1100,11 +1101,18 @@ new wickr.WickrOperations()
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.opGetOidcInfo">opGetOidcInfo</a></code> | <code>string[]</code> | IAM actions required for the GetOidcInfo API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.opGetOpentdfConfig">opGetOpentdfConfig</a></code> | <code>string[]</code> | IAM actions required for the GetOpentdfConfig API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.opGetSecurityGroup">opGetSecurityGroup</a></code> | <code>string[]</code> | IAM actions required for the GetSecurityGroup API call. |
+| <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.opGetServerlessDataRetentionResources">opGetServerlessDataRetentionResources</a></code> | <code>string[]</code> | IAM actions required for the GetServerlessDataRetentionResources API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.opGetUser">opGetUser</a></code> | <code>string[]</code> | IAM actions required for the GetUser API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.opGetUsersCount">opGetUsersCount</a></code> | <code>string[]</code> | IAM actions required for the GetUsersCount API call. |
+| <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.PutServerlessDataRetentionResources">PutServerlessDataRetentionResources</a></code> | <code>string[]</code> | IAM actions required for the PutServerlessDataRetentionResources API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.RegisterOidcConfig">RegisterOidcConfig</a></code> | <code>string[]</code> | IAM actions required for the RegisterOidcConfig API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.RegisterOidcConfigTest">RegisterOidcConfigTest</a></code> | <code>string[]</code> | IAM actions required for the RegisterOidcConfigTest API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.RegisterOpentdfConfig">RegisterOpentdfConfig</a></code> | <code>string[]</code> | IAM actions required for the RegisterOpentdfConfig API call. |
+| <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.RegisterServerlessDataRetentionPortfolio">RegisterServerlessDataRetentionPortfolio</a></code> | <code>string[]</code> | IAM actions required for the RegisterServerlessDataRetentionPortfolio API call. |
+| <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.StartServerlessDataRetentionBotDevice">StartServerlessDataRetentionBotDevice</a></code> | <code>string[]</code> | IAM actions required for the StartServerlessDataRetentionBotDevice API call. |
+| <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.StopDataRetentionBotDevice">StopDataRetentionBotDevice</a></code> | <code>string[]</code> | IAM actions required for the StopDataRetentionBotDevice API call. |
+| <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
+| <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.UpdateBot">UpdateBot</a></code> | <code>string[]</code> | IAM actions required for the UpdateBot API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.UpdateDataRetention">UpdateDataRetention</a></code> | <code>string[]</code> | IAM actions required for the UpdateDataRetention API call. |
 | <code><a href="#@cdk_utils/iam.wickr.WickrOperations.property.UpdateGuestUser">UpdateGuestUser</a></code> | <code>string[]</code> | IAM actions required for the UpdateGuestUser API call. |
@@ -1379,6 +1387,18 @@ IAM actions required for the ListSecurityGroupUsers API call.
 
 ---
 
+##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.wickr.WickrOperations.property.ListTagsForResource"></a>
+
+```typescript
+public readonly ListTagsForResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTagsForResource API call.
+
+---
+
 ##### `ListUsers`<sup>Required</sup> <a name="ListUsers" id="@cdk_utils/iam.wickr.WickrOperations.property.ListUsers"></a>
 
 ```typescript
@@ -1499,6 +1519,18 @@ IAM actions required for the GetSecurityGroup API call.
 
 ---
 
+##### `opGetServerlessDataRetentionResources`<sup>Required</sup> <a name="opGetServerlessDataRetentionResources" id="@cdk_utils/iam.wickr.WickrOperations.property.opGetServerlessDataRetentionResources"></a>
+
+```typescript
+public readonly opGetServerlessDataRetentionResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetServerlessDataRetentionResources API call.
+
+---
+
 ##### `opGetUser`<sup>Required</sup> <a name="opGetUser" id="@cdk_utils/iam.wickr.WickrOperations.property.opGetUser"></a>
 
 ```typescript
@@ -1520,6 +1552,18 @@ public readonly opGetUsersCount: string[];
 - *Type:* string[]
 
 IAM actions required for the GetUsersCount API call.
+
+---
+
+##### `PutServerlessDataRetentionResources`<sup>Required</sup> <a name="PutServerlessDataRetentionResources" id="@cdk_utils/iam.wickr.WickrOperations.property.PutServerlessDataRetentionResources"></a>
+
+```typescript
+public readonly PutServerlessDataRetentionResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutServerlessDataRetentionResources API call.
 
 ---
 
@@ -1556,6 +1600,66 @@ public readonly RegisterOpentdfConfig: string[];
 - *Type:* string[]
 
 IAM actions required for the RegisterOpentdfConfig API call.
+
+---
+
+##### `RegisterServerlessDataRetentionPortfolio`<sup>Required</sup> <a name="RegisterServerlessDataRetentionPortfolio" id="@cdk_utils/iam.wickr.WickrOperations.property.RegisterServerlessDataRetentionPortfolio"></a>
+
+```typescript
+public readonly RegisterServerlessDataRetentionPortfolio: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RegisterServerlessDataRetentionPortfolio API call.
+
+---
+
+##### `StartServerlessDataRetentionBotDevice`<sup>Required</sup> <a name="StartServerlessDataRetentionBotDevice" id="@cdk_utils/iam.wickr.WickrOperations.property.StartServerlessDataRetentionBotDevice"></a>
+
+```typescript
+public readonly StartServerlessDataRetentionBotDevice: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartServerlessDataRetentionBotDevice API call.
+
+---
+
+##### `StopDataRetentionBotDevice`<sup>Required</sup> <a name="StopDataRetentionBotDevice" id="@cdk_utils/iam.wickr.WickrOperations.property.StopDataRetentionBotDevice"></a>
+
+```typescript
+public readonly StopDataRetentionBotDevice: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StopDataRetentionBotDevice API call.
+
+---
+
+##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.wickr.WickrOperations.property.TagResource"></a>
+
+```typescript
+public readonly TagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the TagResource API call.
+
+---
+
+##### `UntagResource`<sup>Required</sup> <a name="UntagResource" id="@cdk_utils/iam.wickr.WickrOperations.property.UntagResource"></a>
+
+```typescript
+public readonly UntagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UntagResource API call.
 
 ---
 

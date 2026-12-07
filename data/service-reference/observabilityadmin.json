@@ -2259,8 +2259,7 @@
           "Name": "PassRole",
           "Context": {
             "iam:PassedToService": [
-              "logs.amazonaws.com",
-              "test.logs.amazonaws.com"
+              "logs.amazonaws.com"
             ]
           },
           "Service": "iam"

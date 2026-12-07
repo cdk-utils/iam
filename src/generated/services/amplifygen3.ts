@@ -1116,7 +1116,9 @@ export class Amplifygen3Operations {
 	/** IAM actions required for the RevokeApiKey API call. */
 	static readonly RevokeApiKey: string[] = ["amplifygen3:RevokeApiKey"];
 	/** IAM actions required for the RotateIdentityProviderSecret API call. */
-	static readonly RotateIdentityProviderSecret: string[] = [];
+	static readonly RotateIdentityProviderSecret: string[] = [
+		"amplifygen3:RotateIdentityProviderSecret",
+	];
 	/** IAM actions required for the StartAuthorizationFlow API call. */
 	static readonly StartAuthorizationFlow: string[] = [
 		"amplifygen3:StartAuthorizationFlow",

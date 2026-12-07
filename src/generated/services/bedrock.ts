@@ -4546,6 +4546,7 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the CreateAutomatedReasoningPolicyTestCase API call. */
 	static readonly CreateAutomatedReasoningPolicyTestCase: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:CreateAutomatedReasoningPolicyTestCase",
 	];
 	/** IAM actions required for the CreateAutomatedReasoningPolicyVersion API call. */
