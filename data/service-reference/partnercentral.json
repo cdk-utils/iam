@@ -1544,6 +1544,32 @@
       }
     },
     {
+      "Name": "GetBenefitQualification",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "partnercentral:Catalog",
+        "partnercentral:FulfillmentTypes",
+        "partnercentral:Programs"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Benefit"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetBusinessPlan",
       "ActionConditionKeys": [
         "aws:ResourceTag/${TagKey}",
