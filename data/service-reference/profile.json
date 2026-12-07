@@ -183,6 +183,27 @@
       }
     },
     {
+      "Name": "CreateDomainReplicaDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "domains"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateEventStream",
       "Annotations": {
         "Properties": {
@@ -1014,6 +1035,27 @@
       }
     },
     {
+      "Name": "GetDomainReplicaDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "domains"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetEventStream",
       "Annotations": {
         "Properties": {
@@ -1692,6 +1734,27 @@
       "Resources": [
         {
           "Name": "domain-object-types"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListDomainReplicaDefinitions",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "domains"
         }
       ],
       "SupportedBy": {
@@ -2657,6 +2720,27 @@
       }
     },
     {
+      "Name": "UpdateDomainReplicaDefinition",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "domains"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "UpdateEventTrigger",
       "Annotations": {
         "Properties": {
@@ -2887,6 +2971,22 @@
         {
           "Name": "customer-profiles",
           "Method": "create_domain_layout",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateDomainReplicaDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateDomainReplicaDefinition",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "create_domain_replica_definition",
           "Package": "Boto3"
         }
       ]
@@ -3526,6 +3626,22 @@
       ]
     },
     {
+      "Name": "GetDomainReplicaDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "GetDomainReplicaDefinition",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "get_domain_replica_definition",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetEventStream",
       "AuthorizedActions": [
         {
@@ -4001,6 +4117,22 @@
         {
           "Name": "customer-profiles",
           "Method": "list_domain_object_types",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListDomainReplicaDefinitions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListDomainReplicaDefinitions",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "list_domain_replica_definitions",
           "Package": "Boto3"
         }
       ]
@@ -4667,6 +4799,22 @@
         {
           "Name": "customer-profiles",
           "Method": "update_domain_layout",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateDomainReplicaDefinition",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateDomainReplicaDefinition",
+          "Service": "profile"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "customer-profiles",
+          "Method": "update_domain_replica_definition",
           "Package": "Boto3"
         }
       ]

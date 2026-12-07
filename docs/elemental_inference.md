@@ -299,6 +299,302 @@ Defaults to "*".
 
 ---
 
+### ElementalInferenceFunctionArnComponents <a name="ElementalInferenceFunctionArnComponents" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents"></a>
+
+Parsed components of a function ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.Initializer"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+const elementalInferenceFunctionArnComponents: elemental_inference.ElementalInferenceFunctionArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.property.id">id</a></code> | <code>string</code> | The Id component. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.property.id"></a>
+
+```typescript
+public readonly id: string;
+```
+
+- *Type:* string
+
+The Id component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ElementalInferenceFunctionArnProps <a name="ElementalInferenceFunctionArnProps" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps"></a>
+
+Properties for building a function ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.Initializer"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+const elementalInferenceFunctionArnProps: elemental_inference.ElementalInferenceFunctionArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.property.id">id</a></code> | <code>string</code> | The Id component of the ARN. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.property.id"></a>
+
+```typescript
+public readonly id: string;
+```
+
+- *Type:* string
+
+The Id component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### ElementalInferenceQuestionSetArnComponents <a name="ElementalInferenceQuestionSetArnComponents" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents"></a>
+
+Parsed components of a question-set ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.Initializer"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+const elementalInferenceQuestionSetArnComponents: elemental_inference.ElementalInferenceQuestionSetArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.property.id">id</a></code> | <code>string</code> | The Id component. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.property.id"></a>
+
+```typescript
+public readonly id: string;
+```
+
+- *Type:* string
+
+The Id component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ElementalInferenceQuestionSetArnProps <a name="ElementalInferenceQuestionSetArnProps" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps"></a>
+
+Properties for building a question-set ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.Initializer"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+const elementalInferenceQuestionSetArnProps: elemental_inference.ElementalInferenceQuestionSetArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.property.id">id</a></code> | <code>string</code> | The Id component of the ARN. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.property.id"></a>
+
+```typescript
+public readonly id: string;
+```
+
+- *Type:* string
+
+The Id component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ElementalInferenceActions <a name="ElementalInferenceActions" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions"></a>
@@ -328,7 +624,9 @@ new elemental_inference.ElementalInferenceActions()
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetDictionary">actionGetDictionary</a></code> | <code>string</code> | [Read] elemental-inference:GetDictionary. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetFeed">actionGetFeed</a></code> | <code>string</code> | [Read] elemental-inference:GetFeed. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetFeedPolicy">actionGetFeedPolicy</a></code> | <code>string</code> | [Read] elemental-inference:GetFeedPolicy. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetFunction">actionGetFunction</a></code> | <code>string</code> | [Read] elemental-inference:GetFunction. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetMetadata">actionGetMetadata</a></code> | <code>string</code> | [Read] elemental-inference:GetMetadata. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetQuestionSet">actionGetQuestionSet</a></code> | <code>string</code> | [Read] elemental-inference:GetQuestionSet. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.AllReadActions">AllReadActions</a></code> | <code>string[]</code> | All read-level actions. |
@@ -337,15 +635,24 @@ new elemental_inference.ElementalInferenceActions()
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.AssociateFeed">AssociateFeed</a></code> | <code>string</code> | [Write] elemental-inference:AssociateFeed. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateDictionary">CreateDictionary</a></code> | <code>string</code> | [Write] elemental-inference:CreateDictionary. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateFeed">CreateFeed</a></code> | <code>string</code> | [Write] elemental-inference:CreateFeed. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateFunction">CreateFunction</a></code> | <code>string</code> | [Write] elemental-inference:CreateFunction. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateQuestionSet">CreateQuestionSet</a></code> | <code>string</code> | [Write] elemental-inference:CreateQuestionSet. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateQuestionSetVersion">CreateQuestionSetVersion</a></code> | <code>string</code> | [Write] elemental-inference:CreateQuestionSetVersion. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateScheduleAction">CreateScheduleAction</a></code> | <code>string</code> | [Write] elemental-inference:CreateScheduleAction. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteDictionary">DeleteDictionary</a></code> | <code>string</code> | [Write] elemental-inference:DeleteDictionary. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteFeed">DeleteFeed</a></code> | <code>string</code> | [Write] elemental-inference:DeleteFeed. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteFeedPolicy">DeleteFeedPolicy</a></code> | <code>string</code> | [Write] elemental-inference:DeleteFeedPolicy. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteFunction">DeleteFunction</a></code> | <code>string</code> | [Write] elemental-inference:DeleteFunction. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteQuestionSet">DeleteQuestionSet</a></code> | <code>string</code> | [Write] elemental-inference:DeleteQuestionSet. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteQuestionSetVersion">DeleteQuestionSetVersion</a></code> | <code>string</code> | [Write] elemental-inference:DeleteQuestionSetVersion. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteScheduleAction">DeleteScheduleAction</a></code> | <code>string</code> | [Write] elemental-inference:DeleteScheduleAction. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DisassociateFeed">DisassociateFeed</a></code> | <code>string</code> | [Write] elemental-inference:DisassociateFeed. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ExportDictionaryEntries">ExportDictionaryEntries</a></code> | <code>string</code> | [Read] elemental-inference:ExportDictionaryEntries. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListDictionaries">ListDictionaries</a></code> | <code>string</code> | [List] elemental-inference:ListDictionaries. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListFeeds">ListFeeds</a></code> | <code>string</code> | [List] elemental-inference:ListFeeds. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListFunctions">ListFunctions</a></code> | <code>string</code> | [List] elemental-inference:ListFunctions. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListQuestionSets">ListQuestionSets</a></code> | <code>string</code> | [List] elemental-inference:ListQuestionSets. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListQuestionSetVersions">ListQuestionSetVersions</a></code> | <code>string</code> | [Read] elemental-inference:ListQuestionSetVersions. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListScheduleActions">ListScheduleActions</a></code> | <code>string</code> | [Read] elemental-inference:ListScheduleActions. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] elemental-inference:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.PutFeedPolicy">PutFeedPolicy</a></code> | <code>string</code> | [Write] elemental-inference:PutFeedPolicy. |
@@ -355,6 +662,8 @@ new elemental_inference.ElementalInferenceActions()
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] elemental-inference:UntagResource. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.UpdateDictionary">UpdateDictionary</a></code> | <code>string</code> | [Write] elemental-inference:UpdateDictionary. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.UpdateFeed">UpdateFeed</a></code> | <code>string</code> | [Write] elemental-inference:UpdateFeed. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.UpdateFunction">UpdateFunction</a></code> | <code>string</code> | [Write] elemental-inference:UpdateFunction. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.UpdateQuestionSet">UpdateQuestionSet</a></code> | <code>string</code> | [Write] elemental-inference:UpdateQuestionSet. |
 
 ---
 
@@ -394,6 +703,18 @@ public readonly actionGetFeedPolicy: string;
 
 ---
 
+##### `actionGetFunction`<sup>Required</sup> <a name="actionGetFunction" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetFunction"></a>
+
+```typescript
+public readonly actionGetFunction: string;
+```
+
+- *Type:* string
+
+[Read] elemental-inference:GetFunction.
+
+---
+
 ##### `actionGetMetadata`<sup>Required</sup> <a name="actionGetMetadata" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetMetadata"></a>
 
 ```typescript
@@ -403,6 +724,18 @@ public readonly actionGetMetadata: string;
 - *Type:* string
 
 [Read] elemental-inference:GetMetadata.
+
+---
+
+##### `actionGetQuestionSet`<sup>Required</sup> <a name="actionGetQuestionSet" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.actionGetQuestionSet"></a>
+
+```typescript
+public readonly actionGetQuestionSet: string;
+```
+
+- *Type:* string
+
+[Read] elemental-inference:GetQuestionSet.
 
 ---
 
@@ -502,6 +835,42 @@ public readonly CreateFeed: string;
 
 ---
 
+##### `CreateFunction`<sup>Required</sup> <a name="CreateFunction" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateFunction"></a>
+
+```typescript
+public readonly CreateFunction: string;
+```
+
+- *Type:* string
+
+[Write] elemental-inference:CreateFunction.
+
+---
+
+##### `CreateQuestionSet`<sup>Required</sup> <a name="CreateQuestionSet" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateQuestionSet"></a>
+
+```typescript
+public readonly CreateQuestionSet: string;
+```
+
+- *Type:* string
+
+[Write] elemental-inference:CreateQuestionSet.
+
+---
+
+##### `CreateQuestionSetVersion`<sup>Required</sup> <a name="CreateQuestionSetVersion" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateQuestionSetVersion"></a>
+
+```typescript
+public readonly CreateQuestionSetVersion: string;
+```
+
+- *Type:* string
+
+[Write] elemental-inference:CreateQuestionSetVersion.
+
+---
+
 ##### `CreateScheduleAction`<sup>Required</sup> <a name="CreateScheduleAction" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.CreateScheduleAction"></a>
 
 ```typescript
@@ -547,6 +916,42 @@ public readonly DeleteFeedPolicy: string;
 - *Type:* string
 
 [Write] elemental-inference:DeleteFeedPolicy.
+
+---
+
+##### `DeleteFunction`<sup>Required</sup> <a name="DeleteFunction" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteFunction"></a>
+
+```typescript
+public readonly DeleteFunction: string;
+```
+
+- *Type:* string
+
+[Write] elemental-inference:DeleteFunction.
+
+---
+
+##### `DeleteQuestionSet`<sup>Required</sup> <a name="DeleteQuestionSet" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteQuestionSet"></a>
+
+```typescript
+public readonly DeleteQuestionSet: string;
+```
+
+- *Type:* string
+
+[Write] elemental-inference:DeleteQuestionSet.
+
+---
+
+##### `DeleteQuestionSetVersion`<sup>Required</sup> <a name="DeleteQuestionSetVersion" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.DeleteQuestionSetVersion"></a>
+
+```typescript
+public readonly DeleteQuestionSetVersion: string;
+```
+
+- *Type:* string
+
+[Write] elemental-inference:DeleteQuestionSetVersion.
 
 ---
 
@@ -607,6 +1012,42 @@ public readonly ListFeeds: string;
 - *Type:* string
 
 [List] elemental-inference:ListFeeds.
+
+---
+
+##### `ListFunctions`<sup>Required</sup> <a name="ListFunctions" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListFunctions"></a>
+
+```typescript
+public readonly ListFunctions: string;
+```
+
+- *Type:* string
+
+[List] elemental-inference:ListFunctions.
+
+---
+
+##### `ListQuestionSets`<sup>Required</sup> <a name="ListQuestionSets" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListQuestionSets"></a>
+
+```typescript
+public readonly ListQuestionSets: string;
+```
+
+- *Type:* string
+
+[List] elemental-inference:ListQuestionSets.
+
+---
+
+##### `ListQuestionSetVersions`<sup>Required</sup> <a name="ListQuestionSetVersions" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.ListQuestionSetVersions"></a>
+
+```typescript
+public readonly ListQuestionSetVersions: string;
+```
+
+- *Type:* string
+
+[Read] elemental-inference:ListQuestionSetVersions.
 
 ---
 
@@ -718,6 +1159,30 @@ public readonly UpdateFeed: string;
 
 ---
 
+##### `UpdateFunction`<sup>Required</sup> <a name="UpdateFunction" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.UpdateFunction"></a>
+
+```typescript
+public readonly UpdateFunction: string;
+```
+
+- *Type:* string
+
+[Write] elemental-inference:UpdateFunction.
+
+---
+
+##### `UpdateQuestionSet`<sup>Required</sup> <a name="UpdateQuestionSet" id="@cdk_utils/iam.elemental_inference.ElementalInferenceActions.property.UpdateQuestionSet"></a>
+
+```typescript
+public readonly UpdateQuestionSet: string;
+```
+
+- *Type:* string
+
+[Write] elemental-inference:UpdateQuestionSet.
+
+---
+
 ### ElementalInferenceConditions <a name="ElementalInferenceConditions" id="@cdk_utils/iam.elemental_inference.ElementalInferenceConditions"></a>
 
 Condition key constants and builders for elemental-inference.
@@ -804,6 +1269,8 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.CreateDictionaryConditionKeys">CreateDictionaryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDictionary action. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.CreateFeedConditionKeys">CreateFeedConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateFeed action. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.CreateFunctionConditionKeys">CreateFunctionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateFunction action. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.CreateQuestionSetConditionKeys">CreateQuestionSetConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateQuestionSet action. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 
@@ -866,6 +1333,30 @@ public readonly CreateFeedConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateFeed action.
+
+---
+
+##### `CreateFunctionConditionKeys`<sup>Required</sup> <a name="CreateFunctionConditionKeys" id="@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.CreateFunctionConditionKeys"></a>
+
+```typescript
+public readonly CreateFunctionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateFunction action.
+
+---
+
+##### `CreateQuestionSetConditionKeys`<sup>Required</sup> <a name="CreateQuestionSetConditionKeys" id="@cdk_utils/iam.elemental_inference.ElementalInferenceConditions.property.CreateQuestionSetConditionKeys"></a>
+
+```typescript
+public readonly CreateQuestionSetConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateQuestionSet action.
 
 ---
 
@@ -1425,10 +1916,16 @@ new elemental_inference.ElementalInferenceResources()
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.dictionary">dictionary</a></code> | Builds an ARN for the dictionary resource. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.feed">feed</a></code> | Builds an ARN for the feed resource. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.function">function</a></code> | Builds an ARN for the function resource. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidDictionaryArn">isValidDictionaryArn</a></code> | Validates whether a string is a valid ARN for the dictionary resource. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidFeedArn">isValidFeedArn</a></code> | Validates whether a string is a valid ARN for the feed resource. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidFunctionArn">isValidFunctionArn</a></code> | Validates whether a string is a valid ARN for the function resource. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidQuestionSetArn">isValidQuestionSetArn</a></code> | Validates whether a string is a valid ARN for the question-set resource. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseDictionaryArn">parseDictionaryArn</a></code> | Parses a dictionary ARN into its components. |
 | <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseFeedArn">parseFeedArn</a></code> | Parses a feed ARN into its components. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseFunctionArn">parseFunctionArn</a></code> | Parses a function ARN into its components. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseQuestionSetArn">parseQuestionSetArn</a></code> | Parses a question-set ARN into its components. |
+| <code><a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceResources.questionSet">questionSet</a></code> | Builds an ARN for the question-set resource. |
 
 ---
 
@@ -1464,6 +1961,22 @@ Builds an ARN for the feed resource.
 
 ---
 
+##### `function` <a name="function" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.function"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+elemental_inference.ElementalInferenceResources.function(props: ElementalInferenceFunctionArnProps)
+```
+
+Builds an ARN for the function resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.function.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceFunctionArnProps">ElementalInferenceFunctionArnProps</a>
+
+---
+
 ##### `isValidDictionaryArn` <a name="isValidDictionaryArn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidDictionaryArn"></a>
 
 ```typescript
@@ -1491,6 +2004,38 @@ elemental_inference.ElementalInferenceResources.isValidFeedArn(arn: string)
 Validates whether a string is a valid ARN for the feed resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidFeedArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidFunctionArn` <a name="isValidFunctionArn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidFunctionArn"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+elemental_inference.ElementalInferenceResources.isValidFunctionArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the function resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidFunctionArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidQuestionSetArn` <a name="isValidQuestionSetArn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidQuestionSetArn"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+elemental_inference.ElementalInferenceResources.isValidQuestionSetArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the question-set resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.isValidQuestionSetArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -1525,6 +2070,54 @@ Parses a feed ARN into its components.
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseFeedArn.parameter.arn"></a>
 
 - *Type:* string
+
+---
+
+##### `parseFunctionArn` <a name="parseFunctionArn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseFunctionArn"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+elemental_inference.ElementalInferenceResources.parseFunctionArn(arn: string)
+```
+
+Parses a function ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseFunctionArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseQuestionSetArn` <a name="parseQuestionSetArn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseQuestionSetArn"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+elemental_inference.ElementalInferenceResources.parseQuestionSetArn(arn: string)
+```
+
+Parses a question-set ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.parseQuestionSetArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `questionSet` <a name="questionSet" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.questionSet"></a>
+
+```typescript
+import { elemental_inference } from '@cdk_utils/iam'
+
+elemental_inference.ElementalInferenceResources.questionSet(props: ElementalInferenceQuestionSetArnProps)
+```
+
+Builds an ARN for the question-set resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.elemental_inference.ElementalInferenceResources.questionSet.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.elemental_inference.ElementalInferenceQuestionSetArnProps">ElementalInferenceQuestionSetArnProps</a>
 
 ---
 

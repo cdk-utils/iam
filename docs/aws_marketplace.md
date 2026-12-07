@@ -6237,6 +6237,8 @@ new aws_marketplace.AWSMarketplaceOperations()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.CancelAgreementRequest">CancelAgreementRequest</a></code> | <code>string[]</code> | IAM actions required for the CancelAgreementRequest API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.CancelChangeSet">CancelChangeSet</a></code> | <code>string[]</code> | IAM actions required for the CancelChangeSet API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.CreateAgreementRequest">CreateAgreementRequest</a></code> | <code>string[]</code> | IAM actions required for the CreateAgreementRequest API call. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.CreateDataSubscription">CreateDataSubscription</a></code> | <code>string[]</code> | IAM actions required for the CreateDataSubscription API call. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.DeleteDataSubscription">DeleteDataSubscription</a></code> | <code>string[]</code> | IAM actions required for the DeleteDataSubscription API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.DeleteResourcePolicy">DeleteResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteResourcePolicy API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.DescribeAgreement">DescribeAgreement</a></code> | <code>string[]</code> | IAM actions required for the DescribeAgreement API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.DescribeAssessment">DescribeAssessment</a></code> | <code>string[]</code> | IAM actions required for the DescribeAssessment API call. |
@@ -6251,6 +6253,7 @@ new aws_marketplace.AWSMarketplaceOperations()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.ListAssessments">ListAssessments</a></code> | <code>string[]</code> | IAM actions required for the ListAssessments API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.ListBillingAdjustmentRequests">ListBillingAdjustmentRequests</a></code> | <code>string[]</code> | IAM actions required for the ListBillingAdjustmentRequests API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.ListChangeSets">ListChangeSets</a></code> | <code>string[]</code> | IAM actions required for the ListChangeSets API call. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.ListDataSubscriptions">ListDataSubscriptions</a></code> | <code>string[]</code> | IAM actions required for the ListDataSubscriptions API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.ListDeploymentConfigurationJobs">ListDeploymentConfigurationJobs</a></code> | <code>string[]</code> | IAM actions required for the ListDeploymentConfigurationJobs API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.ListEntities">ListEntities</a></code> | <code>string[]</code> | IAM actions required for the ListEntities API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.ListFulfillmentOptions">ListFulfillmentOptions</a></code> | <code>string[]</code> | IAM actions required for the ListFulfillmentOptions API call. |
@@ -6269,6 +6272,7 @@ new aws_marketplace.AWSMarketplaceOperations()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetAgreementTerms">opGetAgreementTerms</a></code> | <code>string[]</code> | IAM actions required for the GetAgreementTerms API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetBillingAdjustmentRequest">opGetBillingAdjustmentRequest</a></code> | <code>string[]</code> | IAM actions required for the GetBillingAdjustmentRequest API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetBuyerDashboard">opGetBuyerDashboard</a></code> | <code>string[]</code> | IAM actions required for the GetBuyerDashboard API call. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetDataSubscription">opGetDataSubscription</a></code> | <code>string[]</code> | IAM actions required for the GetDataSubscription API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetDeploymentConfiguration">opGetDeploymentConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetDeploymentConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetDeploymentConfigurationJob">opGetDeploymentConfigurationJob</a></code> | <code>string[]</code> | IAM actions required for the GetDeploymentConfigurationJob API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetEntitlements">opGetEntitlements</a></code> | <code>string[]</code> | IAM actions required for the GetEntitlements API call. |
@@ -6456,6 +6460,30 @@ IAM actions required for the CreateAgreementRequest API call.
 
 ---
 
+##### `CreateDataSubscription`<sup>Required</sup> <a name="CreateDataSubscription" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.CreateDataSubscription"></a>
+
+```typescript
+public readonly CreateDataSubscription: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDataSubscription API call.
+
+---
+
+##### `DeleteDataSubscription`<sup>Required</sup> <a name="DeleteDataSubscription" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.DeleteDataSubscription"></a>
+
+```typescript
+public readonly DeleteDataSubscription: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteDataSubscription API call.
+
+---
+
 ##### `DeleteResourcePolicy`<sup>Required</sup> <a name="DeleteResourcePolicy" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.DeleteResourcePolicy"></a>
 
 ```typescript
@@ -6621,6 +6649,18 @@ public readonly ListChangeSets: string[];
 - *Type:* string[]
 
 IAM actions required for the ListChangeSets API call.
+
+---
+
+##### `ListDataSubscriptions`<sup>Required</sup> <a name="ListDataSubscriptions" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.ListDataSubscriptions"></a>
+
+```typescript
+public readonly ListDataSubscriptions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDataSubscriptions API call.
 
 ---
 
@@ -6837,6 +6877,18 @@ public readonly opGetBuyerDashboard: string[];
 - *Type:* string[]
 
 IAM actions required for the GetBuyerDashboard API call.
+
+---
+
+##### `opGetDataSubscription`<sup>Required</sup> <a name="opGetDataSubscription" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetDataSubscription"></a>
+
+```typescript
+public readonly opGetDataSubscription: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetDataSubscription API call.
 
 ---
 

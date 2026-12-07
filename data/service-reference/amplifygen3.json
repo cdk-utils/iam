@@ -1561,6 +1561,7 @@
       "Name": "RotateIdentityProviderSecret",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3057,6 +3058,12 @@
     },
     {
       "Name": "RotateIdentityProviderSecret",
+      "AuthorizedActions": [
+        {
+          "Name": "RotateIdentityProviderSecret",
+          "Service": "amplifygen3"
+        }
+      ],
       "SDK": [
         {
           "Name": "amplifygen3",

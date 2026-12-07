@@ -700,6 +700,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1176,6 +1177,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2021,6 +2023,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3079,6 +3082,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -5338,6 +5342,22 @@
       ]
     },
     {
+      "Name": "CreateDataSubscription",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateDataSubscription",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-analytics",
+          "Method": "create_data_subscription",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateEngagement",
       "AuthorizedActions": [
         {
@@ -5661,6 +5681,22 @@
         {
           "Name": "partnercentral-selling",
           "Method": "delete_customer_account",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteDataSubscription",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteDataSubscription",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-analytics",
+          "Method": "delete_data_subscription",
           "Package": "Boto3"
         }
       ]
@@ -6061,6 +6097,22 @@
         {
           "Name": "partnercentral-selling",
           "Method": "get_customer_account_statistics",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetDataSubscription",
+      "AuthorizedActions": [
+        {
+          "Name": "GetDataSubscription",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-analytics",
+          "Method": "get_data_subscription",
           "Package": "Boto3"
         }
       ]
@@ -6578,6 +6630,22 @@
       ]
     },
     {
+      "Name": "ListDataSubscriptions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListDataSubscriptions",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-analytics",
+          "Method": "list_data_subscriptions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListEngagementByAcceptingInvitationTasks",
       "AuthorizedActions": [
         {
@@ -6956,6 +7024,11 @@
       "SDK": [
         {
           "Name": "partnercentral-account",
+          "Method": "list_tags_for_resource",
+          "Package": "Boto3"
+        },
+        {
+          "Name": "partnercentral-analytics",
           "Method": "list_tags_for_resource",
           "Package": "Boto3"
         },
@@ -7570,6 +7643,11 @@
           "Package": "Boto3"
         },
         {
+          "Name": "partnercentral-analytics",
+          "Method": "tag_resource",
+          "Package": "Boto3"
+        },
+        {
           "Name": "partnercentral-benefits",
           "Method": "tag_resource",
           "Package": "Boto3"
@@ -7607,6 +7685,11 @@
       "SDK": [
         {
           "Name": "partnercentral-account",
+          "Method": "untag_resource",
+          "Package": "Boto3"
+        },
+        {
+          "Name": "partnercentral-analytics",
           "Method": "untag_resource",
           "Package": "Boto3"
         },

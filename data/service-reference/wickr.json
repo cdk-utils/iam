@@ -718,6 +718,7 @@
       "Name": "ListTagsForResource",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -851,6 +852,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": true,
@@ -1424,6 +1426,16 @@
       ]
     },
     {
+      "Name": "GetServerlessDataRetentionResources",
+      "SDK": [
+        {
+          "Name": "wickr",
+          "Method": "get_serverless_data_retention_resources",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetUser",
       "AuthorizedActions": [
         {
@@ -1568,6 +1580,22 @@
       ]
     },
     {
+      "Name": "ListTagsForResource",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTagsForResource",
+          "Service": "wickr"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "wickr",
+          "Method": "list_tags_for_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListUsers",
       "AuthorizedActions": [
         {
@@ -1579,6 +1607,16 @@
         {
           "Name": "wickr",
           "Method": "list_users",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutServerlessDataRetentionResources",
+      "SDK": [
+        {
+          "Name": "wickr",
+          "Method": "put_serverless_data_retention_resources",
           "Package": "Boto3"
         }
       ]
@@ -1627,6 +1665,68 @@
         {
           "Name": "wickr",
           "Method": "register_opentdf_config",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RegisterServerlessDataRetentionPortfolio",
+      "SDK": [
+        {
+          "Name": "wickr",
+          "Method": "register_serverless_data_retention_portfolio",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartServerlessDataRetentionBotDevice",
+      "SDK": [
+        {
+          "Name": "wickr",
+          "Method": "start_serverless_data_retention_bot_device",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StopDataRetentionBotDevice",
+      "SDK": [
+        {
+          "Name": "wickr",
+          "Method": "stop_data_retention_bot_device",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "TagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "TagResource",
+          "Service": "wickr"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "wickr",
+          "Method": "tag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UntagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "UntagResource",
+          "Service": "wickr"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "wickr",
+          "Method": "untag_resource",
           "Package": "Boto3"
         }
       ]

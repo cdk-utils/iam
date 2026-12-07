@@ -151,6 +151,9 @@ export class WellArchitectedActions {
 	static readonly actionGetWorkload = "wellarchitected:GetWorkload";
 	/** [Write] wellarchitected:ImportLens */
 	static readonly ImportLens = "wellarchitected:ImportLens";
+	/** [List] wellarchitected:ListAgentContextSuggestions */
+	static readonly ListAgentContextSuggestions =
+		"wellarchitected:ListAgentContextSuggestions";
 	/** [List] wellarchitected:ListAgentContexts */
 	static readonly ListAgentContexts = "wellarchitected:ListAgentContexts";
 	/** [List] wellarchitected:ListAgentGoals */
@@ -371,6 +374,7 @@ export class WellArchitectedActions {
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
+		WellArchitectedActions.ListAgentContextSuggestions,
 		WellArchitectedActions.ListAgentContexts,
 		WellArchitectedActions.ListAgentGoals,
 		WellArchitectedActions.ListAgentOrganizationalReports,

@@ -2665,11 +2665,7 @@ export class SesOperations {
 		"ses:SendCustomVerificationEmail",
 	];
 	/** IAM actions required for the SendEmail API call. */
-	static readonly SendEmail: string[] = [
-		"ses:SendEmail",
-		"ses:SendRawEmail",
-		"ses:SendTemplatedEmail",
-	];
+	static readonly SendEmail: string[] = [];
 	/** IAM actions required for the SendRawEmail API call. */
 	static readonly SendRawEmail: string[] = [];
 	/** IAM actions required for the SendTemplatedEmail API call. */
@@ -2960,8 +2956,7 @@ export class SesConditions {
 	];
 	/** Condition keys applicable to the CreateTenantResourceAssociation action. */
 	static readonly CreateTenantResourceAssociationConditionKeys: string[] = [
-		"aws:RequestTag/${TagKey}",
-		"aws:TagKeys",
+		"aws:ResourceTag/${TagKey}",
 		"ses:ApiVersion",
 	];
 	/** Condition keys applicable to the CreateTrafficPolicy action. */

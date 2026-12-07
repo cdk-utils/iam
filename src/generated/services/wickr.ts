@@ -313,6 +313,8 @@ export class WickrOperations {
 	static readonly opGetOpentdfConfig: string[] = ["wickr:GetOpentdfConfig"];
 	/** IAM actions required for the GetSecurityGroup API call. */
 	static readonly opGetSecurityGroup: string[] = ["wickr:GetSecurityGroup"];
+	/** IAM actions required for the GetServerlessDataRetentionResources API call. */
+	static readonly opGetServerlessDataRetentionResources: string[] = [];
 	/** IAM actions required for the GetUser API call. */
 	static readonly opGetUser: string[] = ["wickr:GetUser"];
 	/** IAM actions required for the GetUsersCount API call. */
@@ -335,8 +337,12 @@ export class WickrOperations {
 	];
 	/** IAM actions required for the ListSecurityGroups API call. */
 	static readonly ListSecurityGroups: string[] = ["wickr:ListSecurityGroups"];
+	/** IAM actions required for the ListTagsForResource API call. */
+	static readonly ListTagsForResource: string[] = ["wickr:ListTagsForResource"];
 	/** IAM actions required for the ListUsers API call. */
 	static readonly ListUsers: string[] = ["wickr:ListUsers"];
+	/** IAM actions required for the PutServerlessDataRetentionResources API call. */
+	static readonly PutServerlessDataRetentionResources: string[] = [];
 	/** IAM actions required for the RegisterOidcConfig API call. */
 	static readonly RegisterOidcConfig: string[] = ["wickr:RegisterOidcConfig"];
 	/** IAM actions required for the RegisterOidcConfigTest API call. */
@@ -347,6 +353,16 @@ export class WickrOperations {
 	static readonly RegisterOpentdfConfig: string[] = [
 		"wickr:RegisterOpentdfConfig",
 	];
+	/** IAM actions required for the RegisterServerlessDataRetentionPortfolio API call. */
+	static readonly RegisterServerlessDataRetentionPortfolio: string[] = [];
+	/** IAM actions required for the StartServerlessDataRetentionBotDevice API call. */
+	static readonly StartServerlessDataRetentionBotDevice: string[] = [];
+	/** IAM actions required for the StopDataRetentionBotDevice API call. */
+	static readonly StopDataRetentionBotDevice: string[] = [];
+	/** IAM actions required for the TagResource API call. */
+	static readonly TagResource: string[] = ["wickr:TagResource"];
+	/** IAM actions required for the UntagResource API call. */
+	static readonly UntagResource: string[] = ["wickr:UntagResource"];
 	/** IAM actions required for the UpdateBot API call. */
 	static readonly UpdateBot: string[] = ["wickr:UpdateBot"];
 	/** IAM actions required for the UpdateDataRetention API call. */

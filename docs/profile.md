@@ -2271,6 +2271,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetDomain">actionGetDomain</a></code> | <code>string</code> | [Read] profile:GetDomain. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetDomainLayout">actionGetDomainLayout</a></code> | <code>string</code> | [Read] profile:GetDomainLayout. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetDomainObjectType">actionGetDomainObjectType</a></code> | <code>string</code> | [Read] profile:GetDomainObjectType. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetDomainReplicaDefinition">actionGetDomainReplicaDefinition</a></code> | <code>string</code> | [Read] profile:GetDomainReplicaDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetEventStream">actionGetEventStream</a></code> | <code>string</code> | [Read] profile:GetEventStream. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetEventTrigger">actionGetEventTrigger</a></code> | <code>string</code> | [Read] profile:GetEventTrigger. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.actionGetIdentityResolutionJob">actionGetIdentityResolutionJob</a></code> | <code>string</code> | [Read] profile:GetIdentityResolutionJob. |
@@ -2311,6 +2312,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateCalculatedAttributeDefinition">CreateCalculatedAttributeDefinition</a></code> | <code>string</code> | [Write] profile:CreateCalculatedAttributeDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateDomain">CreateDomain</a></code> | <code>string</code> | [Write] profile:CreateDomain. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateDomainLayout">CreateDomainLayout</a></code> | <code>string</code> | [Write] profile:CreateDomainLayout. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateDomainReplicaDefinition">CreateDomainReplicaDefinition</a></code> | <code>string</code> | [Write] profile:CreateDomainReplicaDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateEventStream">CreateEventStream</a></code> | <code>string</code> | [Write] profile:CreateEventStream. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateEventTrigger">CreateEventTrigger</a></code> | <code>string</code> | [Write] profile:CreateEventTrigger. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.CreateIntegrationWorkflow">CreateIntegrationWorkflow</a></code> | <code>string</code> | [Write] profile:CreateIntegrationWorkflow. |
@@ -2349,6 +2351,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListDomainLayouts">ListDomainLayouts</a></code> | <code>string</code> | [List] profile:ListDomainLayouts. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListDomainObjects">ListDomainObjects</a></code> | <code>string</code> | [List] profile:ListDomainObjects. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListDomainObjectTypes">ListDomainObjectTypes</a></code> | <code>string</code> | [List] profile:ListDomainObjectTypes. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListDomainReplicaDefinitions">ListDomainReplicaDefinitions</a></code> | <code>string</code> | [List] profile:ListDomainReplicaDefinitions. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListDomains">ListDomains</a></code> | <code>string</code> | [List] profile:ListDomains. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListEventStreams">ListEventStreams</a></code> | <code>string</code> | [List] profile:ListEventStreams. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.ListEventTriggers">ListEventTriggers</a></code> | <code>string</code> | [List] profile:ListEventTriggers. |
@@ -2390,6 +2393,7 @@ new profile.ProfileActions()
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.UpdateCalculatedAttributeDefinition">UpdateCalculatedAttributeDefinition</a></code> | <code>string</code> | [Write] profile:UpdateCalculatedAttributeDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.UpdateDomain">UpdateDomain</a></code> | <code>string</code> | [Write] profile:UpdateDomain. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.UpdateDomainLayout">UpdateDomainLayout</a></code> | <code>string</code> | [Write] profile:UpdateDomainLayout. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.UpdateDomainReplicaDefinition">UpdateDomainReplicaDefinition</a></code> | <code>string</code> | [Write] profile:UpdateDomainReplicaDefinition. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.UpdateEventTrigger">UpdateEventTrigger</a></code> | <code>string</code> | [Write] profile:UpdateEventTrigger. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.UpdateProfile">UpdateProfile</a></code> | <code>string</code> | [Write] profile:UpdateProfile. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileActions.property.UpdateRecommender">UpdateRecommender</a></code> | <code>string</code> | [Write] profile:UpdateRecommender. |
@@ -2465,6 +2469,18 @@ public readonly actionGetDomainObjectType: string;
 - *Type:* string
 
 [Read] profile:GetDomainObjectType.
+
+---
+
+##### `actionGetDomainReplicaDefinition`<sup>Required</sup> <a name="actionGetDomainReplicaDefinition" id="@cdk_utils/iam.profile.ProfileActions.property.actionGetDomainReplicaDefinition"></a>
+
+```typescript
+public readonly actionGetDomainReplicaDefinition: string;
+```
+
+- *Type:* string
+
+[Read] profile:GetDomainReplicaDefinition.
 
 ---
 
@@ -2948,6 +2964,18 @@ public readonly CreateDomainLayout: string;
 
 ---
 
+##### `CreateDomainReplicaDefinition`<sup>Required</sup> <a name="CreateDomainReplicaDefinition" id="@cdk_utils/iam.profile.ProfileActions.property.CreateDomainReplicaDefinition"></a>
+
+```typescript
+public readonly CreateDomainReplicaDefinition: string;
+```
+
+- *Type:* string
+
+[Write] profile:CreateDomainReplicaDefinition.
+
+---
+
 ##### `CreateEventStream`<sup>Required</sup> <a name="CreateEventStream" id="@cdk_utils/iam.profile.ProfileActions.property.CreateEventStream"></a>
 
 ```typescript
@@ -3401,6 +3429,18 @@ public readonly ListDomainObjectTypes: string;
 - *Type:* string
 
 [List] profile:ListDomainObjectTypes.
+
+---
+
+##### `ListDomainReplicaDefinitions`<sup>Required</sup> <a name="ListDomainReplicaDefinitions" id="@cdk_utils/iam.profile.ProfileActions.property.ListDomainReplicaDefinitions"></a>
+
+```typescript
+public readonly ListDomainReplicaDefinitions: string;
+```
+
+- *Type:* string
+
+[List] profile:ListDomainReplicaDefinitions.
 
 ---
 
@@ -3896,6 +3936,18 @@ public readonly UpdateDomainLayout: string;
 
 ---
 
+##### `UpdateDomainReplicaDefinition`<sup>Required</sup> <a name="UpdateDomainReplicaDefinition" id="@cdk_utils/iam.profile.ProfileActions.property.UpdateDomainReplicaDefinition"></a>
+
+```typescript
+public readonly UpdateDomainReplicaDefinition: string;
+```
+
+- *Type:* string
+
+[Write] profile:UpdateDomainReplicaDefinition.
+
+---
+
 ##### `UpdateEventTrigger`<sup>Required</sup> <a name="UpdateEventTrigger" id="@cdk_utils/iam.profile.ProfileActions.property.UpdateEventTrigger"></a>
 
 ```typescript
@@ -4140,6 +4192,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.CreateCalculatedAttributeDefinition">CreateCalculatedAttributeDefinition</a></code> | <code>string[]</code> | IAM actions required for the CreateCalculatedAttributeDefinition API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.CreateDomain">CreateDomain</a></code> | <code>string[]</code> | IAM actions required for the CreateDomain API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.CreateDomainLayout">CreateDomainLayout</a></code> | <code>string[]</code> | IAM actions required for the CreateDomainLayout API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.CreateDomainReplicaDefinition">CreateDomainReplicaDefinition</a></code> | <code>string[]</code> | IAM actions required for the CreateDomainReplicaDefinition API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.CreateEventStream">CreateEventStream</a></code> | <code>string[]</code> | IAM actions required for the CreateEventStream API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.CreateEventTrigger">CreateEventTrigger</a></code> | <code>string[]</code> | IAM actions required for the CreateEventTrigger API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.CreateIntegrationWorkflow">CreateIntegrationWorkflow</a></code> | <code>string[]</code> | IAM actions required for the CreateIntegrationWorkflow API call. |
@@ -4176,6 +4229,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListCalculatedAttributesForProfile">ListCalculatedAttributesForProfile</a></code> | <code>string[]</code> | IAM actions required for the ListCalculatedAttributesForProfile API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListDomainLayouts">ListDomainLayouts</a></code> | <code>string[]</code> | IAM actions required for the ListDomainLayouts API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListDomainObjectTypes">ListDomainObjectTypes</a></code> | <code>string[]</code> | IAM actions required for the ListDomainObjectTypes API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListDomainReplicaDefinitions">ListDomainReplicaDefinitions</a></code> | <code>string[]</code> | IAM actions required for the ListDomainReplicaDefinitions API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListDomains">ListDomains</a></code> | <code>string[]</code> | IAM actions required for the ListDomains API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListEventStreams">ListEventStreams</a></code> | <code>string[]</code> | IAM actions required for the ListEventStreams API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.ListEventTriggers">ListEventTriggers</a></code> | <code>string[]</code> | IAM actions required for the ListEventTriggers API call. |
@@ -4206,6 +4260,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetDomain">opGetDomain</a></code> | <code>string[]</code> | IAM actions required for the GetDomain API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetDomainLayout">opGetDomainLayout</a></code> | <code>string[]</code> | IAM actions required for the GetDomainLayout API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetDomainObjectType">opGetDomainObjectType</a></code> | <code>string[]</code> | IAM actions required for the GetDomainObjectType API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetDomainReplicaDefinition">opGetDomainReplicaDefinition</a></code> | <code>string[]</code> | IAM actions required for the GetDomainReplicaDefinition API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetEventStream">opGetEventStream</a></code> | <code>string[]</code> | IAM actions required for the GetEventStream API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetEventTrigger">opGetEventTrigger</a></code> | <code>string[]</code> | IAM actions required for the GetEventTrigger API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.opGetIdentityResolutionJob">opGetIdentityResolutionJob</a></code> | <code>string[]</code> | IAM actions required for the GetIdentityResolutionJob API call. |
@@ -4248,6 +4303,7 @@ new profile.ProfileOperations()
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.UpdateCalculatedAttributeDefinition">UpdateCalculatedAttributeDefinition</a></code> | <code>string[]</code> | IAM actions required for the UpdateCalculatedAttributeDefinition API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.UpdateDomain">UpdateDomain</a></code> | <code>string[]</code> | IAM actions required for the UpdateDomain API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.UpdateDomainLayout">UpdateDomainLayout</a></code> | <code>string[]</code> | IAM actions required for the UpdateDomainLayout API call. |
+| <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.UpdateDomainReplicaDefinition">UpdateDomainReplicaDefinition</a></code> | <code>string[]</code> | IAM actions required for the UpdateDomainReplicaDefinition API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.UpdateEventTrigger">UpdateEventTrigger</a></code> | <code>string[]</code> | IAM actions required for the UpdateEventTrigger API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.UpdateProfile">UpdateProfile</a></code> | <code>string[]</code> | IAM actions required for the UpdateProfile API call. |
 | <code><a href="#@cdk_utils/iam.profile.ProfileOperations.property.UpdateRecommender">UpdateRecommender</a></code> | <code>string[]</code> | IAM actions required for the UpdateRecommender API call. |
@@ -4359,6 +4415,18 @@ public readonly CreateDomainLayout: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateDomainLayout API call.
+
+---
+
+##### `CreateDomainReplicaDefinition`<sup>Required</sup> <a name="CreateDomainReplicaDefinition" id="@cdk_utils/iam.profile.ProfileOperations.property.CreateDomainReplicaDefinition"></a>
+
+```typescript
+public readonly CreateDomainReplicaDefinition: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDomainReplicaDefinition API call.
 
 ---
 
@@ -4794,6 +4862,18 @@ IAM actions required for the ListDomainObjectTypes API call.
 
 ---
 
+##### `ListDomainReplicaDefinitions`<sup>Required</sup> <a name="ListDomainReplicaDefinitions" id="@cdk_utils/iam.profile.ProfileOperations.property.ListDomainReplicaDefinitions"></a>
+
+```typescript
+public readonly ListDomainReplicaDefinitions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDomainReplicaDefinitions API call.
+
+---
+
 ##### `ListDomains`<sup>Required</sup> <a name="ListDomains" id="@cdk_utils/iam.profile.ProfileOperations.property.ListDomains"></a>
 
 ```typescript
@@ -5151,6 +5231,18 @@ public readonly opGetDomainObjectType: string[];
 - *Type:* string[]
 
 IAM actions required for the GetDomainObjectType API call.
+
+---
+
+##### `opGetDomainReplicaDefinition`<sup>Required</sup> <a name="opGetDomainReplicaDefinition" id="@cdk_utils/iam.profile.ProfileOperations.property.opGetDomainReplicaDefinition"></a>
+
+```typescript
+public readonly opGetDomainReplicaDefinition: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetDomainReplicaDefinition API call.
 
 ---
 
@@ -5655,6 +5747,18 @@ public readonly UpdateDomainLayout: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateDomainLayout API call.
+
+---
+
+##### `UpdateDomainReplicaDefinition`<sup>Required</sup> <a name="UpdateDomainReplicaDefinition" id="@cdk_utils/iam.profile.ProfileOperations.property.UpdateDomainReplicaDefinition"></a>
+
+```typescript
+public readonly UpdateDomainReplicaDefinition: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateDomainReplicaDefinition API call.
 
 ---
 
