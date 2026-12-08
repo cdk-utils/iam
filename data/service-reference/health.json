@@ -283,6 +283,22 @@
       }
     },
     {
+      "Name": "DescribeServiceLifecycle",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DescribeTagKeys",
       "Annotations": {
         "Properties": {
@@ -764,6 +780,12 @@
     },
     {
       "Name": "DescribeServiceLifecycle",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeServiceLifecycle",
+          "Service": "health"
+        }
+      ],
       "SDK": [
         {
           "Name": "health",

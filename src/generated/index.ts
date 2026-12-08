@@ -93,6 +93,7 @@ export * as cleanrooms from "./services/cleanrooms";
 export * as cleanrooms_ml from "./services/cleanrooms-ml";
 export * as cloud9 from "./services/cloud9";
 export * as clouddirectory from "./services/clouddirectory";
+export * as cloudextensions from "./services/cloudextensions";
 export * as cloudformation from "./services/cloudformation";
 export * as cloudfront from "./services/cloudfront";
 export * as cloudfront_keyvaluestore from "./services/cloudfront-keyvaluestore";

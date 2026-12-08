@@ -92,6 +92,7 @@ The following submodules are available:
 - [cleanrooms_ml](./cleanrooms_ml.md)
 - [cloud9](./cloud9.md)
 - [clouddirectory](./clouddirectory.md)
+- [cloudextensions](./cloudextensions.md)
 - [cloudformation](./cloudformation.md)
 - [cloudfront](./cloudfront.md)
 - [cloudfront_keyvaluestore](./cloudfront_keyvaluestore.md)

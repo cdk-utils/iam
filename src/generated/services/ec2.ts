@@ -29,6 +29,9 @@ export class EC2Actions {
 	/** [Write] ec2:AcceptTransitGatewayPeeringAttachment */
 	static readonly AcceptTransitGatewayPeeringAttachment =
 		"ec2:AcceptTransitGatewayPeeringAttachment";
+	/** [Write] ec2:AcceptTransitGatewaySseConnectAttachment */
+	static readonly AcceptTransitGatewaySseConnectAttachment =
+		"ec2:AcceptTransitGatewaySseConnectAttachment";
 	/** [Write] ec2:AcceptTransitGatewayVpcAttachment */
 	static readonly AcceptTransitGatewayVpcAttachment =
 		"ec2:AcceptTransitGatewayVpcAttachment";
@@ -392,6 +395,9 @@ export class EC2Actions {
 	/** [Write] ec2:CreateTransitGatewayMulticastDomain */
 	static readonly CreateTransitGatewayMulticastDomain =
 		"ec2:CreateTransitGatewayMulticastDomain";
+	/** [Write] ec2:CreateTransitGatewayNetworkFunctionAttachment */
+	static readonly CreateTransitGatewayNetworkFunctionAttachment =
+		"ec2:CreateTransitGatewayNetworkFunctionAttachment";
 	/** [Write] ec2:CreateTransitGatewayPeeringAttachment */
 	static readonly CreateTransitGatewayPeeringAttachment =
 		"ec2:CreateTransitGatewayPeeringAttachment";
@@ -641,6 +647,9 @@ export class EC2Actions {
 	/** [Write] ec2:DeleteTransitGatewayMulticastDomain */
 	static readonly DeleteTransitGatewayMulticastDomain =
 		"ec2:DeleteTransitGatewayMulticastDomain";
+	/** [Write] ec2:DeleteTransitGatewayNetworkFunctionAttachment */
+	static readonly DeleteTransitGatewayNetworkFunctionAttachment =
+		"ec2:DeleteTransitGatewayNetworkFunctionAttachment";
 	/** [Write] ec2:DeleteTransitGatewayPeeringAttachment */
 	static readonly DeleteTransitGatewayPeeringAttachment =
 		"ec2:DeleteTransitGatewayPeeringAttachment";
@@ -1120,6 +1129,9 @@ export class EC2Actions {
 	/** [List] ec2:DescribeTransitGatewayMulticastDomains */
 	static readonly DescribeTransitGatewayMulticastDomains =
 		"ec2:DescribeTransitGatewayMulticastDomains";
+	/** [List] ec2:DescribeTransitGatewayNetworkFunctionAttachments */
+	static readonly DescribeTransitGatewayNetworkFunctionAttachments =
+		"ec2:DescribeTransitGatewayNetworkFunctionAttachments";
 	/** [List] ec2:DescribeTransitGatewayPeeringAttachments */
 	static readonly DescribeTransitGatewayPeeringAttachments =
 		"ec2:DescribeTransitGatewayPeeringAttachments";
@@ -1423,6 +1435,8 @@ export class EC2Actions {
 	/** [Read] ec2:ExportVerifiedAccessInstanceClientConfiguration */
 	static readonly ExportVerifiedAccessInstanceClientConfiguration =
 		"ec2:ExportVerifiedAccessInstanceClientConfiguration";
+	/** [Write] ec2:FailoverVolumes */
+	static readonly FailoverVolumes = "ec2:FailoverVolumes";
 	/** [Read] ec2:GetActiveVpnTunnelStatus */
 	static readonly actionGetActiveVpnTunnelStatus =
 		"ec2:GetActiveVpnTunnelStatus";
@@ -1822,6 +1836,9 @@ export class EC2Actions {
 	/** [Write] ec2:ModifyTransitGatewayMeteringPolicy */
 	static readonly ModifyTransitGatewayMeteringPolicy =
 		"ec2:ModifyTransitGatewayMeteringPolicy";
+	/** [Write] ec2:ModifyTransitGatewayNetworkFunctionAttachment */
+	static readonly ModifyTransitGatewayNetworkFunctionAttachment =
+		"ec2:ModifyTransitGatewayNetworkFunctionAttachment";
 	/** [Write] ec2:ModifyTransitGatewayPolicyTableEntry */
 	static readonly ModifyTransitGatewayPolicyTableEntry =
 		"ec2:ModifyTransitGatewayPolicyTableEntry";
@@ -1954,6 +1971,9 @@ export class EC2Actions {
 	/** [Write] ec2:RejectTransitGatewayPeeringAttachment */
 	static readonly RejectTransitGatewayPeeringAttachment =
 		"ec2:RejectTransitGatewayPeeringAttachment";
+	/** [Write] ec2:RejectTransitGatewaySseConnectAttachment */
+	static readonly RejectTransitGatewaySseConnectAttachment =
+		"ec2:RejectTransitGatewaySseConnectAttachment";
 	/** [Write] ec2:RejectTransitGatewayVpcAttachment */
 	static readonly RejectTransitGatewayVpcAttachment =
 		"ec2:RejectTransitGatewayVpcAttachment";
@@ -2176,6 +2196,7 @@ export class EC2Actions {
 		EC2Actions.AcceptTransitGatewayClientVpnAttachment,
 		EC2Actions.AcceptTransitGatewayMulticastDomainAssociations,
 		EC2Actions.AcceptTransitGatewayPeeringAttachment,
+		EC2Actions.AcceptTransitGatewaySseConnectAttachment,
 		EC2Actions.AcceptTransitGatewayVpcAttachment,
 		EC2Actions.AcceptVpcEndpointConnections,
 		EC2Actions.AcceptVpcPeeringConnection,
@@ -2319,6 +2340,7 @@ export class EC2Actions {
 		EC2Actions.CreateTransitGatewayMeteringPolicy,
 		EC2Actions.CreateTransitGatewayMeteringPolicyEntry,
 		EC2Actions.CreateTransitGatewayMulticastDomain,
+		EC2Actions.CreateTransitGatewayNetworkFunctionAttachment,
 		EC2Actions.CreateTransitGatewayPeeringAttachment,
 		EC2Actions.CreateTransitGatewayPolicyTable,
 		EC2Actions.CreateTransitGatewayPolicyTableEntry,
@@ -2415,6 +2437,7 @@ export class EC2Actions {
 		EC2Actions.DeleteTransitGatewayMeteringPolicy,
 		EC2Actions.DeleteTransitGatewayMeteringPolicyEntry,
 		EC2Actions.DeleteTransitGatewayMulticastDomain,
+		EC2Actions.DeleteTransitGatewayNetworkFunctionAttachment,
 		EC2Actions.DeleteTransitGatewayPeeringAttachment,
 		EC2Actions.DeleteTransitGatewayPolicyTable,
 		EC2Actions.DeleteTransitGatewayPolicyTableEntry,
@@ -2519,6 +2542,7 @@ export class EC2Actions {
 		EC2Actions.EnableVpcClassicLinkDnsSupport,
 		EC2Actions.ExportImage,
 		EC2Actions.ExportTransitGatewayRoutes,
+		EC2Actions.FailoverVolumes,
 		EC2Actions.ImportByoipCidrToIpam,
 		EC2Actions.ImportClientVpnClientCertificateRevocationList,
 		EC2Actions.ImportImage,
@@ -2586,6 +2610,7 @@ export class EC2Actions {
 		EC2Actions.ModifyTransitGateway,
 		EC2Actions.ModifyTransitGatewayAttachmentNatConfiguration,
 		EC2Actions.ModifyTransitGatewayMeteringPolicy,
+		EC2Actions.ModifyTransitGatewayNetworkFunctionAttachment,
 		EC2Actions.ModifyTransitGatewayPolicyTableEntry,
 		EC2Actions.ModifyTransitGatewayPrefixListReference,
 		EC2Actions.ModifyTransitGatewayVpcAttachment,
@@ -2636,6 +2661,7 @@ export class EC2Actions {
 		EC2Actions.RejectTransitGatewayClientVpnAttachment,
 		EC2Actions.RejectTransitGatewayMulticastDomainAssociations,
 		EC2Actions.RejectTransitGatewayPeeringAttachment,
+		EC2Actions.RejectTransitGatewaySseConnectAttachment,
 		EC2Actions.RejectTransitGatewayVpcAttachment,
 		EC2Actions.RejectVpcEndpointConnections,
 		EC2Actions.RejectVpcPeeringConnection,
@@ -2854,6 +2880,7 @@ export class EC2Actions {
 		EC2Actions.DescribeTransitGatewayConnects,
 		EC2Actions.DescribeTransitGatewayMeteringPolicies,
 		EC2Actions.DescribeTransitGatewayMulticastDomains,
+		EC2Actions.DescribeTransitGatewayNetworkFunctionAttachments,
 		EC2Actions.DescribeTransitGatewayPeeringAttachments,
 		EC2Actions.DescribeTransitGatewayPolicyTables,
 		EC2Actions.DescribeTransitGatewayRouteTableAnnouncements,
@@ -10204,7 +10231,9 @@ export class EC2Operations {
 		"ec2:AcceptTransitGatewayPeeringAttachment",
 	];
 	/** IAM actions required for the AcceptTransitGatewaySseConnectAttachment API call. */
-	static readonly AcceptTransitGatewaySseConnectAttachment: string[] = [];
+	static readonly AcceptTransitGatewaySseConnectAttachment: string[] = [
+		"ec2:AcceptTransitGatewaySseConnectAttachment",
+	];
 	/** IAM actions required for the AcceptTransitGatewayVpcAttachment API call. */
 	static readonly AcceptTransitGatewayVpcAttachment: string[] = [
 		"ec2:AcceptTransitGatewayVpcAttachment",
@@ -10829,6 +10858,7 @@ export class EC2Operations {
 	/** IAM actions required for the CreateTransitGatewayNetworkFunctionAttachment API call. */
 	static readonly CreateTransitGatewayNetworkFunctionAttachment: string[] = [
 		"ec2:CreateTags",
+		"ec2:CreateTransitGatewayNetworkFunctionAttachment",
 	];
 	/** IAM actions required for the CreateTransitGatewayPeeringAttachment API call. */
 	static readonly CreateTransitGatewayPeeringAttachment: string[] = [
@@ -11216,7 +11246,9 @@ export class EC2Operations {
 		"ec2:DeleteTransitGatewayMulticastDomain",
 	];
 	/** IAM actions required for the DeleteTransitGatewayNetworkFunctionAttachment API call. */
-	static readonly DeleteTransitGatewayNetworkFunctionAttachment: string[] = [];
+	static readonly DeleteTransitGatewayNetworkFunctionAttachment: string[] = [
+		"ec2:DeleteTransitGatewayNetworkFunctionAttachment",
+	];
 	/** IAM actions required for the DeleteTransitGatewayPeeringAttachment API call. */
 	static readonly DeleteTransitGatewayPeeringAttachment: string[] = [
 		"ec2:DeleteTransitGatewayPeeringAttachment",
@@ -11926,8 +11958,9 @@ export class EC2Operations {
 		"ec2:DescribeTransitGatewayMulticastDomains",
 	];
 	/** IAM actions required for the DescribeTransitGatewayNetworkFunctionAttachments API call. */
-	static readonly DescribeTransitGatewayNetworkFunctionAttachments: string[] =
-		[];
+	static readonly DescribeTransitGatewayNetworkFunctionAttachments: string[] = [
+		"ec2:DescribeTransitGatewayNetworkFunctionAttachments",
+	];
 	/** IAM actions required for the DescribeTransitGatewayPeeringAttachments API call. */
 	static readonly DescribeTransitGatewayPeeringAttachments: string[] = [
 		"ec2:DescribeTransitGatewayPeeringAttachments",
@@ -12358,7 +12391,7 @@ export class EC2Operations {
 		"ec2:ExportVerifiedAccessInstanceClientConfiguration",
 	];
 	/** IAM actions required for the FailoverVolumes API call. */
-	static readonly FailoverVolumes: string[] = [];
+	static readonly FailoverVolumes: string[] = ["ec2:FailoverVolumes"];
 	/** IAM actions required for the GetActiveVpnTunnelStatus API call. */
 	static readonly opGetActiveVpnTunnelStatus: string[] = [
 		"ec2:GetActiveVpnTunnelStatus",
@@ -12917,7 +12950,9 @@ export class EC2Operations {
 		"ec2:ModifyTransitGatewayMeteringPolicy",
 	];
 	/** IAM actions required for the ModifyTransitGatewayNetworkFunctionAttachment API call. */
-	static readonly ModifyTransitGatewayNetworkFunctionAttachment: string[] = [];
+	static readonly ModifyTransitGatewayNetworkFunctionAttachment: string[] = [
+		"ec2:ModifyTransitGatewayNetworkFunctionAttachment",
+	];
 	/** IAM actions required for the ModifyTransitGatewayPeeringAttachment API call. */
 	static readonly ModifyTransitGatewayPeeringAttachment: string[] = [];
 	/** IAM actions required for the ModifyTransitGatewayPolicyTableEntry API call. */
@@ -13102,7 +13137,9 @@ export class EC2Operations {
 		"ec2:RejectTransitGatewayPeeringAttachment",
 	];
 	/** IAM actions required for the RejectTransitGatewaySseConnectAttachment API call. */
-	static readonly RejectTransitGatewaySseConnectAttachment: string[] = [];
+	static readonly RejectTransitGatewaySseConnectAttachment: string[] = [
+		"ec2:RejectTransitGatewaySseConnectAttachment",
+	];
 	/** IAM actions required for the RejectTransitGatewayVpcAttachment API call. */
 	static readonly RejectTransitGatewayVpcAttachment: string[] = [
 		"ec2:RejectTransitGatewayVpcAttachment",
@@ -13347,6 +13384,9 @@ export class EC2Conditions {
 		["ec2:Region"];
 	/** Condition keys applicable to the AcceptTransitGatewayPeeringAttachment action. */
 	static readonly AcceptTransitGatewayPeeringAttachmentConditionKeys: string[] =
+		["ec2:Region"];
+	/** Condition keys applicable to the AcceptTransitGatewaySseConnectAttachment action. */
+	static readonly AcceptTransitGatewaySseConnectAttachmentConditionKeys: string[] =
 		["ec2:Region"];
 	/** Condition keys applicable to the AcceptTransitGatewayVpcAttachment action. */
 	static readonly AcceptTransitGatewayVpcAttachmentConditionKeys: string[] = [
@@ -13815,6 +13855,9 @@ export class EC2Conditions {
 	static readonly CreateTransitGatewayMulticastDomainConditionKeys: string[] = [
 		"ec2:Region",
 	];
+	/** Condition keys applicable to the CreateTransitGatewayNetworkFunctionAttachment action. */
+	static readonly CreateTransitGatewayNetworkFunctionAttachmentConditionKeys: string[] =
+		["ec2:Region"];
 	/** Condition keys applicable to the CreateTransitGatewayPeeringAttachment action. */
 	static readonly CreateTransitGatewayPeeringAttachmentConditionKeys: string[] =
 		["ec2:Region"];
@@ -14134,6 +14177,9 @@ export class EC2Conditions {
 	static readonly DeleteTransitGatewayMulticastDomainConditionKeys: string[] = [
 		"ec2:Region",
 	];
+	/** Condition keys applicable to the DeleteTransitGatewayNetworkFunctionAttachment action. */
+	static readonly DeleteTransitGatewayNetworkFunctionAttachmentConditionKeys: string[] =
+		["ec2:Region"];
 	/** Condition keys applicable to the DeleteTransitGatewayPeeringAttachment action. */
 	static readonly DeleteTransitGatewayPeeringAttachmentConditionKeys: string[] =
 		["ec2:Region"];
@@ -14779,6 +14825,9 @@ export class EC2Conditions {
 	/** Condition keys applicable to the DescribeTransitGatewayMulticastDomains action. */
 	static readonly DescribeTransitGatewayMulticastDomainsConditionKeys: string[] =
 		["ec2:Region"];
+	/** Condition keys applicable to the DescribeTransitGatewayNetworkFunctionAttachments action. */
+	static readonly DescribeTransitGatewayNetworkFunctionAttachmentsConditionKeys: string[] =
+		["ec2:Region"];
 	/** Condition keys applicable to the DescribeTransitGatewayPeeringAttachments action. */
 	static readonly DescribeTransitGatewayPeeringAttachmentsConditionKeys: string[] =
 		["ec2:Region"];
@@ -15166,6 +15215,8 @@ export class EC2Conditions {
 	/** Condition keys applicable to the ExportVerifiedAccessInstanceClientConfiguration action. */
 	static readonly ExportVerifiedAccessInstanceClientConfigurationConditionKeys: string[] =
 		["ec2:Region"];
+	/** Condition keys applicable to the FailoverVolumes action. */
+	static readonly FailoverVolumesConditionKeys: string[] = ["ec2:Region"];
 	/** Condition keys applicable to the GetActiveVpnTunnelStatus action. */
 	static readonly actionGetActiveVpnTunnelStatusConditionKeys: string[] = [
 		"ec2:Region",
@@ -15696,6 +15747,9 @@ export class EC2Conditions {
 	static readonly ModifyTransitGatewayMeteringPolicyConditionKeys: string[] = [
 		"ec2:Region",
 	];
+	/** Condition keys applicable to the ModifyTransitGatewayNetworkFunctionAttachment action. */
+	static readonly ModifyTransitGatewayNetworkFunctionAttachmentConditionKeys: string[] =
+		["ec2:Region"];
 	/** Condition keys applicable to the ModifyTransitGatewayPolicyTableEntry action. */
 	static readonly ModifyTransitGatewayPolicyTableEntryConditionKeys: string[] =
 		["ec2:Region"];
@@ -15855,6 +15909,9 @@ export class EC2Conditions {
 		["ec2:Region"];
 	/** Condition keys applicable to the RejectTransitGatewayPeeringAttachment action. */
 	static readonly RejectTransitGatewayPeeringAttachmentConditionKeys: string[] =
+		["ec2:Region"];
+	/** Condition keys applicable to the RejectTransitGatewaySseConnectAttachment action. */
+	static readonly RejectTransitGatewaySseConnectAttachmentConditionKeys: string[] =
 		["ec2:Region"];
 	/** Condition keys applicable to the RejectTransitGatewayVpcAttachment action. */
 	static readonly RejectTransitGatewayVpcAttachmentConditionKeys: string[] = [

@@ -3150,6 +3150,8 @@ export class PartnercentralOperations {
 	static readonly AssociateBenefitApplicationResource: string[] = [
 		"partnercentral:AssociateBenefitApplicationResource",
 	];
+	/** IAM actions required for the AssociateBusinessPlan API call. */
+	static readonly AssociateBusinessPlan: string[] = [];
 	/** IAM actions required for the AssociateOpportunity API call. */
 	static readonly AssociateOpportunity: string[] = [
 		"partnercentral:AssociateOpportunity",
@@ -3161,6 +3163,14 @@ export class PartnercentralOperations {
 	/** IAM actions required for the CancelBenefitApplication API call. */
 	static readonly CancelBenefitApplication: string[] = [
 		"partnercentral:CancelBenefitApplication",
+	];
+	/** IAM actions required for the CancelBusinessPlan API call. */
+	static readonly CancelBusinessPlan: string[] = [
+		"partnercentral:CancelBusinessPlan",
+	];
+	/** IAM actions required for the CancelBusinessPlanSubmissionTask API call. */
+	static readonly CancelBusinessPlanSubmissionTask: string[] = [
+		"partnercentral:CancelBusinessPlanSubmissionTask",
 	];
 	/** IAM actions required for the CancelChannelContract API call. */
 	static readonly CancelChannelContract: string[] = [
@@ -3186,6 +3196,15 @@ export class PartnercentralOperations {
 	static readonly CreateBenefitApplication: string[] = [
 		"partnercentral:CreateBenefitApplication",
 		"partnercentral:TagResource",
+	];
+	/** IAM actions required for the CreateBusinessPlan API call. */
+	static readonly CreateBusinessPlan: string[] = [
+		"partnercentral:CreateBusinessPlan",
+		"partnercentral:TagResource",
+	];
+	/** IAM actions required for the CreateBusinessPlanItem API call. */
+	static readonly CreateBusinessPlanItem: string[] = [
+		"partnercentral:CreateBusinessPlanItem",
 	];
 	/** IAM actions required for the CreateCampaign API call. */
 	static readonly CreateCampaign: string[] = [
@@ -3283,6 +3302,12 @@ export class PartnercentralOperations {
 	static readonly DeactivateCampaignAsset: string[] = [
 		"partnercentral:DeactivateCampaignAsset",
 	];
+	/** IAM actions required for the DeleteBusinessPlanAttachment API call. */
+	static readonly DeleteBusinessPlanAttachment: string[] = [
+		"partnercentral:DeleteBusinessPlanAttachment",
+	];
+	/** IAM actions required for the DeleteBusinessPlanItem API call. */
+	static readonly DeleteBusinessPlanItem: string[] = [];
 	/** IAM actions required for the DeleteCampaign API call. */
 	static readonly DeleteCampaign: string[] = ["partnercentral:DeleteCampaign"];
 	/** IAM actions required for the DeleteCampaignAsset API call. */
@@ -3321,6 +3346,8 @@ export class PartnercentralOperations {
 	static readonly DisassociateBenefitApplicationResource: string[] = [
 		"partnercentral:DisassociateBenefitApplicationResource",
 	];
+	/** IAM actions required for the DisassociateBusinessPlan API call. */
+	static readonly DisassociateBusinessPlan: string[] = [];
 	/** IAM actions required for the DisassociateOpportunity API call. */
 	static readonly DisassociateOpportunity: string[] = [
 		"partnercentral:DisassociateOpportunity",
@@ -3343,6 +3370,32 @@ export class PartnercentralOperations {
 	static readonly opGetBenefitApplication: string[] = [
 		"partnercentral:GetBenefitApplication",
 	];
+	/** IAM actions required for the GetBusinessPlan API call. */
+	static readonly opGetBusinessPlan: string[] = [
+		"partnercentral:GetBusinessPlan",
+	];
+	/** IAM actions required for the GetBusinessPlanAttachment API call. */
+	static readonly opGetBusinessPlanAttachment: string[] = [
+		"partnercentral:GetBusinessPlanAttachment",
+	];
+	/** IAM actions required for the GetBusinessPlanAttachmentImportTask API call. */
+	static readonly opGetBusinessPlanAttachmentImportTask: string[] = [
+		"partnercentral:GetBusinessPlanAttachmentImportTask",
+	];
+	/** IAM actions required for the GetBusinessPlanItem API call. */
+	static readonly opGetBusinessPlanItem: string[] = [
+		"partnercentral:GetBusinessPlanItem",
+	];
+	/** IAM actions required for the GetBusinessPlanItemSchema API call. */
+	static readonly opGetBusinessPlanItemSchema: string[] = [
+		"partnercentral:GetBusinessPlanItemSchema",
+	];
+	/** IAM actions required for the GetBusinessPlanSettings API call. */
+	static readonly opGetBusinessPlanSettings: string[] = [
+		"partnercentral:GetBusinessPlanSettings",
+	];
+	/** IAM actions required for the GetBusinessPlanSubmissionTask API call. */
+	static readonly opGetBusinessPlanSubmissionTask: string[] = [];
 	/** IAM actions required for the GetCampaign API call. */
 	static readonly opGetCampaign: string[] = ["partnercentral:GetCampaign"];
 	/** IAM actions required for the GetCampaignAsset API call. */
@@ -3485,6 +3538,32 @@ export class PartnercentralOperations {
 	];
 	/** IAM actions required for the ListBenefits API call. */
 	static readonly ListBenefits: string[] = ["partnercentral:ListBenefits"];
+	/** IAM actions required for the ListBusinessPlanAssociations API call. */
+	static readonly ListBusinessPlanAssociations: string[] = [
+		"partnercentral:ListBusinessPlanAssociations",
+	];
+	/** IAM actions required for the ListBusinessPlanAttachmentImportTasks API call. */
+	static readonly ListBusinessPlanAttachmentImportTasks: string[] = [];
+	/** IAM actions required for the ListBusinessPlanAttachments API call. */
+	static readonly ListBusinessPlanAttachments: string[] = [
+		"partnercentral:ListBusinessPlanAttachments",
+	];
+	/** IAM actions required for the ListBusinessPlanHistory API call. */
+	static readonly ListBusinessPlanHistory: string[] = [
+		"partnercentral:ListBusinessPlanHistory",
+	];
+	/** IAM actions required for the ListBusinessPlanItems API call. */
+	static readonly ListBusinessPlanItems: string[] = [
+		"partnercentral:ListBusinessPlanItems",
+	];
+	/** IAM actions required for the ListBusinessPlanSubmissionTasks API call. */
+	static readonly ListBusinessPlanSubmissionTasks: string[] = [
+		"partnercentral:ListBusinessPlanSubmissionTasks",
+	];
+	/** IAM actions required for the ListBusinessPlans API call. */
+	static readonly ListBusinessPlans: string[] = [
+		"partnercentral:ListBusinessPlans",
+	];
 	/** IAM actions required for the ListCampaignAssets API call. */
 	static readonly ListCampaignAssets: string[] = [
 		"partnercentral:ListCampaignAssets",
@@ -3615,6 +3694,10 @@ export class PartnercentralOperations {
 	static readonly PutAllianceLeadContact: string[] = [
 		"partnercentral:PutAllianceLeadContact",
 	];
+	/** IAM actions required for the PutBusinessPlanSettings API call. */
+	static readonly PutBusinessPlanSettings: string[] = [
+		"partnercentral:PutBusinessPlanSettings",
+	];
 	/** IAM actions required for the PutProfileVisibility API call. */
 	static readonly PutProfileVisibility: string[] = [
 		"partnercentral:PutProfileVisibility",
@@ -3659,6 +3742,14 @@ export class PartnercentralOperations {
 	/** IAM actions required for the SendEmailVerificationCode API call. */
 	static readonly SendEmailVerificationCode: string[] = [
 		"partnercentral:SendEmailVerificationCode",
+	];
+	/** IAM actions required for the StartBusinessPlanAttachmentImportTask API call. */
+	static readonly StartBusinessPlanAttachmentImportTask: string[] = [
+		"partnercentral:StartBusinessPlanAttachmentImportTask",
+	];
+	/** IAM actions required for the StartBusinessPlanSubmissionTask API call. */
+	static readonly StartBusinessPlanSubmissionTask: string[] = [
+		"partnercentral:StartBusinessPlanSubmissionTask",
 	];
 	/** IAM actions required for the StartCampaignAssetActivationTask API call. */
 	static readonly StartCampaignAssetActivationTask: string[] = [
@@ -3759,6 +3850,14 @@ export class PartnercentralOperations {
 	/** IAM actions required for the UpdateBenefitApplication API call. */
 	static readonly UpdateBenefitApplication: string[] = [
 		"partnercentral:UpdateBenefitApplication",
+	];
+	/** IAM actions required for the UpdateBusinessPlan API call. */
+	static readonly UpdateBusinessPlan: string[] = [
+		"partnercentral:UpdateBusinessPlan",
+	];
+	/** IAM actions required for the UpdateBusinessPlanItem API call. */
+	static readonly UpdateBusinessPlanItem: string[] = [
+		"partnercentral:UpdateBusinessPlanItem",
 	];
 	/** IAM actions required for the UpdateCampaign API call. */
 	static readonly UpdateCampaign: string[] = ["partnercentral:UpdateCampaign"];

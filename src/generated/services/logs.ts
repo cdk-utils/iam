@@ -17,6 +17,11 @@ export class LogsActions {
 	/** [Write] logs:AssociateSourceToS3TableIntegration */
 	static readonly AssociateSourceToS3TableIntegration =
 		"logs:AssociateSourceToS3TableIntegration";
+	/** [Write] logs:BatchDeleteAccountUsageLimit */
+	static readonly BatchDeleteAccountUsageLimit =
+		"logs:BatchDeleteAccountUsageLimit";
+	/** [Write] logs:BatchPutAccountUsageLimit */
+	static readonly BatchPutAccountUsageLimit = "logs:BatchPutAccountUsageLimit";
 	/** [Write] logs:CallWithBearerToken */
 	static readonly CallWithBearerToken = "logs:CallWithBearerToken";
 	/** [Write] logs:CancelExportTask */
@@ -182,6 +187,8 @@ export class LogsActions {
 	static readonly IntegrateWithS3Table = "logs:IntegrateWithS3Table";
 	/** [Write] logs:Link */
 	static readonly Link = "logs:Link";
+	/** [List] logs:ListAccountUsageLimits */
+	static readonly ListAccountUsageLimits = "logs:ListAccountUsageLimits";
 	/** [List] logs:ListAggregateLogGroupSummaries */
 	static readonly ListAggregateLogGroupSummaries =
 		"logs:ListAggregateLogGroupSummaries";
@@ -328,6 +335,8 @@ export class LogsActions {
 	static readonly AllWriteActions: string[] = [
 		LogsActions.AssociateKmsKey,
 		LogsActions.AssociateSourceToS3TableIntegration,
+		LogsActions.BatchDeleteAccountUsageLimit,
+		LogsActions.BatchPutAccountUsageLimit,
 		LogsActions.CallWithBearerToken,
 		LogsActions.CancelExportTask,
 		LogsActions.CancelImportTask,
@@ -416,6 +425,7 @@ export class LogsActions {
 		LogsActions.DescribeQueryDefinitions,
 		LogsActions.DescribeResourcePolicies,
 		LogsActions.DescribeSubscriptionFilters,
+		LogsActions.ListAccountUsageLimits,
 		LogsActions.ListAggregateLogGroupSummaries,
 		LogsActions.ListAnomalies,
 		LogsActions.ListEntitiesForLogGroup,

@@ -240,6 +240,9 @@ export class StorageGatewayActions {
 	/** [Write] storagegateway:UpdateSMBFileShareVisibility */
 	static readonly UpdateSMBFileShareVisibility =
 		"storagegateway:UpdateSMBFileShareVisibility";
+	/** [Write] storagegateway:UpdateSMBLdapsSettings */
+	static readonly UpdateSMBLdapsSettings =
+		"storagegateway:UpdateSMBLdapsSettings";
 	/** [Write] storagegateway:UpdateSMBLocalGroups */
 	static readonly UpdateSMBLocalGroups = "storagegateway:UpdateSMBLocalGroups";
 	/** [Write] storagegateway:UpdateSMBSecurityStrategy */
@@ -335,6 +338,7 @@ export class StorageGatewayActions {
 		StorageGatewayActions.UpdateNFSFileShare,
 		StorageGatewayActions.UpdateSMBFileShare,
 		StorageGatewayActions.UpdateSMBFileShareVisibility,
+		StorageGatewayActions.UpdateSMBLdapsSettings,
 		StorageGatewayActions.UpdateSMBLocalGroups,
 		StorageGatewayActions.UpdateSMBSecurityStrategy,
 		StorageGatewayActions.UpdateSnapshotSchedule,
@@ -1285,6 +1289,10 @@ export class StorageGatewayOperations {
 	/** IAM actions required for the UpdateSMBFileShareVisibility API call. */
 	static readonly UpdateSMBFileShareVisibility: string[] = [
 		"storagegateway:UpdateSMBFileShareVisibility",
+	];
+	/** IAM actions required for the UpdateSMBLdapsSettings API call. */
+	static readonly UpdateSMBLdapsSettings: string[] = [
+		"storagegateway:UpdateSMBLdapsSettings",
 	];
 	/** IAM actions required for the UpdateSMBLocalGroups API call. */
 	static readonly UpdateSMBLocalGroups: string[] = [

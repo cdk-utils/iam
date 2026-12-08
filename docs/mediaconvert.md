@@ -770,6 +770,7 @@ new mediaconvert.MediaConvertActions()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.actionGetJob">actionGetJob</a></code> | <code>string</code> | [Read] mediaconvert:GetJob. |
+| <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.actionGetJobsQueryResults">actionGetJobsQueryResults</a></code> | <code>string</code> | [List] mediaconvert:GetJobsQueryResults. |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.actionGetJobTemplate">actionGetJobTemplate</a></code> | <code>string</code> | [Read] mediaconvert:GetJobTemplate. |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.actionGetPolicy">actionGetPolicy</a></code> | <code>string</code> | [Read] mediaconvert:GetPolicy. |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.actionGetPreset">actionGetPreset</a></code> | <code>string</code> | [Read] mediaconvert:GetPreset. |
@@ -802,6 +803,7 @@ new mediaconvert.MediaConvertActions()
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.PutPolicy">PutPolicy</a></code> | <code>string</code> | [Write] mediaconvert:PutPolicy. |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.SearchJobs">SearchJobs</a></code> | <code>string</code> | [List] mediaconvert:SearchJobs. |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
+| <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.StartJobsQuery">StartJobsQuery</a></code> | <code>string</code> | [Write] mediaconvert:StartJobsQuery. |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] mediaconvert:TagResource. |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] mediaconvert:UntagResource. |
 | <code><a href="#@cdk_utils/iam.mediaconvert.MediaConvertActions.property.UpdateJobTemplate">UpdateJobTemplate</a></code> | <code>string</code> | [Write] mediaconvert:UpdateJobTemplate. |
@@ -819,6 +821,18 @@ public readonly actionGetJob: string;
 - *Type:* string
 
 [Read] mediaconvert:GetJob.
+
+---
+
+##### `actionGetJobsQueryResults`<sup>Required</sup> <a name="actionGetJobsQueryResults" id="@cdk_utils/iam.mediaconvert.MediaConvertActions.property.actionGetJobsQueryResults"></a>
+
+```typescript
+public readonly actionGetJobsQueryResults: string;
+```
+
+- *Type:* string
+
+[List] mediaconvert:GetJobsQueryResults.
 
 ---
 
@@ -1203,6 +1217,18 @@ public readonly SERVICE_PREFIX: string;
 - *Type:* string
 
 The IAM service prefix.
+
+---
+
+##### `StartJobsQuery`<sup>Required</sup> <a name="StartJobsQuery" id="@cdk_utils/iam.mediaconvert.MediaConvertActions.property.StartJobsQuery"></a>
+
+```typescript
+public readonly StartJobsQuery: string;
+```
+
+- *Type:* string
+
+[Write] mediaconvert:StartJobsQuery.
 
 ---
 

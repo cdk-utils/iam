@@ -242,6 +242,7 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateAccountPasswordPolicy">UpdateAccountPasswordPolicy</a></code> | <code>string</code> | [Write] iam:UpdateAccountPasswordPolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateAssumeRolePolicy">UpdateAssumeRolePolicy</a></code> | <code>string</code> | [PermissionManagement] iam:UpdateAssumeRolePolicy. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateCloudFrontPublicKey">UpdateCloudFrontPublicKey</a></code> | <code>string</code> | [Write] iam:UpdateCloudFrontPublicKey. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateDelegationRequest">UpdateDelegationRequest</a></code> | <code>string</code> | [Write] iam:UpdateDelegationRequest. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateGroup">UpdateGroup</a></code> | <code>string</code> | [Write] iam:UpdateGroup. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateLoginProfile">UpdateLoginProfile</a></code> | <code>string</code> | [Write] iam:UpdateLoginProfile. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UpdateOpenIDConnectProvider">UpdateOpenIDConnectProvider</a></code> | <code>string</code> | [Write] iam:UpdateOpenIDConnectProvider. |
@@ -2830,6 +2831,18 @@ public readonly UpdateCloudFrontPublicKey: string;
 
 ---
 
+##### `UpdateDelegationRequest`<sup>Required</sup> <a name="UpdateDelegationRequest" id="@cdk_utils/iam.iam.IAMActions.property.UpdateDelegationRequest"></a>
+
+```typescript
+public readonly UpdateDelegationRequest: string;
+```
+
+- *Type:* string
+
+[Write] iam:UpdateDelegationRequest.
+
+---
+
 ##### `UpdateGroup`<sup>Required</sup> <a name="UpdateGroup" id="@cdk_utils/iam.iam.IAMActions.property.UpdateGroup"></a>
 
 ```typescript
@@ -3642,8 +3655,10 @@ Generates a condition block for `iam:WorkloadIdentityResourceScope`.
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AcceptDelegationRequestConditionKeys">AcceptDelegationRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AcceptDelegationRequest action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ACCOUNT_PROPERTY_NAMESPACES">ACCOUNT_PROPERTY_NAMESPACES</a></code> | <code>string</code> | Condition key: iam:AccountPropertyNamespaces (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetAccountPropertiesConditionKeys">actionGetAccountPropertiesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetAccountProperties action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetDelegationRequestConditionKeys">actionGetDelegationRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetDelegationRequest action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetRoleConditionKeys">actionGetRoleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetRole action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityProviderConditionKeys">actionGetWorkloadIdentityProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityProviderDeletionStatusConditionKeys">actionGetWorkloadIdentityProviderDeletionStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityProviderDeletionStatus action. |
@@ -3651,6 +3666,7 @@ Generates a condition block for `iam:WorkloadIdentityResourceScope`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys">actionGetWorkloadIdentityTemplateAttestationPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityTemplateAttestationPolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.actionGetWorkloadIdentityTemplateConditionKeys">actionGetWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ASSOCIATED_RESOURCE_ARN">ASSOCIATED_RESOURCE_ARN</a></code> | <code>string</code> | Condition key: iam:AssociatedResourceArn (ARN). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AssociateDelegationRequestConditionKeys">AssociateDelegationRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateDelegationRequest action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AssociateWorkloadIdentityTemplateConditionKeys">AssociateWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AttachGroupPolicyConditionKeys">AttachGroupPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AttachGroupPolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.AttachRolePolicyConditionKeys">AttachRolePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AttachRolePolicy action. |
@@ -3676,9 +3692,11 @@ Generates a condition block for `iam:WorkloadIdentityResourceScope`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.CreateWorkloadIdentityTemplateConditionKeys">CreateWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DELEGATION_DURATION">DELEGATION_DURATION</a></code> | <code>string</code> | Condition key: iam:DelegationDuration (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DELEGATION_REQUEST_OWNER">DELEGATION_REQUEST_OWNER</a></code> | <code>string</code> | Condition key: iam:DelegationRequestOwner (ARN). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteOpenIDConnectProviderConditionKeys">DeleteOpenIDConnectProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteOpenIDConnectProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteRoleConditionKeys">DeleteRoleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteRole action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteRolePermissionsBoundaryConditionKeys">DeleteRolePermissionsBoundaryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteRolePermissionsBoundary action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteRolePolicyConditionKeys">DeleteRolePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteRolePolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteSAMLProviderConditionKeys">DeleteSAMLProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteSAMLProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteServiceSpecificCredentialConditionKeys">DeleteServiceSpecificCredentialConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteServiceSpecificCredential action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteUserPermissionsBoundaryConditionKeys">DeleteUserPermissionsBoundaryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteUserPermissionsBoundary action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.DeleteUserPolicyConditionKeys">DeleteUserPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteUserPolicy action. |
@@ -3721,6 +3739,7 @@ Generates a condition block for `iam:WorkloadIdentityResourceScope`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PutWorkloadIdentityProviderResourcePolicyConditionKeys">PutWorkloadIdentityProviderResourcePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutWorkloadIdentityProviderResourcePolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.PutWorkloadIdentityTemplateAttestationPolicyConditionKeys">PutWorkloadIdentityTemplateAttestationPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutWorkloadIdentityTemplateAttestationPolicy action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.REGISTER_SECURITY_KEY">REGISTER_SECURITY_KEY</a></code> | <code>string</code> | Condition key: iam:RegisterSecurityKey (String). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.RejectDelegationRequestConditionKeys">RejectDelegationRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectDelegationRequest action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.REQUEST_IDENTITY_CENTER_INSTANCE_ARN">REQUEST_IDENTITY_CENTER_INSTANCE_ARN</a></code> | <code>string</code> | Condition key: iam:RequestIdentityCenterInstanceArn (ARN). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.REQUEST_IDENTITY_PROVIDER_ISSUERS">REQUEST_IDENTITY_PROVIDER_ISSUERS</a></code> | <code>string</code> | Condition key: iam:RequestIdentityProviderIssuers (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.REQUEST_SIGNIN_SESSION_DURATION">REQUEST_SIGNIN_SESSION_DURATION</a></code> | <code>string</code> | Condition key: iam:RequestSigninSessionDuration (Numeric). |
@@ -3729,6 +3748,7 @@ Generates a condition block for `iam:WorkloadIdentityResourceScope`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.RESOURCE_IDENTITY_PROVIDER_ISSUERS">RESOURCE_IDENTITY_PROVIDER_ISSUERS</a></code> | <code>string</code> | Condition key: iam:ResourceIdentityProviderIssuers (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.RESOURCE_TAG">RESOURCE_TAG</a></code> | <code>string</code> | Condition key: iam:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.ROLE_TEMPLATE_ARN">ROLE_TEMPLATE_ARN</a></code> | <code>string</code> | Condition key: iam:RoleTemplateARN (ARN). |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.SendDelegationTokenConditionKeys">SendDelegationTokenConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SendDelegationToken action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.SERVICE_SPECIFIC_CREDENTIAL_AGE_DAYS">SERVICE_SPECIFIC_CREDENTIAL_AGE_DAYS</a></code> | <code>string</code> | Condition key: iam:ServiceSpecificCredentialAgeDays (Numeric). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.SERVICE_SPECIFIC_CREDENTIAL_SERVICE_NAME">SERVICE_SPECIFIC_CREDENTIAL_SERVICE_NAME</a></code> | <code>string</code> | Condition key: iam:ServiceSpecificCredentialServiceName (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.TagInstanceProfileConditionKeys">TagInstanceProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagInstanceProfile action. |
@@ -3753,6 +3773,7 @@ Generates a condition block for `iam:WorkloadIdentityResourceScope`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagWorkloadIdentityProviderConditionKeys">UntagWorkloadIdentityProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagWorkloadIdentityProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UntagWorkloadIdentityTemplateConditionKeys">UntagWorkloadIdentityTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagWorkloadIdentityTemplate action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateAssumeRolePolicyConditionKeys">UpdateAssumeRolePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAssumeRolePolicy action. |
+| <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateDelegationRequestConditionKeys">UpdateDelegationRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateDelegationRequest action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateLoginProfileConditionKeys">UpdateLoginProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateLoginProfile action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateOpenIDConnectProviderConditionKeys">UpdateOpenIDConnectProviderConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateOpenIDConnectProvider action. |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.UpdateRoleConditionKeys">UpdateRoleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateRole action. |
@@ -3766,6 +3787,18 @@ Generates a condition block for `iam:WorkloadIdentityResourceScope`.
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PROVIDER_DOMAIN">WORKLOAD_IDENTITY_PROVIDER_DOMAIN</a></code> | <code>string</code> | Condition key: iam:WorkloadIdentityProviderDomain (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_PROVIDER_SCOPE">WORKLOAD_IDENTITY_PROVIDER_SCOPE</a></code> | <code>string</code> | Condition key: iam:WorkloadIdentityProviderScope (String). |
 | <code><a href="#@cdk_utils/iam.iam.IAMConditions.property.WORKLOAD_IDENTITY_RESOURCE_SCOPE">WORKLOAD_IDENTITY_RESOURCE_SCOPE</a></code> | <code>string</code> | Condition key: iam:WorkloadIdentityResourceScope (String). |
+
+---
+
+##### `AcceptDelegationRequestConditionKeys`<sup>Required</sup> <a name="AcceptDelegationRequestConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.AcceptDelegationRequestConditionKeys"></a>
+
+```typescript
+public readonly AcceptDelegationRequestConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the AcceptDelegationRequest action.
 
 ---
 
@@ -3790,6 +3823,18 @@ public readonly actionGetAccountPropertiesConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the GetAccountProperties action.
+
+---
+
+##### `actionGetDelegationRequestConditionKeys`<sup>Required</sup> <a name="actionGetDelegationRequestConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.actionGetDelegationRequestConditionKeys"></a>
+
+```typescript
+public readonly actionGetDelegationRequestConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetDelegationRequest action.
 
 ---
 
@@ -3874,6 +3919,18 @@ public readonly ASSOCIATED_RESOURCE_ARN: string;
 - *Type:* string
 
 Condition key: iam:AssociatedResourceArn (ARN).
+
+---
+
+##### `AssociateDelegationRequestConditionKeys`<sup>Required</sup> <a name="AssociateDelegationRequestConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.AssociateDelegationRequestConditionKeys"></a>
+
+```typescript
+public readonly AssociateDelegationRequestConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the AssociateDelegationRequest action.
 
 ---
 
@@ -4177,6 +4234,18 @@ Condition key: iam:DelegationRequestOwner (ARN).
 
 ---
 
+##### `DeleteOpenIDConnectProviderConditionKeys`<sup>Required</sup> <a name="DeleteOpenIDConnectProviderConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DeleteOpenIDConnectProviderConditionKeys"></a>
+
+```typescript
+public readonly DeleteOpenIDConnectProviderConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteOpenIDConnectProvider action.
+
+---
+
 ##### `DeleteRoleConditionKeys`<sup>Required</sup> <a name="DeleteRoleConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DeleteRoleConditionKeys"></a>
 
 ```typescript
@@ -4210,6 +4279,18 @@ public readonly DeleteRolePolicyConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the DeleteRolePolicy action.
+
+---
+
+##### `DeleteSAMLProviderConditionKeys`<sup>Required</sup> <a name="DeleteSAMLProviderConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.DeleteSAMLProviderConditionKeys"></a>
+
+```typescript
+public readonly DeleteSAMLProviderConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteSAMLProvider action.
 
 ---
 
@@ -4717,6 +4798,18 @@ Condition key: iam:RegisterSecurityKey (String).
 
 ---
 
+##### `RejectDelegationRequestConditionKeys`<sup>Required</sup> <a name="RejectDelegationRequestConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.RejectDelegationRequestConditionKeys"></a>
+
+```typescript
+public readonly RejectDelegationRequestConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the RejectDelegationRequest action.
+
+---
+
 ##### `REQUEST_IDENTITY_CENTER_INSTANCE_ARN`<sup>Required</sup> <a name="REQUEST_IDENTITY_CENTER_INSTANCE_ARN" id="@cdk_utils/iam.iam.IAMConditions.property.REQUEST_IDENTITY_CENTER_INSTANCE_ARN"></a>
 
 ```typescript
@@ -4810,6 +4903,18 @@ public readonly ROLE_TEMPLATE_ARN: string;
 - *Type:* string
 
 Condition key: iam:RoleTemplateARN (ARN).
+
+---
+
+##### `SendDelegationTokenConditionKeys`<sup>Required</sup> <a name="SendDelegationTokenConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.SendDelegationTokenConditionKeys"></a>
+
+```typescript
+public readonly SendDelegationTokenConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the SendDelegationToken action.
 
 ---
 
@@ -5098,6 +5203,18 @@ public readonly UpdateAssumeRolePolicyConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the UpdateAssumeRolePolicy action.
+
+---
+
+##### `UpdateDelegationRequestConditionKeys`<sup>Required</sup> <a name="UpdateDelegationRequestConditionKeys" id="@cdk_utils/iam.iam.IAMConditions.property.UpdateDelegationRequestConditionKeys"></a>
+
+```typescript
+public readonly UpdateDelegationRequestConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateDelegationRequest action.
 
 ---
 

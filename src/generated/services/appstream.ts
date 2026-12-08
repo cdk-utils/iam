@@ -914,7 +914,9 @@ export class AppstreamOperations {
 	/** IAM actions required for the DescribeAppBlocks API call. */
 	static readonly DescribeAppBlocks: string[] = ["appstream:DescribeAppBlocks"];
 	/** IAM actions required for the DescribeAppLicenseUsage API call. */
-	static readonly DescribeAppLicenseUsage: string[] = [];
+	static readonly DescribeAppLicenseUsage: string[] = [
+		"appstream:DescribeAppLicenseUsage",
+	];
 	/** IAM actions required for the DescribeApplicationFleetAssociations API call. */
 	static readonly DescribeApplicationFleetAssociations: string[] = [
 		"appstream:DescribeApplicationFleetAssociations",

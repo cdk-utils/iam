@@ -2029,6 +2029,27 @@
       }
     },
     {
+      "Name": "UpdateSMBLdapsSettings",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "gateway"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "UpdateSMBLocalGroups",
       "Annotations": {
         "Properties": {
@@ -3666,6 +3687,22 @@
         {
           "Name": "storagegateway",
           "Method": "update_smb_file_share_visibility",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateSMBLdapsSettings",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateSMBLdapsSettings",
+          "Service": "storagegateway"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "storagegateway",
+          "Method": "update_smb_ldaps_settings",
           "Package": "Boto3"
         }
       ]

@@ -1412,6 +1412,8 @@ new logs.LogsActions()
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.AssociateKmsKey">AssociateKmsKey</a></code> | <code>string</code> | [Write] logs:AssociateKmsKey. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.AssociateSourceToS3TableIntegration">AssociateSourceToS3TableIntegration</a></code> | <code>string</code> | [Write] logs:AssociateSourceToS3TableIntegration. |
+| <code><a href="#@cdk_utils/iam.logs.LogsActions.property.BatchDeleteAccountUsageLimit">BatchDeleteAccountUsageLimit</a></code> | <code>string</code> | [Write] logs:BatchDeleteAccountUsageLimit. |
+| <code><a href="#@cdk_utils/iam.logs.LogsActions.property.BatchPutAccountUsageLimit">BatchPutAccountUsageLimit</a></code> | <code>string</code> | [Write] logs:BatchPutAccountUsageLimit. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.CallWithBearerToken">CallWithBearerToken</a></code> | <code>string</code> | [Write] logs:CallWithBearerToken. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.CancelExportTask">CancelExportTask</a></code> | <code>string</code> | [Write] logs:CancelExportTask. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.CancelImportTask">CancelImportTask</a></code> | <code>string</code> | [Write] logs:CancelImportTask. |
@@ -1472,6 +1474,7 @@ new logs.LogsActions()
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.IntegrateWithDataset">IntegrateWithDataset</a></code> | <code>string</code> | [Write] logs:IntegrateWithDataset. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.IntegrateWithS3Table">IntegrateWithS3Table</a></code> | <code>string</code> | [Write] logs:IntegrateWithS3Table. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.Link">Link</a></code> | <code>string</code> | [Write] logs:Link. |
+| <code><a href="#@cdk_utils/iam.logs.LogsActions.property.ListAccountUsageLimits">ListAccountUsageLimits</a></code> | <code>string</code> | [List] logs:ListAccountUsageLimits. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.ListAggregateLogGroupSummaries">ListAggregateLogGroupSummaries</a></code> | <code>string</code> | [List] logs:ListAggregateLogGroupSummaries. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.ListAnomalies">ListAnomalies</a></code> | <code>string</code> | [List] logs:ListAnomalies. |
 | <code><a href="#@cdk_utils/iam.logs.LogsActions.property.ListEntitiesForLogGroup">ListEntitiesForLogGroup</a></code> | <code>string</code> | [List] logs:ListEntitiesForLogGroup. |
@@ -1826,6 +1829,30 @@ public readonly AssociateSourceToS3TableIntegration: string;
 - *Type:* string
 
 [Write] logs:AssociateSourceToS3TableIntegration.
+
+---
+
+##### `BatchDeleteAccountUsageLimit`<sup>Required</sup> <a name="BatchDeleteAccountUsageLimit" id="@cdk_utils/iam.logs.LogsActions.property.BatchDeleteAccountUsageLimit"></a>
+
+```typescript
+public readonly BatchDeleteAccountUsageLimit: string;
+```
+
+- *Type:* string
+
+[Write] logs:BatchDeleteAccountUsageLimit.
+
+---
+
+##### `BatchPutAccountUsageLimit`<sup>Required</sup> <a name="BatchPutAccountUsageLimit" id="@cdk_utils/iam.logs.LogsActions.property.BatchPutAccountUsageLimit"></a>
+
+```typescript
+public readonly BatchPutAccountUsageLimit: string;
+```
+
+- *Type:* string
+
+[Write] logs:BatchPutAccountUsageLimit.
 
 ---
 
@@ -2546,6 +2573,18 @@ public readonly Link: string;
 - *Type:* string
 
 [Write] logs:Link.
+
+---
+
+##### `ListAccountUsageLimits`<sup>Required</sup> <a name="ListAccountUsageLimits" id="@cdk_utils/iam.logs.LogsActions.property.ListAccountUsageLimits"></a>
+
+```typescript
+public readonly ListAccountUsageLimits: string;
+```
+
+- *Type:* string
+
+[List] logs:ListAccountUsageLimits.
 
 ---
 

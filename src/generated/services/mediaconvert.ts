@@ -43,6 +43,9 @@ export class MediaConvertActions {
 	static readonly actionGetJob = "mediaconvert:GetJob";
 	/** [Read] mediaconvert:GetJobTemplate */
 	static readonly actionGetJobTemplate = "mediaconvert:GetJobTemplate";
+	/** [List] mediaconvert:GetJobsQueryResults */
+	static readonly actionGetJobsQueryResults =
+		"mediaconvert:GetJobsQueryResults";
 	/** [Read] mediaconvert:GetPolicy */
 	static readonly actionGetPolicy = "mediaconvert:GetPolicy";
 	/** [Read] mediaconvert:GetPreset */
@@ -67,6 +70,8 @@ export class MediaConvertActions {
 	static readonly PutPolicy = "mediaconvert:PutPolicy";
 	/** [List] mediaconvert:SearchJobs */
 	static readonly SearchJobs = "mediaconvert:SearchJobs";
+	/** [Write] mediaconvert:StartJobsQuery */
+	static readonly StartJobsQuery = "mediaconvert:StartJobsQuery";
 	/** [Tagging] mediaconvert:TagResource */
 	static readonly TagResource = "mediaconvert:TagResource";
 	/** [Tagging] mediaconvert:UntagResource */
@@ -103,6 +108,7 @@ export class MediaConvertActions {
 		MediaConvertActions.DeleteQueue,
 		MediaConvertActions.DisassociateCertificate,
 		MediaConvertActions.PutPolicy,
+		MediaConvertActions.StartJobsQuery,
 		MediaConvertActions.UpdateJobTemplate,
 		MediaConvertActions.UpdatePreset,
 		MediaConvertActions.UpdateQueue,
@@ -110,6 +116,7 @@ export class MediaConvertActions {
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
 		MediaConvertActions.DescribeEndpoints,
+		MediaConvertActions.actionGetJobsQueryResults,
 		MediaConvertActions.ListJobTemplates,
 		MediaConvertActions.ListJobs,
 		MediaConvertActions.ListPresets,
@@ -507,7 +514,9 @@ export class MediaConvertOperations {
 		"mediaconvert:ListJobTemplates",
 	];
 	/** IAM actions required for the GetJobsQueryResults API call. */
-	static readonly opGetJobsQueryResults: string[] = [];
+	static readonly opGetJobsQueryResults: string[] = [
+		"mediaconvert:GetJobsQueryResults",
+	];
 	/** IAM actions required for the GetPolicy API call. */
 	static readonly opGetPolicy: string[] = ["mediaconvert:GetPolicy"];
 	/** IAM actions required for the GetPreset API call. */
@@ -540,7 +549,7 @@ export class MediaConvertOperations {
 	/** IAM actions required for the SearchJobs API call. */
 	static readonly SearchJobs: string[] = ["mediaconvert:SearchJobs"];
 	/** IAM actions required for the StartJobsQuery API call. */
-	static readonly StartJobsQuery: string[] = [];
+	static readonly StartJobsQuery: string[] = ["mediaconvert:StartJobsQuery"];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["mediaconvert:TagResource"];
 	/** IAM actions required for the UntagResource API call. */

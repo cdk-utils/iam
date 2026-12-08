@@ -917,6 +917,7 @@
       "Name": "DescribeAppLicenseUsage",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2728,6 +2729,12 @@
     },
     {
       "Name": "DescribeAppLicenseUsage",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeAppLicenseUsage",
+          "Service": "appstream"
+        }
+      ],
       "SDK": [
         {
           "Name": "appstream",
