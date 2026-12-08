@@ -8550,6 +8550,8 @@ export class SageMakerOperations {
 	static readonly UpdateSpace: string[] = ["sagemaker:UpdateSpace"];
 	/** IAM actions required for the UpdateTrainingJob API call. */
 	static readonly UpdateTrainingJob: string[] = ["sagemaker:UpdateTrainingJob"];
+	/** IAM actions required for the UpdateTrainingPlan API call. */
+	static readonly UpdateTrainingPlan: string[] = [];
 	/** IAM actions required for the UpdateTrial API call. */
 	static readonly UpdateTrial: string[] = ["sagemaker:UpdateTrial"];
 	/** IAM actions required for the UpdateTrialComponent API call. */

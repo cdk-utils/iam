@@ -1564,6 +1564,7 @@ new storagegateway.StorageGatewayActions()
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateNFSFileShare">UpdateNFSFileShare</a></code> | <code>string</code> | [Write] storagegateway:UpdateNFSFileShare. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateSMBFileShare">UpdateSMBFileShare</a></code> | <code>string</code> | [Write] storagegateway:UpdateSMBFileShare. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateSMBFileShareVisibility">UpdateSMBFileShareVisibility</a></code> | <code>string</code> | [Write] storagegateway:UpdateSMBFileShareVisibility. |
+| <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateSMBLdapsSettings">UpdateSMBLdapsSettings</a></code> | <code>string</code> | [Write] storagegateway:UpdateSMBLdapsSettings. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateSMBLocalGroups">UpdateSMBLocalGroups</a></code> | <code>string</code> | [Write] storagegateway:UpdateSMBLocalGroups. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateSMBSecurityStrategy">UpdateSMBSecurityStrategy</a></code> | <code>string</code> | [Write] storagegateway:UpdateSMBSecurityStrategy. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateSnapshotSchedule">UpdateSnapshotSchedule</a></code> | <code>string</code> | [Write] storagegateway:UpdateSnapshotSchedule. |
@@ -2759,6 +2760,18 @@ public readonly UpdateSMBFileShareVisibility: string;
 
 ---
 
+##### `UpdateSMBLdapsSettings`<sup>Required</sup> <a name="UpdateSMBLdapsSettings" id="@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateSMBLdapsSettings"></a>
+
+```typescript
+public readonly UpdateSMBLdapsSettings: string;
+```
+
+- *Type:* string
+
+[Write] storagegateway:UpdateSMBLdapsSettings.
+
+---
+
 ##### `UpdateSMBLocalGroups`<sup>Required</sup> <a name="UpdateSMBLocalGroups" id="@cdk_utils/iam.storagegateway.StorageGatewayActions.property.UpdateSMBLocalGroups"></a>
 
 ```typescript
@@ -3241,6 +3254,7 @@ new storagegateway.StorageGatewayOperations()
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayOperations.property.UpdateNFSFileShare">UpdateNFSFileShare</a></code> | <code>string[]</code> | IAM actions required for the UpdateNFSFileShare API call. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayOperations.property.UpdateSMBFileShare">UpdateSMBFileShare</a></code> | <code>string[]</code> | IAM actions required for the UpdateSMBFileShare API call. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayOperations.property.UpdateSMBFileShareVisibility">UpdateSMBFileShareVisibility</a></code> | <code>string[]</code> | IAM actions required for the UpdateSMBFileShareVisibility API call. |
+| <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayOperations.property.UpdateSMBLdapsSettings">UpdateSMBLdapsSettings</a></code> | <code>string[]</code> | IAM actions required for the UpdateSMBLdapsSettings API call. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayOperations.property.UpdateSMBLocalGroups">UpdateSMBLocalGroups</a></code> | <code>string[]</code> | IAM actions required for the UpdateSMBLocalGroups API call. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayOperations.property.UpdateSMBSecurityStrategy">UpdateSMBSecurityStrategy</a></code> | <code>string[]</code> | IAM actions required for the UpdateSMBSecurityStrategy API call. |
 | <code><a href="#@cdk_utils/iam.storagegateway.StorageGatewayOperations.property.UpdateSnapshotSchedule">UpdateSnapshotSchedule</a></code> | <code>string[]</code> | IAM actions required for the UpdateSnapshotSchedule API call. |
@@ -4349,6 +4363,18 @@ public readonly UpdateSMBFileShareVisibility: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateSMBFileShareVisibility API call.
+
+---
+
+##### `UpdateSMBLdapsSettings`<sup>Required</sup> <a name="UpdateSMBLdapsSettings" id="@cdk_utils/iam.storagegateway.StorageGatewayOperations.property.UpdateSMBLdapsSettings"></a>
+
+```typescript
+public readonly UpdateSMBLdapsSettings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateSMBLdapsSettings API call.
 
 ---
 

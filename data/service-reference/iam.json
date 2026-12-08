@@ -4,6 +4,9 @@
   "Actions": [
     {
       "Name": "AcceptDelegationRequest",
+      "ActionConditionKeys": [
+        "iam:DelegationRequestOwner"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -88,6 +91,9 @@
     },
     {
       "Name": "AssociateDelegationRequest",
+      "ActionConditionKeys": [
+        "iam:DelegationRequestOwner"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -855,6 +861,10 @@
     },
     {
       "Name": "DeleteOpenIDConnectProvider",
+      "ActionConditionKeys": [
+        "iam:ResourceIdentityCenterInstanceArn",
+        "iam:ResourceIdentityProviderIssuers"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -990,6 +1000,10 @@
     },
     {
       "Name": "DeleteSAMLProvider",
+      "ActionConditionKeys": [
+        "iam:ResourceIdentityCenterInstanceArn",
+        "iam:ResourceIdentityProviderIssuers"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -1902,6 +1916,9 @@
     },
     {
       "Name": "GetDelegationRequest",
+      "ActionConditionKeys": [
+        "iam:DelegationRequestOwner"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -3614,6 +3631,9 @@
     },
     {
       "Name": "RejectDelegationRequest",
+      "ActionConditionKeys": [
+        "iam:DelegationRequestOwner"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -3743,6 +3763,9 @@
     },
     {
       "Name": "SendDelegationToken",
+      "ActionConditionKeys": [
+        "iam:DelegationRequestOwner"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -4460,6 +4483,30 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "UpdateDelegationRequest",
+      "ActionConditionKeys": [
+        "iam:DelegationRequestOwner"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "delegation-request"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -8245,6 +8292,12 @@
     },
     {
       "Name": "UpdateDelegationRequest",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateDelegationRequest",
+          "Service": "iam"
+        }
+      ],
       "SDK": [
         {
           "Name": "iam",
@@ -8531,9 +8584,6 @@
       "Name": "delegation-request",
       "ARNFormats": [
         "arn:${Partition}:iam::${Account}:delegation-request/${DelegationRequestId}"
-      ],
-      "ConditionKeys": [
-        "iam:DelegationRequestOwner"
       ]
     },
     {

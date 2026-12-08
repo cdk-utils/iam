@@ -151,6 +151,8 @@ export class OrganizationsActions {
 	/** [Write] organizations:RemoveAccountFromOrganization */
 	static readonly RemoveAccountFromOrganization =
 		"organizations:RemoveAccountFromOrganization";
+	/** [Write] organizations:ResendOneTimePasscode */
+	static readonly ResendOneTimePasscode = "organizations:ResendOneTimePasscode";
 	/** [Tagging] organizations:TagResource */
 	static readonly TagResource = "organizations:TagResource";
 	/** [Write] organizations:TerminateResponsibilityTransfer */
@@ -205,6 +207,7 @@ export class OrganizationsActions {
 		OrganizationsActions.MoveAccount,
 		OrganizationsActions.RegisterDelegatedAdministrator,
 		OrganizationsActions.RemoveAccountFromOrganization,
+		OrganizationsActions.ResendOneTimePasscode,
 		OrganizationsActions.TerminateResponsibilityTransfer,
 		OrganizationsActions.UpdateOrganizationalUnit,
 		OrganizationsActions.UpdateResponsibilityTransfer,
@@ -1047,6 +1050,10 @@ export class OrganizationsOperations {
 	/** IAM actions required for the RemoveAccountFromOrganization API call. */
 	static readonly RemoveAccountFromOrganization: string[] = [
 		"organizations:RemoveAccountFromOrganization",
+	];
+	/** IAM actions required for the ResendOneTimePasscode API call. */
+	static readonly ResendOneTimePasscode: string[] = [
+		"organizations:ResendOneTimePasscode",
 	];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["organizations:TagResource"];

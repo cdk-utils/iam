@@ -23061,6 +23061,7 @@ new sagemaker.SageMakerOperations()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateReward">UpdateReward</a></code> | <code>string[]</code> | IAM actions required for the UpdateReward API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateSpace">UpdateSpace</a></code> | <code>string[]</code> | IAM actions required for the UpdateSpace API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateTrainingJob">UpdateTrainingJob</a></code> | <code>string[]</code> | IAM actions required for the UpdateTrainingJob API call. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateTrainingPlan">UpdateTrainingPlan</a></code> | <code>string[]</code> | IAM actions required for the UpdateTrainingPlan API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateTrial">UpdateTrial</a></code> | <code>string[]</code> | IAM actions required for the UpdateTrial API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateTrialComponent">UpdateTrialComponent</a></code> | <code>string[]</code> | IAM actions required for the UpdateTrialComponent API call. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateUserProfile">UpdateUserProfile</a></code> | <code>string[]</code> | IAM actions required for the UpdateUserProfile API call. |
@@ -28850,6 +28851,18 @@ public readonly UpdateTrainingJob: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateTrainingJob API call.
+
+---
+
+##### `UpdateTrainingPlan`<sup>Required</sup> <a name="UpdateTrainingPlan" id="@cdk_utils/iam.sagemaker.SageMakerOperations.property.UpdateTrainingPlan"></a>
+
+```typescript
+public readonly UpdateTrainingPlan: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateTrainingPlan API call.
 
 ---
 

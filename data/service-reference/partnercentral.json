@@ -293,6 +293,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -318,6 +319,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -494,6 +496,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -516,6 +519,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1054,6 +1058,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1577,6 +1582,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1601,6 +1607,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1625,6 +1632,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1651,6 +1659,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1674,6 +1683,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1692,6 +1702,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2768,6 +2779,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2814,6 +2826,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2837,6 +2850,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2860,6 +2874,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2883,6 +2898,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2906,6 +2922,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3700,6 +3717,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3992,6 +4010,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4017,6 +4036,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4613,6 +4633,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4640,6 +4661,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -5130,6 +5152,16 @@
       ]
     },
     {
+      "Name": "AssociateBusinessPlan",
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "associate_business_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "AssociateOpportunity",
       "AuthorizedActions": [
         {
@@ -5173,6 +5205,38 @@
         {
           "Name": "partnercentral-benefits",
           "Method": "cancel_benefit_application",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CancelBusinessPlan",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelBusinessPlan",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "cancel_business_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CancelBusinessPlanSubmissionTask",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelBusinessPlanSubmissionTask",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "cancel_business_plan_submission_task",
           "Package": "Boto3"
         }
       ]
@@ -5273,6 +5337,42 @@
         {
           "Name": "partnercentral-benefits",
           "Method": "create_benefit_application",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateBusinessPlan",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateBusinessPlan",
+          "Service": "partnercentral"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "create_business_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateBusinessPlanItem",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateBusinessPlanItem",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "create_business_plan_item",
           "Package": "Boto3"
         }
       ]
@@ -5664,6 +5764,32 @@
       ]
     },
     {
+      "Name": "DeleteBusinessPlanAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteBusinessPlanAttachment",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "delete_business_plan_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteBusinessPlanItem",
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "delete_business_plan_item",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteCampaign",
       "AuthorizedActions": [
         {
@@ -5824,6 +5950,16 @@
       ]
     },
     {
+      "Name": "DisassociateBusinessPlan",
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "disassociate_business_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DisassociateOpportunity",
       "AuthorizedActions": [
         {
@@ -5915,6 +6051,112 @@
         {
           "Name": "partnercentral-benefits",
           "Method": "get_benefit_application",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetBusinessPlan",
+      "AuthorizedActions": [
+        {
+          "Name": "GetBusinessPlan",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "get_business_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetBusinessPlanAttachment",
+      "AuthorizedActions": [
+        {
+          "Name": "GetBusinessPlanAttachment",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "get_business_plan_attachment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetBusinessPlanAttachmentImportTask",
+      "AuthorizedActions": [
+        {
+          "Name": "GetBusinessPlanAttachmentImportTask",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "get_business_plan_attachment_import_task",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetBusinessPlanItem",
+      "AuthorizedActions": [
+        {
+          "Name": "GetBusinessPlanItem",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "get_business_plan_item",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetBusinessPlanItemSchema",
+      "AuthorizedActions": [
+        {
+          "Name": "GetBusinessPlanItemSchema",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "get_business_plan_item_schema",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetBusinessPlanSettings",
+      "AuthorizedActions": [
+        {
+          "Name": "GetBusinessPlanSettings",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "get_business_plan_settings",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetBusinessPlanSubmissionTask",
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "get_business_plan_submission_task",
           "Package": "Boto3"
         }
       ]
@@ -6528,6 +6770,112 @@
       ]
     },
     {
+      "Name": "ListBusinessPlanAssociations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListBusinessPlanAssociations",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "list_business_plan_associations",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListBusinessPlanAttachmentImportTasks",
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "list_business_plan_attachment_import_tasks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListBusinessPlanAttachments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListBusinessPlanAttachments",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "list_business_plan_attachments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListBusinessPlanHistory",
+      "AuthorizedActions": [
+        {
+          "Name": "ListBusinessPlanHistory",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "list_business_plan_history",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListBusinessPlanItems",
+      "AuthorizedActions": [
+        {
+          "Name": "ListBusinessPlanItems",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "list_business_plan_items",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListBusinessPlanSubmissionTasks",
+      "AuthorizedActions": [
+        {
+          "Name": "ListBusinessPlanSubmissionTasks",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "list_business_plan_submission_tasks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListBusinessPlans",
+      "AuthorizedActions": [
+        {
+          "Name": "ListBusinessPlans",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "list_business_plans",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListCampaignAssets",
       "AuthorizedActions": [
         {
@@ -7102,6 +7450,22 @@
       ]
     },
     {
+      "Name": "PutBusinessPlanSettings",
+      "AuthorizedActions": [
+        {
+          "Name": "PutBusinessPlanSettings",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "put_business_plan_settings",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "PutProfileVisibility",
       "AuthorizedActions": [
         {
@@ -7282,6 +7646,38 @@
         {
           "Name": "partnercentral-account",
           "Method": "send_email_verification_code",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartBusinessPlanAttachmentImportTask",
+      "AuthorizedActions": [
+        {
+          "Name": "StartBusinessPlanAttachmentImportTask",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "start_business_plan_attachment_import_task",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartBusinessPlanSubmissionTask",
+      "AuthorizedActions": [
+        {
+          "Name": "StartBusinessPlanSubmissionTask",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "start_business_plan_submission_task",
           "Package": "Boto3"
         }
       ]
@@ -7758,6 +8154,38 @@
         {
           "Name": "partnercentral-benefits",
           "Method": "update_benefit_application",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateBusinessPlan",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateBusinessPlan",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "update_business_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateBusinessPlanItem",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateBusinessPlanItem",
+          "Service": "partnercentral"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "partnercentral-account",
+          "Method": "update_business_plan_item",
           "Package": "Boto3"
         }
       ]

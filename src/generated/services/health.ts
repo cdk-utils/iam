@@ -47,6 +47,8 @@ export class HealthActions {
 	/** [Read] health:DescribeHealthServiceStatusForOrganization */
 	static readonly DescribeHealthServiceStatusForOrganization =
 		"health:DescribeHealthServiceStatusForOrganization";
+	/** [Read] health:DescribeServiceLifecycle */
+	static readonly DescribeServiceLifecycle = "health:DescribeServiceLifecycle";
 	/** [Read] health:DescribeTagKeys */
 	static readonly DescribeTagKeys = "health:DescribeTagKeys";
 	/** [Read] health:DescribeTagKeysForOrganization */
@@ -94,6 +96,7 @@ export class HealthActions {
 		HealthActions.DescribeEvents,
 		HealthActions.DescribeEventsForOrganization,
 		HealthActions.DescribeHealthServiceStatusForOrganization,
+		HealthActions.DescribeServiceLifecycle,
 		HealthActions.DescribeTagKeys,
 		HealthActions.DescribeTagKeysForOrganization,
 		HealthActions.DescribeTags,
@@ -254,7 +257,9 @@ export class HealthOperations {
 		"organizations:ListAccounts",
 	];
 	/** IAM actions required for the DescribeServiceLifecycle API call. */
-	static readonly DescribeServiceLifecycle: string[] = [];
+	static readonly DescribeServiceLifecycle: string[] = [
+		"health:DescribeServiceLifecycle",
+	];
 	/** IAM actions required for the DescribeTagKeys API call. */
 	static readonly DescribeTagKeys: string[] = ["health:DescribeTagKeys"];
 	/** IAM actions required for the DescribeTagKeysForOrganization API call. */

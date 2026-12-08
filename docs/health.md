@@ -222,6 +222,7 @@ new health.HealthActions()
 | <code><a href="#@cdk_utils/iam.health.HealthActions.property.DescribeEventsForOrganization">DescribeEventsForOrganization</a></code> | <code>string</code> | [Read] health:DescribeEventsForOrganization. |
 | <code><a href="#@cdk_utils/iam.health.HealthActions.property.DescribeEventTypes">DescribeEventTypes</a></code> | <code>string</code> | [Read] health:DescribeEventTypes. |
 | <code><a href="#@cdk_utils/iam.health.HealthActions.property.DescribeHealthServiceStatusForOrganization">DescribeHealthServiceStatusForOrganization</a></code> | <code>string</code> | [Read] health:DescribeHealthServiceStatusForOrganization. |
+| <code><a href="#@cdk_utils/iam.health.HealthActions.property.DescribeServiceLifecycle">DescribeServiceLifecycle</a></code> | <code>string</code> | [Read] health:DescribeServiceLifecycle. |
 | <code><a href="#@cdk_utils/iam.health.HealthActions.property.DescribeTagKeys">DescribeTagKeys</a></code> | <code>string</code> | [Read] health:DescribeTagKeys. |
 | <code><a href="#@cdk_utils/iam.health.HealthActions.property.DescribeTagKeysForOrganization">DescribeTagKeysForOrganization</a></code> | <code>string</code> | [Read] health:DescribeTagKeysForOrganization. |
 | <code><a href="#@cdk_utils/iam.health.HealthActions.property.DescribeTags">DescribeTags</a></code> | <code>string</code> | [Read] health:DescribeTags. |
@@ -463,6 +464,18 @@ public readonly DescribeHealthServiceStatusForOrganization: string;
 - *Type:* string
 
 [Read] health:DescribeHealthServiceStatusForOrganization.
+
+---
+
+##### `DescribeServiceLifecycle`<sup>Required</sup> <a name="DescribeServiceLifecycle" id="@cdk_utils/iam.health.HealthActions.property.DescribeServiceLifecycle"></a>
+
+```typescript
+public readonly DescribeServiceLifecycle: string;
+```
+
+- *Type:* string
+
+[Read] health:DescribeServiceLifecycle.
 
 ---
 

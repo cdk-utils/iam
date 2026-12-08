@@ -1511,6 +1511,7 @@ new organizations.OrganizationsActions()
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] organizations:PutResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsActions.property.RegisterDelegatedAdministrator">RegisterDelegatedAdministrator</a></code> | <code>string</code> | [Write] organizations:RegisterDelegatedAdministrator. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsActions.property.RemoveAccountFromOrganization">RemoveAccountFromOrganization</a></code> | <code>string</code> | [Write] organizations:RemoveAccountFromOrganization. |
+| <code><a href="#@cdk_utils/iam.organizations.OrganizationsActions.property.ResendOneTimePasscode">ResendOneTimePasscode</a></code> | <code>string</code> | [Write] organizations:ResendOneTimePasscode. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] organizations:TagResource. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsActions.property.TerminateResponsibilityTransfer">TerminateResponsibilityTransfer</a></code> | <code>string</code> | [Write] organizations:TerminateResponsibilityTransfer. |
@@ -2262,6 +2263,18 @@ public readonly RemoveAccountFromOrganization: string;
 - *Type:* string
 
 [Write] organizations:RemoveAccountFromOrganization.
+
+---
+
+##### `ResendOneTimePasscode`<sup>Required</sup> <a name="ResendOneTimePasscode" id="@cdk_utils/iam.organizations.OrganizationsActions.property.ResendOneTimePasscode"></a>
+
+```typescript
+public readonly ResendOneTimePasscode: string;
+```
+
+- *Type:* string
+
+[Write] organizations:ResendOneTimePasscode.
 
 ---
 
@@ -3102,6 +3115,7 @@ new organizations.OrganizationsOperations()
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsOperations.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the PutResourcePolicy API call. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsOperations.property.RegisterDelegatedAdministrator">RegisterDelegatedAdministrator</a></code> | <code>string[]</code> | IAM actions required for the RegisterDelegatedAdministrator API call. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsOperations.property.RemoveAccountFromOrganization">RemoveAccountFromOrganization</a></code> | <code>string[]</code> | IAM actions required for the RemoveAccountFromOrganization API call. |
+| <code><a href="#@cdk_utils/iam.organizations.OrganizationsOperations.property.ResendOneTimePasscode">ResendOneTimePasscode</a></code> | <code>string[]</code> | IAM actions required for the ResendOneTimePasscode API call. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsOperations.property.TerminateResponsibilityTransfer">TerminateResponsibilityTransfer</a></code> | <code>string[]</code> | IAM actions required for the TerminateResponsibilityTransfer API call. |
 | <code><a href="#@cdk_utils/iam.organizations.OrganizationsOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
@@ -3792,6 +3806,18 @@ public readonly RemoveAccountFromOrganization: string[];
 - *Type:* string[]
 
 IAM actions required for the RemoveAccountFromOrganization API call.
+
+---
+
+##### `ResendOneTimePasscode`<sup>Required</sup> <a name="ResendOneTimePasscode" id="@cdk_utils/iam.organizations.OrganizationsOperations.property.ResendOneTimePasscode"></a>
+
+```typescript
+public readonly ResendOneTimePasscode: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ResendOneTimePasscode API call.
 
 ---
 

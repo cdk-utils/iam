@@ -16747,6 +16747,7 @@ new ec2.EC2Actions()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.AcceptTransitGatewayClientVpnAttachment">AcceptTransitGatewayClientVpnAttachment</a></code> | <code>string</code> | [Write] ec2:AcceptTransitGatewayClientVpnAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.AcceptTransitGatewayMulticastDomainAssociations">AcceptTransitGatewayMulticastDomainAssociations</a></code> | <code>string</code> | [Write] ec2:AcceptTransitGatewayMulticastDomainAssociations. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.AcceptTransitGatewayPeeringAttachment">AcceptTransitGatewayPeeringAttachment</a></code> | <code>string</code> | [Write] ec2:AcceptTransitGatewayPeeringAttachment. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.AcceptTransitGatewaySseConnectAttachment">AcceptTransitGatewaySseConnectAttachment</a></code> | <code>string</code> | [Write] ec2:AcceptTransitGatewaySseConnectAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.AcceptTransitGatewayVpcAttachment">AcceptTransitGatewayVpcAttachment</a></code> | <code>string</code> | [Write] ec2:AcceptTransitGatewayVpcAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.AcceptVpcEndpointConnections">AcceptVpcEndpointConnections</a></code> | <code>string</code> | [Write] ec2:AcceptVpcEndpointConnections. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.AcceptVpcPeeringConnection">AcceptVpcPeeringConnection</a></code> | <code>string</code> | [Write] ec2:AcceptVpcPeeringConnection. |
@@ -16985,6 +16986,7 @@ new ec2.EC2Actions()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayMeteringPolicy">CreateTransitGatewayMeteringPolicy</a></code> | <code>string</code> | [Write] ec2:CreateTransitGatewayMeteringPolicy. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayMeteringPolicyEntry">CreateTransitGatewayMeteringPolicyEntry</a></code> | <code>string</code> | [Write] ec2:CreateTransitGatewayMeteringPolicyEntry. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayMulticastDomain">CreateTransitGatewayMulticastDomain</a></code> | <code>string</code> | [Write] ec2:CreateTransitGatewayMulticastDomain. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayNetworkFunctionAttachment">CreateTransitGatewayNetworkFunctionAttachment</a></code> | <code>string</code> | [Write] ec2:CreateTransitGatewayNetworkFunctionAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayPeeringAttachment">CreateTransitGatewayPeeringAttachment</a></code> | <code>string</code> | [Write] ec2:CreateTransitGatewayPeeringAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayPolicyTable">CreateTransitGatewayPolicyTable</a></code> | <code>string</code> | [Write] ec2:CreateTransitGatewayPolicyTable. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayPolicyTableEntry">CreateTransitGatewayPolicyTableEntry</a></code> | <code>string</code> | [Write] ec2:CreateTransitGatewayPolicyTableEntry. |
@@ -17087,6 +17089,7 @@ new ec2.EC2Actions()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DeleteTransitGatewayMeteringPolicy">DeleteTransitGatewayMeteringPolicy</a></code> | <code>string</code> | [Write] ec2:DeleteTransitGatewayMeteringPolicy. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DeleteTransitGatewayMeteringPolicyEntry">DeleteTransitGatewayMeteringPolicyEntry</a></code> | <code>string</code> | [Write] ec2:DeleteTransitGatewayMeteringPolicyEntry. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DeleteTransitGatewayMulticastDomain">DeleteTransitGatewayMulticastDomain</a></code> | <code>string</code> | [Write] ec2:DeleteTransitGatewayMulticastDomain. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DeleteTransitGatewayNetworkFunctionAttachment">DeleteTransitGatewayNetworkFunctionAttachment</a></code> | <code>string</code> | [Write] ec2:DeleteTransitGatewayNetworkFunctionAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DeleteTransitGatewayPeeringAttachment">DeleteTransitGatewayPeeringAttachment</a></code> | <code>string</code> | [Write] ec2:DeleteTransitGatewayPeeringAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DeleteTransitGatewayPolicyTable">DeleteTransitGatewayPolicyTable</a></code> | <code>string</code> | [Write] ec2:DeleteTransitGatewayPolicyTable. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DeleteTransitGatewayPolicyTableEntry">DeleteTransitGatewayPolicyTableEntry</a></code> | <code>string</code> | [Write] ec2:DeleteTransitGatewayPolicyTableEntry. |
@@ -17279,6 +17282,7 @@ new ec2.EC2Actions()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayConnects">DescribeTransitGatewayConnects</a></code> | <code>string</code> | [List] ec2:DescribeTransitGatewayConnects. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayMeteringPolicies">DescribeTransitGatewayMeteringPolicies</a></code> | <code>string</code> | [List] ec2:DescribeTransitGatewayMeteringPolicies. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayMulticastDomains">DescribeTransitGatewayMulticastDomains</a></code> | <code>string</code> | [List] ec2:DescribeTransitGatewayMulticastDomains. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayNetworkFunctionAttachments">DescribeTransitGatewayNetworkFunctionAttachments</a></code> | <code>string</code> | [List] ec2:DescribeTransitGatewayNetworkFunctionAttachments. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayPeeringAttachments">DescribeTransitGatewayPeeringAttachments</a></code> | <code>string</code> | [List] ec2:DescribeTransitGatewayPeeringAttachments. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayPolicyTables">DescribeTransitGatewayPolicyTables</a></code> | <code>string</code> | [List] ec2:DescribeTransitGatewayPolicyTables. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayRouteTableAnnouncements">DescribeTransitGatewayRouteTableAnnouncements</a></code> | <code>string</code> | [List] ec2:DescribeTransitGatewayRouteTableAnnouncements. |
@@ -17395,6 +17399,7 @@ new ec2.EC2Actions()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ExportImage">ExportImage</a></code> | <code>string</code> | [Write] ec2:ExportImage. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ExportTransitGatewayRoutes">ExportTransitGatewayRoutes</a></code> | <code>string</code> | [Write] ec2:ExportTransitGatewayRoutes. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ExportVerifiedAccessInstanceClientConfiguration">ExportVerifiedAccessInstanceClientConfiguration</a></code> | <code>string</code> | [Read] ec2:ExportVerifiedAccessInstanceClientConfiguration. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.FailoverVolumes">FailoverVolumes</a></code> | <code>string</code> | [Write] ec2:FailoverVolumes. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ImportByoipCidrToIpam">ImportByoipCidrToIpam</a></code> | <code>string</code> | [Write] ec2:ImportByoipCidrToIpam. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ImportClientVpnClientCertificateRevocationList">ImportClientVpnClientCertificateRevocationList</a></code> | <code>string</code> | [Write] ec2:ImportClientVpnClientCertificateRevocationList. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ImportImage">ImportImage</a></code> | <code>string</code> | [Write] ec2:ImportImage. |
@@ -17467,6 +17472,7 @@ new ec2.EC2Actions()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGateway">ModifyTransitGateway</a></code> | <code>string</code> | [Write] ec2:ModifyTransitGateway. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGatewayAttachmentNatConfiguration">ModifyTransitGatewayAttachmentNatConfiguration</a></code> | <code>string</code> | [Write] ec2:ModifyTransitGatewayAttachmentNatConfiguration. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGatewayMeteringPolicy">ModifyTransitGatewayMeteringPolicy</a></code> | <code>string</code> | [Write] ec2:ModifyTransitGatewayMeteringPolicy. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGatewayNetworkFunctionAttachment">ModifyTransitGatewayNetworkFunctionAttachment</a></code> | <code>string</code> | [Write] ec2:ModifyTransitGatewayNetworkFunctionAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGatewayPolicyTableEntry">ModifyTransitGatewayPolicyTableEntry</a></code> | <code>string</code> | [Write] ec2:ModifyTransitGatewayPolicyTableEntry. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGatewayPrefixListReference">ModifyTransitGatewayPrefixListReference</a></code> | <code>string</code> | [Write] ec2:ModifyTransitGatewayPrefixListReference. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGatewayVpcAttachment">ModifyTransitGatewayVpcAttachment</a></code> | <code>string</code> | [Write] ec2:ModifyTransitGatewayVpcAttachment. |
@@ -17519,6 +17525,7 @@ new ec2.EC2Actions()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.RejectTransitGatewayClientVpnAttachment">RejectTransitGatewayClientVpnAttachment</a></code> | <code>string</code> | [Write] ec2:RejectTransitGatewayClientVpnAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.RejectTransitGatewayMulticastDomainAssociations">RejectTransitGatewayMulticastDomainAssociations</a></code> | <code>string</code> | [Write] ec2:RejectTransitGatewayMulticastDomainAssociations. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.RejectTransitGatewayPeeringAttachment">RejectTransitGatewayPeeringAttachment</a></code> | <code>string</code> | [Write] ec2:RejectTransitGatewayPeeringAttachment. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.RejectTransitGatewaySseConnectAttachment">RejectTransitGatewaySseConnectAttachment</a></code> | <code>string</code> | [Write] ec2:RejectTransitGatewaySseConnectAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.RejectTransitGatewayVpcAttachment">RejectTransitGatewayVpcAttachment</a></code> | <code>string</code> | [Write] ec2:RejectTransitGatewayVpcAttachment. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.RejectVpcEndpointConnections">RejectVpcEndpointConnections</a></code> | <code>string</code> | [Write] ec2:RejectVpcEndpointConnections. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Actions.property.RejectVpcPeeringConnection">RejectVpcPeeringConnection</a></code> | <code>string</code> | [Write] ec2:RejectVpcPeeringConnection. |
@@ -17653,6 +17660,18 @@ public readonly AcceptTransitGatewayPeeringAttachment: string;
 - *Type:* string
 
 [Write] ec2:AcceptTransitGatewayPeeringAttachment.
+
+---
+
+##### `AcceptTransitGatewaySseConnectAttachment`<sup>Required</sup> <a name="AcceptTransitGatewaySseConnectAttachment" id="@cdk_utils/iam.ec2.EC2Actions.property.AcceptTransitGatewaySseConnectAttachment"></a>
+
+```typescript
+public readonly AcceptTransitGatewaySseConnectAttachment: string;
+```
+
+- *Type:* string
+
+[Write] ec2:AcceptTransitGatewaySseConnectAttachment.
 
 ---
 
@@ -20512,6 +20531,18 @@ public readonly CreateTransitGatewayMulticastDomain: string;
 
 ---
 
+##### `CreateTransitGatewayNetworkFunctionAttachment`<sup>Required</sup> <a name="CreateTransitGatewayNetworkFunctionAttachment" id="@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayNetworkFunctionAttachment"></a>
+
+```typescript
+public readonly CreateTransitGatewayNetworkFunctionAttachment: string;
+```
+
+- *Type:* string
+
+[Write] ec2:CreateTransitGatewayNetworkFunctionAttachment.
+
+---
+
 ##### `CreateTransitGatewayPeeringAttachment`<sup>Required</sup> <a name="CreateTransitGatewayPeeringAttachment" id="@cdk_utils/iam.ec2.EC2Actions.property.CreateTransitGatewayPeeringAttachment"></a>
 
 ```typescript
@@ -21733,6 +21764,18 @@ public readonly DeleteTransitGatewayMulticastDomain: string;
 - *Type:* string
 
 [Write] ec2:DeleteTransitGatewayMulticastDomain.
+
+---
+
+##### `DeleteTransitGatewayNetworkFunctionAttachment`<sup>Required</sup> <a name="DeleteTransitGatewayNetworkFunctionAttachment" id="@cdk_utils/iam.ec2.EC2Actions.property.DeleteTransitGatewayNetworkFunctionAttachment"></a>
+
+```typescript
+public readonly DeleteTransitGatewayNetworkFunctionAttachment: string;
+```
+
+- *Type:* string
+
+[Write] ec2:DeleteTransitGatewayNetworkFunctionAttachment.
 
 ---
 
@@ -24040,6 +24083,18 @@ public readonly DescribeTransitGatewayMulticastDomains: string;
 
 ---
 
+##### `DescribeTransitGatewayNetworkFunctionAttachments`<sup>Required</sup> <a name="DescribeTransitGatewayNetworkFunctionAttachments" id="@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayNetworkFunctionAttachments"></a>
+
+```typescript
+public readonly DescribeTransitGatewayNetworkFunctionAttachments: string;
+```
+
+- *Type:* string
+
+[List] ec2:DescribeTransitGatewayNetworkFunctionAttachments.
+
+---
+
 ##### `DescribeTransitGatewayPeeringAttachments`<sup>Required</sup> <a name="DescribeTransitGatewayPeeringAttachments" id="@cdk_utils/iam.ec2.EC2Actions.property.DescribeTransitGatewayPeeringAttachments"></a>
 
 ```typescript
@@ -25432,6 +25487,18 @@ public readonly ExportVerifiedAccessInstanceClientConfiguration: string;
 
 ---
 
+##### `FailoverVolumes`<sup>Required</sup> <a name="FailoverVolumes" id="@cdk_utils/iam.ec2.EC2Actions.property.FailoverVolumes"></a>
+
+```typescript
+public readonly FailoverVolumes: string;
+```
+
+- *Type:* string
+
+[Write] ec2:FailoverVolumes.
+
+---
+
 ##### `ImportByoipCidrToIpam`<sup>Required</sup> <a name="ImportByoipCidrToIpam" id="@cdk_utils/iam.ec2.EC2Actions.property.ImportByoipCidrToIpam"></a>
 
 ```typescript
@@ -26296,6 +26363,18 @@ public readonly ModifyTransitGatewayMeteringPolicy: string;
 
 ---
 
+##### `ModifyTransitGatewayNetworkFunctionAttachment`<sup>Required</sup> <a name="ModifyTransitGatewayNetworkFunctionAttachment" id="@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGatewayNetworkFunctionAttachment"></a>
+
+```typescript
+public readonly ModifyTransitGatewayNetworkFunctionAttachment: string;
+```
+
+- *Type:* string
+
+[Write] ec2:ModifyTransitGatewayNetworkFunctionAttachment.
+
+---
+
 ##### `ModifyTransitGatewayPolicyTableEntry`<sup>Required</sup> <a name="ModifyTransitGatewayPolicyTableEntry" id="@cdk_utils/iam.ec2.EC2Actions.property.ModifyTransitGatewayPolicyTableEntry"></a>
 
 ```typescript
@@ -26917,6 +26996,18 @@ public readonly RejectTransitGatewayPeeringAttachment: string;
 - *Type:* string
 
 [Write] ec2:RejectTransitGatewayPeeringAttachment.
+
+---
+
+##### `RejectTransitGatewaySseConnectAttachment`<sup>Required</sup> <a name="RejectTransitGatewaySseConnectAttachment" id="@cdk_utils/iam.ec2.EC2Actions.property.RejectTransitGatewaySseConnectAttachment"></a>
+
+```typescript
+public readonly RejectTransitGatewaySseConnectAttachment: string;
+```
+
+- *Type:* string
+
+[Write] ec2:RejectTransitGatewaySseConnectAttachment.
 
 ---
 
@@ -30217,6 +30308,7 @@ Generates a condition block for `ec2:VpcPeeringConnectionID`.
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.AcceptTransitGatewayClientVpnAttachmentConditionKeys">AcceptTransitGatewayClientVpnAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AcceptTransitGatewayClientVpnAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.AcceptTransitGatewayMulticastDomainAssociationsConditionKeys">AcceptTransitGatewayMulticastDomainAssociationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AcceptTransitGatewayMulticastDomainAssociations action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.AcceptTransitGatewayPeeringAttachmentConditionKeys">AcceptTransitGatewayPeeringAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AcceptTransitGatewayPeeringAttachment action. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.AcceptTransitGatewaySseConnectAttachmentConditionKeys">AcceptTransitGatewaySseConnectAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AcceptTransitGatewaySseConnectAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.AcceptTransitGatewayVpcAttachmentConditionKeys">AcceptTransitGatewayVpcAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AcceptTransitGatewayVpcAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.AcceptVpcEndpointConnectionsConditionKeys">AcceptVpcEndpointConnectionsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AcceptVpcEndpointConnections action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.AcceptVpcPeeringConnectionConditionKeys">AcceptVpcPeeringConnectionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AcceptVpcPeeringConnection action. |
@@ -30473,6 +30565,7 @@ Generates a condition block for `ec2:VpcPeeringConnectionID`.
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayMeteringPolicyConditionKeys">CreateTransitGatewayMeteringPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayMeteringPolicy action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayMeteringPolicyEntryConditionKeys">CreateTransitGatewayMeteringPolicyEntryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayMeteringPolicyEntry action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayMulticastDomainConditionKeys">CreateTransitGatewayMulticastDomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayMulticastDomain action. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayNetworkFunctionAttachmentConditionKeys">CreateTransitGatewayNetworkFunctionAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayNetworkFunctionAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayPeeringAttachmentConditionKeys">CreateTransitGatewayPeeringAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayPeeringAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayPolicyTableConditionKeys">CreateTransitGatewayPolicyTableConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayPolicyTable action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayPolicyTableEntryConditionKeys">CreateTransitGatewayPolicyTableEntryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTransitGatewayPolicyTableEntry action. |
@@ -30575,6 +30668,7 @@ Generates a condition block for `ec2:VpcPeeringConnectionID`.
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DeleteTransitGatewayMeteringPolicyConditionKeys">DeleteTransitGatewayMeteringPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTransitGatewayMeteringPolicy action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DeleteTransitGatewayMeteringPolicyEntryConditionKeys">DeleteTransitGatewayMeteringPolicyEntryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTransitGatewayMeteringPolicyEntry action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DeleteTransitGatewayMulticastDomainConditionKeys">DeleteTransitGatewayMulticastDomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTransitGatewayMulticastDomain action. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DeleteTransitGatewayNetworkFunctionAttachmentConditionKeys">DeleteTransitGatewayNetworkFunctionAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTransitGatewayNetworkFunctionAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DeleteTransitGatewayPeeringAttachmentConditionKeys">DeleteTransitGatewayPeeringAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTransitGatewayPeeringAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DeleteTransitGatewayPolicyTableConditionKeys">DeleteTransitGatewayPolicyTableConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTransitGatewayPolicyTable action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DeleteTransitGatewayPolicyTableEntryConditionKeys">DeleteTransitGatewayPolicyTableEntryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteTransitGatewayPolicyTableEntry action. |
@@ -30767,6 +30861,7 @@ Generates a condition block for `ec2:VpcPeeringConnectionID`.
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayConnectsConditionKeys">DescribeTransitGatewayConnectsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeTransitGatewayConnects action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayMeteringPoliciesConditionKeys">DescribeTransitGatewayMeteringPoliciesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeTransitGatewayMeteringPolicies action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayMulticastDomainsConditionKeys">DescribeTransitGatewayMulticastDomainsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeTransitGatewayMulticastDomains action. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayNetworkFunctionAttachmentsConditionKeys">DescribeTransitGatewayNetworkFunctionAttachmentsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeTransitGatewayNetworkFunctionAttachments action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayPeeringAttachmentsConditionKeys">DescribeTransitGatewayPeeringAttachmentsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeTransitGatewayPeeringAttachments action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayPolicyTablesConditionKeys">DescribeTransitGatewayPolicyTablesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeTransitGatewayPolicyTables action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayRouteTableAnnouncementsConditionKeys">DescribeTransitGatewayRouteTableAnnouncementsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeTransitGatewayRouteTableAnnouncements action. |
@@ -30894,6 +30989,7 @@ Generates a condition block for `ec2:VpcPeeringConnectionID`.
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ExportImageConditionKeys">ExportImageConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ExportImage action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ExportTransitGatewayRoutesConditionKeys">ExportTransitGatewayRoutesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ExportTransitGatewayRoutes action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ExportVerifiedAccessInstanceClientConfigurationConditionKeys">ExportVerifiedAccessInstanceClientConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ExportVerifiedAccessInstanceClientConfiguration action. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.FailoverVolumesConditionKeys">FailoverVolumesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the FailoverVolumes action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.FIS_ACTION_ID">FIS_ACTION_ID</a></code> | <code>string</code> | Condition key: ec2:FisActionId (String). |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.FIS_TARGET_ARNS">FIS_TARGET_ARNS</a></code> | <code>string</code> | Condition key: ec2:FisTargetArns (ArrayOfARN). |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.FUTURE_CAPACITY_SPECIFICATION">FUTURE_CAPACITY_SPECIFICATION</a></code> | <code>string</code> | Condition key: ec2:FutureCapacitySpecification (ARN). |
@@ -31004,6 +31100,7 @@ Generates a condition block for `ec2:VpcPeeringConnectionID`.
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayAttachmentNatConfigurationConditionKeys">ModifyTransitGatewayAttachmentNatConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyTransitGatewayAttachmentNatConfiguration action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayConditionKeys">ModifyTransitGatewayConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyTransitGateway action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayMeteringPolicyConditionKeys">ModifyTransitGatewayMeteringPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyTransitGatewayMeteringPolicy action. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayNetworkFunctionAttachmentConditionKeys">ModifyTransitGatewayNetworkFunctionAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyTransitGatewayNetworkFunctionAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayPolicyTableEntryConditionKeys">ModifyTransitGatewayPolicyTableEntryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyTransitGatewayPolicyTableEntry action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayPrefixListReferenceConditionKeys">ModifyTransitGatewayPrefixListReferenceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyTransitGatewayPrefixListReference action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayVpcAttachmentConditionKeys">ModifyTransitGatewayVpcAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ModifyTransitGatewayVpcAttachment action. |
@@ -31080,6 +31177,7 @@ Generates a condition block for `ec2:VpcPeeringConnectionID`.
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.RejectTransitGatewayClientVpnAttachmentConditionKeys">RejectTransitGatewayClientVpnAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectTransitGatewayClientVpnAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.RejectTransitGatewayMulticastDomainAssociationsConditionKeys">RejectTransitGatewayMulticastDomainAssociationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectTransitGatewayMulticastDomainAssociations action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.RejectTransitGatewayPeeringAttachmentConditionKeys">RejectTransitGatewayPeeringAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectTransitGatewayPeeringAttachment action. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.RejectTransitGatewaySseConnectAttachmentConditionKeys">RejectTransitGatewaySseConnectAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectTransitGatewaySseConnectAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.RejectTransitGatewayVpcAttachmentConditionKeys">RejectTransitGatewayVpcAttachmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectTransitGatewayVpcAttachment action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.RejectVpcEndpointConnectionsConditionKeys">RejectVpcEndpointConnectionsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectVpcEndpointConnections action. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Conditions.property.RejectVpcPeeringConnectionConditionKeys">RejectVpcPeeringConnectionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectVpcPeeringConnection action. |
@@ -31277,6 +31375,18 @@ public readonly AcceptTransitGatewayPeeringAttachmentConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the AcceptTransitGatewayPeeringAttachment action.
+
+---
+
+##### `AcceptTransitGatewaySseConnectAttachmentConditionKeys`<sup>Required</sup> <a name="AcceptTransitGatewaySseConnectAttachmentConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.AcceptTransitGatewaySseConnectAttachmentConditionKeys"></a>
+
+```typescript
+public readonly AcceptTransitGatewaySseConnectAttachmentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the AcceptTransitGatewaySseConnectAttachment action.
 
 ---
 
@@ -34352,6 +34462,18 @@ Condition keys applicable to the CreateTransitGatewayMulticastDomain action.
 
 ---
 
+##### `CreateTransitGatewayNetworkFunctionAttachmentConditionKeys`<sup>Required</sup> <a name="CreateTransitGatewayNetworkFunctionAttachmentConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayNetworkFunctionAttachmentConditionKeys"></a>
+
+```typescript
+public readonly CreateTransitGatewayNetworkFunctionAttachmentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateTransitGatewayNetworkFunctionAttachment action.
+
+---
+
 ##### `CreateTransitGatewayPeeringAttachmentConditionKeys`<sup>Required</sup> <a name="CreateTransitGatewayPeeringAttachmentConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.CreateTransitGatewayPeeringAttachmentConditionKeys"></a>
 
 ```typescript
@@ -35573,6 +35695,18 @@ public readonly DeleteTransitGatewayMulticastDomainConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the DeleteTransitGatewayMulticastDomain action.
+
+---
+
+##### `DeleteTransitGatewayNetworkFunctionAttachmentConditionKeys`<sup>Required</sup> <a name="DeleteTransitGatewayNetworkFunctionAttachmentConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.DeleteTransitGatewayNetworkFunctionAttachmentConditionKeys"></a>
+
+```typescript
+public readonly DeleteTransitGatewayNetworkFunctionAttachmentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteTransitGatewayNetworkFunctionAttachment action.
 
 ---
 
@@ -37880,6 +38014,18 @@ Condition keys applicable to the DescribeTransitGatewayMulticastDomains action.
 
 ---
 
+##### `DescribeTransitGatewayNetworkFunctionAttachmentsConditionKeys`<sup>Required</sup> <a name="DescribeTransitGatewayNetworkFunctionAttachmentsConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayNetworkFunctionAttachmentsConditionKeys"></a>
+
+```typescript
+public readonly DescribeTransitGatewayNetworkFunctionAttachmentsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DescribeTransitGatewayNetworkFunctionAttachments action.
+
+---
+
 ##### `DescribeTransitGatewayPeeringAttachmentsConditionKeys`<sup>Required</sup> <a name="DescribeTransitGatewayPeeringAttachmentsConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.DescribeTransitGatewayPeeringAttachmentsConditionKeys"></a>
 
 ```typescript
@@ -39404,6 +39550,18 @@ Condition keys applicable to the ExportVerifiedAccessInstanceClientConfiguration
 
 ---
 
+##### `FailoverVolumesConditionKeys`<sup>Required</sup> <a name="FailoverVolumesConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.FailoverVolumesConditionKeys"></a>
+
+```typescript
+public readonly FailoverVolumesConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the FailoverVolumes action.
+
+---
+
 ##### `FIS_ACTION_ID`<sup>Required</sup> <a name="FIS_ACTION_ID" id="@cdk_utils/iam.ec2.EC2Conditions.property.FIS_ACTION_ID"></a>
 
 ```typescript
@@ -40724,6 +40882,18 @@ Condition keys applicable to the ModifyTransitGatewayMeteringPolicy action.
 
 ---
 
+##### `ModifyTransitGatewayNetworkFunctionAttachmentConditionKeys`<sup>Required</sup> <a name="ModifyTransitGatewayNetworkFunctionAttachmentConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayNetworkFunctionAttachmentConditionKeys"></a>
+
+```typescript
+public readonly ModifyTransitGatewayNetworkFunctionAttachmentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ModifyTransitGatewayNetworkFunctionAttachment action.
+
+---
+
 ##### `ModifyTransitGatewayPolicyTableEntryConditionKeys`<sup>Required</sup> <a name="ModifyTransitGatewayPolicyTableEntryConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.ModifyTransitGatewayPolicyTableEntryConditionKeys"></a>
 
 ```typescript
@@ -41633,6 +41803,18 @@ public readonly RejectTransitGatewayPeeringAttachmentConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the RejectTransitGatewayPeeringAttachment action.
+
+---
+
+##### `RejectTransitGatewaySseConnectAttachmentConditionKeys`<sup>Required</sup> <a name="RejectTransitGatewaySseConnectAttachmentConditionKeys" id="@cdk_utils/iam.ec2.EC2Conditions.property.RejectTransitGatewaySseConnectAttachmentConditionKeys"></a>
+
+```typescript
+public readonly RejectTransitGatewaySseConnectAttachmentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the RejectTransitGatewaySseConnectAttachment action.
 
 ---
 

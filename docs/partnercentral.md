@@ -11773,15 +11773,20 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.AssignOpportunity">AssignOpportunity</a></code> | <code>string[]</code> | IAM actions required for the AssignOpportunity API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.AssociateAwsTrainingCertificationEmailDomain">AssociateAwsTrainingCertificationEmailDomain</a></code> | <code>string[]</code> | IAM actions required for the AssociateAwsTrainingCertificationEmailDomain API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.AssociateBenefitApplicationResource">AssociateBenefitApplicationResource</a></code> | <code>string[]</code> | IAM actions required for the AssociateBenefitApplicationResource API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.AssociateBusinessPlan">AssociateBusinessPlan</a></code> | <code>string[]</code> | IAM actions required for the AssociateBusinessPlan API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.AssociateOpportunity">AssociateOpportunity</a></code> | <code>string[]</code> | IAM actions required for the AssociateOpportunity API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.BatchCreateCampaignAsset">BatchCreateCampaignAsset</a></code> | <code>string[]</code> | IAM actions required for the BatchCreateCampaignAsset API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelBenefitApplication">CancelBenefitApplication</a></code> | <code>string[]</code> | IAM actions required for the CancelBenefitApplication API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelBusinessPlan">CancelBusinessPlan</a></code> | <code>string[]</code> | IAM actions required for the CancelBusinessPlan API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelBusinessPlanSubmissionTask">CancelBusinessPlanSubmissionTask</a></code> | <code>string[]</code> | IAM actions required for the CancelBusinessPlanSubmissionTask API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelChannelContract">CancelChannelContract</a></code> | <code>string[]</code> | IAM actions required for the CancelChannelContract API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelChannelHandshake">CancelChannelHandshake</a></code> | <code>string[]</code> | IAM actions required for the CancelChannelHandshake API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelConnection">CancelConnection</a></code> | <code>string[]</code> | IAM actions required for the CancelConnection API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelConnectionInvitation">CancelConnectionInvitation</a></code> | <code>string[]</code> | IAM actions required for the CancelConnectionInvitation API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelProfileUpdateTask">CancelProfileUpdateTask</a></code> | <code>string[]</code> | IAM actions required for the CancelProfileUpdateTask API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateBenefitApplication">CreateBenefitApplication</a></code> | <code>string[]</code> | IAM actions required for the CreateBenefitApplication API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateBusinessPlan">CreateBusinessPlan</a></code> | <code>string[]</code> | IAM actions required for the CreateBusinessPlan API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateBusinessPlanItem">CreateBusinessPlanItem</a></code> | <code>string[]</code> | IAM actions required for the CreateBusinessPlanItem API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateCampaign">CreateCampaign</a></code> | <code>string[]</code> | IAM actions required for the CreateCampaign API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateChannelContract">CreateChannelContract</a></code> | <code>string[]</code> | IAM actions required for the CreateChannelContract API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateChannelHandshake">CreateChannelHandshake</a></code> | <code>string[]</code> | IAM actions required for the CreateChannelHandshake API call. |
@@ -11802,6 +11807,8 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateRevenueAttribution">CreateRevenueAttribution</a></code> | <code>string[]</code> | IAM actions required for the CreateRevenueAttribution API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateSocialConnectionAuthorizationUrl">CreateSocialConnectionAuthorizationUrl</a></code> | <code>string[]</code> | IAM actions required for the CreateSocialConnectionAuthorizationUrl API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeactivateCampaignAsset">DeactivateCampaignAsset</a></code> | <code>string[]</code> | IAM actions required for the DeactivateCampaignAsset API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteBusinessPlanAttachment">DeleteBusinessPlanAttachment</a></code> | <code>string[]</code> | IAM actions required for the DeleteBusinessPlanAttachment API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteBusinessPlanItem">DeleteBusinessPlanItem</a></code> | <code>string[]</code> | IAM actions required for the DeleteBusinessPlanItem API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteCampaign">DeleteCampaign</a></code> | <code>string[]</code> | IAM actions required for the DeleteCampaign API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteCampaignAsset">DeleteCampaignAsset</a></code> | <code>string[]</code> | IAM actions required for the DeleteCampaignAsset API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteCustomerAccount">DeleteCustomerAccount</a></code> | <code>string[]</code> | IAM actions required for the DeleteCustomerAccount API call. |
@@ -11812,10 +11819,18 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteSocialConnection">DeleteSocialConnection</a></code> | <code>string[]</code> | IAM actions required for the DeleteSocialConnection API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DisassociateAwsTrainingCertificationEmailDomain">DisassociateAwsTrainingCertificationEmailDomain</a></code> | <code>string[]</code> | IAM actions required for the DisassociateAwsTrainingCertificationEmailDomain API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DisassociateBenefitApplicationResource">DisassociateBenefitApplicationResource</a></code> | <code>string[]</code> | IAM actions required for the DisassociateBenefitApplicationResource API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DisassociateBusinessPlan">DisassociateBusinessPlan</a></code> | <code>string[]</code> | IAM actions required for the DisassociateBusinessPlan API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DisassociateOpportunity">DisassociateOpportunity</a></code> | <code>string[]</code> | IAM actions required for the DisassociateOpportunity API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBenefitAllocations">ListBenefitAllocations</a></code> | <code>string[]</code> | IAM actions required for the ListBenefitAllocations API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBenefitApplications">ListBenefitApplications</a></code> | <code>string[]</code> | IAM actions required for the ListBenefitApplications API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBenefits">ListBenefits</a></code> | <code>string[]</code> | IAM actions required for the ListBenefits API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanAssociations">ListBusinessPlanAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListBusinessPlanAssociations API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanAttachmentImportTasks">ListBusinessPlanAttachmentImportTasks</a></code> | <code>string[]</code> | IAM actions required for the ListBusinessPlanAttachmentImportTasks API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanAttachments">ListBusinessPlanAttachments</a></code> | <code>string[]</code> | IAM actions required for the ListBusinessPlanAttachments API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanHistory">ListBusinessPlanHistory</a></code> | <code>string[]</code> | IAM actions required for the ListBusinessPlanHistory API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanItems">ListBusinessPlanItems</a></code> | <code>string[]</code> | IAM actions required for the ListBusinessPlanItems API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlans">ListBusinessPlans</a></code> | <code>string[]</code> | IAM actions required for the ListBusinessPlans API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanSubmissionTasks">ListBusinessPlanSubmissionTasks</a></code> | <code>string[]</code> | IAM actions required for the ListBusinessPlanSubmissionTasks API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListCampaignAssets">ListCampaignAssets</a></code> | <code>string[]</code> | IAM actions required for the ListCampaignAssets API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListCampaigns">ListCampaigns</a></code> | <code>string[]</code> | IAM actions required for the ListCampaigns API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListChannelContracts">ListChannelContracts</a></code> | <code>string[]</code> | IAM actions required for the ListChannelContracts API call. |
@@ -11854,6 +11869,13 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBenefit">opGetBenefit</a></code> | <code>string[]</code> | IAM actions required for the GetBenefit API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBenefitAllocation">opGetBenefitAllocation</a></code> | <code>string[]</code> | IAM actions required for the GetBenefitAllocation API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBenefitApplication">opGetBenefitApplication</a></code> | <code>string[]</code> | IAM actions required for the GetBenefitApplication API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlan">opGetBusinessPlan</a></code> | <code>string[]</code> | IAM actions required for the GetBusinessPlan API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanAttachment">opGetBusinessPlanAttachment</a></code> | <code>string[]</code> | IAM actions required for the GetBusinessPlanAttachment API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanAttachmentImportTask">opGetBusinessPlanAttachmentImportTask</a></code> | <code>string[]</code> | IAM actions required for the GetBusinessPlanAttachmentImportTask API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanItem">opGetBusinessPlanItem</a></code> | <code>string[]</code> | IAM actions required for the GetBusinessPlanItem API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanItemSchema">opGetBusinessPlanItemSchema</a></code> | <code>string[]</code> | IAM actions required for the GetBusinessPlanItemSchema API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanSettings">opGetBusinessPlanSettings</a></code> | <code>string[]</code> | IAM actions required for the GetBusinessPlanSettings API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanSubmissionTask">opGetBusinessPlanSubmissionTask</a></code> | <code>string[]</code> | IAM actions required for the GetBusinessPlanSubmissionTask API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetCampaign">opGetCampaign</a></code> | <code>string[]</code> | IAM actions required for the GetCampaign API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetCampaignAsset">opGetCampaignAsset</a></code> | <code>string[]</code> | IAM actions required for the GetCampaignAsset API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetCampaignAssetActivationTask">opGetCampaignAssetActivationTask</a></code> | <code>string[]</code> | IAM actions required for the GetCampaignAssetActivationTask API call. |
@@ -11890,6 +11912,7 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetSellingSystemSettings">opGetSellingSystemSettings</a></code> | <code>string[]</code> | IAM actions required for the GetSellingSystemSettings API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetVerification">opGetVerification</a></code> | <code>string[]</code> | IAM actions required for the GetVerification API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.PutAllianceLeadContact">PutAllianceLeadContact</a></code> | <code>string[]</code> | IAM actions required for the PutAllianceLeadContact API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.PutBusinessPlanSettings">PutBusinessPlanSettings</a></code> | <code>string[]</code> | IAM actions required for the PutBusinessPlanSettings API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.PutProfileVisibility">PutProfileVisibility</a></code> | <code>string[]</code> | IAM actions required for the PutProfileVisibility API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.PutSellingSystemSettings">PutSellingSystemSettings</a></code> | <code>string[]</code> | IAM actions required for the PutSellingSystemSettings API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.RecallBenefitApplication">RecallBenefitApplication</a></code> | <code>string[]</code> | IAM actions required for the RecallBenefitApplication API call. |
@@ -11901,6 +11924,8 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.SearchEngagements">SearchEngagements</a></code> | <code>string[]</code> | IAM actions required for the SearchEngagements API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.SearchOpportunities">SearchOpportunities</a></code> | <code>string[]</code> | IAM actions required for the SearchOpportunities API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.SendEmailVerificationCode">SendEmailVerificationCode</a></code> | <code>string[]</code> | IAM actions required for the SendEmailVerificationCode API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.StartBusinessPlanAttachmentImportTask">StartBusinessPlanAttachmentImportTask</a></code> | <code>string[]</code> | IAM actions required for the StartBusinessPlanAttachmentImportTask API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.StartBusinessPlanSubmissionTask">StartBusinessPlanSubmissionTask</a></code> | <code>string[]</code> | IAM actions required for the StartBusinessPlanSubmissionTask API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.StartCampaignAssetActivationTask">StartCampaignAssetActivationTask</a></code> | <code>string[]</code> | IAM actions required for the StartCampaignAssetActivationTask API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.StartCampaignAssetExportTask">StartCampaignAssetExportTask</a></code> | <code>string[]</code> | IAM actions required for the StartCampaignAssetExportTask API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.StartCustomerAccountBulkJob">StartCustomerAccountBulkJob</a></code> | <code>string[]</code> | IAM actions required for the StartCustomerAccountBulkJob API call. |
@@ -11921,6 +11946,8 @@ new partnercentral.PartnercentralOperations()
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UpdateBenefitApplication">UpdateBenefitApplication</a></code> | <code>string[]</code> | IAM actions required for the UpdateBenefitApplication API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UpdateBusinessPlan">UpdateBusinessPlan</a></code> | <code>string[]</code> | IAM actions required for the UpdateBusinessPlan API call. |
+| <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UpdateBusinessPlanItem">UpdateBusinessPlanItem</a></code> | <code>string[]</code> | IAM actions required for the UpdateBusinessPlanItem API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UpdateCampaign">UpdateCampaign</a></code> | <code>string[]</code> | IAM actions required for the UpdateCampaign API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UpdateCampaignAsset">UpdateCampaignAsset</a></code> | <code>string[]</code> | IAM actions required for the UpdateCampaignAsset API call. |
 | <code><a href="#@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UpdateConnectionPreferences">UpdateConnectionPreferences</a></code> | <code>string[]</code> | IAM actions required for the UpdateConnectionPreferences API call. |
@@ -12019,6 +12046,18 @@ IAM actions required for the AssociateBenefitApplicationResource API call.
 
 ---
 
+##### `AssociateBusinessPlan`<sup>Required</sup> <a name="AssociateBusinessPlan" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.AssociateBusinessPlan"></a>
+
+```typescript
+public readonly AssociateBusinessPlan: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateBusinessPlan API call.
+
+---
+
 ##### `AssociateOpportunity`<sup>Required</sup> <a name="AssociateOpportunity" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.AssociateOpportunity"></a>
 
 ```typescript
@@ -12052,6 +12091,30 @@ public readonly CancelBenefitApplication: string[];
 - *Type:* string[]
 
 IAM actions required for the CancelBenefitApplication API call.
+
+---
+
+##### `CancelBusinessPlan`<sup>Required</sup> <a name="CancelBusinessPlan" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelBusinessPlan"></a>
+
+```typescript
+public readonly CancelBusinessPlan: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CancelBusinessPlan API call.
+
+---
+
+##### `CancelBusinessPlanSubmissionTask`<sup>Required</sup> <a name="CancelBusinessPlanSubmissionTask" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CancelBusinessPlanSubmissionTask"></a>
+
+```typescript
+public readonly CancelBusinessPlanSubmissionTask: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CancelBusinessPlanSubmissionTask API call.
 
 ---
 
@@ -12124,6 +12187,30 @@ public readonly CreateBenefitApplication: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateBenefitApplication API call.
+
+---
+
+##### `CreateBusinessPlan`<sup>Required</sup> <a name="CreateBusinessPlan" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateBusinessPlan"></a>
+
+```typescript
+public readonly CreateBusinessPlan: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateBusinessPlan API call.
+
+---
+
+##### `CreateBusinessPlanItem`<sup>Required</sup> <a name="CreateBusinessPlanItem" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.CreateBusinessPlanItem"></a>
+
+```typescript
+public readonly CreateBusinessPlanItem: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateBusinessPlanItem API call.
 
 ---
 
@@ -12367,6 +12454,30 @@ IAM actions required for the DeactivateCampaignAsset API call.
 
 ---
 
+##### `DeleteBusinessPlanAttachment`<sup>Required</sup> <a name="DeleteBusinessPlanAttachment" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteBusinessPlanAttachment"></a>
+
+```typescript
+public readonly DeleteBusinessPlanAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteBusinessPlanAttachment API call.
+
+---
+
+##### `DeleteBusinessPlanItem`<sup>Required</sup> <a name="DeleteBusinessPlanItem" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteBusinessPlanItem"></a>
+
+```typescript
+public readonly DeleteBusinessPlanItem: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteBusinessPlanItem API call.
+
+---
+
 ##### `DeleteCampaign`<sup>Required</sup> <a name="DeleteCampaign" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DeleteCampaign"></a>
 
 ```typescript
@@ -12487,6 +12598,18 @@ IAM actions required for the DisassociateBenefitApplicationResource API call.
 
 ---
 
+##### `DisassociateBusinessPlan`<sup>Required</sup> <a name="DisassociateBusinessPlan" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DisassociateBusinessPlan"></a>
+
+```typescript
+public readonly DisassociateBusinessPlan: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateBusinessPlan API call.
+
+---
+
 ##### `DisassociateOpportunity`<sup>Required</sup> <a name="DisassociateOpportunity" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.DisassociateOpportunity"></a>
 
 ```typescript
@@ -12532,6 +12655,90 @@ public readonly ListBenefits: string[];
 - *Type:* string[]
 
 IAM actions required for the ListBenefits API call.
+
+---
+
+##### `ListBusinessPlanAssociations`<sup>Required</sup> <a name="ListBusinessPlanAssociations" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanAssociations"></a>
+
+```typescript
+public readonly ListBusinessPlanAssociations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListBusinessPlanAssociations API call.
+
+---
+
+##### `ListBusinessPlanAttachmentImportTasks`<sup>Required</sup> <a name="ListBusinessPlanAttachmentImportTasks" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanAttachmentImportTasks"></a>
+
+```typescript
+public readonly ListBusinessPlanAttachmentImportTasks: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListBusinessPlanAttachmentImportTasks API call.
+
+---
+
+##### `ListBusinessPlanAttachments`<sup>Required</sup> <a name="ListBusinessPlanAttachments" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanAttachments"></a>
+
+```typescript
+public readonly ListBusinessPlanAttachments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListBusinessPlanAttachments API call.
+
+---
+
+##### `ListBusinessPlanHistory`<sup>Required</sup> <a name="ListBusinessPlanHistory" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanHistory"></a>
+
+```typescript
+public readonly ListBusinessPlanHistory: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListBusinessPlanHistory API call.
+
+---
+
+##### `ListBusinessPlanItems`<sup>Required</sup> <a name="ListBusinessPlanItems" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanItems"></a>
+
+```typescript
+public readonly ListBusinessPlanItems: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListBusinessPlanItems API call.
+
+---
+
+##### `ListBusinessPlans`<sup>Required</sup> <a name="ListBusinessPlans" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlans"></a>
+
+```typescript
+public readonly ListBusinessPlans: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListBusinessPlans API call.
+
+---
+
+##### `ListBusinessPlanSubmissionTasks`<sup>Required</sup> <a name="ListBusinessPlanSubmissionTasks" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.ListBusinessPlanSubmissionTasks"></a>
+
+```typescript
+public readonly ListBusinessPlanSubmissionTasks: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListBusinessPlanSubmissionTasks API call.
 
 ---
 
@@ -12991,6 +13198,90 @@ IAM actions required for the GetBenefitApplication API call.
 
 ---
 
+##### `opGetBusinessPlan`<sup>Required</sup> <a name="opGetBusinessPlan" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlan"></a>
+
+```typescript
+public readonly opGetBusinessPlan: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetBusinessPlan API call.
+
+---
+
+##### `opGetBusinessPlanAttachment`<sup>Required</sup> <a name="opGetBusinessPlanAttachment" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanAttachment"></a>
+
+```typescript
+public readonly opGetBusinessPlanAttachment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetBusinessPlanAttachment API call.
+
+---
+
+##### `opGetBusinessPlanAttachmentImportTask`<sup>Required</sup> <a name="opGetBusinessPlanAttachmentImportTask" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanAttachmentImportTask"></a>
+
+```typescript
+public readonly opGetBusinessPlanAttachmentImportTask: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetBusinessPlanAttachmentImportTask API call.
+
+---
+
+##### `opGetBusinessPlanItem`<sup>Required</sup> <a name="opGetBusinessPlanItem" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanItem"></a>
+
+```typescript
+public readonly opGetBusinessPlanItem: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetBusinessPlanItem API call.
+
+---
+
+##### `opGetBusinessPlanItemSchema`<sup>Required</sup> <a name="opGetBusinessPlanItemSchema" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanItemSchema"></a>
+
+```typescript
+public readonly opGetBusinessPlanItemSchema: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetBusinessPlanItemSchema API call.
+
+---
+
+##### `opGetBusinessPlanSettings`<sup>Required</sup> <a name="opGetBusinessPlanSettings" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanSettings"></a>
+
+```typescript
+public readonly opGetBusinessPlanSettings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetBusinessPlanSettings API call.
+
+---
+
+##### `opGetBusinessPlanSubmissionTask`<sup>Required</sup> <a name="opGetBusinessPlanSubmissionTask" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetBusinessPlanSubmissionTask"></a>
+
+```typescript
+public readonly opGetBusinessPlanSubmissionTask: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetBusinessPlanSubmissionTask API call.
+
+---
+
 ##### `opGetCampaign`<sup>Required</sup> <a name="opGetCampaign" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.opGetCampaign"></a>
 
 ```typescript
@@ -13423,6 +13714,18 @@ IAM actions required for the PutAllianceLeadContact API call.
 
 ---
 
+##### `PutBusinessPlanSettings`<sup>Required</sup> <a name="PutBusinessPlanSettings" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.PutBusinessPlanSettings"></a>
+
+```typescript
+public readonly PutBusinessPlanSettings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutBusinessPlanSettings API call.
+
+---
+
 ##### `PutProfileVisibility`<sup>Required</sup> <a name="PutProfileVisibility" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.PutProfileVisibility"></a>
 
 ```typescript
@@ -13552,6 +13855,30 @@ public readonly SendEmailVerificationCode: string[];
 - *Type:* string[]
 
 IAM actions required for the SendEmailVerificationCode API call.
+
+---
+
+##### `StartBusinessPlanAttachmentImportTask`<sup>Required</sup> <a name="StartBusinessPlanAttachmentImportTask" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.StartBusinessPlanAttachmentImportTask"></a>
+
+```typescript
+public readonly StartBusinessPlanAttachmentImportTask: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartBusinessPlanAttachmentImportTask API call.
+
+---
+
+##### `StartBusinessPlanSubmissionTask`<sup>Required</sup> <a name="StartBusinessPlanSubmissionTask" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.StartBusinessPlanSubmissionTask"></a>
+
+```typescript
+public readonly StartBusinessPlanSubmissionTask: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartBusinessPlanSubmissionTask API call.
 
 ---
 
@@ -13792,6 +14119,30 @@ public readonly UpdateBenefitApplication: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateBenefitApplication API call.
+
+---
+
+##### `UpdateBusinessPlan`<sup>Required</sup> <a name="UpdateBusinessPlan" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UpdateBusinessPlan"></a>
+
+```typescript
+public readonly UpdateBusinessPlan: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateBusinessPlan API call.
+
+---
+
+##### `UpdateBusinessPlanItem`<sup>Required</sup> <a name="UpdateBusinessPlanItem" id="@cdk_utils/iam.partnercentral.PartnercentralOperations.property.UpdateBusinessPlanItem"></a>
+
+```typescript
+public readonly UpdateBusinessPlanItem: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateBusinessPlanItem API call.
 
 ---
 

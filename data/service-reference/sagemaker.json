@@ -20405,6 +20405,16 @@
       ]
     },
     {
+      "Name": "UpdateTrainingPlan",
+      "SDK": [
+        {
+          "Name": "sagemaker",
+          "Method": "update_training_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "UpdateTrial",
       "AuthorizedActions": [
         {

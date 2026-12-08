@@ -88,11 +88,6 @@
           "IsWrite": true
         }
       },
-      "Resources": [
-        {
-          "Name": "space"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -292,11 +287,6 @@
           "IsWrite": false
         }
       },
-      "Resources": [
-        {
-          "Name": "space"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false

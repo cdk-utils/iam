@@ -498,6 +498,8 @@ export class IAMActions {
 	static readonly UpdateAssumeRolePolicy = "iam:UpdateAssumeRolePolicy";
 	/** [Write] iam:UpdateCloudFrontPublicKey */
 	static readonly UpdateCloudFrontPublicKey = "iam:UpdateCloudFrontPublicKey";
+	/** [Write] iam:UpdateDelegationRequest */
+	static readonly UpdateDelegationRequest = "iam:UpdateDelegationRequest";
 	/** [Write] iam:UpdateGroup */
 	static readonly UpdateGroup = "iam:UpdateGroup";
 	/** [Write] iam:UpdateLoginProfile */
@@ -658,6 +660,7 @@ export class IAMActions {
 		IAMActions.UpdateAccountName,
 		IAMActions.UpdateAccountPasswordPolicy,
 		IAMActions.UpdateCloudFrontPublicKey,
+		IAMActions.UpdateDelegationRequest,
 		IAMActions.UpdateGroup,
 		IAMActions.UpdateLoginProfile,
 		IAMActions.UpdateOpenIDConnectProvider,
@@ -2411,7 +2414,9 @@ export class IAMOperations {
 		"iam:UpdateAssumeRolePolicy",
 	];
 	/** IAM actions required for the UpdateDelegationRequest API call. */
-	static readonly UpdateDelegationRequest: string[] = [];
+	static readonly UpdateDelegationRequest: string[] = [
+		"iam:UpdateDelegationRequest",
+	];
 	/** IAM actions required for the UpdateGroup API call. */
 	static readonly UpdateGroup: string[] = ["iam:UpdateGroup"];
 	/** IAM actions required for the UpdateLoginProfile API call. */
@@ -2469,6 +2474,14 @@ export class IAMOperations {
  * Condition key constants and builders for iam.
  */
 export class IAMConditions {
+	/** Condition keys applicable to the AcceptDelegationRequest action. */
+	static readonly AcceptDelegationRequestConditionKeys: string[] = [
+		"iam:DelegationRequestOwner",
+	];
+	/** Condition keys applicable to the AssociateDelegationRequest action. */
+	static readonly AssociateDelegationRequestConditionKeys: string[] = [
+		"iam:DelegationRequestOwner",
+	];
 	/** Condition keys applicable to the AssociateWorkloadIdentityTemplate action. */
 	static readonly AssociateWorkloadIdentityTemplateConditionKeys: string[] = [
 		"iam:WorkloadIdentityPathPattern",
@@ -2581,6 +2594,11 @@ export class IAMConditions {
 		"iam:WorkloadIdentityPathPrefix",
 		"iam:WorkloadIdentityResourceScope",
 	];
+	/** Condition keys applicable to the DeleteOpenIDConnectProvider action. */
+	static readonly DeleteOpenIDConnectProviderConditionKeys: string[] = [
+		"iam:ResourceIdentityCenterInstanceArn",
+		"iam:ResourceIdentityProviderIssuers",
+	];
 	/** Condition keys applicable to the DeleteRole action. */
 	static readonly DeleteRoleConditionKeys: string[] = [
 		"iam:PermissionsBoundary",
@@ -2592,6 +2610,11 @@ export class IAMConditions {
 	/** Condition keys applicable to the DeleteRolePolicy action. */
 	static readonly DeleteRolePolicyConditionKeys: string[] = [
 		"iam:PermissionsBoundary",
+	];
+	/** Condition keys applicable to the DeleteSAMLProvider action. */
+	static readonly DeleteSAMLProviderConditionKeys: string[] = [
+		"iam:ResourceIdentityCenterInstanceArn",
+		"iam:ResourceIdentityProviderIssuers",
 	];
 	/** Condition keys applicable to the DeleteServiceSpecificCredential action. */
 	static readonly DeleteServiceSpecificCredentialConditionKeys: string[] = [
@@ -2668,6 +2691,10 @@ export class IAMConditions {
 	/** Condition keys applicable to the GetAccountProperties action. */
 	static readonly actionGetAccountPropertiesConditionKeys: string[] = [
 		"iam:AccountPropertyNamespaces",
+	];
+	/** Condition keys applicable to the GetDelegationRequest action. */
+	static readonly actionGetDelegationRequestConditionKeys: string[] = [
+		"iam:DelegationRequestOwner",
 	];
 	/** Condition keys applicable to the GetRole action. */
 	static readonly actionGetRoleConditionKeys: string[] = [
@@ -2756,9 +2783,17 @@ export class IAMConditions {
 	/** Condition keys applicable to the PutWorkloadIdentityTemplateAttestationPolicy action. */
 	static readonly PutWorkloadIdentityTemplateAttestationPolicyConditionKeys: string[] =
 		["iam:WorkloadIdentityPathPrefix", "iam:WorkloadIdentityResourceScope"];
+	/** Condition keys applicable to the RejectDelegationRequest action. */
+	static readonly RejectDelegationRequestConditionKeys: string[] = [
+		"iam:DelegationRequestOwner",
+	];
 	/** Condition keys applicable to the ResetServiceSpecificCredential action. */
 	static readonly ResetServiceSpecificCredentialConditionKeys: string[] = [
 		"iam:ServiceSpecificCredentialServiceName",
+	];
+	/** Condition keys applicable to the SendDelegationToken action. */
+	static readonly SendDelegationTokenConditionKeys: string[] = [
+		"iam:DelegationRequestOwner",
 	];
 	/** Condition keys applicable to the TagInstanceProfile action. */
 	static readonly TagInstanceProfileConditionKeys: string[] = [
@@ -2850,6 +2885,10 @@ export class IAMConditions {
 	/** Condition keys applicable to the UpdateAssumeRolePolicy action. */
 	static readonly UpdateAssumeRolePolicyConditionKeys: string[] = [
 		"iam:PermissionsBoundary",
+	];
+	/** Condition keys applicable to the UpdateDelegationRequest action. */
+	static readonly UpdateDelegationRequestConditionKeys: string[] = [
+		"iam:DelegationRequestOwner",
 	];
 	/** Condition keys applicable to the UpdateLoginProfile action. */
 	static readonly UpdateLoginProfileConditionKeys: string[] = [
