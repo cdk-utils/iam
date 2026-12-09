@@ -1252,6 +1252,7 @@ new cases.CasesActions()
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.actionGetCaseEventConfiguration">actionGetCaseEventConfiguration</a></code> | <code>string</code> | [Read] cases:GetCaseEventConfiguration. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.actionGetDomain">actionGetDomain</a></code> | <code>string</code> | [Read] cases:GetDomain. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.actionGetLayout">actionGetLayout</a></code> | <code>string</code> | [Read] cases:GetLayout. |
+| <code><a href="#@cdk_utils/iam.cases.CasesActions.property.actionGetMergeCasesStatus">actionGetMergeCasesStatus</a></code> | <code>string</code> | [Read] cases:GetMergeCasesStatus. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.actionGetTemplate">actionGetTemplate</a></code> | <code>string</code> | [Read] cases:GetTemplate. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
@@ -1288,6 +1289,7 @@ new cases.CasesActions()
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.SearchCases">SearchCases</a></code> | <code>string</code> | [Read] cases:SearchCases. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.SearchRelatedItems">SearchRelatedItems</a></code> | <code>string</code> | [Read] cases:SearchRelatedItems. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
+| <code><a href="#@cdk_utils/iam.cases.CasesActions.property.StartMergeCases">StartMergeCases</a></code> | <code>string</code> | [Write] cases:StartMergeCases. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] cases:TagResource. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] cases:UntagResource. |
 | <code><a href="#@cdk_utils/iam.cases.CasesActions.property.UpdateCase">UpdateCase</a></code> | <code>string</code> | [Write] cases:UpdateCase. |
@@ -1356,6 +1358,18 @@ public readonly actionGetLayout: string;
 - *Type:* string
 
 [Read] cases:GetLayout.
+
+---
+
+##### `actionGetMergeCasesStatus`<sup>Required</sup> <a name="actionGetMergeCasesStatus" id="@cdk_utils/iam.cases.CasesActions.property.actionGetMergeCasesStatus"></a>
+
+```typescript
+public readonly actionGetMergeCasesStatus: string;
+```
+
+- *Type:* string
+
+[Read] cases:GetMergeCasesStatus.
 
 ---
 
@@ -1791,6 +1805,18 @@ The IAM service prefix.
 
 ---
 
+##### `StartMergeCases`<sup>Required</sup> <a name="StartMergeCases" id="@cdk_utils/iam.cases.CasesActions.property.StartMergeCases"></a>
+
+```typescript
+public readonly StartMergeCases: string;
+```
+
+- *Type:* string
+
+[Write] cases:StartMergeCases.
+
+---
+
 ##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.cases.CasesActions.property.TagResource"></a>
 
 ```typescript
@@ -1910,9 +1936,11 @@ new cases.CasesConditions()
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.createdBy">createdBy</a></code> | Generates a condition block for `cases:CreatedBy`. |
+| <code><a href="#@cdk_utils/iam.cases.CasesConditions.isBatchAction">isBatchAction</a></code> | Generates a condition block for `cases:IsBatchAction`. |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.relatedItemType">relatedItemType</a></code> | Generates a condition block for `cases:RelatedItemType`. |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.resourceTag">resourceTag</a></code> | Generates a condition block for `aws:ResourceTag/${TagKey}`. |
+| <code><a href="#@cdk_utils/iam.cases.CasesConditions.searchTag">searchTag</a></code> | Generates a condition block for `cases:SearchTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
 
 ---
@@ -1930,6 +1958,22 @@ Generates a condition block for `cases:CreatedBy`.
 ###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.cases.CasesConditions.createdBy.parameter.value"></a>
 
 - *Type:* string
+
+---
+
+##### `isBatchAction` <a name="isBatchAction" id="@cdk_utils/iam.cases.CasesConditions.isBatchAction"></a>
+
+```typescript
+import { cases } from '@cdk_utils/iam'
+
+cases.CasesConditions.isBatchAction(value: boolean)
+```
+
+Generates a condition block for `cases:IsBatchAction`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.cases.CasesConditions.isBatchAction.parameter.value"></a>
+
+- *Type:* boolean
 
 ---
 
@@ -1981,6 +2025,22 @@ Generates a condition block for `aws:ResourceTag/${TagKey}`.
 
 ---
 
+##### `searchTag` <a name="searchTag" id="@cdk_utils/iam.cases.CasesConditions.searchTag"></a>
+
+```typescript
+import { cases } from '@cdk_utils/iam'
+
+cases.CasesConditions.searchTag(value: string)
+```
+
+Generates a condition block for `cases:SearchTag/${TagKey}`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.cases.CasesConditions.searchTag.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 ##### `tagKeys` <a name="tagKeys" id="@cdk_utils/iam.cases.CasesConditions.tagKeys"></a>
 
 ```typescript
@@ -2008,7 +2068,11 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.CreateCaseConditionKeys">CreateCaseConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateCase action. |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.CREATED_BY">CREATED_BY</a></code> | <code>string</code> | Condition key: cases:CreatedBy (String). |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.CreateRelatedItemConditionKeys">CreateRelatedItemConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRelatedItem action. |
+| <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.IS_BATCH_ACTION">IS_BATCH_ACTION</a></code> | <code>string</code> | Condition key: cases:IsBatchAction (Bool). |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.RELATED_ITEM_TYPE">RELATED_ITEM_TYPE</a></code> | <code>string</code> | Condition key: cases:RelatedItemType (String). |
+| <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.SEARCH_TAG">SEARCH_TAG</a></code> | <code>string</code> | Condition key: cases:SearchTag/${TagKey} (String). |
+| <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.SearchCasesConditionKeys">SearchCasesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SearchCases action. |
+| <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.StartMergeCasesConditionKeys">StartMergeCasesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StartMergeCases action. |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 | <code><a href="#@cdk_utils/iam.cases.CasesConditions.property.UpdateCaseConditionKeys">UpdateCaseConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateCase action. |
@@ -2088,6 +2152,18 @@ Condition keys applicable to the CreateRelatedItem action.
 
 ---
 
+##### `IS_BATCH_ACTION`<sup>Required</sup> <a name="IS_BATCH_ACTION" id="@cdk_utils/iam.cases.CasesConditions.property.IS_BATCH_ACTION"></a>
+
+```typescript
+public readonly IS_BATCH_ACTION: string;
+```
+
+- *Type:* string
+
+Condition key: cases:IsBatchAction (Bool).
+
+---
+
 ##### `RELATED_ITEM_TYPE`<sup>Required</sup> <a name="RELATED_ITEM_TYPE" id="@cdk_utils/iam.cases.CasesConditions.property.RELATED_ITEM_TYPE"></a>
 
 ```typescript
@@ -2097,6 +2173,42 @@ public readonly RELATED_ITEM_TYPE: string;
 - *Type:* string
 
 Condition key: cases:RelatedItemType (String).
+
+---
+
+##### `SEARCH_TAG`<sup>Required</sup> <a name="SEARCH_TAG" id="@cdk_utils/iam.cases.CasesConditions.property.SEARCH_TAG"></a>
+
+```typescript
+public readonly SEARCH_TAG: string;
+```
+
+- *Type:* string
+
+Condition key: cases:SearchTag/${TagKey} (String).
+
+---
+
+##### `SearchCasesConditionKeys`<sup>Required</sup> <a name="SearchCasesConditionKeys" id="@cdk_utils/iam.cases.CasesConditions.property.SearchCasesConditionKeys"></a>
+
+```typescript
+public readonly SearchCasesConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the SearchCases action.
+
+---
+
+##### `StartMergeCasesConditionKeys`<sup>Required</sup> <a name="StartMergeCasesConditionKeys" id="@cdk_utils/iam.cases.CasesConditions.property.StartMergeCasesConditionKeys"></a>
+
+```typescript
+public readonly StartMergeCasesConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the StartMergeCases action.
 
 ---
 

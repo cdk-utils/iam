@@ -101,6 +101,22 @@
       }
     },
     {
+      "Name": "GetEinvoiceDocument",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetInvoiceCorrection",
       "Annotations": {
         "Properties": {
@@ -598,6 +614,22 @@
         {
           "Name": "invoicing",
           "Method": "delete_procurement_portal_preference",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetEinvoiceDocument",
+      "AuthorizedActions": [
+        {
+          "Name": "GetEinvoiceDocument",
+          "Service": "invoicing"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "invoicing",
+          "Method": "get_einvoice_document",
           "Package": "Boto3"
         }
       ]

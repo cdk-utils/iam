@@ -2665,7 +2665,11 @@ export class SesOperations {
 		"ses:SendCustomVerificationEmail",
 	];
 	/** IAM actions required for the SendEmail API call. */
-	static readonly SendEmail: string[] = [];
+	static readonly SendEmail: string[] = [
+		"ses:SendEmail",
+		"ses:SendRawEmail",
+		"ses:SendTemplatedEmail",
+	];
 	/** IAM actions required for the SendRawEmail API call. */
 	static readonly SendRawEmail: string[] = [];
 	/** IAM actions required for the SendTemplatedEmail API call. */

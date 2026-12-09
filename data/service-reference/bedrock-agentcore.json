@@ -7005,6 +7005,10 @@
           "Service": "bedrock-agentcore"
         },
         {
+          "Name": "CreateAgentRuntimeEndpoint",
+          "Service": "bedrock-agentcore"
+        },
+        {
           "Name": "CreateHarness",
           "Service": "bedrock-agentcore"
         },
@@ -10600,6 +10604,10 @@
       "AuthorizedActions": [
         {
           "Name": "CreateAgentRuntime",
+          "Service": "bedrock-agentcore"
+        },
+        {
+          "Name": "CreateAgentRuntimeEndpoint",
           "Service": "bedrock-agentcore"
         },
         {

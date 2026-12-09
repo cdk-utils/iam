@@ -67,6 +67,7 @@
       "Name": "CancelGradualRollout",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1893,6 +1894,12 @@
     },
     {
       "Name": "CancelGradualRollout",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelGradualRollout",
+          "Service": "amplifygen3"
+        }
+      ],
       "SDK": [
         {
           "Name": "amplifygen3",

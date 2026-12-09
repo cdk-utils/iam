@@ -11,6 +11,7 @@ export * as abuse from "./services/abuse";
 export * as access_analyzer from "./services/access-analyzer";
 export * as account from "./services/account";
 export * as account_access from "./services/account-access";
+export * as account_resolution_center from "./services/account-resolution-center";
 export * as acm from "./services/acm";
 export * as acm_pca from "./services/acm-pca";
 export * as aco_automation from "./services/aco-automation";

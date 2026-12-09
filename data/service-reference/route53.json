@@ -178,8 +178,8 @@
         }
       ],
       "SupportedBy": {
-        "IAM Access Analyzer Policy Generation": false,
-        "IAM Action Last Accessed": false
+        "IAM Access Analyzer Policy Generation": true,
+        "IAM Action Last Accessed": true
       }
     },
     {
@@ -1207,8 +1207,8 @@
         }
       },
       "SupportedBy": {
-        "IAM Access Analyzer Policy Generation": false,
-        "IAM Action Last Accessed": false
+        "IAM Access Analyzer Policy Generation": true,
+        "IAM Action Last Accessed": true
       }
     },
     {
@@ -3184,12 +3184,6 @@
       "Name": "trafficpolicyinstance",
       "ARNFormats": [
         "arn:${Partition}:route53:::trafficpolicyinstance/${Id}"
-      ]
-    },
-    {
-      "Name": "vpc",
-      "ARNFormats": [
-        "arn:${Partition}:ec2:${Region}:${Account}:vpc/${VpcId}"
       ]
     }
   ],

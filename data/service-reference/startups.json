@@ -26,6 +26,7 @@
       "Name": "GetSpendSummary",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -71,6 +72,24 @@
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
       }
+    }
+  ],
+  "Operations": [
+    {
+      "Name": "GetSpendSummary",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSpendSummary",
+          "Service": "startups"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "startups",
+          "Method": "get_spend_summary",
+          "Package": "Boto3"
+        }
+      ]
     }
   ],
   "Resources": [

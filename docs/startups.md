@@ -310,6 +310,46 @@ public readonly StartBenefitRedemption: string;
 
 ---
 
+### StartupsOperations <a name="StartupsOperations" id="@cdk_utils/iam.startups.StartupsOperations"></a>
+
+API operation to required IAM actions mapping for startups.
+
+#### Initializers <a name="Initializers" id="@cdk_utils/iam.startups.StartupsOperations.Initializer"></a>
+
+```typescript
+import { startups } from '@cdk_utils/iam'
+
+new startups.StartupsOperations()
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+
+---
+
+
+
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.startups.StartupsOperations.property.opGetSpendSummary">opGetSpendSummary</a></code> | <code>string[]</code> | IAM actions required for the GetSpendSummary API call. |
+
+---
+
+##### `opGetSpendSummary`<sup>Required</sup> <a name="opGetSpendSummary" id="@cdk_utils/iam.startups.StartupsOperations.property.opGetSpendSummary"></a>
+
+```typescript
+public readonly opGetSpendSummary: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSpendSummary API call.
+
+---
+
 ### StartupsResources <a name="StartupsResources" id="@cdk_utils/iam.startups.StartupsResources"></a>
 
 ARN builders, validators, and parsers for startups resources.

@@ -2223,154 +2223,6 @@ Defaults to "*".
 
 ---
 
-### LightSailLoadBalancerTLSCertificateArnComponents <a name="LightSailLoadBalancerTLSCertificateArnComponents" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents"></a>
-
-Parsed components of a LoadBalancerTlsCertificate ARN.
-
-#### Initializer <a name="Initializer" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.Initializer"></a>
-
-```typescript
-import { lightsail } from '@cdk_utils/iam'
-
-const lightSailLoadBalancerTLSCertificateArnComponents: lightsail.LightSailLoadBalancerTLSCertificateArnComponents = { ... }
-```
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.property.id">id</a></code> | <code>string</code> | The Id component. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
-
----
-
-##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.property.account"></a>
-
-```typescript
-public readonly account: string;
-```
-
-- *Type:* string
-
-AWS account ID.
-
----
-
-##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.property.id"></a>
-
-```typescript
-public readonly id: string;
-```
-
-- *Type:* string
-
-The Id component.
-
----
-
-##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.property.partition"></a>
-
-```typescript
-public readonly partition: string;
-```
-
-- *Type:* string
-
-AWS partition.
-
----
-
-##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnComponents.property.region"></a>
-
-```typescript
-public readonly region: string;
-```
-
-- *Type:* string
-
-AWS region.
-
----
-
-### LightSailLoadBalancerTLSCertificateArnProps <a name="LightSailLoadBalancerTLSCertificateArnProps" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps"></a>
-
-Properties for building a LoadBalancerTlsCertificate ARN.
-
-#### Initializer <a name="Initializer" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.Initializer"></a>
-
-```typescript
-import { lightsail } from '@cdk_utils/iam'
-
-const lightSailLoadBalancerTLSCertificateArnProps: lightsail.LightSailLoadBalancerTLSCertificateArnProps = { ... }
-```
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.property.id">id</a></code> | <code>string</code> | The Id component of the ARN. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
-
----
-
-##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.property.id"></a>
-
-```typescript
-public readonly id: string;
-```
-
-- *Type:* string
-
-The Id component of the ARN.
-
----
-
-##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.property.account"></a>
-
-```typescript
-public readonly account: string;
-```
-
-- *Type:* string
-
-AWS account ID.
-
-Defaults to "*".
-
----
-
-##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.property.partition"></a>
-
-```typescript
-public readonly partition: string;
-```
-
-- *Type:* string
-
-AWS partition.
-
-Defaults to "aws".
-
----
-
-##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps.property.region"></a>
-
-```typescript
-public readonly region: string;
-```
-
-- *Type:* string
-
-AWS region.
-
-Defaults to "*".
-
----
-
 ### LightSailRelationalDatabaseArnComponents <a name="LightSailRelationalDatabaseArnComponents" id="@cdk_utils/iam.lightsail.LightSailRelationalDatabaseArnComponents"></a>
 
 Parsed components of a RelationalDatabase ARN.
@@ -7646,13 +7498,11 @@ new lightsail.LightSailResources()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidInstanceSnapshotArn">isValidInstanceSnapshotArn</a></code> | Validates whether a string is a valid ARN for the InstanceSnapshot resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidKeyPairArn">isValidKeyPairArn</a></code> | Validates whether a string is a valid ARN for the KeyPair resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidLoadBalancerArn">isValidLoadBalancerArn</a></code> | Validates whether a string is a valid ARN for the LoadBalancer resource. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidLoadBalancerTLSCertificateArn">isValidLoadBalancerTLSCertificateArn</a></code> | Validates whether a string is a valid ARN for the LoadBalancerTlsCertificate resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidRelationalDatabaseArn">isValidRelationalDatabaseArn</a></code> | Validates whether a string is a valid ARN for the RelationalDatabase resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidRelationalDatabaseSnapshotArn">isValidRelationalDatabaseSnapshotArn</a></code> | Validates whether a string is a valid ARN for the RelationalDatabaseSnapshot resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidStaticIPArn">isValidStaticIPArn</a></code> | Validates whether a string is a valid ARN for the StaticIp resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.keyPair">keyPair</a></code> | Builds an ARN for the KeyPair resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.loadBalancer">loadBalancer</a></code> | Builds an ARN for the LoadBalancer resource. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.loadBalancerTLSCertificate">loadBalancerTLSCertificate</a></code> | Builds an ARN for the LoadBalancerTlsCertificate resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseAlarmArn">parseAlarmArn</a></code> | Parses a Alarm ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseBucketArn">parseBucketArn</a></code> | Parses a Bucket ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseCertificateArn">parseCertificateArn</a></code> | Parses a Certificate ARN into its components. |
@@ -7668,7 +7518,6 @@ new lightsail.LightSailResources()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseInstanceSnapshotArn">parseInstanceSnapshotArn</a></code> | Parses a InstanceSnapshot ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseKeyPairArn">parseKeyPairArn</a></code> | Parses a KeyPair ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseLoadBalancerArn">parseLoadBalancerArn</a></code> | Parses a LoadBalancer ARN into its components. |
-| <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseLoadBalancerTLSCertificateArn">parseLoadBalancerTLSCertificateArn</a></code> | Parses a LoadBalancerTlsCertificate ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseRelationalDatabaseArn">parseRelationalDatabaseArn</a></code> | Parses a RelationalDatabase ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseRelationalDatabaseSnapshotArn">parseRelationalDatabaseSnapshotArn</a></code> | Parses a RelationalDatabaseSnapshot ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseStaticIPArn">parseStaticIPArn</a></code> | Parses a StaticIp ARN into its components. |
@@ -8126,22 +7975,6 @@ Validates whether a string is a valid ARN for the LoadBalancer resource.
 
 ---
 
-##### `isValidLoadBalancerTLSCertificateArn` <a name="isValidLoadBalancerTLSCertificateArn" id="@cdk_utils/iam.lightsail.LightSailResources.isValidLoadBalancerTLSCertificateArn"></a>
-
-```typescript
-import { lightsail } from '@cdk_utils/iam'
-
-lightsail.LightSailResources.isValidLoadBalancerTLSCertificateArn(arn: string)
-```
-
-Validates whether a string is a valid ARN for the LoadBalancerTlsCertificate resource.
-
-###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.lightsail.LightSailResources.isValidLoadBalancerTLSCertificateArn.parameter.arn"></a>
-
-- *Type:* string
-
----
-
 ##### `isValidRelationalDatabaseArn` <a name="isValidRelationalDatabaseArn" id="@cdk_utils/iam.lightsail.LightSailResources.isValidRelationalDatabaseArn"></a>
 
 ```typescript
@@ -8219,22 +8052,6 @@ Builds an ARN for the LoadBalancer resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.lightsail.LightSailResources.loadBalancer.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerArnProps">LightSailLoadBalancerArnProps</a>
-
----
-
-##### `loadBalancerTLSCertificate` <a name="loadBalancerTLSCertificate" id="@cdk_utils/iam.lightsail.LightSailResources.loadBalancerTLSCertificate"></a>
-
-```typescript
-import { lightsail } from '@cdk_utils/iam'
-
-lightsail.LightSailResources.loadBalancerTLSCertificate(props: LightSailLoadBalancerTLSCertificateArnProps)
-```
-
-Builds an ARN for the LoadBalancerTlsCertificate resource.
-
-###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.lightsail.LightSailResources.loadBalancerTLSCertificate.parameter.props"></a>
-
-- *Type:* <a href="#@cdk_utils/iam.lightsail.LightSailLoadBalancerTLSCertificateArnProps">LightSailLoadBalancerTLSCertificateArnProps</a>
 
 ---
 
@@ -8473,22 +8290,6 @@ lightsail.LightSailResources.parseLoadBalancerArn(arn: string)
 Parses a LoadBalancer ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.lightsail.LightSailResources.parseLoadBalancerArn.parameter.arn"></a>
-
-- *Type:* string
-
----
-
-##### `parseLoadBalancerTLSCertificateArn` <a name="parseLoadBalancerTLSCertificateArn" id="@cdk_utils/iam.lightsail.LightSailResources.parseLoadBalancerTLSCertificateArn"></a>
-
-```typescript
-import { lightsail } from '@cdk_utils/iam'
-
-lightsail.LightSailResources.parseLoadBalancerTLSCertificateArn(arn: string)
-```
-
-Parses a LoadBalancerTlsCertificate ARN into its components.
-
-###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.lightsail.LightSailResources.parseLoadBalancerTLSCertificateArn.parameter.arn"></a>
 
 - *Type:* string
 

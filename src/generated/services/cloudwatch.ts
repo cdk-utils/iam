@@ -42,9 +42,6 @@ export class CloudWatchActions {
 		"cloudwatch:CreateDomainForOrganization";
 	/** [Write] cloudwatch:CreateExperiment */
 	static readonly CreateExperiment = "cloudwatch:CreateExperiment";
-	/** [Write] cloudwatch:CreateIngestionEndpoint */
-	static readonly CreateIngestionEndpoint =
-		"cloudwatch:CreateIngestionEndpoint";
 	/** [Write] cloudwatch:CreateIntegration */
 	static readonly CreateIntegration = "cloudwatch:CreateIntegration";
 	/** [Write] cloudwatch:CreateLookup */
@@ -99,9 +96,6 @@ export class CloudWatchActions {
 	static readonly DeleteExperiment = "cloudwatch:DeleteExperiment";
 	/** [Write] cloudwatch:DeleteExperimentRun */
 	static readonly DeleteExperimentRun = "cloudwatch:DeleteExperimentRun";
-	/** [Write] cloudwatch:DeleteIngestionEndpoint */
-	static readonly DeleteIngestionEndpoint =
-		"cloudwatch:DeleteIngestionEndpoint";
 	/** [Write] cloudwatch:DeleteInsightRules */
 	static readonly DeleteInsightRules = "cloudwatch:DeleteInsightRules";
 	/** [Write] cloudwatch:DeleteIntegration */
@@ -191,9 +185,6 @@ export class CloudWatchActions {
 	static readonly actionGetExperiment = "cloudwatch:GetExperiment";
 	/** [Read] cloudwatch:GetExperimentRun */
 	static readonly actionGetExperimentRun = "cloudwatch:GetExperimentRun";
-	/** [Read] cloudwatch:GetIngestionEndpoint */
-	static readonly actionGetIngestionEndpoint =
-		"cloudwatch:GetIngestionEndpoint";
 	/** [Read] cloudwatch:GetInsightRuleReport */
 	static readonly actionGetInsightRuleReport =
 		"cloudwatch:GetInsightRuleReport";
@@ -293,8 +284,6 @@ export class CloudWatchActions {
 	static readonly ListExperimentRuns = "cloudwatch:ListExperimentRuns";
 	/** [List] cloudwatch:ListExperiments */
 	static readonly ListExperiments = "cloudwatch:ListExperiments";
-	/** [List] cloudwatch:ListIngestionEndpoints */
-	static readonly ListIngestionEndpoints = "cloudwatch:ListIngestionEndpoints";
 	/** [List] cloudwatch:ListIntegrationTargets */
 	static readonly ListIntegrationTargets = "cloudwatch:ListIntegrationTargets";
 	/** [List] cloudwatch:ListIntegrations */
@@ -435,9 +424,6 @@ export class CloudWatchActions {
 		"cloudwatch:UpdateDomainForOrganization";
 	/** [Write] cloudwatch:UpdateExperiment */
 	static readonly UpdateExperiment = "cloudwatch:UpdateExperiment";
-	/** [Write] cloudwatch:UpdateIngestionEndpoint */
-	static readonly UpdateIngestionEndpoint =
-		"cloudwatch:UpdateIngestionEndpoint";
 	/** [Write] cloudwatch:UpdateIntegration */
 	static readonly UpdateIntegration = "cloudwatch:UpdateIntegration";
 	/** [Write] cloudwatch:UpdateLookup */
@@ -491,7 +477,6 @@ export class CloudWatchActions {
 		CloudWatchActions.actionGetDomainForOrganization,
 		CloudWatchActions.actionGetExperiment,
 		CloudWatchActions.actionGetExperimentRun,
-		CloudWatchActions.actionGetIngestionEndpoint,
 		CloudWatchActions.actionGetInsightRuleReport,
 		CloudWatchActions.actionGetIntegration,
 		CloudWatchActions.actionGetIntelligenceConfiguration,
@@ -533,7 +518,6 @@ export class CloudWatchActions {
 		CloudWatchActions.CreateDomain,
 		CloudWatchActions.CreateDomainForOrganization,
 		CloudWatchActions.CreateExperiment,
-		CloudWatchActions.CreateIngestionEndpoint,
 		CloudWatchActions.CreateIntegration,
 		CloudWatchActions.CreateLookup,
 		CloudWatchActions.CreateOmniAgentAsset,
@@ -555,7 +539,6 @@ export class CloudWatchActions {
 		CloudWatchActions.DeleteDomainForOrganization,
 		CloudWatchActions.DeleteExperiment,
 		CloudWatchActions.DeleteExperimentRun,
-		CloudWatchActions.DeleteIngestionEndpoint,
 		CloudWatchActions.DeleteInsightRules,
 		CloudWatchActions.DeleteIntegration,
 		CloudWatchActions.DeleteLookup,
@@ -613,7 +596,6 @@ export class CloudWatchActions {
 		CloudWatchActions.UpdateDomain,
 		CloudWatchActions.UpdateDomainForOrganization,
 		CloudWatchActions.UpdateExperiment,
-		CloudWatchActions.UpdateIngestionEndpoint,
 		CloudWatchActions.UpdateIntegration,
 		CloudWatchActions.UpdateLookup,
 		CloudWatchActions.UpdateOTelEnrichment,
@@ -641,7 +623,6 @@ export class CloudWatchActions {
 		CloudWatchActions.ListEntitiesForMetric,
 		CloudWatchActions.ListExperimentRuns,
 		CloudWatchActions.ListExperiments,
-		CloudWatchActions.ListIngestionEndpoints,
 		CloudWatchActions.ListIntegrationTargets,
 		CloudWatchActions.ListIntegrations,
 		CloudWatchActions.ListLookups,
@@ -929,38 +910,6 @@ export interface CloudWatchExperimentArnComponents {
 	readonly account: string;
 	/** The ExperimentId component. */
 	readonly experimentId: string;
-}
-
-/**
- * Properties for building a ingestion-endpoint ARN.
- */
-export interface CloudWatchIngestionEndpointArnProps {
-	/** The IngestionEndpointName component of the ARN. */
-	readonly ingestionEndpointName: string;
-	/** The IngestionEndpointId component of the ARN. */
-	readonly ingestionEndpointId: string;
-	/** AWS region. Defaults to "*". */
-	readonly region?: string;
-	/** AWS account ID. Defaults to "*". */
-	readonly account?: string;
-	/** AWS partition. Defaults to "aws". */
-	readonly partition?: string;
-}
-
-/**
- * Parsed components of a ingestion-endpoint ARN.
- */
-export interface CloudWatchIngestionEndpointArnComponents {
-	/** AWS partition. */
-	readonly partition: string;
-	/** AWS region. */
-	readonly region: string;
-	/** AWS account ID. */
-	readonly account: string;
-	/** The IngestionEndpointName component. */
-	readonly ingestionEndpointName: string;
-	/** The IngestionEndpointId component. */
-	readonly ingestionEndpointId: string;
 }
 
 /**
@@ -1385,8 +1334,6 @@ const DomainArnRegex =
 	/^arn:(?<partition>[^:]+):cloudwatch:(?<region>[^:]*):(?<account>[^:]*):domain\/(?<domainId>[^:/?]+)$/;
 const ExperimentArnRegex =
 	/^arn:(?<partition>[^:]+):cloudwatch:(?<region>[^:]*):(?<account>[^:]*):experiment\/(?<experimentId>[^:/?]+)$/;
-const IngestionEndpointArnRegex =
-	/^arn:(?<partition>[^:]+):cloudwatch:(?<region>[^:]*):(?<account>[^:]*):ingestion-endpoint\/(?<ingestionEndpointName>[^:/?]+)\/(?<ingestionEndpointId>[^:/?]+)$/;
 const InsightRuleArnRegex =
 	/^arn:(?<partition>[^:]+):cloudwatch:(?<region>[^:]*):(?<account>[^:]*):insight-rule\/(?<insightRuleName>[^:/?]+)$/;
 const IntegrationArnRegex =
@@ -1699,40 +1646,6 @@ export class CloudWatchResources {
 			region: match.groups.region,
 			account: match.groups.account,
 			experimentId: match.groups!.experimentId,
-		};
-	}
-
-	/**
-	 * Builds an ARN for the ingestion-endpoint resource.
-	 */
-	static ingestionEndpoint(props: CloudWatchIngestionEndpointArnProps): string {
-		return `arn:${props.partition ?? "aws"}:cloudwatch:${props.region ?? "*"}:${props.account ?? "*"}:ingestion-endpoint/${props.ingestionEndpointName}/${props.ingestionEndpointId}`;
-	}
-
-	/**
-	 * Validates whether a string is a valid ARN for the ingestion-endpoint resource.
-	 */
-	static isValidIngestionEndpointArn(arn: string): boolean {
-		return IngestionEndpointArnRegex.test(arn);
-	}
-
-	/**
-	 * Parses a ingestion-endpoint ARN into its components.
-	 * @throws Error if the ARN does not match the expected format.
-	 */
-	static parseIngestionEndpointArn(
-		arn: string,
-	): CloudWatchIngestionEndpointArnComponents {
-		const match = IngestionEndpointArnRegex.exec(arn);
-		if (!match?.groups) {
-			throw new Error(`Invalid ingestion-endpoint ARN: ${arn}`);
-		}
-		return {
-			partition: match.groups.partition,
-			region: match.groups.region,
-			account: match.groups.account,
-			ingestionEndpointName: match.groups!.ingestionEndpointName,
-			ingestionEndpointId: match.groups!.ingestionEndpointId,
 		};
 	}
 

@@ -237,6 +237,8 @@ export class AWSMarketplaceActions {
 	static readonly ListVerifications = "aws-marketplace:ListVerifications";
 	/** [Write] aws-marketplace:MeterUsage */
 	static readonly MeterUsage = "aws-marketplace:MeterUsage";
+	/** [Write] aws-marketplace:PreparePunchoutOrder */
+	static readonly PreparePunchoutOrder = "aws-marketplace:PreparePunchoutOrder";
 	/** [Write] aws-marketplace:PutDeploymentParameter */
 	static readonly PutDeploymentParameter =
 		"aws-marketplace:PutDeploymentParameter";
@@ -261,6 +263,9 @@ export class AWSMarketplaceActions {
 		"aws-marketplace:RejectAgreementPaymentRequest";
 	/** [Write] aws-marketplace:ResolveCustomer */
 	static readonly ResolveCustomer = "aws-marketplace:ResolveCustomer";
+	/** [Write] aws-marketplace:ResolvePunchoutConnection */
+	static readonly ResolvePunchoutConnection =
+		"aws-marketplace:ResolvePunchoutConnection";
 	/** [List] aws-marketplace:SearchAgreements */
 	static readonly SearchAgreements = "aws-marketplace:SearchAgreements";
 	/** [List] aws-marketplace:SearchFacets */
@@ -374,6 +379,7 @@ export class AWSMarketplaceActions {
 		AWSMarketplaceActions.DeleteDataSubscription,
 		AWSMarketplaceActions.DisassociateProductsFromPrivateMarketplace,
 		AWSMarketplaceActions.MeterUsage,
+		AWSMarketplaceActions.PreparePunchoutOrder,
 		AWSMarketplaceActions.PutDeploymentParameter,
 		AWSMarketplaceActions.PutProcurementSystemConfiguration,
 		AWSMarketplaceActions.RegisterUsage,
@@ -382,6 +388,7 @@ export class AWSMarketplaceActions {
 		AWSMarketplaceActions.RejectAgreementCancellationRequest,
 		AWSMarketplaceActions.RejectAgreementPaymentRequest,
 		AWSMarketplaceActions.ResolveCustomer,
+		AWSMarketplaceActions.ResolvePunchoutConnection,
 		AWSMarketplaceActions.SendAgreementCancellationRequest,
 		AWSMarketplaceActions.SendAgreementPaymentRequest,
 		AWSMarketplaceActions.StartAgreementApprovals,
@@ -2332,14 +2339,26 @@ export class AWSMarketplaceConditions {
 		"aws-marketplace:AgreementType",
 		"aws-marketplace:PartyType",
 	];
+	/** Condition keys applicable to the ListAssessments action. */
+	static readonly ListAssessmentsConditionKeys: string[] = [
+		"aws-marketplace:Catalog",
+	];
 	/** Condition keys applicable to the ListBillingAdjustmentRequests action. */
 	static readonly ListBillingAdjustmentRequestsConditionKeys: string[] = [
 		"aws-marketplace:AgreementType",
 		"aws-marketplace:PartyType",
 	];
+	/** Condition keys applicable to the ListChangeSets action. */
+	static readonly ListChangeSetsConditionKeys: string[] = [
+		"aws-marketplace:Catalog",
+	];
 	/** Condition keys applicable to the ListDeploymentConfigurationJobs action. */
 	static readonly ListDeploymentConfigurationJobsConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
+	];
+	/** Condition keys applicable to the ListEntities action. */
+	static readonly ListEntitiesConditionKeys: string[] = [
+		"aws-marketplace:Catalog",
 	];
 	/** Condition keys applicable to the ListTagsForResource action. */
 	static readonly ListTagsForResourceConditionKeys: string[] = [
@@ -2438,6 +2457,8 @@ export class AWSMarketplaceConditions {
 
 	/** Condition key: aws-marketplace:AgreementType (ArrayOfString) */
 	static readonly AGREEMENT_TYPE = "aws-marketplace:AgreementType";
+	/** Condition key: aws-marketplace:Catalog (String) */
+	static readonly CATALOG = "aws-marketplace:Catalog";
 	/** Condition key: aws-marketplace:Intent (String) */
 	static readonly INTENT = "aws-marketplace:Intent";
 	/** Condition key: aws-marketplace:PartyType (String) */
@@ -2464,6 +2485,13 @@ export class AWSMarketplaceConditions {
 		return {
 			"ForAllValues:StringEquals": { "aws-marketplace:AgreementType": values },
 		};
+	}
+
+	/**
+	 * Generates a condition block for `aws-marketplace:Catalog`.
+	 */
+	static catalog(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "aws-marketplace:Catalog": value } };
 	}
 
 	/**

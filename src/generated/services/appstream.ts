@@ -840,6 +840,7 @@ export class AppstreamOperations {
 	static readonly CreateImportedImage: string[] = [
 		"appstream:CreateImportedImage",
 		"iam:PassRole",
+		"appstream:TagResource",
 	];
 	/** IAM actions required for the CreateStack API call. */
 	static readonly CreateStack: string[] = [

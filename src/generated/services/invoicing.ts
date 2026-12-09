@@ -24,6 +24,8 @@ export class InvoicingActions {
 	/** [Write] invoicing:DeleteProcurementPortalPreference */
 	static readonly DeleteProcurementPortalPreference =
 		"invoicing:DeleteProcurementPortalPreference";
+	/** [Read] invoicing:GetEinvoiceDocument */
+	static readonly actionGetEinvoiceDocument = "invoicing:GetEinvoiceDocument";
 	/** [Read] invoicing:GetInvoiceCorrection */
 	static readonly actionGetInvoiceCorrection = "invoicing:GetInvoiceCorrection";
 	/** [Read] invoicing:GetInvoiceEmailDeliveryPreferences */
@@ -79,6 +81,7 @@ export class InvoicingActions {
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
 		InvoicingActions.BatchGetInvoiceProfile,
+		InvoicingActions.actionGetEinvoiceDocument,
 		InvoicingActions.actionGetInvoiceCorrection,
 		InvoicingActions.actionGetInvoiceEmailDeliveryPreferences,
 		InvoicingActions.actionGetInvoicePDF,
@@ -263,6 +266,10 @@ export class InvoicingOperations {
 	/** IAM actions required for the DeleteProcurementPortalPreference API call. */
 	static readonly DeleteProcurementPortalPreference: string[] = [
 		"invoicing:DeleteProcurementPortalPreference",
+	];
+	/** IAM actions required for the GetEinvoiceDocument API call. */
+	static readonly opGetEinvoiceDocument: string[] = [
+		"invoicing:GetEinvoiceDocument",
 	];
 	/** IAM actions required for the GetInvoicePDF API call. */
 	static readonly opGetInvoicePDF: string[] = [

@@ -3425,6 +3425,7 @@ export class BedrockAgentcoreOperations {
 	/** IAM actions required for the CreateHarness API call. */
 	static readonly CreateHarness: string[] = [
 		"bedrock-agentcore:CreateAgentRuntime",
+		"bedrock-agentcore:CreateAgentRuntimeEndpoint",
 		"bedrock-agentcore:CreateHarness",
 		"bedrock-agentcore:CreateMemory",
 		"bedrock-agentcore:GetMemory",
@@ -4245,6 +4246,7 @@ export class BedrockAgentcoreOperations {
 	/** IAM actions required for the UpdateHarness API call. */
 	static readonly UpdateHarness: string[] = [
 		"bedrock-agentcore:CreateAgentRuntime",
+		"bedrock-agentcore:CreateAgentRuntimeEndpoint",
 		"bedrock-agentcore:GetMemory",
 		"iam:PassRole",
 		"bedrock-agentcore:UpdateAgentRuntime",

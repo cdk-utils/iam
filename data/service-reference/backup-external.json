@@ -681,6 +681,7 @@
       "Name": "UpdateAppliance",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1239,6 +1240,21 @@
     },
     {
       "Name": "UpdateAppliance",
+      "AuthorizedActions": [
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "backup-external.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "UpdateAppliance",
+          "Service": "backup-external"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup-external",

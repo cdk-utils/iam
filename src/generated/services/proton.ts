@@ -1513,7 +1513,6 @@ export class ProtonOperations {
 	/** IAM actions required for the CreateServiceTemplateVersion API call. */
 	static readonly CreateServiceTemplateVersion: string[] = [
 		"proton:CreateServiceTemplateVersion",
-		"proton:TagResource",
 	];
 	/** IAM actions required for the CreateTemplateSyncConfig API call. */
 	static readonly CreateTemplateSyncConfig: string[] = [
