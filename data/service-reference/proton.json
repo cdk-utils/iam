@@ -2732,10 +2732,6 @@
         {
           "Name": "CreateServiceTemplateVersion",
           "Service": "proton"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
         }
       ],
       "SDK": [

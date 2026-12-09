@@ -7099,7 +7099,10 @@ export class SageMakerOperations {
 		"iam:PassRole",
 	];
 	/** IAM actions required for the CreateLeaderboard API call. */
-	static readonly CreateLeaderboard: string[] = [];
+	static readonly CreateLeaderboard: string[] = [
+		"sagemaker:AddTags",
+		"sagemaker:CreateLeaderboard",
+	];
 	/** IAM actions required for the CreateMlflowApp API call. */
 	static readonly CreateMlflowApp: string[] = [
 		"sagemaker:AddTags",

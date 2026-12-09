@@ -132,6 +132,11 @@ export class ResiliencehubActions {
 		"resiliencehub:GetFailureModeFinding";
 	/** [Read] resiliencehub:GetPolicy */
 	static readonly actionGetPolicy = "resiliencehub:GetPolicy";
+	/** [Read] resiliencehub:GetResilienceScore */
+	static readonly actionGetResilienceScore = "resiliencehub:GetResilienceScore";
+	/** [Read] resiliencehub:GetScoringConfiguration */
+	static readonly actionGetScoringConfiguration =
+		"resiliencehub:GetScoringConfiguration";
 	/** [Read] resiliencehub:GetService */
 	static readonly actionGetService = "resiliencehub:GetService";
 	/** [Read] resiliencehub:GetSystem */
@@ -221,6 +226,9 @@ export class ResiliencehubActions {
 	static readonly ListServiceEvents = "resiliencehub:ListServiceEvents";
 	/** [Read] resiliencehub:ListServiceFunctions */
 	static readonly ListServiceFunctions = "resiliencehub:ListServiceFunctions";
+	/** [Read] resiliencehub:ListServiceScoreEvents */
+	static readonly ListServiceScoreEvents =
+		"resiliencehub:ListServiceScoreEvents";
 	/** [Read] resiliencehub:ListServiceTopologyEdges */
 	static readonly ListServiceTopologyEdges =
 		"resiliencehub:ListServiceTopologyEdges";
@@ -269,6 +277,9 @@ export class ResiliencehubActions {
 	/** [Write] resiliencehub:PutDraftAppVersionTemplate */
 	static readonly PutDraftAppVersionTemplate =
 		"resiliencehub:PutDraftAppVersionTemplate";
+	/** [Write] resiliencehub:PutScoringConfiguration */
+	static readonly PutScoringConfiguration =
+		"resiliencehub:PutScoringConfiguration";
 	/** [Write] resiliencehub:PutTestSources */
 	static readonly PutTestSources = "resiliencehub:PutTestSources";
 	/** [Write] resiliencehub:RejectResourceGroupingRecommendations */
@@ -350,6 +361,8 @@ export class ResiliencehubActions {
 		ResiliencehubActions.actionGetDependencyInsights,
 		ResiliencehubActions.actionGetFailureModeFinding,
 		ResiliencehubActions.actionGetPolicy,
+		ResiliencehubActions.actionGetResilienceScore,
+		ResiliencehubActions.actionGetScoringConfiguration,
 		ResiliencehubActions.actionGetService,
 		ResiliencehubActions.actionGetSystem,
 		ResiliencehubActions.actionGetTest,
@@ -368,6 +381,7 @@ export class ResiliencehubActions {
 		ResiliencehubActions.ListResources,
 		ResiliencehubActions.ListServiceEvents,
 		ResiliencehubActions.ListServiceFunctions,
+		ResiliencehubActions.ListServiceScoreEvents,
 		ResiliencehubActions.ListServiceTopologyEdges,
 		ResiliencehubActions.ListServices,
 		ResiliencehubActions.ListSystemEvents,
@@ -425,6 +439,7 @@ export class ResiliencehubActions {
 		ResiliencehubActions.ImportResourcesToDraftAppVersion,
 		ResiliencehubActions.PublishAppVersion,
 		ResiliencehubActions.PutDraftAppVersionTemplate,
+		ResiliencehubActions.PutScoringConfiguration,
 		ResiliencehubActions.PutTestSources,
 		ResiliencehubActions.RejectResourceGroupingRecommendations,
 		ResiliencehubActions.RemoveDraftAppVersionResourceMappings,
@@ -1180,6 +1195,14 @@ export class ResiliencehubOperations {
 	];
 	/** IAM actions required for the GetPolicy API call. */
 	static readonly opGetPolicy: string[] = ["resiliencehub:GetPolicy"];
+	/** IAM actions required for the GetResilienceScore API call. */
+	static readonly opGetResilienceScore: string[] = [
+		"resiliencehub:GetResilienceScore",
+	];
+	/** IAM actions required for the GetScoringConfiguration API call. */
+	static readonly opGetScoringConfiguration: string[] = [
+		"resiliencehub:GetScoringConfiguration",
+	];
 	/** IAM actions required for the GetService API call. */
 	static readonly opGetService: string[] = ["resiliencehub:GetService"];
 	/** IAM actions required for the GetSystem API call. */
@@ -1306,6 +1329,10 @@ export class ResiliencehubOperations {
 	static readonly ListServiceFunctions: string[] = [
 		"resiliencehub:ListServiceFunctions",
 	];
+	/** IAM actions required for the ListServiceScoreEvents API call. */
+	static readonly ListServiceScoreEvents: string[] = [
+		"resiliencehub:ListServiceScoreEvents",
+	];
 	/** IAM actions required for the ListServiceTopologyEdges API call. */
 	static readonly ListServiceTopologyEdges: string[] = [
 		"resiliencehub:ListServiceTopologyEdges",
@@ -1376,6 +1403,8 @@ export class ResiliencehubOperations {
 	static readonly PutDraftAppVersionTemplate: string[] = [
 		"resiliencehub:PutDraftAppVersionTemplate",
 	];
+	/** IAM actions required for the PutScoringConfiguration API call. */
+	static readonly PutScoringConfiguration: string[] = [];
 	/** IAM actions required for the PutTestSources API call. */
 	static readonly PutTestSources: string[] = ["resiliencehub:PutTestSources"];
 	/** IAM actions required for the RejectResourceGroupingRecommendations API call. */

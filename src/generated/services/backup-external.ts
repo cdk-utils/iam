@@ -499,7 +499,10 @@ export class BackupExternalOperations {
 	/** IAM actions required for the UntagResource API call. */
 	static readonly UntagResource: string[] = ["backup-external:UntagResource"];
 	/** IAM actions required for the UpdateAppliance API call. */
-	static readonly UpdateAppliance: string[] = [];
+	static readonly UpdateAppliance: string[] = [
+		"iam:PassRole",
+		"backup-external:UpdateAppliance",
+	];
 	/** IAM actions required for the UpdateResourceProvider API call. */
 	static readonly UpdateResourceProvider: string[] = [
 		"backup-external:TagResource",

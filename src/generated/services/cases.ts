@@ -57,6 +57,8 @@ export class CasesActions {
 	static readonly actionGetDomain = "cases:GetDomain";
 	/** [Read] cases:GetLayout */
 	static readonly actionGetLayout = "cases:GetLayout";
+	/** [Read] cases:GetMergeCasesStatus */
+	static readonly actionGetMergeCasesStatus = "cases:GetMergeCasesStatus";
 	/** [Read] cases:GetTemplate */
 	static readonly actionGetTemplate = "cases:GetTemplate";
 	/** [List] cases:ListCaseRules */
@@ -83,6 +85,8 @@ export class CasesActions {
 	static readonly SearchCases = "cases:SearchCases";
 	/** [Read] cases:SearchRelatedItems */
 	static readonly SearchRelatedItems = "cases:SearchRelatedItems";
+	/** [Write] cases:StartMergeCases */
+	static readonly StartMergeCases = "cases:StartMergeCases";
 	/** [Tagging] cases:TagResource */
 	static readonly TagResource = "cases:TagResource";
 	/** [Tagging] cases:UntagResource */
@@ -109,6 +113,7 @@ export class CasesActions {
 		CasesActions.actionGetCaseEventConfiguration,
 		CasesActions.actionGetDomain,
 		CasesActions.actionGetLayout,
+		CasesActions.actionGetMergeCasesStatus,
 		CasesActions.actionGetTemplate,
 		CasesActions.ListTagsForResource,
 		CasesActions.SearchAllRelatedItems,
@@ -133,6 +138,7 @@ export class CasesActions {
 		CasesActions.DeleteRelatedItem,
 		CasesActions.DeleteTemplate,
 		CasesActions.PutCaseEventConfiguration,
+		CasesActions.StartMergeCases,
 		CasesActions.UpdateCase,
 		CasesActions.UpdateCaseRule,
 		CasesActions.UpdateField,
@@ -689,7 +695,9 @@ export class CasesOperations {
 	/** IAM actions required for the GetLayout API call. */
 	static readonly opGetLayout: string[] = ["cases:GetLayout"];
 	/** IAM actions required for the GetMergeCasesStatus API call. */
-	static readonly opGetMergeCasesStatus: string[] = [];
+	static readonly opGetMergeCasesStatus: string[] = [
+		"cases:GetMergeCasesStatus",
+	];
 	/** IAM actions required for the GetTemplate API call. */
 	static readonly opGetTemplate: string[] = ["cases:GetTemplate"];
 	/** IAM actions required for the ListCaseRules API call. */
@@ -721,7 +729,7 @@ export class CasesOperations {
 	/** IAM actions required for the SearchRelatedItems API call. */
 	static readonly SearchRelatedItems: string[] = ["cases:SearchRelatedItems"];
 	/** IAM actions required for the StartMergeCases API call. */
-	static readonly StartMergeCases: string[] = [];
+	static readonly StartMergeCases: string[] = ["cases:StartMergeCases"];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["cases:TagResource"];
 	/** IAM actions required for the UntagResource API call. */
@@ -748,8 +756,15 @@ export class CasesConditions {
 	static readonly CreateCaseConditionKeys: string[] = ["connect:UserArn"];
 	/** Condition keys applicable to the CreateRelatedItem action. */
 	static readonly CreateRelatedItemConditionKeys: string[] = [
+		"cases:IsBatchAction",
 		"connect:UserArn",
 	];
+	/** Condition keys applicable to the SearchCases action. */
+	static readonly SearchCasesConditionKeys: string[] = [
+		"cases:SearchTag/${TagKey}",
+	];
+	/** Condition keys applicable to the StartMergeCases action. */
+	static readonly StartMergeCasesConditionKeys: string[] = ["connect:UserArn"];
 	/** Condition keys applicable to the TagResource action. */
 	static readonly TagResourceConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -758,7 +773,10 @@ export class CasesConditions {
 	/** Condition keys applicable to the UntagResource action. */
 	static readonly UntagResourceConditionKeys: string[] = ["aws:TagKeys"];
 	/** Condition keys applicable to the UpdateCase action. */
-	static readonly UpdateCaseConditionKeys: string[] = ["connect:UserArn"];
+	static readonly UpdateCaseConditionKeys: string[] = [
+		"cases:IsBatchAction",
+		"connect:UserArn",
+	];
 
 	/** Condition key: aws:RequestTag/${TagKey} (String) */
 	static readonly AWS_REQUEST_TAG = "aws:RequestTag/${TagKey}";
@@ -768,8 +786,12 @@ export class CasesConditions {
 	static readonly AWS_TAG_KEYS = "aws:TagKeys";
 	/** Condition key: cases:CreatedBy (String) */
 	static readonly CREATED_BY = "cases:CreatedBy";
+	/** Condition key: cases:IsBatchAction (Bool) */
+	static readonly IS_BATCH_ACTION = "cases:IsBatchAction";
 	/** Condition key: cases:RelatedItemType (String) */
 	static readonly RELATED_ITEM_TYPE = "cases:RelatedItemType";
+	/** Condition key: cases:SearchTag/${TagKey} (String) */
+	static readonly SEARCH_TAG = "cases:SearchTag/${TagKey}";
 	/** Condition key: connect:UserArn (ARN) */
 	static readonly USER_ARN = "connect:UserArn";
 
@@ -802,11 +824,27 @@ export class CasesConditions {
 	}
 
 	/**
+	 * Generates a condition block for `cases:IsBatchAction`.
+	 */
+	static isBatchAction(
+		value: boolean,
+	): Record<string, Record<string, boolean>> {
+		return { Bool: { "cases:IsBatchAction": value } };
+	}
+
+	/**
 	 * Generates a condition block for `cases:RelatedItemType`.
 	 */
 	static relatedItemType(
 		value: string,
 	): Record<string, Record<string, string>> {
 		return { StringEquals: { "cases:RelatedItemType": value } };
+	}
+
+	/**
+	 * Generates a condition block for `cases:SearchTag/${TagKey}`.
+	 */
+	static searchTag(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "cases:SearchTag/${TagKey}": value } };
 	}
 }

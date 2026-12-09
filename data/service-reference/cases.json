@@ -124,6 +124,9 @@
         },
         {
           "Name": "Domain"
+        },
+        {
+          "Name": "Field"
         }
       ],
       "SupportedBy": {
@@ -187,6 +190,9 @@
           "Name": "Domain"
         },
         {
+          "Name": "Field"
+        },
+        {
           "Name": "Layout"
         }
       ],
@@ -198,6 +204,7 @@
     {
       "Name": "CreateRelatedItem",
       "ActionConditionKeys": [
+        "cases:IsBatchAction",
         "connect:UserArn"
       ],
       "Annotations": {
@@ -215,6 +222,9 @@
         },
         {
           "Name": "Domain"
+        },
+        {
+          "Name": "Field"
         },
         {
           "Name": "RelatedItem"
@@ -238,7 +248,13 @@
       },
       "Resources": [
         {
+          "Name": "CaseRule"
+        },
+        {
           "Name": "Domain"
+        },
+        {
+          "Name": "Field"
         },
         {
           "Name": "Layout"
@@ -538,6 +554,30 @@
       }
     },
     {
+      "Name": "GetMergeCasesStatus",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Case"
+        },
+        {
+          "Name": "Domain"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetTemplate",
       "Annotations": {
         "Properties": {
@@ -736,6 +776,9 @@
       "Resources": [
         {
           "Name": "Domain"
+        },
+        {
+          "Name": "Field"
         }
       ],
       "SupportedBy": {
@@ -766,6 +809,9 @@
     },
     {
       "Name": "SearchCases",
+      "ActionConditionKeys": [
+        "cases:SearchTag/${TagKey}"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -778,6 +824,9 @@
       "Resources": [
         {
           "Name": "Domain"
+        },
+        {
+          "Name": "Field"
         }
       ],
       "SupportedBy": {
@@ -802,6 +851,36 @@
         },
         {
           "Name": "Domain"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartMergeCases",
+      "ActionConditionKeys": [
+        "connect:UserArn"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Case"
+        },
+        {
+          "Name": "Domain"
+        },
+        {
+          "Name": "RelatedItem"
         }
       ],
       "SupportedBy": {
@@ -897,6 +976,7 @@
     {
       "Name": "UpdateCase",
       "ActionConditionKeys": [
+        "cases:IsBatchAction",
         "connect:UserArn"
       ],
       "Annotations": {
@@ -941,6 +1021,9 @@
         },
         {
           "Name": "Domain"
+        },
+        {
+          "Name": "Field"
         }
       ],
       "SupportedBy": {
@@ -988,6 +1071,9 @@
           "Name": "Domain"
         },
         {
+          "Name": "Field"
+        },
+        {
           "Name": "Layout"
         }
       ],
@@ -1015,6 +1101,9 @@
           "Name": "Domain"
         },
         {
+          "Name": "Field"
+        },
+        {
           "Name": "RelatedItem"
         }
       ],
@@ -1036,7 +1125,16 @@
       },
       "Resources": [
         {
+          "Name": "CaseRule"
+        },
+        {
           "Name": "Domain"
+        },
+        {
+          "Name": "Field"
+        },
+        {
+          "Name": "Layout"
         },
         {
           "Name": "Template"
@@ -1074,7 +1172,19 @@
       ]
     },
     {
+      "Name": "cases:IsBatchAction",
+      "Types": [
+        "Bool"
+      ]
+    },
+    {
       "Name": "cases:RelatedItemType",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "cases:SearchTag/${TagKey}",
       "Types": [
         "String"
       ]
@@ -1477,6 +1587,12 @@
     },
     {
       "Name": "GetMergeCasesStatus",
+      "AuthorizedActions": [
+        {
+          "Name": "GetMergeCasesStatus",
+          "Service": "cases"
+        }
+      ],
       "SDK": [
         {
           "Name": "connectcases",
@@ -1695,6 +1811,12 @@
     },
     {
       "Name": "StartMergeCases",
+      "AuthorizedActions": [
+        {
+          "Name": "StartMergeCases",
+          "Service": "cases"
+        }
+      ],
       "SDK": [
         {
           "Name": "connectcases",

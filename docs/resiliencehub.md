@@ -1217,6 +1217,8 @@ new resiliencehub.ResiliencehubActions()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetDependencyInsights">actionGetDependencyInsights</a></code> | <code>string</code> | [Read] resiliencehub:GetDependencyInsights. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetFailureModeFinding">actionGetFailureModeFinding</a></code> | <code>string</code> | [Read] resiliencehub:GetFailureModeFinding. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetPolicy">actionGetPolicy</a></code> | <code>string</code> | [Read] resiliencehub:GetPolicy. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetResilienceScore">actionGetResilienceScore</a></code> | <code>string</code> | [Read] resiliencehub:GetResilienceScore. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetScoringConfiguration">actionGetScoringConfiguration</a></code> | <code>string</code> | [Read] resiliencehub:GetScoringConfiguration. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetService">actionGetService</a></code> | <code>string</code> | [Read] resiliencehub:GetService. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetSystem">actionGetSystem</a></code> | <code>string</code> | [Read] resiliencehub:GetSystem. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetTest">actionGetTest</a></code> | <code>string</code> | [Read] resiliencehub:GetTest. |
@@ -1305,6 +1307,7 @@ new resiliencehub.ResiliencehubActions()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListServiceEvents">ListServiceEvents</a></code> | <code>string</code> | [Read] resiliencehub:ListServiceEvents. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListServiceFunctions">ListServiceFunctions</a></code> | <code>string</code> | [Read] resiliencehub:ListServiceFunctions. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListServices">ListServices</a></code> | <code>string</code> | [Read] resiliencehub:ListServices. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListServiceScoreEvents">ListServiceScoreEvents</a></code> | <code>string</code> | [Read] resiliencehub:ListServiceScoreEvents. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListServiceTopologyEdges">ListServiceTopologyEdges</a></code> | <code>string</code> | [Read] resiliencehub:ListServiceTopologyEdges. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListSopRecommendations">ListSopRecommendations</a></code> | <code>string</code> | [List] resiliencehub:ListSopRecommendations. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListSuggestedResiliencyPolicies">ListSuggestedResiliencyPolicies</a></code> | <code>string</code> | [List] resiliencehub:ListSuggestedResiliencyPolicies. |
@@ -1324,6 +1327,7 @@ new resiliencehub.ResiliencehubActions()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListUserJourneys">ListUserJourneys</a></code> | <code>string</code> | [Read] resiliencehub:ListUserJourneys. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.PublishAppVersion">PublishAppVersion</a></code> | <code>string</code> | [Write] resiliencehub:PublishAppVersion. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.PutDraftAppVersionTemplate">PutDraftAppVersionTemplate</a></code> | <code>string</code> | [Write] resiliencehub:PutDraftAppVersionTemplate. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.PutScoringConfiguration">PutScoringConfiguration</a></code> | <code>string</code> | [Write] resiliencehub:PutScoringConfiguration. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.PutTestSources">PutTestSources</a></code> | <code>string</code> | [Write] resiliencehub:PutTestSources. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.RejectResourceGroupingRecommendations">RejectResourceGroupingRecommendations</a></code> | <code>string</code> | [Write] resiliencehub:RejectResourceGroupingRecommendations. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.RemoveDraftAppVersionResourceMappings">RemoveDraftAppVersionResourceMappings</a></code> | <code>string</code> | [Write] resiliencehub:RemoveDraftAppVersionResourceMappings. |
@@ -1400,6 +1404,30 @@ public readonly actionGetPolicy: string;
 - *Type:* string
 
 [Read] resiliencehub:GetPolicy.
+
+---
+
+##### `actionGetResilienceScore`<sup>Required</sup> <a name="actionGetResilienceScore" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetResilienceScore"></a>
+
+```typescript
+public readonly actionGetResilienceScore: string;
+```
+
+- *Type:* string
+
+[Read] resiliencehub:GetResilienceScore.
+
+---
+
+##### `actionGetScoringConfiguration`<sup>Required</sup> <a name="actionGetScoringConfiguration" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.actionGetScoringConfiguration"></a>
+
+```typescript
+public readonly actionGetScoringConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] resiliencehub:GetScoringConfiguration.
 
 ---
 
@@ -2459,6 +2487,18 @@ public readonly ListServices: string;
 
 ---
 
+##### `ListServiceScoreEvents`<sup>Required</sup> <a name="ListServiceScoreEvents" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListServiceScoreEvents"></a>
+
+```typescript
+public readonly ListServiceScoreEvents: string;
+```
+
+- *Type:* string
+
+[Read] resiliencehub:ListServiceScoreEvents.
+
+---
+
 ##### `ListServiceTopologyEdges`<sup>Required</sup> <a name="ListServiceTopologyEdges" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListServiceTopologyEdges"></a>
 
 ```typescript
@@ -2684,6 +2724,18 @@ public readonly PutDraftAppVersionTemplate: string;
 - *Type:* string
 
 [Write] resiliencehub:PutDraftAppVersionTemplate.
+
+---
+
+##### `PutScoringConfiguration`<sup>Required</sup> <a name="PutScoringConfiguration" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.PutScoringConfiguration"></a>
+
+```typescript
+public readonly PutScoringConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] resiliencehub:PutScoringConfiguration.
 
 ---
 
@@ -3326,6 +3378,7 @@ new resiliencehub.ResiliencehubOperations()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListServiceEvents">ListServiceEvents</a></code> | <code>string[]</code> | IAM actions required for the ListServiceEvents API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListServiceFunctions">ListServiceFunctions</a></code> | <code>string[]</code> | IAM actions required for the ListServiceFunctions API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListServices">ListServices</a></code> | <code>string[]</code> | IAM actions required for the ListServices API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListServiceScoreEvents">ListServiceScoreEvents</a></code> | <code>string[]</code> | IAM actions required for the ListServiceScoreEvents API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListServiceTopologyEdges">ListServiceTopologyEdges</a></code> | <code>string[]</code> | IAM actions required for the ListServiceTopologyEdges API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListSopRecommendations">ListSopRecommendations</a></code> | <code>string[]</code> | IAM actions required for the ListSopRecommendations API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListSuggestedResiliencyPolicies">ListSuggestedResiliencyPolicies</a></code> | <code>string[]</code> | IAM actions required for the ListSuggestedResiliencyPolicies API call. |
@@ -3346,6 +3399,8 @@ new resiliencehub.ResiliencehubOperations()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetDependencyInsights">opGetDependencyInsights</a></code> | <code>string[]</code> | IAM actions required for the GetDependencyInsights API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetFailureModeFinding">opGetFailureModeFinding</a></code> | <code>string[]</code> | IAM actions required for the GetFailureModeFinding API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetPolicy">opGetPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetPolicy API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetResilienceScore">opGetResilienceScore</a></code> | <code>string[]</code> | IAM actions required for the GetResilienceScore API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetScoringConfiguration">opGetScoringConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetScoringConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetService">opGetService</a></code> | <code>string[]</code> | IAM actions required for the GetService API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetSystem">opGetSystem</a></code> | <code>string[]</code> | IAM actions required for the GetSystem API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetTest">opGetTest</a></code> | <code>string[]</code> | IAM actions required for the GetTest API call. |
@@ -3354,6 +3409,7 @@ new resiliencehub.ResiliencehubOperations()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetUserJourney">opGetUserJourney</a></code> | <code>string[]</code> | IAM actions required for the GetUserJourney API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.PublishAppVersion">PublishAppVersion</a></code> | <code>string[]</code> | IAM actions required for the PublishAppVersion API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.PutDraftAppVersionTemplate">PutDraftAppVersionTemplate</a></code> | <code>string[]</code> | IAM actions required for the PutDraftAppVersionTemplate API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.PutScoringConfiguration">PutScoringConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutScoringConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.PutTestSources">PutTestSources</a></code> | <code>string[]</code> | IAM actions required for the PutTestSources API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.RejectResourceGroupingRecommendations">RejectResourceGroupingRecommendations</a></code> | <code>string[]</code> | IAM actions required for the RejectResourceGroupingRecommendations API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.RemoveDraftAppVersionResourceMappings">RemoveDraftAppVersionResourceMappings</a></code> | <code>string[]</code> | IAM actions required for the RemoveDraftAppVersionResourceMappings API call. |
@@ -4320,6 +4376,18 @@ IAM actions required for the ListServices API call.
 
 ---
 
+##### `ListServiceScoreEvents`<sup>Required</sup> <a name="ListServiceScoreEvents" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListServiceScoreEvents"></a>
+
+```typescript
+public readonly ListServiceScoreEvents: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListServiceScoreEvents API call.
+
+---
+
 ##### `ListServiceTopologyEdges`<sup>Required</sup> <a name="ListServiceTopologyEdges" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListServiceTopologyEdges"></a>
 
 ```typescript
@@ -4560,6 +4628,30 @@ IAM actions required for the GetPolicy API call.
 
 ---
 
+##### `opGetResilienceScore`<sup>Required</sup> <a name="opGetResilienceScore" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetResilienceScore"></a>
+
+```typescript
+public readonly opGetResilienceScore: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetResilienceScore API call.
+
+---
+
+##### `opGetScoringConfiguration`<sup>Required</sup> <a name="opGetScoringConfiguration" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetScoringConfiguration"></a>
+
+```typescript
+public readonly opGetScoringConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetScoringConfiguration API call.
+
+---
+
 ##### `opGetService`<sup>Required</sup> <a name="opGetService" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetService"></a>
 
 ```typescript
@@ -4653,6 +4745,18 @@ public readonly PutDraftAppVersionTemplate: string[];
 - *Type:* string[]
 
 IAM actions required for the PutDraftAppVersionTemplate API call.
+
+---
+
+##### `PutScoringConfiguration`<sup>Required</sup> <a name="PutScoringConfiguration" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.PutScoringConfiguration"></a>
+
+```typescript
+public readonly PutScoringConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutScoringConfiguration API call.
 
 ---
 

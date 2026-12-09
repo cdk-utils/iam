@@ -10,6 +10,7 @@ The following submodules are available:
 - [access_analyzer](./access_analyzer.md)
 - [account](./account.md)
 - [account_access](./account_access.md)
+- [account_resolution_center](./account_resolution_center.md)
 - [acm](./acm.md)
 - [acm_pca](./acm_pca.md)
 - [aco_automation](./aco_automation.md)

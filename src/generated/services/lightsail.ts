@@ -986,34 +986,6 @@ export interface LightSailLoadBalancerArnComponents {
 }
 
 /**
- * Properties for building a LoadBalancerTlsCertificate ARN.
- */
-export interface LightSailLoadBalancerTLSCertificateArnProps {
-	/** The Id component of the ARN. */
-	readonly id: string;
-	/** AWS region. Defaults to "*". */
-	readonly region?: string;
-	/** AWS account ID. Defaults to "*". */
-	readonly account?: string;
-	/** AWS partition. Defaults to "aws". */
-	readonly partition?: string;
-}
-
-/**
- * Parsed components of a LoadBalancerTlsCertificate ARN.
- */
-export interface LightSailLoadBalancerTLSCertificateArnComponents {
-	/** AWS partition. */
-	readonly partition: string;
-	/** AWS region. */
-	readonly region: string;
-	/** AWS account ID. */
-	readonly account: string;
-	/** The Id component. */
-	readonly id: string;
-}
-
-/**
  * Properties for building a RelationalDatabase ARN.
  */
 export interface LightSailRelationalDatabaseArnProps {
@@ -1127,8 +1099,6 @@ const KeyPairArnRegex =
 	/^arn:(?<partition>[^:]+):lightsail:(?<region>[^:]*):(?<account>[^:]*):KeyPair\/(?<id>[^:/?]+)$/;
 const LoadBalancerArnRegex =
 	/^arn:(?<partition>[^:]+):lightsail:(?<region>[^:]*):(?<account>[^:]*):LoadBalancer\/(?<id>[^:/?]+)$/;
-const LoadBalancerTLSCertificateArnRegex =
-	/^arn:(?<partition>[^:]+):lightsail:(?<region>[^:]*):(?<account>[^:]*):LoadBalancerTlsCertificate\/(?<id>[^:/?]+)$/;
 const RelationalDatabaseArnRegex =
 	/^arn:(?<partition>[^:]+):lightsail:(?<region>[^:]*):(?<account>[^:]*):RelationalDatabase\/(?<id>[^:/?]+)$/;
 const RelationalDatabaseSnapshotArnRegex =
@@ -1610,41 +1580,6 @@ export class LightSailResources {
 		const match = LoadBalancerArnRegex.exec(arn);
 		if (!match?.groups) {
 			throw new Error(`Invalid LoadBalancer ARN: ${arn}`);
-		}
-		return {
-			partition: match.groups.partition,
-			region: match.groups.region,
-			account: match.groups.account,
-			id: match.groups!.id,
-		};
-	}
-
-	/**
-	 * Builds an ARN for the LoadBalancerTlsCertificate resource.
-	 */
-	static loadBalancerTLSCertificate(
-		props: LightSailLoadBalancerTLSCertificateArnProps,
-	): string {
-		return `arn:${props.partition ?? "aws"}:lightsail:${props.region ?? "*"}:${props.account ?? "*"}:LoadBalancerTlsCertificate/${props.id}`;
-	}
-
-	/**
-	 * Validates whether a string is a valid ARN for the LoadBalancerTlsCertificate resource.
-	 */
-	static isValidLoadBalancerTLSCertificateArn(arn: string): boolean {
-		return LoadBalancerTLSCertificateArnRegex.test(arn);
-	}
-
-	/**
-	 * Parses a LoadBalancerTlsCertificate ARN into its components.
-	 * @throws Error if the ARN does not match the expected format.
-	 */
-	static parseLoadBalancerTLSCertificateArn(
-		arn: string,
-	): LightSailLoadBalancerTLSCertificateArnComponents {
-		const match = LoadBalancerTLSCertificateArnRegex.exec(arn);
-		if (!match?.groups) {
-			throw new Error(`Invalid LoadBalancerTlsCertificate ARN: ${arn}`);
 		}
 		return {
 			partition: match.groups.partition,

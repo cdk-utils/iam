@@ -6023,12 +6023,6 @@
       ]
     },
     {
-      "Name": "LoadBalancerTlsCertificate",
-      "ARNFormats": [
-        "arn:${Partition}:lightsail:${Region}:${Account}:LoadBalancerTlsCertificate/${Id}"
-      ]
-    },
-    {
       "Name": "RelationalDatabase",
       "ARNFormats": [
         "arn:${Partition}:lightsail:${Region}:${Account}:RelationalDatabase/${Id}"

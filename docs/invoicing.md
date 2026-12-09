@@ -269,6 +269,7 @@ new invoicing.InvoicingActions()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.actionGetEinvoiceDocument">actionGetEinvoiceDocument</a></code> | <code>string</code> | [Read] invoicing:GetEinvoiceDocument. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.actionGetInvoiceCorrection">actionGetInvoiceCorrection</a></code> | <code>string</code> | [Read] invoicing:GetInvoiceCorrection. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.actionGetInvoiceEmailDeliveryPreferences">actionGetInvoiceEmailDeliveryPreferences</a></code> | <code>string</code> | [Read] invoicing:GetInvoiceEmailDeliveryPreferences. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.actionGetInvoicePDF">actionGetInvoicePDF</a></code> | <code>string</code> | [Read] invoicing:GetInvoicePDF. |
@@ -301,6 +302,18 @@ new invoicing.InvoicingActions()
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.UpdateInvoiceUnit">UpdateInvoiceUnit</a></code> | <code>string</code> | [Write] invoicing:UpdateInvoiceUnit. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.UpdateProcurementPortalPreferenceStatus">UpdateProcurementPortalPreferenceStatus</a></code> | <code>string</code> | [Write] invoicing:UpdateProcurementPortalPreferenceStatus. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.VerifyProcurementPortalValidation">VerifyProcurementPortalValidation</a></code> | <code>string</code> | [Write] invoicing:VerifyProcurementPortalValidation. |
+
+---
+
+##### `actionGetEinvoiceDocument`<sup>Required</sup> <a name="actionGetEinvoiceDocument" id="@cdk_utils/iam.invoicing.InvoicingActions.property.actionGetEinvoiceDocument"></a>
+
+```typescript
+public readonly actionGetEinvoiceDocument: string;
+```
+
+- *Type:* string
+
+[Read] invoicing:GetEinvoiceDocument.
 
 ---
 
@@ -1002,6 +1015,7 @@ new invoicing.InvoicingOperations()
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingOperations.property.ListProcurementPortals">ListProcurementPortals</a></code> | <code>string[]</code> | IAM actions required for the ListProcurementPortals API call. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingOperations.property.ListProcurementPortalSuppliers">ListProcurementPortalSuppliers</a></code> | <code>string[]</code> | IAM actions required for the ListProcurementPortalSuppliers API call. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
+| <code><a href="#@cdk_utils/iam.invoicing.InvoicingOperations.property.opGetEinvoiceDocument">opGetEinvoiceDocument</a></code> | <code>string[]</code> | IAM actions required for the GetEinvoiceDocument API call. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingOperations.property.opGetInvoicePDF">opGetInvoicePDF</a></code> | <code>string[]</code> | IAM actions required for the GetInvoicePDF API call. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingOperations.property.opGetInvoiceUnit">opGetInvoiceUnit</a></code> | <code>string[]</code> | IAM actions required for the GetInvoiceUnit API call. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingOperations.property.opGetProcurementPortalPreference">opGetProcurementPortalPreference</a></code> | <code>string[]</code> | IAM actions required for the GetProcurementPortalPreference API call. |
@@ -1144,6 +1158,18 @@ public readonly ListTagsForResource: string[];
 - *Type:* string[]
 
 IAM actions required for the ListTagsForResource API call.
+
+---
+
+##### `opGetEinvoiceDocument`<sup>Required</sup> <a name="opGetEinvoiceDocument" id="@cdk_utils/iam.invoicing.InvoicingOperations.property.opGetEinvoiceDocument"></a>
+
+```typescript
+public readonly opGetEinvoiceDocument: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetEinvoiceDocument API call.
 
 ---
 

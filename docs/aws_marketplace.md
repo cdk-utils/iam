@@ -3739,6 +3739,7 @@ new aws_marketplace.AWSMarketplaceActions()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.ListVerificationEvidence">ListVerificationEvidence</a></code> | <code>string</code> | [List] aws-marketplace:ListVerificationEvidence. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.ListVerifications">ListVerifications</a></code> | <code>string</code> | [List] aws-marketplace:ListVerifications. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.MeterUsage">MeterUsage</a></code> | <code>string</code> | [Write] aws-marketplace:MeterUsage. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.PreparePunchoutOrder">PreparePunchoutOrder</a></code> | <code>string</code> | [Write] aws-marketplace:PreparePunchoutOrder. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.PutDeploymentParameter">PutDeploymentParameter</a></code> | <code>string</code> | [Write] aws-marketplace:PutDeploymentParameter. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.PutProcurementSystemConfiguration">PutProcurementSystemConfiguration</a></code> | <code>string</code> | [Write] aws-marketplace:PutProcurementSystemConfiguration. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] aws-marketplace:PutResourcePolicy. |
@@ -3748,6 +3749,7 @@ new aws_marketplace.AWSMarketplaceActions()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.RejectAgreementCancellationRequest">RejectAgreementCancellationRequest</a></code> | <code>string</code> | [Write] aws-marketplace:RejectAgreementCancellationRequest. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.RejectAgreementPaymentRequest">RejectAgreementPaymentRequest</a></code> | <code>string</code> | [Write] aws-marketplace:RejectAgreementPaymentRequest. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.ResolveCustomer">ResolveCustomer</a></code> | <code>string</code> | [Write] aws-marketplace:ResolveCustomer. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.ResolvePunchoutConnection">ResolvePunchoutConnection</a></code> | <code>string</code> | [Write] aws-marketplace:ResolvePunchoutConnection. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.SearchAgreements">SearchAgreements</a></code> | <code>string</code> | [List] aws-marketplace:SearchAgreements. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.SearchFacets">SearchFacets</a></code> | <code>string</code> | [List] aws-marketplace:SearchFacets. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.SearchListings">SearchListings</a></code> | <code>string</code> | [List] aws-marketplace:SearchListings. |
@@ -4853,6 +4855,18 @@ public readonly MeterUsage: string;
 
 ---
 
+##### `PreparePunchoutOrder`<sup>Required</sup> <a name="PreparePunchoutOrder" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.PreparePunchoutOrder"></a>
+
+```typescript
+public readonly PreparePunchoutOrder: string;
+```
+
+- *Type:* string
+
+[Write] aws-marketplace:PreparePunchoutOrder.
+
+---
+
 ##### `PutDeploymentParameter`<sup>Required</sup> <a name="PutDeploymentParameter" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.PutDeploymentParameter"></a>
 
 ```typescript
@@ -4958,6 +4972,18 @@ public readonly ResolveCustomer: string;
 - *Type:* string
 
 [Write] aws-marketplace:ResolveCustomer.
+
+---
+
+##### `ResolvePunchoutConnection`<sup>Required</sup> <a name="ResolvePunchoutConnection" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.ResolvePunchoutConnection"></a>
+
+```typescript
+public readonly ResolvePunchoutConnection: string;
+```
+
+- *Type:* string
+
+[Write] aws-marketplace:ResolvePunchoutConnection.
 
 ---
 
@@ -5248,6 +5274,7 @@ new aws_marketplace.AWSMarketplaceConditions()
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.agreementType">agreementType</a></code> | Generates a condition block for `aws-marketplace:AgreementType`. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.catalog">catalog</a></code> | Generates a condition block for `aws-marketplace:Catalog`. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.intent">intent</a></code> | Generates a condition block for `aws-marketplace:Intent`. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.partyType">partyType</a></code> | Generates a condition block for `aws-marketplace:PartyType`. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.productId">productId</a></code> | Generates a condition block for `aws-marketplace:ProductId`. |
@@ -5271,6 +5298,22 @@ Generates a condition block for `aws-marketplace:AgreementType`.
 ###### `values`<sup>Required</sup> <a name="values" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.agreementType.parameter.values"></a>
 
 - *Type:* string[]
+
+---
+
+##### `catalog` <a name="catalog" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.catalog"></a>
+
+```typescript
+import { aws_marketplace } from '@cdk_utils/iam'
+
+aws_marketplace.AWSMarketplaceConditions.catalog(value: string)
+```
+
+Generates a condition block for `aws-marketplace:Catalog`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.catalog.parameter.value"></a>
+
+- *Type:* string
 
 ---
 
@@ -5418,6 +5461,7 @@ Generates a condition block for `aws-marketplace:VerificationType`.
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CancelAgreementConditionKeys">CancelAgreementConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CancelAgreement action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CancelAgreementPaymentRequestConditionKeys">CancelAgreementPaymentRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CancelAgreementPaymentRequest action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CancelAgreementRequestConditionKeys">CancelAgreementRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CancelAgreementRequest action. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CATALOG">CATALOG</a></code> | <code>string</code> | Condition key: aws-marketplace:Catalog (String). |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CHANGE_TYPE">CHANGE_TYPE</a></code> | <code>string</code> | Condition key: catalog:ChangeType (String). |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CreateAgreementRequestConditionKeys">CreateAgreementRequestConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgreementRequest action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CreateDataSubscriptionConditionKeys">CreateDataSubscriptionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDataSubscription action. |
@@ -5429,8 +5473,11 @@ Generates a condition block for `aws-marketplace:VerificationType`.
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListAgreementChargesConditionKeys">ListAgreementChargesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAgreementCharges action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListAgreementInvoiceLineItemsConditionKeys">ListAgreementInvoiceLineItemsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAgreementInvoiceLineItems action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListAgreementPaymentRequestsConditionKeys">ListAgreementPaymentRequestsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAgreementPaymentRequests action. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListAssessmentsConditionKeys">ListAssessmentsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAssessments action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListBillingAdjustmentRequestsConditionKeys">ListBillingAdjustmentRequestsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListBillingAdjustmentRequests action. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListChangeSetsConditionKeys">ListChangeSetsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListChangeSets action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListDeploymentConfigurationJobsConditionKeys">ListDeploymentConfigurationJobsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListDeploymentConfigurationJobs action. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListEntitiesConditionKeys">ListEntitiesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListEntities action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListVerificationsConditionKeys">ListVerificationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListVerifications action. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.PARTY_TYPE">PARTY_TYPE</a></code> | <code>string</code> | Condition key: aws-marketplace:PartyType (String). |
@@ -5780,6 +5827,18 @@ Condition keys applicable to the CancelAgreementRequest action.
 
 ---
 
+##### `CATALOG`<sup>Required</sup> <a name="CATALOG" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CATALOG"></a>
+
+```typescript
+public readonly CATALOG: string;
+```
+
+- *Type:* string
+
+Condition key: aws-marketplace:Catalog (String).
+
+---
+
 ##### `CHANGE_TYPE`<sup>Required</sup> <a name="CHANGE_TYPE" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.CHANGE_TYPE"></a>
 
 ```typescript
@@ -5912,6 +5971,18 @@ Condition keys applicable to the ListAgreementPaymentRequests action.
 
 ---
 
+##### `ListAssessmentsConditionKeys`<sup>Required</sup> <a name="ListAssessmentsConditionKeys" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListAssessmentsConditionKeys"></a>
+
+```typescript
+public readonly ListAssessmentsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListAssessments action.
+
+---
+
 ##### `ListBillingAdjustmentRequestsConditionKeys`<sup>Required</sup> <a name="ListBillingAdjustmentRequestsConditionKeys" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListBillingAdjustmentRequestsConditionKeys"></a>
 
 ```typescript
@@ -5924,6 +5995,18 @@ Condition keys applicable to the ListBillingAdjustmentRequests action.
 
 ---
 
+##### `ListChangeSetsConditionKeys`<sup>Required</sup> <a name="ListChangeSetsConditionKeys" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListChangeSetsConditionKeys"></a>
+
+```typescript
+public readonly ListChangeSetsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListChangeSets action.
+
+---
+
 ##### `ListDeploymentConfigurationJobsConditionKeys`<sup>Required</sup> <a name="ListDeploymentConfigurationJobsConditionKeys" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListDeploymentConfigurationJobsConditionKeys"></a>
 
 ```typescript
@@ -5933,6 +6016,18 @@ public readonly ListDeploymentConfigurationJobsConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the ListDeploymentConfigurationJobs action.
+
+---
+
+##### `ListEntitiesConditionKeys`<sup>Required</sup> <a name="ListEntitiesConditionKeys" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceConditions.property.ListEntitiesConditionKeys"></a>
+
+```typescript
+public readonly ListEntitiesConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListEntities action.
 
 ---
 

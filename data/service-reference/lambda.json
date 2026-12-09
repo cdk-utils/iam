@@ -564,6 +564,7 @@
       "Name": "DeleteDurableExecution",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2450,6 +2451,7 @@
       "Name": "PauseDurableExecution",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2765,6 +2767,7 @@
       "Name": "ResumeDurableExecution",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3984,6 +3987,12 @@
     },
     {
       "Name": "DeleteDurableExecution",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteDurableExecution",
+          "Service": "lambda"
+        }
+      ],
       "SDK": [
         {
           "Name": "lambda",
@@ -5406,6 +5415,12 @@
     },
     {
       "Name": "PauseDurableExecution",
+      "AuthorizedActions": [
+        {
+          "Name": "PauseDurableExecution",
+          "Service": "lambda"
+        }
+      ],
       "SDK": [
         {
           "Name": "lambda",
@@ -5647,6 +5662,12 @@
     },
     {
       "Name": "ResumeDurableExecution",
+      "AuthorizedActions": [
+        {
+          "Name": "ResumeDurableExecution",
+          "Service": "lambda"
+        }
+      ],
       "SDK": [
         {
           "Name": "lambda",

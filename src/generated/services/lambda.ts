@@ -1764,7 +1764,9 @@ export class LambdaOperations {
 		"lambda:DeleteCodeSigningConfig",
 	];
 	/** IAM actions required for the DeleteDurableExecution API call. */
-	static readonly DeleteDurableExecution: string[] = [];
+	static readonly DeleteDurableExecution: string[] = [
+		"lambda:DeleteDurableExecution",
+	];
 	/** IAM actions required for the DeleteEventSourceMapping API call. */
 	static readonly DeleteEventSourceMapping: string[] = [
 		"lambda:DeleteEventSourceMapping",
@@ -2057,7 +2059,9 @@ export class LambdaOperations {
 	/** IAM actions required for the ListWebFunctions API call. */
 	static readonly ListWebFunctions: string[] = ["lambda:ListWebFunctions"];
 	/** IAM actions required for the PauseDurableExecution API call. */
-	static readonly PauseDurableExecution: string[] = [];
+	static readonly PauseDurableExecution: string[] = [
+		"lambda:PauseDurableExecution",
+	];
 	/** IAM actions required for the PublishLayerVersion API call. */
 	static readonly PublishLayerVersion: string[] = [
 		"lambda:PublishLayerVersion",
@@ -2109,7 +2113,9 @@ export class LambdaOperations {
 	/** IAM actions required for the RestoreRuntime API call. */
 	static readonly RestoreRuntime: string[] = ["lambda:RestoreRuntime"];
 	/** IAM actions required for the ResumeDurableExecution API call. */
-	static readonly ResumeDurableExecution: string[] = [];
+	static readonly ResumeDurableExecution: string[] = [
+		"lambda:ResumeDurableExecution",
+	];
 	/** IAM actions required for the ResumeMicrovm API call. */
 	static readonly ResumeMicrovm: string[] = ["lambda:ResumeMicrovm"];
 	/** IAM actions required for the RunMicrovm API call. */

@@ -569,34 +569,6 @@ export interface Route53TrafficpolicyinstanceArnComponents {
 	readonly id: string;
 }
 
-/**
- * Properties for building a vpc ARN.
- */
-export interface Route53VPCArnProps {
-	/** The VpcId component of the ARN. */
-	readonly vpcId: string;
-	/** AWS region. Defaults to "*". */
-	readonly region?: string;
-	/** AWS account ID. Defaults to "*". */
-	readonly account?: string;
-	/** AWS partition. Defaults to "aws". */
-	readonly partition?: string;
-}
-
-/**
- * Parsed components of a vpc ARN.
- */
-export interface Route53VPCArnComponents {
-	/** AWS partition. */
-	readonly partition: string;
-	/** AWS region. */
-	readonly region: string;
-	/** AWS account ID. */
-	readonly account: string;
-	/** The VpcId component. */
-	readonly vpcId: string;
-}
-
 const ChangeArnRegex =
 	/^arn:(?<partition>[^:]+):route53:::change\/(?<id>[^:/?]+)$/;
 const CidrcollectionArnRegex =
@@ -615,8 +587,6 @@ const TrafficpolicyArnRegex =
 	/^arn:(?<partition>[^:]+):route53:::trafficpolicy\/(?<id>[^:/?]+)$/;
 const TrafficpolicyinstanceArnRegex =
 	/^arn:(?<partition>[^:]+):route53:::trafficpolicyinstance\/(?<id>[^:/?]+)$/;
-const VPCArnRegex =
-	/^arn:(?<partition>[^:]+):ec2:(?<region>[^:]*):(?<account>[^:]*):vpc\/(?<vpcId>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for route53 resources.
@@ -908,37 +878,6 @@ export class Route53Resources {
 			region: match.groups.region,
 			account: match.groups.account,
 			id: match.groups!.id,
-		};
-	}
-
-	/**
-	 * Builds an ARN for the vpc resource.
-	 */
-	static vpc(props: Route53VPCArnProps): string {
-		return `arn:${props.partition ?? "aws"}:ec2:${props.region ?? "*"}:${props.account ?? "*"}:vpc/${props.vpcId}`;
-	}
-
-	/**
-	 * Validates whether a string is a valid ARN for the vpc resource.
-	 */
-	static isValidVPCArn(arn: string): boolean {
-		return VPCArnRegex.test(arn);
-	}
-
-	/**
-	 * Parses a vpc ARN into its components.
-	 * @throws Error if the ARN does not match the expected format.
-	 */
-	static parseVPCArn(arn: string): Route53VPCArnComponents {
-		const match = VPCArnRegex.exec(arn);
-		if (!match?.groups) {
-			throw new Error(`Invalid vpc ARN: ${arn}`);
-		}
-		return {
-			partition: match.groups.partition,
-			region: match.groups.region,
-			account: match.groups.account,
-			vpcId: match.groups!.vpcId,
 		};
 	}
 }

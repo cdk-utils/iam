@@ -108,3 +108,11 @@ export class StartupsResources {
 		};
 	}
 }
+
+/**
+ * API operation to required IAM actions mapping for startups.
+ */
+export class StartupsOperations {
+	/** IAM actions required for the GetSpendSummary API call. */
+	static readonly opGetSpendSummary: string[] = ["startups:GetSpendSummary"];
+}

@@ -3395,7 +3395,9 @@ export class PartnercentralOperations {
 		"partnercentral:GetBusinessPlanSettings",
 	];
 	/** IAM actions required for the GetBusinessPlanSubmissionTask API call. */
-	static readonly opGetBusinessPlanSubmissionTask: string[] = [];
+	static readonly opGetBusinessPlanSubmissionTask: string[] = [
+		"partnercentral:GetBusinessPlanSubmissionTask",
+	];
 	/** IAM actions required for the GetCampaign API call. */
 	static readonly opGetCampaign: string[] = ["partnercentral:GetCampaign"];
 	/** IAM actions required for the GetCampaignAsset API call. */
@@ -3543,7 +3545,9 @@ export class PartnercentralOperations {
 		"partnercentral:ListBusinessPlanAssociations",
 	];
 	/** IAM actions required for the ListBusinessPlanAttachmentImportTasks API call. */
-	static readonly ListBusinessPlanAttachmentImportTasks: string[] = [];
+	static readonly ListBusinessPlanAttachmentImportTasks: string[] = [
+		"partnercentral:ListBusinessPlanAttachmentImportTasks",
+	];
 	/** IAM actions required for the ListBusinessPlanAttachments API call. */
 	static readonly ListBusinessPlanAttachments: string[] = [
 		"partnercentral:ListBusinessPlanAttachments",

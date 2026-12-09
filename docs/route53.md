@@ -1335,154 +1335,6 @@ Defaults to "*".
 
 ---
 
-### Route53VPCArnComponents <a name="Route53VPCArnComponents" id="@cdk_utils/iam.route53.Route53VPCArnComponents"></a>
-
-Parsed components of a vpc ARN.
-
-#### Initializer <a name="Initializer" id="@cdk_utils/iam.route53.Route53VPCArnComponents.Initializer"></a>
-
-```typescript
-import { route53 } from '@cdk_utils/iam'
-
-const route53VPCArnComponents: route53.Route53VPCArnComponents = { ... }
-```
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdk_utils/iam.route53.Route53VPCArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
-| <code><a href="#@cdk_utils/iam.route53.Route53VPCArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
-| <code><a href="#@cdk_utils/iam.route53.Route53VPCArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
-| <code><a href="#@cdk_utils/iam.route53.Route53VPCArnComponents.property.vpcId">vpcId</a></code> | <code>string</code> | The VpcId component. |
-
----
-
-##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.route53.Route53VPCArnComponents.property.account"></a>
-
-```typescript
-public readonly account: string;
-```
-
-- *Type:* string
-
-AWS account ID.
-
----
-
-##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.route53.Route53VPCArnComponents.property.partition"></a>
-
-```typescript
-public readonly partition: string;
-```
-
-- *Type:* string
-
-AWS partition.
-
----
-
-##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.route53.Route53VPCArnComponents.property.region"></a>
-
-```typescript
-public readonly region: string;
-```
-
-- *Type:* string
-
-AWS region.
-
----
-
-##### `vpcId`<sup>Required</sup> <a name="vpcId" id="@cdk_utils/iam.route53.Route53VPCArnComponents.property.vpcId"></a>
-
-```typescript
-public readonly vpcId: string;
-```
-
-- *Type:* string
-
-The VpcId component.
-
----
-
-### Route53VPCArnProps <a name="Route53VPCArnProps" id="@cdk_utils/iam.route53.Route53VPCArnProps"></a>
-
-Properties for building a vpc ARN.
-
-#### Initializer <a name="Initializer" id="@cdk_utils/iam.route53.Route53VPCArnProps.Initializer"></a>
-
-```typescript
-import { route53 } from '@cdk_utils/iam'
-
-const route53VPCArnProps: route53.Route53VPCArnProps = { ... }
-```
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdk_utils/iam.route53.Route53VPCArnProps.property.vpcId">vpcId</a></code> | <code>string</code> | The VpcId component of the ARN. |
-| <code><a href="#@cdk_utils/iam.route53.Route53VPCArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
-| <code><a href="#@cdk_utils/iam.route53.Route53VPCArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
-| <code><a href="#@cdk_utils/iam.route53.Route53VPCArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
-
----
-
-##### `vpcId`<sup>Required</sup> <a name="vpcId" id="@cdk_utils/iam.route53.Route53VPCArnProps.property.vpcId"></a>
-
-```typescript
-public readonly vpcId: string;
-```
-
-- *Type:* string
-
-The VpcId component of the ARN.
-
----
-
-##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.route53.Route53VPCArnProps.property.account"></a>
-
-```typescript
-public readonly account: string;
-```
-
-- *Type:* string
-
-AWS account ID.
-
-Defaults to "*".
-
----
-
-##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.route53.Route53VPCArnProps.property.partition"></a>
-
-```typescript
-public readonly partition: string;
-```
-
-- *Type:* string
-
-AWS partition.
-
-Defaults to "aws".
-
----
-
-##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.route53.Route53VPCArnProps.property.region"></a>
-
-```typescript
-public readonly region: string;
-```
-
-- *Type:* string
-
-AWS region.
-
-Defaults to "*".
-
----
-
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### Route53Actions <a name="Route53Actions" id="@cdk_utils/iam.route53.Route53Actions"></a>
@@ -4211,7 +4063,6 @@ new route53.Route53Resources()
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.isValidQueryloggingconfigArn">isValidQueryloggingconfigArn</a></code> | Validates whether a string is a valid ARN for the queryloggingconfig resource. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.isValidTrafficpolicyArn">isValidTrafficpolicyArn</a></code> | Validates whether a string is a valid ARN for the trafficpolicy resource. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.isValidTrafficpolicyinstanceArn">isValidTrafficpolicyinstanceArn</a></code> | Validates whether a string is a valid ARN for the trafficpolicyinstance resource. |
-| <code><a href="#@cdk_utils/iam.route53.Route53Resources.isValidVPCArn">isValidVPCArn</a></code> | Validates whether a string is a valid ARN for the vpc resource. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.parseChangeArn">parseChangeArn</a></code> | Parses a change ARN into its components. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.parseCidrcollectionArn">parseCidrcollectionArn</a></code> | Parses a cidrcollection ARN into its components. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.parseDelegationsetArn">parseDelegationsetArn</a></code> | Parses a delegationset ARN into its components. |
@@ -4221,11 +4072,9 @@ new route53.Route53Resources()
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.parseQueryloggingconfigArn">parseQueryloggingconfigArn</a></code> | Parses a queryloggingconfig ARN into its components. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.parseTrafficpolicyArn">parseTrafficpolicyArn</a></code> | Parses a trafficpolicy ARN into its components. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.parseTrafficpolicyinstanceArn">parseTrafficpolicyinstanceArn</a></code> | Parses a trafficpolicyinstance ARN into its components. |
-| <code><a href="#@cdk_utils/iam.route53.Route53Resources.parseVPCArn">parseVPCArn</a></code> | Parses a vpc ARN into its components. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.queryloggingconfig">queryloggingconfig</a></code> | Builds an ARN for the queryloggingconfig resource. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.trafficpolicy">trafficpolicy</a></code> | Builds an ARN for the trafficpolicy resource. |
 | <code><a href="#@cdk_utils/iam.route53.Route53Resources.trafficpolicyinstance">trafficpolicyinstance</a></code> | Builds an ARN for the trafficpolicyinstance resource. |
-| <code><a href="#@cdk_utils/iam.route53.Route53Resources.vpc">vpc</a></code> | Builds an ARN for the vpc resource. |
 
 ---
 
@@ -4469,22 +4318,6 @@ Validates whether a string is a valid ARN for the trafficpolicyinstance resource
 
 ---
 
-##### `isValidVPCArn` <a name="isValidVPCArn" id="@cdk_utils/iam.route53.Route53Resources.isValidVPCArn"></a>
-
-```typescript
-import { route53 } from '@cdk_utils/iam'
-
-route53.Route53Resources.isValidVPCArn(arn: string)
-```
-
-Validates whether a string is a valid ARN for the vpc resource.
-
-###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.route53.Route53Resources.isValidVPCArn.parameter.arn"></a>
-
-- *Type:* string
-
----
-
 ##### `parseChangeArn` <a name="parseChangeArn" id="@cdk_utils/iam.route53.Route53Resources.parseChangeArn"></a>
 
 ```typescript
@@ -4629,22 +4462,6 @@ Parses a trafficpolicyinstance ARN into its components.
 
 ---
 
-##### `parseVPCArn` <a name="parseVPCArn" id="@cdk_utils/iam.route53.Route53Resources.parseVPCArn"></a>
-
-```typescript
-import { route53 } from '@cdk_utils/iam'
-
-route53.Route53Resources.parseVPCArn(arn: string)
-```
-
-Parses a vpc ARN into its components.
-
-###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.route53.Route53Resources.parseVPCArn.parameter.arn"></a>
-
-- *Type:* string
-
----
-
 ##### `queryloggingconfig` <a name="queryloggingconfig" id="@cdk_utils/iam.route53.Route53Resources.queryloggingconfig"></a>
 
 ```typescript
@@ -4690,22 +4507,6 @@ Builds an ARN for the trafficpolicyinstance resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.route53.Route53Resources.trafficpolicyinstance.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.route53.Route53TrafficpolicyinstanceArnProps">Route53TrafficpolicyinstanceArnProps</a>
-
----
-
-##### `vpc` <a name="vpc" id="@cdk_utils/iam.route53.Route53Resources.vpc"></a>
-
-```typescript
-import { route53 } from '@cdk_utils/iam'
-
-route53.Route53Resources.vpc(props: Route53VPCArnProps)
-```
-
-Builds an ARN for the vpc resource.
-
-###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.route53.Route53Resources.vpc.parameter.props"></a>
-
-- *Type:* <a href="#@cdk_utils/iam.route53.Route53VPCArnProps">Route53VPCArnProps</a>
 
 ---
 

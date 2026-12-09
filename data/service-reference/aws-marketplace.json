@@ -1235,6 +1235,9 @@
     },
     {
       "Name": "ListAssessments",
+      "ActionConditionKeys": [
+        "aws-marketplace:Catalog"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -1286,6 +1289,9 @@
     },
     {
       "Name": "ListChangeSets",
+      "ActionConditionKeys": [
+        "aws-marketplace:Catalog"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -1345,6 +1351,9 @@
     },
     {
       "Name": "ListEntities",
+      "ActionConditionKeys": [
+        "aws-marketplace:Catalog"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -1647,6 +1656,21 @@
       }
     },
     {
+      "Name": "PreparePunchoutOrder",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "PutDeploymentParameter",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -1808,6 +1832,21 @@
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ResolvePunchoutConnection",
+      "Annotations": {
+        "Properties": {
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2345,6 +2384,12 @@
       "Name": "aws-marketplace:AgreementType",
       "Types": [
         "ArrayOfString"
+      ]
+    },
+    {
+      "Name": "aws-marketplace:Catalog",
+      "Types": [
+        "String"
       ]
     },
     {

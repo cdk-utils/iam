@@ -877,7 +877,9 @@ export class Amplifygen3Operations {
 		"amplifygen3:AcceptForkPullRequestDeployment",
 	];
 	/** IAM actions required for the CancelGradualRollout API call. */
-	static readonly CancelGradualRollout: string[] = [];
+	static readonly CancelGradualRollout: string[] = [
+		"amplifygen3:CancelGradualRollout",
+	];
 	/** IAM actions required for the CreateApp API call. */
 	static readonly CreateApp: string[] = [
 		"amplifygen3:CreateApp",

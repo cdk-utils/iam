@@ -1722,6 +1722,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2803,6 +2804,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -6153,6 +6155,12 @@
     },
     {
       "Name": "GetBusinessPlanSubmissionTask",
+      "AuthorizedActions": [
+        {
+          "Name": "GetBusinessPlanSubmissionTask",
+          "Service": "partnercentral"
+        }
+      ],
       "SDK": [
         {
           "Name": "partnercentral-account",
@@ -6787,6 +6795,12 @@
     },
     {
       "Name": "ListBusinessPlanAttachmentImportTasks",
+      "AuthorizedActions": [
+        {
+          "Name": "ListBusinessPlanAttachmentImportTasks",
+          "Service": "partnercentral"
+        }
+      ],
       "SDK": [
         {
           "Name": "partnercentral-account",

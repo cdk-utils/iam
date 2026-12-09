@@ -1307,180 +1307,6 @@ Defaults to "*".
 
 ---
 
-### CloudWatchIngestionEndpointArnComponents <a name="CloudWatchIngestionEndpointArnComponents" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents"></a>
-
-Parsed components of a ingestion-endpoint ARN.
-
-#### Initializer <a name="Initializer" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.Initializer"></a>
-
-```typescript
-import { cloudwatch } from '@cdk_utils/iam'
-
-const cloudWatchIngestionEndpointArnComponents: cloudwatch.CloudWatchIngestionEndpointArnComponents = { ... }
-```
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.ingestionEndpointId">ingestionEndpointId</a></code> | <code>string</code> | The IngestionEndpointId component. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.ingestionEndpointName">ingestionEndpointName</a></code> | <code>string</code> | The IngestionEndpointName component. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
-
----
-
-##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.account"></a>
-
-```typescript
-public readonly account: string;
-```
-
-- *Type:* string
-
-AWS account ID.
-
----
-
-##### `ingestionEndpointId`<sup>Required</sup> <a name="ingestionEndpointId" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.ingestionEndpointId"></a>
-
-```typescript
-public readonly ingestionEndpointId: string;
-```
-
-- *Type:* string
-
-The IngestionEndpointId component.
-
----
-
-##### `ingestionEndpointName`<sup>Required</sup> <a name="ingestionEndpointName" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.ingestionEndpointName"></a>
-
-```typescript
-public readonly ingestionEndpointName: string;
-```
-
-- *Type:* string
-
-The IngestionEndpointName component.
-
----
-
-##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.partition"></a>
-
-```typescript
-public readonly partition: string;
-```
-
-- *Type:* string
-
-AWS partition.
-
----
-
-##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnComponents.property.region"></a>
-
-```typescript
-public readonly region: string;
-```
-
-- *Type:* string
-
-AWS region.
-
----
-
-### CloudWatchIngestionEndpointArnProps <a name="CloudWatchIngestionEndpointArnProps" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps"></a>
-
-Properties for building a ingestion-endpoint ARN.
-
-#### Initializer <a name="Initializer" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.Initializer"></a>
-
-```typescript
-import { cloudwatch } from '@cdk_utils/iam'
-
-const cloudWatchIngestionEndpointArnProps: cloudwatch.CloudWatchIngestionEndpointArnProps = { ... }
-```
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.ingestionEndpointId">ingestionEndpointId</a></code> | <code>string</code> | The IngestionEndpointId component of the ARN. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.ingestionEndpointName">ingestionEndpointName</a></code> | <code>string</code> | The IngestionEndpointName component of the ARN. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
-
----
-
-##### `ingestionEndpointId`<sup>Required</sup> <a name="ingestionEndpointId" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.ingestionEndpointId"></a>
-
-```typescript
-public readonly ingestionEndpointId: string;
-```
-
-- *Type:* string
-
-The IngestionEndpointId component of the ARN.
-
----
-
-##### `ingestionEndpointName`<sup>Required</sup> <a name="ingestionEndpointName" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.ingestionEndpointName"></a>
-
-```typescript
-public readonly ingestionEndpointName: string;
-```
-
-- *Type:* string
-
-The IngestionEndpointName component of the ARN.
-
----
-
-##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.account"></a>
-
-```typescript
-public readonly account: string;
-```
-
-- *Type:* string
-
-AWS account ID.
-
-Defaults to "*".
-
----
-
-##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.partition"></a>
-
-```typescript
-public readonly partition: string;
-```
-
-- *Type:* string
-
-AWS partition.
-
-Defaults to "aws".
-
----
-
-##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps.property.region"></a>
-
-```typescript
-public readonly region: string;
-```
-
-- *Type:* string
-
-AWS region.
-
-Defaults to "*".
-
----
-
 ### CloudWatchInsightRuleArnComponents <a name="CloudWatchInsightRuleArnComponents" id="@cdk_utils/iam.cloudwatch.CloudWatchInsightRuleArnComponents"></a>
 
 Parsed components of a insight-rule ARN.
@@ -3670,7 +3496,6 @@ new cloudwatch.CloudWatchActions()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.actionGetDomainForOrganization">actionGetDomainForOrganization</a></code> | <code>string</code> | [Read] cloudwatch:GetDomainForOrganization. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.actionGetExperiment">actionGetExperiment</a></code> | <code>string</code> | [Read] cloudwatch:GetExperiment. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.actionGetExperimentRun">actionGetExperimentRun</a></code> | <code>string</code> | [Read] cloudwatch:GetExperimentRun. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.actionGetIngestionEndpoint">actionGetIngestionEndpoint</a></code> | <code>string</code> | [Read] cloudwatch:GetIngestionEndpoint. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.actionGetInsightRuleReport">actionGetInsightRuleReport</a></code> | <code>string</code> | [Read] cloudwatch:GetInsightRuleReport. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.actionGetIntegration">actionGetIntegration</a></code> | <code>string</code> | [Read] cloudwatch:GetIntegration. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.actionGetIntelligenceConfiguration">actionGetIntelligenceConfiguration</a></code> | <code>string</code> | [Read] cloudwatch:GetIntelligenceConfiguration. |
@@ -3720,7 +3545,6 @@ new cloudwatch.CloudWatchActions()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateDomainAccessGrantForOrganization">CreateDomainAccessGrantForOrganization</a></code> | <code>string</code> | [PermissionManagement] cloudwatch:CreateDomainAccessGrantForOrganization. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateDomainForOrganization">CreateDomainForOrganization</a></code> | <code>string</code> | [Write] cloudwatch:CreateDomainForOrganization. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateExperiment">CreateExperiment</a></code> | <code>string</code> | [Write] cloudwatch:CreateExperiment. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateIngestionEndpoint">CreateIngestionEndpoint</a></code> | <code>string</code> | [Write] cloudwatch:CreateIngestionEndpoint. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateIntegration">CreateIntegration</a></code> | <code>string</code> | [Write] cloudwatch:CreateIntegration. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateLookup">CreateLookup</a></code> | <code>string</code> | [Write] cloudwatch:CreateLookup. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateOmniAgentAsset">CreateOmniAgentAsset</a></code> | <code>string</code> | [Write] cloudwatch:CreateOmniAgentAsset. |
@@ -3745,7 +3569,6 @@ new cloudwatch.CloudWatchActions()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.DeleteDomainForOrganization">DeleteDomainForOrganization</a></code> | <code>string</code> | [Write] cloudwatch:DeleteDomainForOrganization. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.DeleteExperiment">DeleteExperiment</a></code> | <code>string</code> | [Write] cloudwatch:DeleteExperiment. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.DeleteExperimentRun">DeleteExperimentRun</a></code> | <code>string</code> | [Write] cloudwatch:DeleteExperimentRun. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.DeleteIngestionEndpoint">DeleteIngestionEndpoint</a></code> | <code>string</code> | [Write] cloudwatch:DeleteIngestionEndpoint. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.DeleteInsightRules">DeleteInsightRules</a></code> | <code>string</code> | [Write] cloudwatch:DeleteInsightRules. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string</code> | [Write] cloudwatch:DeleteIntegration. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.DeleteLookup">DeleteLookup</a></code> | <code>string</code> | [Write] cloudwatch:DeleteLookup. |
@@ -3787,7 +3610,6 @@ new cloudwatch.CloudWatchActions()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.ListEntitiesForMetric">ListEntitiesForMetric</a></code> | <code>string</code> | [List] cloudwatch:ListEntitiesForMetric. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.ListExperimentRuns">ListExperimentRuns</a></code> | <code>string</code> | [List] cloudwatch:ListExperimentRuns. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.ListExperiments">ListExperiments</a></code> | <code>string</code> | [List] cloudwatch:ListExperiments. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.ListIngestionEndpoints">ListIngestionEndpoints</a></code> | <code>string</code> | [List] cloudwatch:ListIngestionEndpoints. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.ListIntegrations">ListIntegrations</a></code> | <code>string</code> | [List] cloudwatch:ListIntegrations. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.ListIntegrationTargets">ListIntegrationTargets</a></code> | <code>string</code> | [List] cloudwatch:ListIntegrationTargets. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.ListLookups">ListLookups</a></code> | <code>string</code> | [List] cloudwatch:ListLookups. |
@@ -3851,7 +3673,6 @@ new cloudwatch.CloudWatchActions()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.UpdateDomain">UpdateDomain</a></code> | <code>string</code> | [Write] cloudwatch:UpdateDomain. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.UpdateDomainForOrganization">UpdateDomainForOrganization</a></code> | <code>string</code> | [Write] cloudwatch:UpdateDomainForOrganization. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.UpdateExperiment">UpdateExperiment</a></code> | <code>string</code> | [Write] cloudwatch:UpdateExperiment. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.UpdateIngestionEndpoint">UpdateIngestionEndpoint</a></code> | <code>string</code> | [Write] cloudwatch:UpdateIngestionEndpoint. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.UpdateIntegration">UpdateIntegration</a></code> | <code>string</code> | [Write] cloudwatch:UpdateIntegration. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.UpdateLookup">UpdateLookup</a></code> | <code>string</code> | [Write] cloudwatch:UpdateLookup. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchActions.property.UpdateOmniAgentAsset">UpdateOmniAgentAsset</a></code> | <code>string</code> | [Write] cloudwatch:UpdateOmniAgentAsset. |
@@ -4020,18 +3841,6 @@ public readonly actionGetExperimentRun: string;
 - *Type:* string
 
 [Read] cloudwatch:GetExperimentRun.
-
----
-
-##### `actionGetIngestionEndpoint`<sup>Required</sup> <a name="actionGetIngestionEndpoint" id="@cdk_utils/iam.cloudwatch.CloudWatchActions.property.actionGetIngestionEndpoint"></a>
-
-```typescript
-public readonly actionGetIngestionEndpoint: string;
-```
-
-- *Type:* string
-
-[Read] cloudwatch:GetIngestionEndpoint.
 
 ---
 
@@ -4623,18 +4432,6 @@ public readonly CreateExperiment: string;
 
 ---
 
-##### `CreateIngestionEndpoint`<sup>Required</sup> <a name="CreateIngestionEndpoint" id="@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateIngestionEndpoint"></a>
-
-```typescript
-public readonly CreateIngestionEndpoint: string;
-```
-
-- *Type:* string
-
-[Write] cloudwatch:CreateIngestionEndpoint.
-
----
-
 ##### `CreateIntegration`<sup>Required</sup> <a name="CreateIntegration" id="@cdk_utils/iam.cloudwatch.CloudWatchActions.property.CreateIntegration"></a>
 
 ```typescript
@@ -4920,18 +4717,6 @@ public readonly DeleteExperimentRun: string;
 - *Type:* string
 
 [Write] cloudwatch:DeleteExperimentRun.
-
----
-
-##### `DeleteIngestionEndpoint`<sup>Required</sup> <a name="DeleteIngestionEndpoint" id="@cdk_utils/iam.cloudwatch.CloudWatchActions.property.DeleteIngestionEndpoint"></a>
-
-```typescript
-public readonly DeleteIngestionEndpoint: string;
-```
-
-- *Type:* string
-
-[Write] cloudwatch:DeleteIngestionEndpoint.
 
 ---
 
@@ -5424,18 +5209,6 @@ public readonly ListExperiments: string;
 - *Type:* string
 
 [List] cloudwatch:ListExperiments.
-
----
-
-##### `ListIngestionEndpoints`<sup>Required</sup> <a name="ListIngestionEndpoints" id="@cdk_utils/iam.cloudwatch.CloudWatchActions.property.ListIngestionEndpoints"></a>
-
-```typescript
-public readonly ListIngestionEndpoints: string;
-```
-
-- *Type:* string
-
-[List] cloudwatch:ListIngestionEndpoints.
 
 ---
 
@@ -6192,18 +5965,6 @@ public readonly UpdateExperiment: string;
 - *Type:* string
 
 [Write] cloudwatch:UpdateExperiment.
-
----
-
-##### `UpdateIngestionEndpoint`<sup>Required</sup> <a name="UpdateIngestionEndpoint" id="@cdk_utils/iam.cloudwatch.CloudWatchActions.property.UpdateIngestionEndpoint"></a>
-
-```typescript
-public readonly UpdateIngestionEndpoint: string;
-```
-
-- *Type:* string
-
-[Write] cloudwatch:UpdateIngestionEndpoint.
 
 ---
 
@@ -10226,7 +9987,6 @@ new cloudwatch.CloudWatchResources()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.dataset">dataset</a></code> | Builds an ARN for the dataset resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.domain">domain</a></code> | Builds an ARN for the domain resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.experiment">experiment</a></code> | Builds an ARN for the experiment resource. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.ingestionEndpoint">ingestionEndpoint</a></code> | Builds an ARN for the ingestion-endpoint resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.insightRule">insightRule</a></code> | Builds an ARN for the insight-rule resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.integration">integration</a></code> | Builds an ARN for the integration resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidAccessGrantArn">isValidAccessGrantArn</a></code> | Validates whether a string is a valid ARN for the access-grant resource. |
@@ -10238,7 +9998,6 @@ new cloudwatch.CloudWatchResources()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidDatasetArn">isValidDatasetArn</a></code> | Validates whether a string is a valid ARN for the dataset resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidDomainArn">isValidDomainArn</a></code> | Validates whether a string is a valid ARN for the domain resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidExperimentArn">isValidExperimentArn</a></code> | Validates whether a string is a valid ARN for the experiment resource. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidIngestionEndpointArn">isValidIngestionEndpointArn</a></code> | Validates whether a string is a valid ARN for the ingestion-endpoint resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidInsightRuleArn">isValidInsightRuleArn</a></code> | Validates whether a string is a valid ARN for the insight-rule resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidIntegrationArn">isValidIntegrationArn</a></code> | Validates whether a string is a valid ARN for the integration resource. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidLookupArn">isValidLookupArn</a></code> | Validates whether a string is a valid ARN for the lookup resource. |
@@ -10270,7 +10029,6 @@ new cloudwatch.CloudWatchResources()
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.parseDatasetArn">parseDatasetArn</a></code> | Parses a dataset ARN into its components. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.parseDomainArn">parseDomainArn</a></code> | Parses a domain ARN into its components. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.parseExperimentArn">parseExperimentArn</a></code> | Parses a experiment ARN into its components. |
-| <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.parseIngestionEndpointArn">parseIngestionEndpointArn</a></code> | Parses a ingestion-endpoint ARN into its components. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.parseInsightRuleArn">parseInsightRuleArn</a></code> | Parses a insight-rule ARN into its components. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.parseIntegrationArn">parseIntegrationArn</a></code> | Parses a integration ARN into its components. |
 | <code><a href="#@cdk_utils/iam.cloudwatch.CloudWatchResources.parseLookupArn">parseLookupArn</a></code> | Parses a lookup ARN into its components. |
@@ -10433,22 +10191,6 @@ Builds an ARN for the experiment resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.experiment.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.cloudwatch.CloudWatchExperimentArnProps">CloudWatchExperimentArnProps</a>
-
----
-
-##### `ingestionEndpoint` <a name="ingestionEndpoint" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.ingestionEndpoint"></a>
-
-```typescript
-import { cloudwatch } from '@cdk_utils/iam'
-
-cloudwatch.CloudWatchResources.ingestionEndpoint(props: CloudWatchIngestionEndpointArnProps)
-```
-
-Builds an ARN for the ingestion-endpoint resource.
-
-###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.ingestionEndpoint.parameter.props"></a>
-
-- *Type:* <a href="#@cdk_utils/iam.cloudwatch.CloudWatchIngestionEndpointArnProps">CloudWatchIngestionEndpointArnProps</a>
 
 ---
 
@@ -10623,22 +10365,6 @@ cloudwatch.CloudWatchResources.isValidExperimentArn(arn: string)
 Validates whether a string is a valid ARN for the experiment resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidExperimentArn.parameter.arn"></a>
-
-- *Type:* string
-
----
-
-##### `isValidIngestionEndpointArn` <a name="isValidIngestionEndpointArn" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidIngestionEndpointArn"></a>
-
-```typescript
-import { cloudwatch } from '@cdk_utils/iam'
-
-cloudwatch.CloudWatchResources.isValidIngestionEndpointArn(arn: string)
-```
-
-Validates whether a string is a valid ARN for the ingestion-endpoint resource.
-
-###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.isValidIngestionEndpointArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -11135,22 +10861,6 @@ cloudwatch.CloudWatchResources.parseExperimentArn(arn: string)
 Parses a experiment ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.parseExperimentArn.parameter.arn"></a>
-
-- *Type:* string
-
----
-
-##### `parseIngestionEndpointArn` <a name="parseIngestionEndpointArn" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.parseIngestionEndpointArn"></a>
-
-```typescript
-import { cloudwatch } from '@cdk_utils/iam'
-
-cloudwatch.CloudWatchResources.parseIngestionEndpointArn(arn: string)
-```
-
-Parses a ingestion-endpoint ARN into its components.
-
-###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.cloudwatch.CloudWatchResources.parseIngestionEndpointArn.parameter.arn"></a>
 
 - *Type:* string
 
