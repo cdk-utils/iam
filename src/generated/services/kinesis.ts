@@ -558,6 +558,7 @@ export class KinesisOperations {
 	/** IAM actions required for the AcknowledgeQueueRecords API call. */
 	static readonly AcknowledgeQueueRecords: string[] = [
 		"kinesis:AcknowledgeQueueRecords",
+		"kinesis:AcknowledgeQueueRecords",
 	];
 	/** IAM actions required for the AddTagsToStream API call. */
 	static readonly AddTagsToStream: string[] = ["kinesis:AddTagsToStream"];

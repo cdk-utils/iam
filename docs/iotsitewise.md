@@ -4976,6 +4976,7 @@ new iotsitewise.IotsitewiseOperations()
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.DeleteDataset">DeleteDataset</a></code> | <code>string[]</code> | IAM actions required for the DeleteDataset API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.DeleteGateway">DeleteGateway</a></code> | <code>string[]</code> | IAM actions required for the DeleteGateway API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.DeletePipeline">DeletePipeline</a></code> | <code>string[]</code> | IAM actions required for the DeletePipeline API call. |
+| <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.DeletePipelineExecutionArtifacts">DeletePipelineExecutionArtifacts</a></code> | <code>string[]</code> | IAM actions required for the DeletePipelineExecutionArtifacts API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.DeletePortal">DeletePortal</a></code> | <code>string[]</code> | IAM actions required for the DeletePortal API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.DeleteProject">DeleteProject</a></code> | <code>string[]</code> | IAM actions required for the DeleteProject API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.DeleteTask">DeleteTask</a></code> | <code>string[]</code> | IAM actions required for the DeleteTask API call. |
@@ -5063,6 +5064,7 @@ new iotsitewise.IotsitewiseOperations()
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.PutDefaultEncryptionConfiguration">PutDefaultEncryptionConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutDefaultEncryptionConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.PutLoggingOptions">PutLoggingOptions</a></code> | <code>string[]</code> | IAM actions required for the PutLoggingOptions API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.PutStorageConfiguration">PutStorageConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutStorageConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.RedrivePipelineExecution">RedrivePipelineExecution</a></code> | <code>string[]</code> | IAM actions required for the RedrivePipelineExecution API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.StartPipelineExecution">StartPipelineExecution</a></code> | <code>string[]</code> | IAM actions required for the StartPipelineExecution API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.StartQuery">StartQuery</a></code> | <code>string[]</code> | IAM actions required for the StartQuery API call. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.StartSearch">StartSearch</a></code> | <code>string[]</code> | IAM actions required for the StartSearch API call. |
@@ -5587,6 +5589,18 @@ public readonly DeletePipeline: string[];
 - *Type:* string[]
 
 IAM actions required for the DeletePipeline API call.
+
+---
+
+##### `DeletePipelineExecutionArtifacts`<sup>Required</sup> <a name="DeletePipelineExecutionArtifacts" id="@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.DeletePipelineExecutionArtifacts"></a>
+
+```typescript
+public readonly DeletePipelineExecutionArtifacts: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeletePipelineExecutionArtifacts API call.
 
 ---
 
@@ -6631,6 +6645,18 @@ public readonly PutStorageConfiguration: string[];
 - *Type:* string[]
 
 IAM actions required for the PutStorageConfiguration API call.
+
+---
+
+##### `RedrivePipelineExecution`<sup>Required</sup> <a name="RedrivePipelineExecution" id="@cdk_utils/iam.iotsitewise.IotsitewiseOperations.property.RedrivePipelineExecution"></a>
+
+```typescript
+public readonly RedrivePipelineExecution: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RedrivePipelineExecution API call.
 
 ---
 

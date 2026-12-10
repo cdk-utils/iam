@@ -343,6 +343,8 @@ export class SocialMessagingOperations {
 	static readonly DeleteWhatsAppMessageTemplate: string[] = [
 		"social-messaging:DeleteWhatsAppMessageTemplate",
 	];
+	/** IAM actions required for the DeleteWhatsAppUsername API call. */
+	static readonly DeleteWhatsAppUsername: string[] = [];
 	/** IAM actions required for the DeprecateWhatsAppFlow API call. */
 	static readonly DeprecateWhatsAppFlow: string[] = [
 		"social-messaging:DeprecateWhatsAppFlow",
@@ -407,6 +409,8 @@ export class SocialMessagingOperations {
 	static readonly ListWhatsAppTemplateLibrary: string[] = [
 		"social-messaging:ListWhatsAppTemplateLibrary",
 	];
+	/** IAM actions required for the ListWhatsAppUsernameSuggestions API call. */
+	static readonly ListWhatsAppUsernameSuggestions: string[] = [];
 	/** IAM actions required for the PostWhatsAppMessageMedia API call. */
 	static readonly PostWhatsAppMessageMedia: string[] = [
 		"social-messaging:PostWhatsAppMessageMedia",
@@ -456,6 +460,8 @@ export class SocialMessagingOperations {
 	static readonly UpdateWhatsAppMessageTemplate: string[] = [
 		"social-messaging:UpdateWhatsAppMessageTemplate",
 	];
+	/** IAM actions required for the UpdateWhatsAppUsername API call. */
+	static readonly UpdateWhatsAppUsername: string[] = [];
 }
 
 /**

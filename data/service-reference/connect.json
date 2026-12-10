@@ -273,6 +273,34 @@
       }
     },
     {
+      "Name": "AssociateHoursOfOperations",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "hours-of-operation"
+        },
+        {
+          "Name": "instance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "AssociateInstanceStorageConfig",
       "ActionConditionKeys": [
         "connect:InstanceId",
@@ -4036,6 +4064,34 @@
       }
     },
     {
+      "Name": "DisassociateHoursOfOperations",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "hours-of-operation"
+        },
+        {
+          "Name": "instance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DisassociateInstanceStorageConfig",
       "ActionConditionKeys": [
         "connect:InstanceId",
@@ -4406,6 +4462,7 @@
         "aws:RequestTag/${TagKey}",
         "aws:ResourceTag/${TagKey}",
         "aws:TagKeys",
+        "connect:FileUseCaseType",
         "connect:InstanceId"
       ],
       "Annotations": {
@@ -5071,6 +5128,34 @@
       }
     },
     {
+      "Name": "ListChildHoursOfOperations",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "hours-of-operation"
+        },
+        {
+          "Name": "instance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListContactEvaluations",
       "ActionConditionKeys": [
         "aws:ResourceTag/${TagKey}",
@@ -5223,6 +5308,7 @@
         "connect:Channel",
         "connect:ContactAssociationId",
         "connect:InstanceId",
+        "connect:ReferenceType",
         "connect:UserArn"
       ],
       "Annotations": {
@@ -7514,8 +7600,8 @@
     {
       "Name": "SearchWorkspaceAssociations",
       "ActionConditionKeys": [
-        "aws:ResourceTag/${TagKey}",
-        "connect:InstanceId"
+        "connect:InstanceId",
+        "connect:SearchTag/${TagKey}"
       ],
       "Annotations": {
         "Properties": {
@@ -7528,7 +7614,7 @@
       },
       "Resources": [
         {
-          "Name": "workspace"
+          "Name": "instance"
         }
       ],
       "SupportedBy": {
@@ -7633,11 +7719,6 @@
           "IsWrite": true
         }
       },
-      "Resources": [
-        {
-          "Name": "instance"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -10370,6 +10451,12 @@
       ]
     },
     {
+      "Name": "connect:FileUseCaseType",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
       "Name": "connect:FlowType",
       "Types": [
         "ArrayOfString"
@@ -10409,6 +10496,12 @@
       "Name": "connect:PrimaryAttribute/${PrimaryAttribute}",
       "Types": [
         "String"
+      ]
+    },
+    {
+      "Name": "connect:ReferenceType",
+      "Types": [
+        "ArrayOfString"
       ]
     },
     {
@@ -10589,6 +10682,12 @@
     },
     {
       "Name": "AssociateHoursOfOperations",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateHoursOfOperations",
+          "Service": "connect"
+        }
+      ],
       "SDK": [
         {
           "Name": "connect",
@@ -13124,6 +13223,12 @@
     },
     {
       "Name": "DisassociateHoursOfOperations",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateHoursOfOperations",
+          "Service": "connect"
+        }
+      ],
       "SDK": [
         {
           "Name": "connect",
@@ -13828,6 +13933,12 @@
     },
     {
       "Name": "ListChildHoursOfOperations",
+      "AuthorizedActions": [
+        {
+          "Name": "ListChildHoursOfOperations",
+          "Service": "connect"
+        }
+      ],
       "SDK": [
         {
           "Name": "connect",

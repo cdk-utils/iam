@@ -38,6 +38,8 @@ export class LambdaActions {
 	static readonly CreateFunction = "lambda:CreateFunction";
 	/** [Write] lambda:CreateFunctionUrlConfig */
 	static readonly CreateFunctionUrlConfig = "lambda:CreateFunctionUrlConfig";
+	/** [Write] lambda:CreateLayer */
+	static readonly CreateLayer = "lambda:CreateLayer";
 	/** [Write] lambda:CreateMicrovmAuthToken */
 	static readonly CreateMicrovmAuthToken = "lambda:CreateMicrovmAuthToken";
 	/** [Write] lambda:CreateMicrovmImage */
@@ -84,6 +86,8 @@ export class LambdaActions {
 		"lambda:DeleteFunctionEventInvokeConfig";
 	/** [Write] lambda:DeleteFunctionUrlConfig */
 	static readonly DeleteFunctionUrlConfig = "lambda:DeleteFunctionUrlConfig";
+	/** [Write] lambda:DeleteLayer */
+	static readonly DeleteLayer = "lambda:DeleteLayer";
 	/** [Write] lambda:DeleteLayerVersion */
 	static readonly DeleteLayerVersion = "lambda:DeleteLayerVersion";
 	/** [Write] lambda:DeleteMicrovmImage */
@@ -156,6 +160,8 @@ export class LambdaActions {
 		"lambda:GetFunctionScalingConfig";
 	/** [Read] lambda:GetFunctionUrlConfig */
 	static readonly actionGetFunctionUrlConfig = "lambda:GetFunctionUrlConfig";
+	/** [Read] lambda:GetLayer */
+	static readonly actionGetLayer = "lambda:GetLayer";
 	/** [Read] lambda:GetLayerVersion */
 	static readonly actionGetLayerVersion = "lambda:GetLayerVersion";
 	/** [Read] lambda:GetLayerVersionPolicy */
@@ -355,6 +361,8 @@ export class LambdaActions {
 		"lambda:UpdateFunctionEventInvokeConfig";
 	/** [Write] lambda:UpdateFunctionUrlConfig */
 	static readonly UpdateFunctionUrlConfig = "lambda:UpdateFunctionUrlConfig";
+	/** [Write] lambda:UpdateLayer */
+	static readonly UpdateLayer = "lambda:UpdateLayer";
 	/** [Write] lambda:UpdateMicrovmImage */
 	static readonly UpdateMicrovmImage = "lambda:UpdateMicrovmImage";
 	/** [Write] lambda:UpdateMicrovmImageVersion */
@@ -390,6 +398,7 @@ export class LambdaActions {
 		LambdaActions.actionGetFunctionRecursionConfig,
 		LambdaActions.actionGetFunctionScalingConfig,
 		LambdaActions.actionGetFunctionUrlConfig,
+		LambdaActions.actionGetLayer,
 		LambdaActions.actionGetLayerVersion,
 		LambdaActions.actionGetLayerVersionPolicy,
 		LambdaActions.actionGetMicrovm,
@@ -422,6 +431,7 @@ export class LambdaActions {
 		LambdaActions.CreateEventSourceMapping,
 		LambdaActions.CreateFunction,
 		LambdaActions.CreateFunctionUrlConfig,
+		LambdaActions.CreateLayer,
 		LambdaActions.CreateMicrovmAuthToken,
 		LambdaActions.CreateMicrovmImage,
 		LambdaActions.CreateMicrovmShellAuthToken,
@@ -442,6 +452,7 @@ export class LambdaActions {
 		LambdaActions.DeleteFunctionConcurrency,
 		LambdaActions.DeleteFunctionEventInvokeConfig,
 		LambdaActions.DeleteFunctionUrlConfig,
+		LambdaActions.DeleteLayer,
 		LambdaActions.DeleteLayerVersion,
 		LambdaActions.DeleteMicrovmImage,
 		LambdaActions.DeleteMicrovmImageVersion,
@@ -488,6 +499,7 @@ export class LambdaActions {
 		LambdaActions.UpdateFunctionConfiguration,
 		LambdaActions.UpdateFunctionEventInvokeConfig,
 		LambdaActions.UpdateFunctionUrlConfig,
+		LambdaActions.UpdateLayer,
 		LambdaActions.UpdateMicrovmImage,
 		LambdaActions.UpdateMicrovmImageVersion,
 		LambdaActions.UpdateNetworkConnector,
@@ -1704,6 +1716,11 @@ export class LambdaOperations {
 	static readonly CreateFunctionUrlConfig: string[] = [
 		"lambda:CreateFunctionUrlConfig",
 	];
+	/** IAM actions required for the CreateLayer API call. */
+	static readonly CreateLayer: string[] = [
+		"lambda:CreateLayer",
+		"lambda:TagResource",
+	];
 	/** IAM actions required for the CreateMicrovmAuthToken API call. */
 	static readonly CreateMicrovmAuthToken: string[] = [
 		"lambda:CreateMicrovmAuthToken",
@@ -1789,6 +1806,8 @@ export class LambdaOperations {
 	static readonly DeleteFunctionUrlConfig: string[] = [
 		"lambda:DeleteFunctionUrlConfig",
 	];
+	/** IAM actions required for the DeleteLayer API call. */
+	static readonly DeleteLayer: string[] = ["lambda:DeleteLayer"];
 	/** IAM actions required for the DeleteLayerVersion API call. */
 	static readonly DeleteLayerVersion: string[] = ["lambda:DeleteLayerVersion"];
 	/** IAM actions required for the DeleteMicrovmImage API call. */
@@ -1893,6 +1912,8 @@ export class LambdaOperations {
 	static readonly opGetFunctionUrlConfig: string[] = [
 		"lambda:GetFunctionUrlConfig",
 	];
+	/** IAM actions required for the GetLayer API call. */
+	static readonly opGetLayer: string[] = ["lambda:GetLayer"];
 	/** IAM actions required for the GetLayerVersion API call. */
 	static readonly opGetLayerVersion: string[] = ["lambda:GetLayerVersion"];
 	/** IAM actions required for the GetLayerVersionByArn API call. */
@@ -2181,6 +2202,8 @@ export class LambdaOperations {
 	static readonly UpdateFunctionUrlConfig: string[] = [
 		"lambda:UpdateFunctionUrlConfig",
 	];
+	/** IAM actions required for the UpdateLayer API call. */
+	static readonly UpdateLayer: string[] = ["lambda:UpdateLayer"];
 	/** IAM actions required for the UpdateMicrovmImage API call. */
 	static readonly UpdateMicrovmImage: string[] = [
 		"lambda:PassNetworkConnector",
@@ -2253,6 +2276,11 @@ export class LambdaConditions {
 	static readonly CreateFunctionUrlConfigConditionKeys: string[] = [
 		"lambda:FunctionArn",
 		"lambda:FunctionUrlAuthType",
+	];
+	/** Condition keys applicable to the CreateLayer action. */
+	static readonly CreateLayerConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
 	];
 	/** Condition keys applicable to the CreateMicrovmImage action. */
 	static readonly CreateMicrovmImageConditionKeys: string[] = [

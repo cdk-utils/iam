@@ -11583,6 +11583,22 @@
       }
     },
     {
+      "Name": "UpdateTrainingPlan",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "UpdateTrial",
       "Annotations": {
         "Properties": {
@@ -20417,6 +20433,12 @@
     },
     {
       "Name": "UpdateTrainingPlan",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateTrainingPlan",
+          "Service": "sagemaker"
+        }
+      ],
       "SDK": [
         {
           "Name": "sagemaker",

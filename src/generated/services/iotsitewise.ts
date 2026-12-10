@@ -1580,6 +1580,8 @@ export class IotsitewiseOperations {
 	static readonly DeleteGateway: string[] = ["iotsitewise:DeleteGateway"];
 	/** IAM actions required for the DeletePipeline API call. */
 	static readonly DeletePipeline: string[] = ["iotsitewise:DeletePipeline"];
+	/** IAM actions required for the DeletePipelineExecutionArtifacts API call. */
+	static readonly DeletePipelineExecutionArtifacts: string[] = [];
 	/** IAM actions required for the DeletePortal API call. */
 	static readonly DeletePortal: string[] = ["iotsitewise:DeletePortal"];
 	/** IAM actions required for the DeleteProject API call. */
@@ -1857,6 +1859,8 @@ export class IotsitewiseOperations {
 		"iam:PassRole",
 		"iotsitewise:PutStorageConfiguration",
 	];
+	/** IAM actions required for the RedrivePipelineExecution API call. */
+	static readonly RedrivePipelineExecution: string[] = [];
 	/** IAM actions required for the StartPipelineExecution API call. */
 	static readonly StartPipelineExecution: string[] = [
 		"iotsitewise:StartPipelineExecution",

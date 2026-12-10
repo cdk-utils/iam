@@ -583,11 +583,14 @@ new opensearch.OpenSearchOperations()
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.AttachDataSource">AttachDataSource</a></code> | <code>string[]</code> | IAM actions required for the AttachDataSource API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.AuthorizeVpcEndpointAccess">AuthorizeVpcEndpointAccess</a></code> | <code>string[]</code> | IAM actions required for the AuthorizeVpcEndpointAccess API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CancelDomainConfigChange">CancelDomainConfigChange</a></code> | <code>string[]</code> | IAM actions required for the CancelDomainConfigChange API call. |
+| <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CancelIngestionJob">CancelIngestionJob</a></code> | <code>string[]</code> | IAM actions required for the CancelIngestionJob API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CancelServiceSoftwareUpdate">CancelServiceSoftwareUpdate</a></code> | <code>string[]</code> | IAM actions required for the CancelServiceSoftwareUpdate API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CompareDomainConfiguration">CompareDomainConfiguration</a></code> | <code>string[]</code> | IAM actions required for the CompareDomainConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateApplication">CreateApplication</a></code> | <code>string[]</code> | IAM actions required for the CreateApplication API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateDomain">CreateDomain</a></code> | <code>string[]</code> | IAM actions required for the CreateDomain API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateIndex">CreateIndex</a></code> | <code>string[]</code> | IAM actions required for the CreateIndex API call. |
+| <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateIngestionJob">CreateIngestionJob</a></code> | <code>string[]</code> | IAM actions required for the CreateIngestionJob API call. |
+| <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateIngestionStream">CreateIngestionStream</a></code> | <code>string[]</code> | IAM actions required for the CreateIngestionStream API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateOutboundConnection">CreateOutboundConnection</a></code> | <code>string[]</code> | IAM actions required for the CreateOutboundConnection API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreatePackage">CreatePackage</a></code> | <code>string[]</code> | IAM actions required for the CreatePackage API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateVpcEndpoint">CreateVpcEndpoint</a></code> | <code>string[]</code> | IAM actions required for the CreateVpcEndpoint API call. |
@@ -597,6 +600,7 @@ new opensearch.OpenSearchOperations()
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.DeleteDomain">DeleteDomain</a></code> | <code>string[]</code> | IAM actions required for the DeleteDomain API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.DeleteInboundConnection">DeleteInboundConnection</a></code> | <code>string[]</code> | IAM actions required for the DeleteInboundConnection API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.DeleteIndex">DeleteIndex</a></code> | <code>string[]</code> | IAM actions required for the DeleteIndex API call. |
+| <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.DeleteIngestionStream">DeleteIngestionStream</a></code> | <code>string[]</code> | IAM actions required for the DeleteIngestionStream API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.DeleteOutboundConnection">DeleteOutboundConnection</a></code> | <code>string[]</code> | IAM actions required for the DeleteOutboundConnection API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.DeletePackage">DeletePackage</a></code> | <code>string[]</code> | IAM actions required for the DeletePackage API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.DeleteVpcEndpoint">DeleteVpcEndpoint</a></code> | <code>string[]</code> | IAM actions required for the DeleteVpcEndpoint API call. |
@@ -631,6 +635,8 @@ new opensearch.OpenSearchOperations()
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListDomainMaintenances">ListDomainMaintenances</a></code> | <code>string[]</code> | IAM actions required for the ListDomainMaintenances API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListDomainNames">ListDomainNames</a></code> | <code>string[]</code> | IAM actions required for the ListDomainNames API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListDomainsForPackage">ListDomainsForPackage</a></code> | <code>string[]</code> | IAM actions required for the ListDomainsForPackage API call. |
+| <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListIngestionJobs">ListIngestionJobs</a></code> | <code>string[]</code> | IAM actions required for the ListIngestionJobs API call. |
+| <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListIngestionStreams">ListIngestionStreams</a></code> | <code>string[]</code> | IAM actions required for the ListIngestionStreams API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListInsights">ListInsights</a></code> | <code>string[]</code> | IAM actions required for the ListInsights API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListInstanceTypeDetails">ListInstanceTypeDetails</a></code> | <code>string[]</code> | IAM actions required for the ListInstanceTypeDetails API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListMigrations">ListMigrations</a></code> | <code>string[]</code> | IAM actions required for the ListMigrations API call. |
@@ -649,6 +655,8 @@ new opensearch.OpenSearchOperations()
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetDirectQueryDataSource">opGetDirectQueryDataSource</a></code> | <code>string[]</code> | IAM actions required for the GetDirectQueryDataSource API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetDomainMaintenanceStatus">opGetDomainMaintenanceStatus</a></code> | <code>string[]</code> | IAM actions required for the GetDomainMaintenanceStatus API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetIndex">opGetIndex</a></code> | <code>string[]</code> | IAM actions required for the GetIndex API call. |
+| <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetIngestionJob">opGetIngestionJob</a></code> | <code>string[]</code> | IAM actions required for the GetIngestionJob API call. |
+| <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetIngestionStream">opGetIngestionStream</a></code> | <code>string[]</code> | IAM actions required for the GetIngestionStream API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetMigration">opGetMigration</a></code> | <code>string[]</code> | IAM actions required for the GetMigration API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetPackageVersionHistory">opGetPackageVersionHistory</a></code> | <code>string[]</code> | IAM actions required for the GetPackageVersionHistory API call. |
 | <code><a href="#@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetUpgradeHistory">opGetUpgradeHistory</a></code> | <code>string[]</code> | IAM actions required for the GetUpgradeHistory API call. |
@@ -799,6 +807,18 @@ IAM actions required for the CancelDomainConfigChange API call.
 
 ---
 
+##### `CancelIngestionJob`<sup>Required</sup> <a name="CancelIngestionJob" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.CancelIngestionJob"></a>
+
+```typescript
+public readonly CancelIngestionJob: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CancelIngestionJob API call.
+
+---
+
 ##### `CancelServiceSoftwareUpdate`<sup>Required</sup> <a name="CancelServiceSoftwareUpdate" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.CancelServiceSoftwareUpdate"></a>
 
 ```typescript
@@ -856,6 +876,30 @@ public readonly CreateIndex: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateIndex API call.
+
+---
+
+##### `CreateIngestionJob`<sup>Required</sup> <a name="CreateIngestionJob" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateIngestionJob"></a>
+
+```typescript
+public readonly CreateIngestionJob: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateIngestionJob API call.
+
+---
+
+##### `CreateIngestionStream`<sup>Required</sup> <a name="CreateIngestionStream" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.CreateIngestionStream"></a>
+
+```typescript
+public readonly CreateIngestionStream: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateIngestionStream API call.
 
 ---
 
@@ -964,6 +1008,18 @@ public readonly DeleteIndex: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteIndex API call.
+
+---
+
+##### `DeleteIngestionStream`<sup>Required</sup> <a name="DeleteIngestionStream" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.DeleteIngestionStream"></a>
+
+```typescript
+public readonly DeleteIngestionStream: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteIngestionStream API call.
 
 ---
 
@@ -1375,6 +1431,30 @@ IAM actions required for the ListDomainsForPackage API call.
 
 ---
 
+##### `ListIngestionJobs`<sup>Required</sup> <a name="ListIngestionJobs" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListIngestionJobs"></a>
+
+```typescript
+public readonly ListIngestionJobs: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListIngestionJobs API call.
+
+---
+
+##### `ListIngestionStreams`<sup>Required</sup> <a name="ListIngestionStreams" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListIngestionStreams"></a>
+
+```typescript
+public readonly ListIngestionStreams: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListIngestionStreams API call.
+
+---
+
 ##### `ListInsights`<sup>Required</sup> <a name="ListInsights" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.ListInsights"></a>
 
 ```typescript
@@ -1588,6 +1668,30 @@ public readonly opGetIndex: string[];
 - *Type:* string[]
 
 IAM actions required for the GetIndex API call.
+
+---
+
+##### `opGetIngestionJob`<sup>Required</sup> <a name="opGetIngestionJob" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetIngestionJob"></a>
+
+```typescript
+public readonly opGetIngestionJob: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetIngestionJob API call.
+
+---
+
+##### `opGetIngestionStream`<sup>Required</sup> <a name="opGetIngestionStream" id="@cdk_utils/iam.opensearch.OpenSearchOperations.property.opGetIngestionStream"></a>
+
+```typescript
+public readonly opGetIngestionStream: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetIngestionStream API call.
 
 ---
 

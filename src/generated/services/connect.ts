@@ -39,6 +39,9 @@ export class ConnectActions {
 		"connect:AssociateEmailAddressAlias";
 	/** [Write] connect:AssociateFlow */
 	static readonly AssociateFlow = "connect:AssociateFlow";
+	/** [Write] connect:AssociateHoursOfOperations */
+	static readonly AssociateHoursOfOperations =
+		"connect:AssociateHoursOfOperations";
 	/** [Write] connect:AssociateInstanceStorageConfig */
 	static readonly AssociateInstanceStorageConfig =
 		"connect:AssociateInstanceStorageConfig";
@@ -382,6 +385,9 @@ export class ConnectActions {
 		"connect:DisassociateEmailAddressAlias";
 	/** [Write] connect:DisassociateFlow */
 	static readonly DisassociateFlow = "connect:DisassociateFlow";
+	/** [Write] connect:DisassociateHoursOfOperations */
+	static readonly DisassociateHoursOfOperations =
+		"connect:DisassociateHoursOfOperations";
 	/** [Write] connect:DisassociateInstanceStorageConfig */
 	static readonly DisassociateInstanceStorageConfig =
 		"connect:DisassociateInstanceStorageConfig";
@@ -478,6 +484,9 @@ export class ConnectActions {
 		"connect:ListAuthenticationProfiles";
 	/** [List] connect:ListBots */
 	static readonly ListBots = "connect:ListBots";
+	/** [List] connect:ListChildHoursOfOperations */
+	static readonly ListChildHoursOfOperations =
+		"connect:ListChildHoursOfOperations";
 	/** [List] connect:ListContactEvaluations */
 	static readonly ListContactEvaluations = "connect:ListContactEvaluations";
 	/** [List] connect:ListContactFlowModuleAliases */
@@ -1036,6 +1045,7 @@ export class ConnectActions {
 		ConnectActions.AssociateDefaultVocabulary,
 		ConnectActions.AssociateEmailAddressAlias,
 		ConnectActions.AssociateFlow,
+		ConnectActions.AssociateHoursOfOperations,
 		ConnectActions.AssociateInstanceStorageConfig,
 		ConnectActions.AssociateLambdaFunction,
 		ConnectActions.AssociateLexBot,
@@ -1142,6 +1152,7 @@ export class ConnectActions {
 		ConnectActions.DisassociateCustomerProfilesDomain,
 		ConnectActions.DisassociateEmailAddressAlias,
 		ConnectActions.DisassociateFlow,
+		ConnectActions.DisassociateHoursOfOperations,
 		ConnectActions.DisassociateInstanceStorageConfig,
 		ConnectActions.DisassociateLambdaFunction,
 		ConnectActions.DisassociateLexBot,
@@ -1277,6 +1288,7 @@ export class ConnectActions {
 		ConnectActions.ListAttachedFilesConfigurations,
 		ConnectActions.ListAuthenticationProfiles,
 		ConnectActions.ListBots,
+		ConnectActions.ListChildHoursOfOperations,
 		ConnectActions.ListContactEvaluations,
 		ConnectActions.ListContactFlowModuleAliases,
 		ConnectActions.ListContactFlowModuleVersions,
@@ -4391,7 +4403,9 @@ export class ConnectOperations {
 	/** IAM actions required for the AssociateFlow API call. */
 	static readonly AssociateFlow: string[] = ["connect:AssociateFlow"];
 	/** IAM actions required for the AssociateHoursOfOperations API call. */
-	static readonly AssociateHoursOfOperations: string[] = [];
+	static readonly AssociateHoursOfOperations: string[] = [
+		"connect:AssociateHoursOfOperations",
+	];
 	/** IAM actions required for the AssociateInstanceStorageConfig API call. */
 	static readonly AssociateInstanceStorageConfig: string[] = [
 		"connect:AssociateInstanceStorageConfig",
@@ -4937,7 +4951,9 @@ export class ConnectOperations {
 	/** IAM actions required for the DisassociateFlow API call. */
 	static readonly DisassociateFlow: string[] = ["connect:DisassociateFlow"];
 	/** IAM actions required for the DisassociateHoursOfOperations API call. */
-	static readonly DisassociateHoursOfOperations: string[] = [];
+	static readonly DisassociateHoursOfOperations: string[] = [
+		"connect:DisassociateHoursOfOperations",
+	];
 	/** IAM actions required for the DisassociateInstanceStorageConfig API call. */
 	static readonly DisassociateInstanceStorageConfig: string[] = [
 		"connect:DisassociateInstanceStorageConfig",
@@ -5088,7 +5104,9 @@ export class ConnectOperations {
 	/** IAM actions required for the ListBots API call. */
 	static readonly ListBots: string[] = ["connect:ListBots"];
 	/** IAM actions required for the ListChildHoursOfOperations API call. */
-	static readonly ListChildHoursOfOperations: string[] = [];
+	static readonly ListChildHoursOfOperations: string[] = [
+		"connect:ListChildHoursOfOperations",
+	];
 	/** IAM actions required for the ListContactEvaluations API call. */
 	static readonly ListContactEvaluations: string[] = [
 		"connect:ListContactEvaluations",
@@ -5865,6 +5883,11 @@ export class ConnectConditions {
 		"aws:ResourceTag/${TagKey}",
 		"connect:InstanceId",
 	];
+	/** Condition keys applicable to the AssociateHoursOfOperations action. */
+	static readonly AssociateHoursOfOperationsConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
 	/** Condition keys applicable to the AssociateInstanceStorageConfig action. */
 	static readonly AssociateInstanceStorageConfigConditionKeys: string[] = [
 		"connect:InstanceId",
@@ -6589,6 +6612,11 @@ export class ConnectConditions {
 		"aws:ResourceTag/${TagKey}",
 		"connect:InstanceId",
 	];
+	/** Condition keys applicable to the DisassociateHoursOfOperations action. */
+	static readonly DisassociateHoursOfOperationsConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
 	/** Condition keys applicable to the DisassociateInstanceStorageConfig action. */
 	static readonly DisassociateInstanceStorageConfigConditionKeys: string[] = [
 		"connect:InstanceId",
@@ -6659,6 +6687,7 @@ export class ConnectConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:ResourceTag/${TagKey}",
 		"aws:TagKeys",
+		"connect:FileUseCaseType",
 		"connect:InstanceId",
 	];
 	/** Condition keys applicable to the GetContactAttributes action. */
@@ -6771,6 +6800,11 @@ export class ConnectConditions {
 	];
 	/** Condition keys applicable to the ListBots action. */
 	static readonly ListBotsConditionKeys: string[] = ["connect:InstanceId"];
+	/** Condition keys applicable to the ListChildHoursOfOperations action. */
+	static readonly ListChildHoursOfOperationsConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
 	/** Condition keys applicable to the ListContactEvaluations action. */
 	static readonly ListContactEvaluationsConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
@@ -6802,6 +6836,7 @@ export class ConnectConditions {
 		"connect:Channel",
 		"connect:ContactAssociationId",
 		"connect:InstanceId",
+		"connect:ReferenceType",
 		"connect:UserArn",
 	];
 	/** Condition keys applicable to the ListDataTableAttributes action. */
@@ -7173,8 +7208,8 @@ export class ConnectConditions {
 	];
 	/** Condition keys applicable to the SearchWorkspaceAssociations action. */
 	static readonly SearchWorkspaceAssociationsConditionKeys: string[] = [
-		"aws:ResourceTag/${TagKey}",
 		"connect:InstanceId",
+		"connect:SearchTag/${TagKey}",
 	];
 	/** Condition keys applicable to the SearchWorkspaces action. */
 	static readonly SearchWorkspacesConditionKeys: string[] = [
@@ -7695,6 +7730,8 @@ export class ConnectConditions {
 	static readonly CONTACT_INITIATION_METHOD = "connect:ContactInitiationMethod";
 	/** Condition key: connect:ExpressionValue (String) */
 	static readonly EXPRESSION_VALUE = "connect:ExpressionValue";
+	/** Condition key: connect:FileUseCaseType (ArrayOfString) */
+	static readonly FILE_USE_CASE_TYPE = "connect:FileUseCaseType";
 	/** Condition key: connect:FlowType (ArrayOfString) */
 	static readonly FLOW_TYPE = "connect:FlowType";
 	/** Condition key: connect:InstanceId (String) */
@@ -7712,6 +7749,8 @@ export class ConnectConditions {
 	/** Condition key: connect:PrimaryAttribute/${PrimaryAttribute} (String) */
 	static readonly PRIMARY_ATTRIBUTE =
 		"connect:PrimaryAttribute/${PrimaryAttribute}";
+	/** Condition key: connect:ReferenceType (ArrayOfString) */
+	static readonly REFERENCE_TYPE = "connect:ReferenceType";
 	/** Condition key: connect:SearchContactsByContactAnalysis (ArrayOfString) */
 	static readonly SEARCH_CONTACTS_BY_CONTACT_ANALYSIS =
 		"connect:SearchContactsByContactAnalysis";
@@ -7794,6 +7833,17 @@ export class ConnectConditions {
 	}
 
 	/**
+	 * Generates a condition block for `connect:FileUseCaseType`.
+	 */
+	static fileUseCaseType(
+		values: string[],
+	): Record<string, Record<string, string[]>> {
+		return {
+			"ForAllValues:StringEquals": { "connect:FileUseCaseType": values },
+		};
+	}
+
+	/**
 	 * Generates a condition block for `connect:FlowType`.
 	 */
 	static flowType(values: string[]): Record<string, Record<string, string[]>> {
@@ -7862,6 +7912,15 @@ export class ConnectConditions {
 		return {
 			StringEquals: { "connect:PrimaryAttribute/${PrimaryAttribute}": value },
 		};
+	}
+
+	/**
+	 * Generates a condition block for `connect:ReferenceType`.
+	 */
+	static referenceType(
+		values: string[],
+	): Record<string, Record<string, string[]>> {
+		return { "ForAllValues:StringEquals": { "connect:ReferenceType": values } };
 	}
 
 	/**

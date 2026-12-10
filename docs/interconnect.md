@@ -811,9 +811,12 @@ new interconnect.InterconnectOperations()
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.ListAttachPoints">ListAttachPoints</a></code> | <code>string[]</code> | IAM actions required for the ListAttachPoints API call. |
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.ListConnections">ListConnections</a></code> | <code>string[]</code> | IAM actions required for the ListConnections API call. |
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.ListEnvironments">ListEnvironments</a></code> | <code>string[]</code> | IAM actions required for the ListEnvironments API call. |
+| <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.ListPartnerAvailabilitySearches">ListPartnerAvailabilitySearches</a></code> | <code>string[]</code> | IAM actions required for the ListPartnerAvailabilitySearches API call. |
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.opGetConnection">opGetConnection</a></code> | <code>string[]</code> | IAM actions required for the GetConnection API call. |
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.opGetEnvironment">opGetEnvironment</a></code> | <code>string[]</code> | IAM actions required for the GetEnvironment API call. |
+| <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.opGetPartnerAvailabilitySearch">opGetPartnerAvailabilitySearch</a></code> | <code>string[]</code> | IAM actions required for the GetPartnerAvailabilitySearch API call. |
+| <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.StartPartnerAvailabilitySearch">StartPartnerAvailabilitySearch</a></code> | <code>string[]</code> | IAM actions required for the StartPartnerAvailabilitySearch API call. |
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.interconnect.InterconnectOperations.property.UpdateConnection">UpdateConnection</a></code> | <code>string[]</code> | IAM actions required for the UpdateConnection API call. |
@@ -904,6 +907,18 @@ IAM actions required for the ListEnvironments API call.
 
 ---
 
+##### `ListPartnerAvailabilitySearches`<sup>Required</sup> <a name="ListPartnerAvailabilitySearches" id="@cdk_utils/iam.interconnect.InterconnectOperations.property.ListPartnerAvailabilitySearches"></a>
+
+```typescript
+public readonly ListPartnerAvailabilitySearches: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPartnerAvailabilitySearches API call.
+
+---
+
 ##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.interconnect.InterconnectOperations.property.ListTagsForResource"></a>
 
 ```typescript
@@ -937,6 +952,30 @@ public readonly opGetEnvironment: string[];
 - *Type:* string[]
 
 IAM actions required for the GetEnvironment API call.
+
+---
+
+##### `opGetPartnerAvailabilitySearch`<sup>Required</sup> <a name="opGetPartnerAvailabilitySearch" id="@cdk_utils/iam.interconnect.InterconnectOperations.property.opGetPartnerAvailabilitySearch"></a>
+
+```typescript
+public readonly opGetPartnerAvailabilitySearch: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetPartnerAvailabilitySearch API call.
+
+---
+
+##### `StartPartnerAvailabilitySearch`<sup>Required</sup> <a name="StartPartnerAvailabilitySearch" id="@cdk_utils/iam.interconnect.InterconnectOperations.property.StartPartnerAvailabilitySearch"></a>
+
+```typescript
+public readonly StartPartnerAvailabilitySearch: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartPartnerAvailabilitySearch API call.
 
 ---
 

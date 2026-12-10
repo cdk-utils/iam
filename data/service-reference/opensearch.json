@@ -386,6 +386,22 @@
       ]
     },
     {
+      "Name": "CancelIngestionJob",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelIngestionJob",
+          "Service": "es"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "opensearch",
+          "Method": "cancel_ingestion_job",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CancelServiceSoftwareUpdate",
       "AuthorizedActions": [
         {
@@ -490,6 +506,55 @@
         {
           "Name": "opensearch",
           "Method": "create_index",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateIngestionJob",
+      "AuthorizedActions": [
+        {
+          "Name": "AddTags",
+          "Service": "es"
+        },
+        {
+          "Name": "CreateIngestionJob",
+          "Service": "es"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "opensearch",
+          "Method": "create_ingestion_job",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateIngestionStream",
+      "AuthorizedActions": [
+        {
+          "Name": "AddTags",
+          "Service": "es"
+        },
+        {
+          "Name": "CreateIngestionStream",
+          "Service": "es"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "es.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "opensearch",
+          "Method": "create_ingestion_stream",
           "Package": "Boto3"
         }
       ]
@@ -642,6 +707,22 @@
         {
           "Name": "opensearch",
           "Method": "delete_index",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteIngestionStream",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteIngestionStream",
+          "Service": "es"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "opensearch",
+          "Method": "delete_ingestion_stream",
           "Package": "Boto3"
         }
       ]
@@ -1231,6 +1312,38 @@
       ]
     },
     {
+      "Name": "GetIngestionJob",
+      "AuthorizedActions": [
+        {
+          "Name": "GetIngestionJob",
+          "Service": "es"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "opensearch",
+          "Method": "get_ingestion_job",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetIngestionStream",
+      "AuthorizedActions": [
+        {
+          "Name": "GetIngestionStream",
+          "Service": "es"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "opensearch",
+          "Method": "get_ingestion_stream",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetMigration",
       "AuthorizedActions": [
         {
@@ -1418,6 +1531,38 @@
         {
           "Name": "opensearch",
           "Method": "list_domains_for_package",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListIngestionJobs",
+      "AuthorizedActions": [
+        {
+          "Name": "ListIngestionJobs",
+          "Service": "es"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "opensearch",
+          "Method": "list_ingestion_jobs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListIngestionStreams",
+      "AuthorizedActions": [
+        {
+          "Name": "ListIngestionStreams",
+          "Service": "es"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "opensearch",
+          "Method": "list_ingestion_streams",
           "Package": "Boto3"
         }
       ]

@@ -541,6 +541,354 @@ Defaults to "aws".
 
 ---
 
+### EsIngestionJobArnComponents <a name="EsIngestionJobArnComponents" id="@cdk_utils/iam.es.EsIngestionJobArnComponents"></a>
+
+Parsed components of a ingestion-job ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.es.EsIngestionJobArnComponents.Initializer"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+const esIngestionJobArnComponents: es.EsIngestionJobArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnComponents.property.domainName">domainName</a></code> | <code>string</code> | The DomainName component. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnComponents.property.ingestionJobId">ingestionJobId</a></code> | <code>string</code> | The IngestionJobId component. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.es.EsIngestionJobArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `domainName`<sup>Required</sup> <a name="domainName" id="@cdk_utils/iam.es.EsIngestionJobArnComponents.property.domainName"></a>
+
+```typescript
+public readonly domainName: string;
+```
+
+- *Type:* string
+
+The DomainName component.
+
+---
+
+##### `ingestionJobId`<sup>Required</sup> <a name="ingestionJobId" id="@cdk_utils/iam.es.EsIngestionJobArnComponents.property.ingestionJobId"></a>
+
+```typescript
+public readonly ingestionJobId: string;
+```
+
+- *Type:* string
+
+The IngestionJobId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.es.EsIngestionJobArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.es.EsIngestionJobArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### EsIngestionJobArnProps <a name="EsIngestionJobArnProps" id="@cdk_utils/iam.es.EsIngestionJobArnProps"></a>
+
+Properties for building a ingestion-job ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.es.EsIngestionJobArnProps.Initializer"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+const esIngestionJobArnProps: es.EsIngestionJobArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnProps.property.domainName">domainName</a></code> | <code>string</code> | The DomainName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnProps.property.ingestionJobId">ingestionJobId</a></code> | <code>string</code> | The IngestionJobId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionJobArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `domainName`<sup>Required</sup> <a name="domainName" id="@cdk_utils/iam.es.EsIngestionJobArnProps.property.domainName"></a>
+
+```typescript
+public readonly domainName: string;
+```
+
+- *Type:* string
+
+The DomainName component of the ARN.
+
+---
+
+##### `ingestionJobId`<sup>Required</sup> <a name="ingestionJobId" id="@cdk_utils/iam.es.EsIngestionJobArnProps.property.ingestionJobId"></a>
+
+```typescript
+public readonly ingestionJobId: string;
+```
+
+- *Type:* string
+
+The IngestionJobId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.es.EsIngestionJobArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.es.EsIngestionJobArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.es.EsIngestionJobArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### EsIngestionStreamArnComponents <a name="EsIngestionStreamArnComponents" id="@cdk_utils/iam.es.EsIngestionStreamArnComponents"></a>
+
+Parsed components of a ingestion-stream ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.es.EsIngestionStreamArnComponents.Initializer"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+const esIngestionStreamArnComponents: es.EsIngestionStreamArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.domainName">domainName</a></code> | <code>string</code> | The DomainName component. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.ingestionStreamId">ingestionStreamId</a></code> | <code>string</code> | The IngestionStreamId component. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `domainName`<sup>Required</sup> <a name="domainName" id="@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.domainName"></a>
+
+```typescript
+public readonly domainName: string;
+```
+
+- *Type:* string
+
+The DomainName component.
+
+---
+
+##### `ingestionStreamId`<sup>Required</sup> <a name="ingestionStreamId" id="@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.ingestionStreamId"></a>
+
+```typescript
+public readonly ingestionStreamId: string;
+```
+
+- *Type:* string
+
+The IngestionStreamId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.es.EsIngestionStreamArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### EsIngestionStreamArnProps <a name="EsIngestionStreamArnProps" id="@cdk_utils/iam.es.EsIngestionStreamArnProps"></a>
+
+Properties for building a ingestion-stream ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.es.EsIngestionStreamArnProps.Initializer"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+const esIngestionStreamArnProps: es.EsIngestionStreamArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnProps.property.domainName">domainName</a></code> | <code>string</code> | The DomainName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnProps.property.ingestionStreamId">ingestionStreamId</a></code> | <code>string</code> | The IngestionStreamId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.es.EsIngestionStreamArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `domainName`<sup>Required</sup> <a name="domainName" id="@cdk_utils/iam.es.EsIngestionStreamArnProps.property.domainName"></a>
+
+```typescript
+public readonly domainName: string;
+```
+
+- *Type:* string
+
+The DomainName component of the ARN.
+
+---
+
+##### `ingestionStreamId`<sup>Required</sup> <a name="ingestionStreamId" id="@cdk_utils/iam.es.EsIngestionStreamArnProps.property.ingestionStreamId"></a>
+
+```typescript
+public readonly ingestionStreamId: string;
+```
+
+- *Type:* string
+
+The IngestionStreamId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.es.EsIngestionStreamArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.es.EsIngestionStreamArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.es.EsIngestionStreamArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### EsOpensearchserviceRoleArnComponents <a name="EsOpensearchserviceRoleArnComponents" id="@cdk_utils/iam.es.EsOpensearchserviceRoleArnComponents"></a>
 
 Parsed components of a opensearchservice_role ARN.
@@ -672,6 +1020,8 @@ new es.EsActions()
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.actionGetDirectQueryDataSource">actionGetDirectQueryDataSource</a></code> | <code>string</code> | [Read] es:GetDirectQueryDataSource. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.actionGetDomainMaintenanceStatus">actionGetDomainMaintenanceStatus</a></code> | <code>string</code> | [Read] es:GetDomainMaintenanceStatus. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.actionGetIndex">actionGetIndex</a></code> | <code>string</code> | [Read] es:GetIndex. |
+| <code><a href="#@cdk_utils/iam.es.EsActions.property.actionGetIngestionJob">actionGetIngestionJob</a></code> | <code>string</code> | [Read] es:GetIngestionJob. |
+| <code><a href="#@cdk_utils/iam.es.EsActions.property.actionGetIngestionStream">actionGetIngestionStream</a></code> | <code>string</code> | [Read] es:GetIngestionStream. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.actionGetMigration">actionGetMigration</a></code> | <code>string</code> | [Read] es:GetMigration. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.actionGetPackageVersionHistory">actionGetPackageVersionHistory</a></code> | <code>string</code> | [Read] es:GetPackageVersionHistory. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.actionGetUpgradeHistory">actionGetUpgradeHistory</a></code> | <code>string</code> | [Read] es:GetUpgradeHistory. |
@@ -691,6 +1041,7 @@ new es.EsActions()
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.AuthorizeVpcEndpointAccess">AuthorizeVpcEndpointAccess</a></code> | <code>string</code> | [Write] es:AuthorizeVpcEndpointAccess. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CancelDomainConfigChange">CancelDomainConfigChange</a></code> | <code>string</code> | [Write] es:CancelDomainConfigChange. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CancelElasticsearchServiceSoftwareUpdate">CancelElasticsearchServiceSoftwareUpdate</a></code> | <code>string</code> | [Write] es:CancelElasticsearchServiceSoftwareUpdate. |
+| <code><a href="#@cdk_utils/iam.es.EsActions.property.CancelIngestionJob">CancelIngestionJob</a></code> | <code>string</code> | [Write] es:CancelIngestionJob. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CancelServiceSoftwareUpdate">CancelServiceSoftwareUpdate</a></code> | <code>string</code> | [Write] es:CancelServiceSoftwareUpdate. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CompareDomainConfiguration">CompareDomainConfiguration</a></code> | <code>string</code> | [Read] es:CompareDomainConfiguration. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CreateApplication">CreateApplication</a></code> | <code>string</code> | [Write] es:CreateApplication. |
@@ -698,6 +1049,8 @@ new es.EsActions()
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CreateElasticsearchDomain">CreateElasticsearchDomain</a></code> | <code>string</code> | [Write] es:CreateElasticsearchDomain. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CreateElasticsearchServiceRole">CreateElasticsearchServiceRole</a></code> | <code>string</code> | [Write] es:CreateElasticsearchServiceRole. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CreateIndex">CreateIndex</a></code> | <code>string</code> | [Write] es:CreateIndex. |
+| <code><a href="#@cdk_utils/iam.es.EsActions.property.CreateIngestionJob">CreateIngestionJob</a></code> | <code>string</code> | [Write] es:CreateIngestionJob. |
+| <code><a href="#@cdk_utils/iam.es.EsActions.property.CreateIngestionStream">CreateIngestionStream</a></code> | <code>string</code> | [Write] es:CreateIngestionStream. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CreateOutboundConnection">CreateOutboundConnection</a></code> | <code>string</code> | [Write] es:CreateOutboundConnection. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CreateOutboundCrossClusterSearchConnection">CreateOutboundCrossClusterSearchConnection</a></code> | <code>string</code> | [Write] es:CreateOutboundCrossClusterSearchConnection. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.CreatePackage">CreatePackage</a></code> | <code>string</code> | [Write] es:CreatePackage. |
@@ -712,6 +1065,7 @@ new es.EsActions()
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.DeleteInboundConnection">DeleteInboundConnection</a></code> | <code>string</code> | [Write] es:DeleteInboundConnection. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.DeleteInboundCrossClusterSearchConnection">DeleteInboundCrossClusterSearchConnection</a></code> | <code>string</code> | [Write] es:DeleteInboundCrossClusterSearchConnection. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.DeleteIndex">DeleteIndex</a></code> | <code>string</code> | [Write] es:DeleteIndex. |
+| <code><a href="#@cdk_utils/iam.es.EsActions.property.DeleteIngestionStream">DeleteIngestionStream</a></code> | <code>string</code> | [Write] es:DeleteIngestionStream. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.DeleteOutboundConnection">DeleteOutboundConnection</a></code> | <code>string</code> | [Write] es:DeleteOutboundConnection. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.DeleteOutboundCrossClusterSearchConnection">DeleteOutboundCrossClusterSearchConnection</a></code> | <code>string</code> | [Write] es:DeleteOutboundCrossClusterSearchConnection. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.DeletePackage">DeletePackage</a></code> | <code>string</code> | [Write] es:DeletePackage. |
@@ -765,6 +1119,8 @@ new es.EsActions()
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.ListElasticsearchInstanceTypeDetails">ListElasticsearchInstanceTypeDetails</a></code> | <code>string</code> | [List] es:ListElasticsearchInstanceTypeDetails. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.ListElasticsearchInstanceTypes">ListElasticsearchInstanceTypes</a></code> | <code>string</code> | [List] es:ListElasticsearchInstanceTypes. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.ListElasticsearchVersions">ListElasticsearchVersions</a></code> | <code>string</code> | [List] es:ListElasticsearchVersions. |
+| <code><a href="#@cdk_utils/iam.es.EsActions.property.ListIngestionJobs">ListIngestionJobs</a></code> | <code>string</code> | [List] es:ListIngestionJobs. |
+| <code><a href="#@cdk_utils/iam.es.EsActions.property.ListIngestionStreams">ListIngestionStreams</a></code> | <code>string</code> | [List] es:ListIngestionStreams. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.ListInsights">ListInsights</a></code> | <code>string</code> | [List] es:ListInsights. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.ListInstanceTypeDetails">ListInstanceTypeDetails</a></code> | <code>string</code> | [List] es:ListInstanceTypeDetails. |
 | <code><a href="#@cdk_utils/iam.es.EsActions.property.ListMigrations">ListMigrations</a></code> | <code>string</code> | [List] es:ListMigrations. |
@@ -937,6 +1293,30 @@ public readonly actionGetIndex: string;
 - *Type:* string
 
 [Read] es:GetIndex.
+
+---
+
+##### `actionGetIngestionJob`<sup>Required</sup> <a name="actionGetIngestionJob" id="@cdk_utils/iam.es.EsActions.property.actionGetIngestionJob"></a>
+
+```typescript
+public readonly actionGetIngestionJob: string;
+```
+
+- *Type:* string
+
+[Read] es:GetIngestionJob.
+
+---
+
+##### `actionGetIngestionStream`<sup>Required</sup> <a name="actionGetIngestionStream" id="@cdk_utils/iam.es.EsActions.property.actionGetIngestionStream"></a>
+
+```typescript
+public readonly actionGetIngestionStream: string;
+```
+
+- *Type:* string
+
+[Read] es:GetIngestionStream.
 
 ---
 
@@ -1168,6 +1548,18 @@ public readonly CancelElasticsearchServiceSoftwareUpdate: string;
 
 ---
 
+##### `CancelIngestionJob`<sup>Required</sup> <a name="CancelIngestionJob" id="@cdk_utils/iam.es.EsActions.property.CancelIngestionJob"></a>
+
+```typescript
+public readonly CancelIngestionJob: string;
+```
+
+- *Type:* string
+
+[Write] es:CancelIngestionJob.
+
+---
+
 ##### `CancelServiceSoftwareUpdate`<sup>Required</sup> <a name="CancelServiceSoftwareUpdate" id="@cdk_utils/iam.es.EsActions.property.CancelServiceSoftwareUpdate"></a>
 
 ```typescript
@@ -1249,6 +1641,30 @@ public readonly CreateIndex: string;
 - *Type:* string
 
 [Write] es:CreateIndex.
+
+---
+
+##### `CreateIngestionJob`<sup>Required</sup> <a name="CreateIngestionJob" id="@cdk_utils/iam.es.EsActions.property.CreateIngestionJob"></a>
+
+```typescript
+public readonly CreateIngestionJob: string;
+```
+
+- *Type:* string
+
+[Write] es:CreateIngestionJob.
+
+---
+
+##### `CreateIngestionStream`<sup>Required</sup> <a name="CreateIngestionStream" id="@cdk_utils/iam.es.EsActions.property.CreateIngestionStream"></a>
+
+```typescript
+public readonly CreateIngestionStream: string;
+```
+
+- *Type:* string
+
+[Write] es:CreateIngestionStream.
 
 ---
 
@@ -1417,6 +1833,18 @@ public readonly DeleteIndex: string;
 - *Type:* string
 
 [Write] es:DeleteIndex.
+
+---
+
+##### `DeleteIngestionStream`<sup>Required</sup> <a name="DeleteIngestionStream" id="@cdk_utils/iam.es.EsActions.property.DeleteIngestionStream"></a>
+
+```typescript
+public readonly DeleteIngestionStream: string;
+```
+
+- *Type:* string
+
+[Write] es:DeleteIngestionStream.
 
 ---
 
@@ -2056,6 +2484,30 @@ public readonly ListElasticsearchVersions: string;
 
 ---
 
+##### `ListIngestionJobs`<sup>Required</sup> <a name="ListIngestionJobs" id="@cdk_utils/iam.es.EsActions.property.ListIngestionJobs"></a>
+
+```typescript
+public readonly ListIngestionJobs: string;
+```
+
+- *Type:* string
+
+[List] es:ListIngestionJobs.
+
+---
+
+##### `ListIngestionStreams`<sup>Required</sup> <a name="ListIngestionStreams" id="@cdk_utils/iam.es.EsActions.property.ListIngestionStreams"></a>
+
+```typescript
+public readonly ListIngestionStreams: string;
+```
+
+- *Type:* string
+
+[List] es:ListIngestionStreams.
+
+---
+
 ##### `ListInsights`<sup>Required</sup> <a name="ListInsights" id="@cdk_utils/iam.es.EsActions.property.ListInsights"></a>
 
 ```typescript
@@ -2659,6 +3111,8 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.es.EsConditions.property.CreateApplicationConditionKeys">CreateApplicationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateApplication action. |
 | <code><a href="#@cdk_utils/iam.es.EsConditions.property.CreateDomainConditionKeys">CreateDomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDomain action. |
 | <code><a href="#@cdk_utils/iam.es.EsConditions.property.CreateElasticsearchDomainConditionKeys">CreateElasticsearchDomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateElasticsearchDomain action. |
+| <code><a href="#@cdk_utils/iam.es.EsConditions.property.CreateIngestionJobConditionKeys">CreateIngestionJobConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateIngestionJob action. |
+| <code><a href="#@cdk_utils/iam.es.EsConditions.property.CreateIngestionStreamConditionKeys">CreateIngestionStreamConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateIngestionStream action. |
 | <code><a href="#@cdk_utils/iam.es.EsConditions.property.RemoveTagsConditionKeys">RemoveTagsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RemoveTags action. |
 | <code><a href="#@cdk_utils/iam.es.EsConditions.property.SECURITY_GROUP_IDS">SECURITY_GROUP_IDS</a></code> | <code>string</code> | Condition key: es:SecurityGroupIds (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.es.EsConditions.property.SUBNET_IDS">SUBNET_IDS</a></code> | <code>string</code> | Condition key: es:SubnetIds (ArrayOfString). |
@@ -2758,6 +3212,30 @@ public readonly CreateElasticsearchDomainConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateElasticsearchDomain action.
+
+---
+
+##### `CreateIngestionJobConditionKeys`<sup>Required</sup> <a name="CreateIngestionJobConditionKeys" id="@cdk_utils/iam.es.EsConditions.property.CreateIngestionJobConditionKeys"></a>
+
+```typescript
+public readonly CreateIngestionJobConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateIngestionJob action.
+
+---
+
+##### `CreateIngestionStreamConditionKeys`<sup>Required</sup> <a name="CreateIngestionStreamConditionKeys" id="@cdk_utils/iam.es.EsConditions.property.CreateIngestionStreamConditionKeys"></a>
+
+```typescript
+public readonly CreateIngestionStreamConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateIngestionStream action.
 
 ---
 
@@ -3526,16 +4004,22 @@ new es.EsResources()
 | <code><a href="#@cdk_utils/iam.es.EsResources.datasource">datasource</a></code> | Builds an ARN for the datasource resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.domain">domain</a></code> | Builds an ARN for the domain resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.esRole">esRole</a></code> | Builds an ARN for the es_role resource. |
+| <code><a href="#@cdk_utils/iam.es.EsResources.ingestionJob">ingestionJob</a></code> | Builds an ARN for the ingestion-job resource. |
+| <code><a href="#@cdk_utils/iam.es.EsResources.ingestionStream">ingestionStream</a></code> | Builds an ARN for the ingestion-stream resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.isValidApplicationArn">isValidApplicationArn</a></code> | Validates whether a string is a valid ARN for the application resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.isValidDatasourceArn">isValidDatasourceArn</a></code> | Validates whether a string is a valid ARN for the datasource resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.isValidDomainArn">isValidDomainArn</a></code> | Validates whether a string is a valid ARN for the domain resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.isValidEsRoleArn">isValidEsRoleArn</a></code> | Validates whether a string is a valid ARN for the es_role resource. |
+| <code><a href="#@cdk_utils/iam.es.EsResources.isValidIngestionJobArn">isValidIngestionJobArn</a></code> | Validates whether a string is a valid ARN for the ingestion-job resource. |
+| <code><a href="#@cdk_utils/iam.es.EsResources.isValidIngestionStreamArn">isValidIngestionStreamArn</a></code> | Validates whether a string is a valid ARN for the ingestion-stream resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.isValidOpensearchserviceRoleArn">isValidOpensearchserviceRoleArn</a></code> | Validates whether a string is a valid ARN for the opensearchservice_role resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.opensearchserviceRole">opensearchserviceRole</a></code> | Builds an ARN for the opensearchservice_role resource. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.parseApplicationArn">parseApplicationArn</a></code> | Parses a application ARN into its components. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.parseDatasourceArn">parseDatasourceArn</a></code> | Parses a datasource ARN into its components. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.parseDomainArn">parseDomainArn</a></code> | Parses a domain ARN into its components. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.parseEsRoleArn">parseEsRoleArn</a></code> | Parses a es_role ARN into its components. |
+| <code><a href="#@cdk_utils/iam.es.EsResources.parseIngestionJobArn">parseIngestionJobArn</a></code> | Parses a ingestion-job ARN into its components. |
+| <code><a href="#@cdk_utils/iam.es.EsResources.parseIngestionStreamArn">parseIngestionStreamArn</a></code> | Parses a ingestion-stream ARN into its components. |
 | <code><a href="#@cdk_utils/iam.es.EsResources.parseOpensearchserviceRoleArn">parseOpensearchserviceRoleArn</a></code> | Parses a opensearchservice_role ARN into its components. |
 
 ---
@@ -3604,6 +4088,38 @@ Builds an ARN for the es_role resource.
 
 ---
 
+##### `ingestionJob` <a name="ingestionJob" id="@cdk_utils/iam.es.EsResources.ingestionJob"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+es.EsResources.ingestionJob(props: EsIngestionJobArnProps)
+```
+
+Builds an ARN for the ingestion-job resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.es.EsResources.ingestionJob.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.es.EsIngestionJobArnProps">EsIngestionJobArnProps</a>
+
+---
+
+##### `ingestionStream` <a name="ingestionStream" id="@cdk_utils/iam.es.EsResources.ingestionStream"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+es.EsResources.ingestionStream(props: EsIngestionStreamArnProps)
+```
+
+Builds an ARN for the ingestion-stream resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.es.EsResources.ingestionStream.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.es.EsIngestionStreamArnProps">EsIngestionStreamArnProps</a>
+
+---
+
 ##### `isValidApplicationArn` <a name="isValidApplicationArn" id="@cdk_utils/iam.es.EsResources.isValidApplicationArn"></a>
 
 ```typescript
@@ -3663,6 +4179,38 @@ es.EsResources.isValidEsRoleArn(arn: string)
 Validates whether a string is a valid ARN for the es_role resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.es.EsResources.isValidEsRoleArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidIngestionJobArn` <a name="isValidIngestionJobArn" id="@cdk_utils/iam.es.EsResources.isValidIngestionJobArn"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+es.EsResources.isValidIngestionJobArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the ingestion-job resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.es.EsResources.isValidIngestionJobArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidIngestionStreamArn` <a name="isValidIngestionStreamArn" id="@cdk_utils/iam.es.EsResources.isValidIngestionStreamArn"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+es.EsResources.isValidIngestionStreamArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the ingestion-stream resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.es.EsResources.isValidIngestionStreamArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -3759,6 +4307,38 @@ es.EsResources.parseEsRoleArn(arn: string)
 Parses a es_role ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.es.EsResources.parseEsRoleArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseIngestionJobArn` <a name="parseIngestionJobArn" id="@cdk_utils/iam.es.EsResources.parseIngestionJobArn"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+es.EsResources.parseIngestionJobArn(arn: string)
+```
+
+Parses a ingestion-job ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.es.EsResources.parseIngestionJobArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseIngestionStreamArn` <a name="parseIngestionStreamArn" id="@cdk_utils/iam.es.EsResources.parseIngestionStreamArn"></a>
+
+```typescript
+import { es } from '@cdk_utils/iam'
+
+es.EsResources.parseIngestionStreamArn(arn: string)
+```
+
+Parses a ingestion-stream ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.es.EsResources.parseIngestionStreamArn.parameter.arn"></a>
 
 - *Type:* string
 

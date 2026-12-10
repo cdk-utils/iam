@@ -103,6 +103,8 @@ The following submodules are available:
 - [cloudtrail](./cloudtrail.md)
 - [cloudtrail_data](./cloudtrail_data.md)
 - [cloudwatch](./cloudwatch.md)
+- [coda](./coda.md)
+- [coda_access](./coda_access.md)
 - [codeartifact](./codeartifact.md)
 - [codebuild](./codebuild.md)
 - [codecatalyst](./codecatalyst.md)

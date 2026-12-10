@@ -1298,6 +1298,7 @@ new cloudformation.CloudFormationActions()
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.actionGetStackPolicy">actionGetStackPolicy</a></code> | <code>string</code> | [Read] cloudformation:GetStackPolicy. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.actionGetTemplate">actionGetTemplate</a></code> | <code>string</code> | [Read] cloudformation:GetTemplate. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.actionGetTemplateSummary">actionGetTemplateSummary</a></code> | <code>string</code> | [Read] cloudformation:GetTemplateSummary. |
+| <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.actionGetTypePolicy">actionGetTypePolicy</a></code> | <code>string</code> | [Read] cloudformation:GetTypePolicy. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.actionSetAlias">actionSetAlias</a></code> | <code>string</code> | [Write] cloudformation:SetAlias. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.actionSetStackPolicy">actionSetStackPolicy</a></code> | <code>string</code> | [PermissionManagement] cloudformation:SetStackPolicy. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.actionSetTypeConfiguration">actionSetTypeConfiguration</a></code> | <code>string</code> | [Write] cloudformation:SetTypeConfiguration. |
@@ -1329,6 +1330,7 @@ new cloudformation.CloudFormationActions()
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.DeleteStack">DeleteStack</a></code> | <code>string</code> | [Write] cloudformation:DeleteStack. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.DeleteStackInstances">DeleteStackInstances</a></code> | <code>string</code> | [Write] cloudformation:DeleteStackInstances. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.DeleteStackSet">DeleteStackSet</a></code> | <code>string</code> | [Write] cloudformation:DeleteStackSet. |
+| <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.DeleteTypePolicy">DeleteTypePolicy</a></code> | <code>string</code> | [PermissionManagement] cloudformation:DeleteTypePolicy. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.DeregisterType">DeregisterType</a></code> | <code>string</code> | [Write] cloudformation:DeregisterType. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.DescribeAccountLimits">DescribeAccountLimits</a></code> | <code>string</code> | [Read] cloudformation:DescribeAccountLimits. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.DescribeChangeSet">DescribeChangeSet</a></code> | <code>string</code> | [Read] cloudformation:DescribeChangeSet. |
@@ -1382,6 +1384,7 @@ new cloudformation.CloudFormationActions()
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.ListTypes">ListTypes</a></code> | <code>string</code> | [List] cloudformation:ListTypes. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.ListTypeVersions">ListTypeVersions</a></code> | <code>string</code> | [List] cloudformation:ListTypeVersions. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.PublishType">PublishType</a></code> | <code>string</code> | [Write] cloudformation:PublishType. |
+| <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.PutTypePolicy">PutTypePolicy</a></code> | <code>string</code> | [PermissionManagement] cloudformation:PutTypePolicy. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.RecordHandlerProgress">RecordHandlerProgress</a></code> | <code>string</code> | [Write] cloudformation:RecordHandlerProgress. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.RegisterPublisher">RegisterPublisher</a></code> | <code>string</code> | [Write] cloudformation:RegisterPublisher. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationActions.property.RegisterType">RegisterType</a></code> | <code>string</code> | [Write] cloudformation:RegisterType. |
@@ -1485,6 +1488,18 @@ public readonly actionGetTemplateSummary: string;
 - *Type:* string
 
 [Read] cloudformation:GetTemplateSummary.
+
+---
+
+##### `actionGetTypePolicy`<sup>Required</sup> <a name="actionGetTypePolicy" id="@cdk_utils/iam.cloudformation.CloudFormationActions.property.actionGetTypePolicy"></a>
+
+```typescript
+public readonly actionGetTypePolicy: string;
+```
+
+- *Type:* string
+
+[Read] cloudformation:GetTypePolicy.
 
 ---
 
@@ -1857,6 +1872,18 @@ public readonly DeleteStackSet: string;
 - *Type:* string
 
 [Write] cloudformation:DeleteStackSet.
+
+---
+
+##### `DeleteTypePolicy`<sup>Required</sup> <a name="DeleteTypePolicy" id="@cdk_utils/iam.cloudformation.CloudFormationActions.property.DeleteTypePolicy"></a>
+
+```typescript
+public readonly DeleteTypePolicy: string;
+```
+
+- *Type:* string
+
+[PermissionManagement] cloudformation:DeleteTypePolicy.
 
 ---
 
@@ -2493,6 +2520,18 @@ public readonly PublishType: string;
 - *Type:* string
 
 [Write] cloudformation:PublishType.
+
+---
+
+##### `PutTypePolicy`<sup>Required</sup> <a name="PutTypePolicy" id="@cdk_utils/iam.cloudformation.CloudFormationActions.property.PutTypePolicy"></a>
+
+```typescript
+public readonly PutTypePolicy: string;
+```
+
+- *Type:* string
+
+[PermissionManagement] cloudformation:PutTypePolicy.
 
 ---
 
@@ -3504,6 +3543,7 @@ new cloudformation.CloudFormationOperations()
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.DeleteStack">DeleteStack</a></code> | <code>string[]</code> | IAM actions required for the DeleteStack API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.DeleteStackInstances">DeleteStackInstances</a></code> | <code>string[]</code> | IAM actions required for the DeleteStackInstances API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.DeleteStackSet">DeleteStackSet</a></code> | <code>string[]</code> | IAM actions required for the DeleteStackSet API call. |
+| <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.DeleteTypePolicy">DeleteTypePolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteTypePolicy API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.DeregisterType">DeregisterType</a></code> | <code>string[]</code> | IAM actions required for the DeregisterType API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.DescribeAccountLimits">DescribeAccountLimits</a></code> | <code>string[]</code> | IAM actions required for the DescribeAccountLimits API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.DescribeChangeSet">DescribeChangeSet</a></code> | <code>string[]</code> | IAM actions required for the DescribeChangeSet API call. |
@@ -3562,11 +3602,13 @@ new cloudformation.CloudFormationOperations()
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opGetStackPolicy">opGetStackPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetStackPolicy API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opGetTemplate">opGetTemplate</a></code> | <code>string[]</code> | IAM actions required for the GetTemplate API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opGetTemplateSummary">opGetTemplateSummary</a></code> | <code>string[]</code> | IAM actions required for the GetTemplateSummary API call. |
+| <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opGetTypePolicy">opGetTypePolicy</a></code> | <code>string[]</code> | IAM actions required for the GetTypePolicy API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opSetAlias">opSetAlias</a></code> | <code>string[]</code> | IAM actions required for the SetAlias API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opSetStackPolicy">opSetStackPolicy</a></code> | <code>string[]</code> | IAM actions required for the SetStackPolicy API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opSetTypeConfiguration">opSetTypeConfiguration</a></code> | <code>string[]</code> | IAM actions required for the SetTypeConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opSetTypeDefaultVersion">opSetTypeDefaultVersion</a></code> | <code>string[]</code> | IAM actions required for the SetTypeDefaultVersion API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.PublishType">PublishType</a></code> | <code>string[]</code> | IAM actions required for the PublishType API call. |
+| <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.PutTypePolicy">PutTypePolicy</a></code> | <code>string[]</code> | IAM actions required for the PutTypePolicy API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.RecordHandlerProgress">RecordHandlerProgress</a></code> | <code>string[]</code> | IAM actions required for the RecordHandlerProgress API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.RegisterPublisher">RegisterPublisher</a></code> | <code>string[]</code> | IAM actions required for the RegisterPublisher API call. |
 | <code><a href="#@cdk_utils/iam.cloudformation.CloudFormationOperations.property.RegisterType">RegisterType</a></code> | <code>string[]</code> | IAM actions required for the RegisterType API call. |
@@ -3835,6 +3877,18 @@ public readonly DeleteStackSet: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteStackSet API call.
+
+---
+
+##### `DeleteTypePolicy`<sup>Required</sup> <a name="DeleteTypePolicy" id="@cdk_utils/iam.cloudformation.CloudFormationOperations.property.DeleteTypePolicy"></a>
+
+```typescript
+public readonly DeleteTypePolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteTypePolicy API call.
 
 ---
 
@@ -4534,6 +4588,18 @@ IAM actions required for the GetTemplateSummary API call.
 
 ---
 
+##### `opGetTypePolicy`<sup>Required</sup> <a name="opGetTypePolicy" id="@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opGetTypePolicy"></a>
+
+```typescript
+public readonly opGetTypePolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetTypePolicy API call.
+
+---
+
 ##### `opSetAlias`<sup>Required</sup> <a name="opSetAlias" id="@cdk_utils/iam.cloudformation.CloudFormationOperations.property.opSetAlias"></a>
 
 ```typescript
@@ -4591,6 +4657,18 @@ public readonly PublishType: string[];
 - *Type:* string[]
 
 IAM actions required for the PublishType API call.
+
+---
+
+##### `PutTypePolicy`<sup>Required</sup> <a name="PutTypePolicy" id="@cdk_utils/iam.cloudformation.CloudFormationOperations.property.PutTypePolicy"></a>
+
+```typescript
+public readonly PutTypePolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutTypePolicy API call.
 
 ---
 

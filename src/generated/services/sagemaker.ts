@@ -1184,6 +1184,8 @@ export class SageMakerActions {
 	static readonly UpdateSpace = "sagemaker:UpdateSpace";
 	/** [Write] sagemaker:UpdateTrainingJob */
 	static readonly UpdateTrainingJob = "sagemaker:UpdateTrainingJob";
+	/** [Write] sagemaker:UpdateTrainingPlan */
+	static readonly UpdateTrainingPlan = "sagemaker:UpdateTrainingPlan";
 	/** [Write] sagemaker:UpdateTrial */
 	static readonly UpdateTrial = "sagemaker:UpdateTrial";
 	/** [Write] sagemaker:UpdateTrialComponent */
@@ -1600,6 +1602,7 @@ export class SageMakerActions {
 		SageMakerActions.UpdateSharedModel,
 		SageMakerActions.UpdateSpace,
 		SageMakerActions.UpdateTrainingJob,
+		SageMakerActions.UpdateTrainingPlan,
 		SageMakerActions.UpdateTrial,
 		SageMakerActions.UpdateTrialComponent,
 		SageMakerActions.UpdateUserProfile,
@@ -8554,7 +8557,9 @@ export class SageMakerOperations {
 	/** IAM actions required for the UpdateTrainingJob API call. */
 	static readonly UpdateTrainingJob: string[] = ["sagemaker:UpdateTrainingJob"];
 	/** IAM actions required for the UpdateTrainingPlan API call. */
-	static readonly UpdateTrainingPlan: string[] = [];
+	static readonly UpdateTrainingPlan: string[] = [
+		"sagemaker:UpdateTrainingPlan",
+	];
 	/** IAM actions required for the UpdateTrial API call. */
 	static readonly UpdateTrial: string[] = ["sagemaker:UpdateTrial"];
 	/** IAM actions required for the UpdateTrialComponent API call. */

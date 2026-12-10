@@ -4841,6 +4841,16 @@
       ]
     },
     {
+      "Name": "DeletePipelineExecutionArtifacts",
+      "SDK": [
+        {
+          "Name": "iotsitewise",
+          "Method": "delete_pipeline_execution_artifacts",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeletePortal",
       "AuthorizedActions": [
         {
@@ -6237,6 +6247,16 @@
         {
           "Name": "iotsitewise",
           "Method": "put_storage_configuration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "RedrivePipelineExecution",
+      "SDK": [
+        {
+          "Name": "iotsitewise",
+          "Method": "redrive_pipeline_execution",
           "Package": "Boto3"
         }
       ]

@@ -229,6 +229,8 @@ export class OpenSearchOperations {
 	static readonly CancelDomainConfigChange: string[] = [
 		"es:CancelDomainConfigChange",
 	];
+	/** IAM actions required for the CancelIngestionJob API call. */
+	static readonly CancelIngestionJob: string[] = ["es:CancelIngestionJob"];
 	/** IAM actions required for the CancelServiceSoftwareUpdate API call. */
 	static readonly CancelServiceSoftwareUpdate: string[] = [
 		"es:CancelElasticsearchServiceSoftwareUpdate",
@@ -253,6 +255,17 @@ export class OpenSearchOperations {
 	];
 	/** IAM actions required for the CreateIndex API call. */
 	static readonly CreateIndex: string[] = ["es:CreateIndex"];
+	/** IAM actions required for the CreateIngestionJob API call. */
+	static readonly CreateIngestionJob: string[] = [
+		"es:AddTags",
+		"es:CreateIngestionJob",
+	];
+	/** IAM actions required for the CreateIngestionStream API call. */
+	static readonly CreateIngestionStream: string[] = [
+		"es:AddTags",
+		"es:CreateIngestionStream",
+		"iam:PassRole",
+	];
 	/** IAM actions required for the CreateOutboundConnection API call. */
 	static readonly CreateOutboundConnection: string[] = [
 		"es:CreateOutboundConnection",
@@ -281,6 +294,10 @@ export class OpenSearchOperations {
 	];
 	/** IAM actions required for the DeleteIndex API call. */
 	static readonly DeleteIndex: string[] = ["es:DeleteIndex"];
+	/** IAM actions required for the DeleteIngestionStream API call. */
+	static readonly DeleteIngestionStream: string[] = [
+		"es:DeleteIngestionStream",
+	];
 	/** IAM actions required for the DeleteOutboundConnection API call. */
 	static readonly DeleteOutboundConnection: string[] = [
 		"es:DeleteOutboundConnection",
@@ -397,6 +414,10 @@ export class OpenSearchOperations {
 	];
 	/** IAM actions required for the GetIndex API call. */
 	static readonly opGetIndex: string[] = ["es:GetIndex"];
+	/** IAM actions required for the GetIngestionJob API call. */
+	static readonly opGetIngestionJob: string[] = ["es:GetIngestionJob"];
+	/** IAM actions required for the GetIngestionStream API call. */
+	static readonly opGetIngestionStream: string[] = ["es:GetIngestionStream"];
 	/** IAM actions required for the GetMigration API call. */
 	static readonly opGetMigration: string[] = ["es:GetMigration"];
 	/** IAM actions required for the GetPackageVersionHistory API call. */
@@ -431,6 +452,10 @@ export class OpenSearchOperations {
 	static readonly ListDomainsForPackage: string[] = [
 		"es:ListDomainsForPackage",
 	];
+	/** IAM actions required for the ListIngestionJobs API call. */
+	static readonly ListIngestionJobs: string[] = ["es:ListIngestionJobs"];
+	/** IAM actions required for the ListIngestionStreams API call. */
+	static readonly ListIngestionStreams: string[] = ["es:ListIngestionStreams"];
 	/** IAM actions required for the ListInsights API call. */
 	static readonly ListInsights: string[] = ["es:ListInsights"];
 	/** IAM actions required for the ListInstanceTypeDetails API call. */

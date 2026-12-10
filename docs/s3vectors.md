@@ -353,6 +353,7 @@ new s3vectors.S3vectorsActions()
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.actionGetIndex">actionGetIndex</a></code> | <code>string</code> | [Read] s3vectors:GetIndex. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.actionGetVectorBucket">actionGetVectorBucket</a></code> | <code>string</code> | [Read] s3vectors:GetVectorBucket. |
+| <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.actionGetVectorBucketLogging">actionGetVectorBucketLogging</a></code> | <code>string</code> | [Read] s3vectors:GetVectorBucketLogging. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.actionGetVectorBucketPolicy">actionGetVectorBucketPolicy</a></code> | <code>string</code> | [Read] s3vectors:GetVectorBucketPolicy. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.actionGetVectors">actionGetVectors</a></code> | <code>string</code> | [Read] s3vectors:GetVectors. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
@@ -371,6 +372,7 @@ new s3vectors.S3vectorsActions()
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.ListVectorBuckets">ListVectorBuckets</a></code> | <code>string</code> | [List] s3vectors:ListVectorBuckets. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.ListVectors">ListVectors</a></code> | <code>string</code> | [List] s3vectors:ListVectors. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.PutVectorBucketDefaultIndexMode">PutVectorBucketDefaultIndexMode</a></code> | <code>string</code> | [Write] s3vectors:PutVectorBucketDefaultIndexMode. |
+| <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.PutVectorBucketLogging">PutVectorBucketLogging</a></code> | <code>string</code> | [Write] s3vectors:PutVectorBucketLogging. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.PutVectorBucketPolicy">PutVectorBucketPolicy</a></code> | <code>string</code> | [PermissionManagement] s3vectors:PutVectorBucketPolicy. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.PutVectors">PutVectors</a></code> | <code>string</code> | [Write] s3vectors:PutVectors. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsActions.property.QueryVectors">QueryVectors</a></code> | <code>string</code> | [Read] s3vectors:QueryVectors. |
@@ -403,6 +405,18 @@ public readonly actionGetVectorBucket: string;
 - *Type:* string
 
 [Read] s3vectors:GetVectorBucket.
+
+---
+
+##### `actionGetVectorBucketLogging`<sup>Required</sup> <a name="actionGetVectorBucketLogging" id="@cdk_utils/iam.s3vectors.S3vectorsActions.property.actionGetVectorBucketLogging"></a>
+
+```typescript
+public readonly actionGetVectorBucketLogging: string;
+```
+
+- *Type:* string
+
+[Read] s3vectors:GetVectorBucketLogging.
 
 ---
 
@@ -619,6 +633,18 @@ public readonly PutVectorBucketDefaultIndexMode: string;
 - *Type:* string
 
 [Write] s3vectors:PutVectorBucketDefaultIndexMode.
+
+---
+
+##### `PutVectorBucketLogging`<sup>Required</sup> <a name="PutVectorBucketLogging" id="@cdk_utils/iam.s3vectors.S3vectorsActions.property.PutVectorBucketLogging"></a>
+
+```typescript
+public readonly PutVectorBucketLogging: string;
+```
+
+- *Type:* string
+
+[Write] s3vectors:PutVectorBucketLogging.
 
 ---
 
@@ -852,6 +878,7 @@ Generates a condition block for `s3vectors:VectorBucketTag/${TagKey}`.
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.actionGetIndexConditionKeys">actionGetIndexConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetIndex action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.actionGetVectorBucketConditionKeys">actionGetVectorBucketConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetVectorBucket action. |
+| <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.actionGetVectorBucketLoggingConditionKeys">actionGetVectorBucketLoggingConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetVectorBucketLogging action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.actionGetVectorBucketPolicyConditionKeys">actionGetVectorBucketPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetVectorBucketPolicy action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.actionGetVectorsConditionKeys">actionGetVectorsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetVectors action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
@@ -868,6 +895,7 @@ Generates a condition block for `s3vectors:VectorBucketTag/${TagKey}`.
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.ListVectorsConditionKeys">ListVectorsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListVectors action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.PutVectorBucketDefaultIndexModeConditionKeys">PutVectorBucketDefaultIndexModeConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutVectorBucketDefaultIndexMode action. |
+| <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.PutVectorBucketLoggingConditionKeys">PutVectorBucketLoggingConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutVectorBucketLogging action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.PutVectorBucketPolicyConditionKeys">PutVectorBucketPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutVectorBucketPolicy action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.PutVectorsConditionKeys">PutVectorsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutVectors action. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsConditions.property.QueryVectorsConditionKeys">QueryVectorsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the QueryVectors action. |
@@ -901,6 +929,18 @@ public readonly actionGetVectorBucketConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the GetVectorBucket action.
+
+---
+
+##### `actionGetVectorBucketLoggingConditionKeys`<sup>Required</sup> <a name="actionGetVectorBucketLoggingConditionKeys" id="@cdk_utils/iam.s3vectors.S3vectorsConditions.property.actionGetVectorBucketLoggingConditionKeys"></a>
+
+```typescript
+public readonly actionGetVectorBucketLoggingConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetVectorBucketLogging action.
 
 ---
 
@@ -1096,6 +1136,18 @@ Condition keys applicable to the PutVectorBucketDefaultIndexMode action.
 
 ---
 
+##### `PutVectorBucketLoggingConditionKeys`<sup>Required</sup> <a name="PutVectorBucketLoggingConditionKeys" id="@cdk_utils/iam.s3vectors.S3vectorsConditions.property.PutVectorBucketLoggingConditionKeys"></a>
+
+```typescript
+public readonly PutVectorBucketLoggingConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the PutVectorBucketLogging action.
+
+---
+
 ##### `PutVectorBucketPolicyConditionKeys`<sup>Required</sup> <a name="PutVectorBucketPolicyConditionKeys" id="@cdk_utils/iam.s3vectors.S3vectorsConditions.property.PutVectorBucketPolicyConditionKeys"></a>
 
 ```typescript
@@ -1240,9 +1292,11 @@ new s3vectors.S3vectorsOperations()
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.ListVectors">ListVectors</a></code> | <code>string[]</code> | IAM actions required for the ListVectors API call. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.opGetIndex">opGetIndex</a></code> | <code>string[]</code> | IAM actions required for the GetIndex API call. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.opGetVectorBucket">opGetVectorBucket</a></code> | <code>string[]</code> | IAM actions required for the GetVectorBucket API call. |
+| <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.opGetVectorBucketLogging">opGetVectorBucketLogging</a></code> | <code>string[]</code> | IAM actions required for the GetVectorBucketLogging API call. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.opGetVectorBucketPolicy">opGetVectorBucketPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetVectorBucketPolicy API call. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.opGetVectors">opGetVectors</a></code> | <code>string[]</code> | IAM actions required for the GetVectors API call. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.PutVectorBucketDefaultIndexMode">PutVectorBucketDefaultIndexMode</a></code> | <code>string[]</code> | IAM actions required for the PutVectorBucketDefaultIndexMode API call. |
+| <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.PutVectorBucketLogging">PutVectorBucketLogging</a></code> | <code>string[]</code> | IAM actions required for the PutVectorBucketLogging API call. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.PutVectorBucketPolicy">PutVectorBucketPolicy</a></code> | <code>string[]</code> | IAM actions required for the PutVectorBucketPolicy API call. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.PutVectors">PutVectors</a></code> | <code>string[]</code> | IAM actions required for the PutVectors API call. |
 | <code><a href="#@cdk_utils/iam.s3vectors.S3vectorsOperations.property.QueryVectors">QueryVectors</a></code> | <code>string[]</code> | IAM actions required for the QueryVectors API call. |
@@ -1397,6 +1451,18 @@ IAM actions required for the GetVectorBucket API call.
 
 ---
 
+##### `opGetVectorBucketLogging`<sup>Required</sup> <a name="opGetVectorBucketLogging" id="@cdk_utils/iam.s3vectors.S3vectorsOperations.property.opGetVectorBucketLogging"></a>
+
+```typescript
+public readonly opGetVectorBucketLogging: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetVectorBucketLogging API call.
+
+---
+
 ##### `opGetVectorBucketPolicy`<sup>Required</sup> <a name="opGetVectorBucketPolicy" id="@cdk_utils/iam.s3vectors.S3vectorsOperations.property.opGetVectorBucketPolicy"></a>
 
 ```typescript
@@ -1430,6 +1496,18 @@ public readonly PutVectorBucketDefaultIndexMode: string[];
 - *Type:* string[]
 
 IAM actions required for the PutVectorBucketDefaultIndexMode API call.
+
+---
+
+##### `PutVectorBucketLogging`<sup>Required</sup> <a name="PutVectorBucketLogging" id="@cdk_utils/iam.s3vectors.S3vectorsOperations.property.PutVectorBucketLogging"></a>
+
+```typescript
+public readonly PutVectorBucketLogging: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutVectorBucketLogging API call.
 
 ---
 

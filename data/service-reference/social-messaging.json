@@ -993,6 +993,16 @@
       ]
     },
     {
+      "Name": "DeleteWhatsAppUsername",
+      "SDK": [
+        {
+          "Name": "socialmessaging",
+          "Method": "delete_whats_app_username",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeprecateWhatsAppFlow",
       "AuthorizedActions": [
         {
@@ -1249,6 +1259,16 @@
       ]
     },
     {
+      "Name": "ListWhatsAppUsernameSuggestions",
+      "SDK": [
+        {
+          "Name": "socialmessaging",
+          "Method": "list_whats_app_username_suggestions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "PostWhatsAppMessageMedia",
       "AuthorizedActions": [
         {
@@ -1461,6 +1481,16 @@
         {
           "Name": "socialmessaging",
           "Method": "update_whatsapp_message_template",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateWhatsAppUsername",
+      "SDK": [
+        {
+          "Name": "socialmessaging",
+          "Method": "update_whats_app_username",
           "Package": "Boto3"
         }
       ]

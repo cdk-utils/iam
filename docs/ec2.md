@@ -43725,6 +43725,8 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DisableAllowedImagesSettings">DisableAllowedImagesSettings</a></code> | <code>string[]</code> | IAM actions required for the DisableAllowedImagesSettings API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DisableApplicationStatusCheckSuppression">DisableApplicationStatusCheckSuppression</a></code> | <code>string[]</code> | IAM actions required for the DisableApplicationStatusCheckSuppression API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DisableAwsNetworkPerformanceMetricSubscription">DisableAwsNetworkPerformanceMetricSubscription</a></code> | <code>string[]</code> | IAM actions required for the DisableAwsNetworkPerformanceMetricSubscription API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DisableAwsOrganizationsFeature">DisableAwsOrganizationsFeature</a></code> | <code>string[]</code> | IAM actions required for the DisableAwsOrganizationsFeature API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DisableAwsOrganizationsManagement">DisableAwsOrganizationsManagement</a></code> | <code>string[]</code> | IAM actions required for the DisableAwsOrganizationsManagement API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DisableCapacityManager">DisableCapacityManager</a></code> | <code>string[]</code> | IAM actions required for the DisableCapacityManager API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DisableEbsEncryptionByDefault">DisableEbsEncryptionByDefault</a></code> | <code>string[]</code> | IAM actions required for the DisableEbsEncryptionByDefault API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.DisableFastLaunch">DisableFastLaunch</a></code> | <code>string[]</code> | IAM actions required for the DisableFastLaunch API call. |
@@ -43768,6 +43770,8 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.EnableAllowedImagesSettings">EnableAllowedImagesSettings</a></code> | <code>string[]</code> | IAM actions required for the EnableAllowedImagesSettings API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.EnableApplicationStatusCheckSuppression">EnableApplicationStatusCheckSuppression</a></code> | <code>string[]</code> | IAM actions required for the EnableApplicationStatusCheckSuppression API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.EnableAwsNetworkPerformanceMetricSubscription">EnableAwsNetworkPerformanceMetricSubscription</a></code> | <code>string[]</code> | IAM actions required for the EnableAwsNetworkPerformanceMetricSubscription API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.EnableAwsOrganizationsFeature">EnableAwsOrganizationsFeature</a></code> | <code>string[]</code> | IAM actions required for the EnableAwsOrganizationsFeature API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.EnableAwsOrganizationsManagement">EnableAwsOrganizationsManagement</a></code> | <code>string[]</code> | IAM actions required for the EnableAwsOrganizationsManagement API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.EnableCapacityManager">EnableCapacityManager</a></code> | <code>string[]</code> | IAM actions required for the EnableCapacityManager API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.EnableEbsEncryptionByDefault">EnableEbsEncryptionByDefault</a></code> | <code>string[]</code> | IAM actions required for the EnableEbsEncryptionByDefault API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.EnableFastLaunch">EnableFastLaunch</a></code> | <code>string[]</code> | IAM actions required for the EnableFastLaunch API call. |
@@ -43904,6 +43908,7 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.opGetAssociatedEnclaveCertificateIamRoles">opGetAssociatedEnclaveCertificateIamRoles</a></code> | <code>string[]</code> | IAM actions required for the GetAssociatedEnclaveCertificateIamRoles API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.opGetAssociatedIpv6PoolCidrs">opGetAssociatedIpv6PoolCidrs</a></code> | <code>string[]</code> | IAM actions required for the GetAssociatedIpv6PoolCidrs API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.opGetAwsNetworkPerformanceData">opGetAwsNetworkPerformanceData</a></code> | <code>string[]</code> | IAM actions required for the GetAwsNetworkPerformanceData API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.opGetAwsOrganizationsFeatureState">opGetAwsOrganizationsFeatureState</a></code> | <code>string[]</code> | IAM actions required for the GetAwsOrganizationsFeatureState API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.opGetCapacityManagerAttributes">opGetCapacityManagerAttributes</a></code> | <code>string[]</code> | IAM actions required for the GetCapacityManagerAttributes API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.opGetCapacityManagerMetricData">opGetCapacityManagerMetricData</a></code> | <code>string[]</code> | IAM actions required for the GetCapacityManagerMetricData API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.opGetCapacityManagerMetricDimensions">opGetCapacityManagerMetricDimensions</a></code> | <code>string[]</code> | IAM actions required for the GetCapacityManagerMetricDimensions API call. |
@@ -50387,6 +50392,30 @@ IAM actions required for the DisableAwsNetworkPerformanceMetricSubscription API 
 
 ---
 
+##### `DisableAwsOrganizationsFeature`<sup>Required</sup> <a name="DisableAwsOrganizationsFeature" id="@cdk_utils/iam.ec2.EC2Operations.property.DisableAwsOrganizationsFeature"></a>
+
+```typescript
+public readonly DisableAwsOrganizationsFeature: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisableAwsOrganizationsFeature API call.
+
+---
+
+##### `DisableAwsOrganizationsManagement`<sup>Required</sup> <a name="DisableAwsOrganizationsManagement" id="@cdk_utils/iam.ec2.EC2Operations.property.DisableAwsOrganizationsManagement"></a>
+
+```typescript
+public readonly DisableAwsOrganizationsManagement: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisableAwsOrganizationsManagement API call.
+
+---
+
 ##### `DisableCapacityManager`<sup>Required</sup> <a name="DisableCapacityManager" id="@cdk_utils/iam.ec2.EC2Operations.property.DisableCapacityManager"></a>
 
 ```typescript
@@ -50900,6 +50929,30 @@ public readonly EnableAwsNetworkPerformanceMetricSubscription: string[];
 - *Type:* string[]
 
 IAM actions required for the EnableAwsNetworkPerformanceMetricSubscription API call.
+
+---
+
+##### `EnableAwsOrganizationsFeature`<sup>Required</sup> <a name="EnableAwsOrganizationsFeature" id="@cdk_utils/iam.ec2.EC2Operations.property.EnableAwsOrganizationsFeature"></a>
+
+```typescript
+public readonly EnableAwsOrganizationsFeature: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the EnableAwsOrganizationsFeature API call.
+
+---
+
+##### `EnableAwsOrganizationsManagement`<sup>Required</sup> <a name="EnableAwsOrganizationsManagement" id="@cdk_utils/iam.ec2.EC2Operations.property.EnableAwsOrganizationsManagement"></a>
+
+```typescript
+public readonly EnableAwsOrganizationsManagement: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the EnableAwsOrganizationsManagement API call.
 
 ---
 
@@ -52532,6 +52585,18 @@ public readonly opGetAwsNetworkPerformanceData: string[];
 - *Type:* string[]
 
 IAM actions required for the GetAwsNetworkPerformanceData API call.
+
+---
+
+##### `opGetAwsOrganizationsFeatureState`<sup>Required</sup> <a name="opGetAwsOrganizationsFeatureState" id="@cdk_utils/iam.ec2.EC2Operations.property.opGetAwsOrganizationsFeatureState"></a>
+
+```typescript
+public readonly opGetAwsOrganizationsFeatureState: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAwsOrganizationsFeatureState API call.
 
 ---
 

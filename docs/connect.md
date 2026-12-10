@@ -7683,6 +7683,7 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.AssociateDefaultVocabulary">AssociateDefaultVocabulary</a></code> | <code>string</code> | [Write] connect:AssociateDefaultVocabulary. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.AssociateEmailAddressAlias">AssociateEmailAddressAlias</a></code> | <code>string</code> | [Write] connect:AssociateEmailAddressAlias. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.AssociateFlow">AssociateFlow</a></code> | <code>string</code> | [Write] connect:AssociateFlow. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.AssociateHoursOfOperations">AssociateHoursOfOperations</a></code> | <code>string</code> | [Write] connect:AssociateHoursOfOperations. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.AssociateInstanceStorageConfig">AssociateInstanceStorageConfig</a></code> | <code>string</code> | [Write] connect:AssociateInstanceStorageConfig. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.AssociateLambdaFunction">AssociateLambdaFunction</a></code> | <code>string</code> | [Write] connect:AssociateLambdaFunction. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.AssociateLexBot">AssociateLexBot</a></code> | <code>string</code> | [Write] connect:AssociateLexBot. |
@@ -7828,6 +7829,7 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DisassociateCustomerProfilesDomain">DisassociateCustomerProfilesDomain</a></code> | <code>string</code> | [Write] connect:DisassociateCustomerProfilesDomain. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DisassociateEmailAddressAlias">DisassociateEmailAddressAlias</a></code> | <code>string</code> | [Write] connect:DisassociateEmailAddressAlias. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DisassociateFlow">DisassociateFlow</a></code> | <code>string</code> | [Write] connect:DisassociateFlow. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DisassociateHoursOfOperations">DisassociateHoursOfOperations</a></code> | <code>string</code> | [Write] connect:DisassociateHoursOfOperations. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DisassociateInstanceStorageConfig">DisassociateInstanceStorageConfig</a></code> | <code>string</code> | [Write] connect:DisassociateInstanceStorageConfig. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DisassociateLambdaFunction">DisassociateLambdaFunction</a></code> | <code>string</code> | [Write] connect:DisassociateLambdaFunction. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DisassociateLexBot">DisassociateLexBot</a></code> | <code>string</code> | [Write] connect:DisassociateLexBot. |
@@ -7852,6 +7854,7 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAttachedFilesConfigurations">ListAttachedFilesConfigurations</a></code> | <code>string</code> | [List] connect:ListAttachedFilesConfigurations. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAuthenticationProfiles">ListAuthenticationProfiles</a></code> | <code>string</code> | [List] connect:ListAuthenticationProfiles. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListBots">ListBots</a></code> | <code>string</code> | [List] connect:ListBots. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListChildHoursOfOperations">ListChildHoursOfOperations</a></code> | <code>string</code> | [List] connect:ListChildHoursOfOperations. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListContactEvaluations">ListContactEvaluations</a></code> | <code>string</code> | [List] connect:ListContactEvaluations. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListContactFlowModuleAliases">ListContactFlowModuleAliases</a></code> | <code>string</code> | [List] connect:ListContactFlowModuleAliases. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListContactFlowModules">ListContactFlowModules</a></code> | <code>string</code> | [List] connect:ListContactFlowModules. |
@@ -8435,6 +8438,18 @@ public readonly AssociateFlow: string;
 - *Type:* string
 
 [Write] connect:AssociateFlow.
+
+---
+
+##### `AssociateHoursOfOperations`<sup>Required</sup> <a name="AssociateHoursOfOperations" id="@cdk_utils/iam.connect.ConnectActions.property.AssociateHoursOfOperations"></a>
+
+```typescript
+public readonly AssociateHoursOfOperations: string;
+```
+
+- *Type:* string
+
+[Write] connect:AssociateHoursOfOperations.
 
 ---
 
@@ -10178,6 +10193,18 @@ public readonly DisassociateFlow: string;
 
 ---
 
+##### `DisassociateHoursOfOperations`<sup>Required</sup> <a name="DisassociateHoursOfOperations" id="@cdk_utils/iam.connect.ConnectActions.property.DisassociateHoursOfOperations"></a>
+
+```typescript
+public readonly DisassociateHoursOfOperations: string;
+```
+
+- *Type:* string
+
+[Write] connect:DisassociateHoursOfOperations.
+
+---
+
 ##### `DisassociateInstanceStorageConfig`<sup>Required</sup> <a name="DisassociateInstanceStorageConfig" id="@cdk_utils/iam.connect.ConnectActions.property.DisassociateInstanceStorageConfig"></a>
 
 ```typescript
@@ -10463,6 +10490,18 @@ public readonly ListBots: string;
 - *Type:* string
 
 [List] connect:ListBots.
+
+---
+
+##### `ListChildHoursOfOperations`<sup>Required</sup> <a name="ListChildHoursOfOperations" id="@cdk_utils/iam.connect.ConnectActions.property.ListChildHoursOfOperations"></a>
+
+```typescript
+public readonly ListChildHoursOfOperations: string;
+```
+
+- *Type:* string
+
+[List] connect:ListChildHoursOfOperations.
 
 ---
 
@@ -12882,6 +12921,7 @@ new connect.ConnectConditions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.contactAssociationId">contactAssociationId</a></code> | Generates a condition block for `connect:ContactAssociationId`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.contactInitiationMethod">contactInitiationMethod</a></code> | Generates a condition block for `connect:ContactInitiationMethod`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.expressionValue">expressionValue</a></code> | Generates a condition block for `connect:ExpressionValue`. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.fileUseCaseType">fileUseCaseType</a></code> | Generates a condition block for `connect:FileUseCaseType`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.flowType">flowType</a></code> | Generates a condition block for `connect:FlowType`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.instanceId">instanceId</a></code> | Generates a condition block for `connect:InstanceId`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.listRealtimeContactAnalysisSegmentsByOutputType">listRealtimeContactAnalysisSegmentsByOutputType</a></code> | Generates a condition block for `connect:ListRealtimeContactAnalysisSegmentsByOutputType`. |
@@ -12889,6 +12929,7 @@ new connect.ConnectConditions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.monitorCapabilities">monitorCapabilities</a></code> | Generates a condition block for `connect:MonitorCapabilities`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.preferredUserARN">preferredUserARN</a></code> | Generates a condition block for `connect:PreferredUserArn`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.primaryAttribute">primaryAttribute</a></code> | Generates a condition block for `connect:PrimaryAttribute/${PrimaryAttribute}`. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.referenceType">referenceType</a></code> | Generates a condition block for `connect:ReferenceType`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.resourceTag">resourceTag</a></code> | Generates a condition block for `aws:ResourceTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.searchContactsByContactAnalysis">searchContactsByContactAnalysis</a></code> | Generates a condition block for `connect:SearchContactsByContactAnalysis`. |
@@ -12993,6 +13034,22 @@ Generates a condition block for `connect:ExpressionValue`.
 ###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.connect.ConnectConditions.expressionValue.parameter.value"></a>
 
 - *Type:* string
+
+---
+
+##### `fileUseCaseType` <a name="fileUseCaseType" id="@cdk_utils/iam.connect.ConnectConditions.fileUseCaseType"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+connect.ConnectConditions.fileUseCaseType(values: string[])
+```
+
+Generates a condition block for `connect:FileUseCaseType`.
+
+###### `values`<sup>Required</sup> <a name="values" id="@cdk_utils/iam.connect.ConnectConditions.fileUseCaseType.parameter.values"></a>
+
+- *Type:* string[]
 
 ---
 
@@ -13105,6 +13162,22 @@ Generates a condition block for `connect:PrimaryAttribute/${PrimaryAttribute}`.
 ###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.connect.ConnectConditions.primaryAttribute.parameter.value"></a>
 
 - *Type:* string
+
+---
+
+##### `referenceType` <a name="referenceType" id="@cdk_utils/iam.connect.ConnectConditions.referenceType"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+connect.ConnectConditions.referenceType(values: string[])
+```
+
+Generates a condition block for `connect:ReferenceType`.
+
+###### `values`<sup>Required</sup> <a name="values" id="@cdk_utils/iam.connect.ConnectConditions.referenceType.parameter.values"></a>
+
+- *Type:* string[]
 
 ---
 
@@ -13267,6 +13340,7 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.AssociateDefaultVocabularyConditionKeys">AssociateDefaultVocabularyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateDefaultVocabulary action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.AssociateEmailAddressAliasConditionKeys">AssociateEmailAddressAliasConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateEmailAddressAlias action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.AssociateFlowConditionKeys">AssociateFlowConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateFlow action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.AssociateHoursOfOperationsConditionKeys">AssociateHoursOfOperationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateHoursOfOperations action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.AssociateInstanceStorageConfigConditionKeys">AssociateInstanceStorageConfigConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateInstanceStorageConfig action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.AssociateLambdaFunctionConditionKeys">AssociateLambdaFunctionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateLambdaFunction action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.AssociateLexBotConditionKeys">AssociateLexBotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the AssociateLexBot action. |
@@ -13417,6 +13491,7 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DisassociateBotConditionKeys">DisassociateBotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateBot action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DisassociateEmailAddressAliasConditionKeys">DisassociateEmailAddressAliasConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateEmailAddressAlias action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DisassociateFlowConditionKeys">DisassociateFlowConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateFlow action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DisassociateHoursOfOperationsConditionKeys">DisassociateHoursOfOperationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateHoursOfOperations action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DisassociateInstanceStorageConfigConditionKeys">DisassociateInstanceStorageConfigConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateInstanceStorageConfig action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DisassociateLambdaFunctionConditionKeys">DisassociateLambdaFunctionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateLambdaFunction action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DisassociateLexBotConditionKeys">DisassociateLexBotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateLexBot action. |
@@ -13432,6 +13507,7 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DismissUserContactConditionKeys">DismissUserContactConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DismissUserContact action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.EvaluateDataTableValuesConditionKeys">EvaluateDataTableValuesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the EvaluateDataTableValues action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.EXPRESSION_VALUE">EXPRESSION_VALUE</a></code> | <code>string</code> | Condition key: connect:ExpressionValue (String). |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.FILE_USE_CASE_TYPE">FILE_USE_CASE_TYPE</a></code> | <code>string</code> | Condition key: connect:FileUseCaseType (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.FLOW_TYPE">FLOW_TYPE</a></code> | <code>string</code> | Condition key: connect:FlowType (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ImportPhoneNumberConditionKeys">ImportPhoneNumberConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ImportPhoneNumber action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ImportWorkspaceMediaConditionKeys">ImportWorkspaceMediaConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ImportWorkspaceMedia action. |
@@ -13445,6 +13521,7 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListAttachedFilesConfigurationsConditionKeys">ListAttachedFilesConfigurationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAttachedFilesConfigurations action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListAuthenticationProfilesConditionKeys">ListAuthenticationProfilesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAuthenticationProfiles action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListBotsConditionKeys">ListBotsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListBots action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListChildHoursOfOperationsConditionKeys">ListChildHoursOfOperationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListChildHoursOfOperations action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListContactEvaluationsConditionKeys">ListContactEvaluationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListContactEvaluations action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListContactFlowModuleAliasesConditionKeys">ListContactFlowModuleAliasesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListContactFlowModuleAliases action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListContactFlowModuleVersionsConditionKeys">ListContactFlowModuleVersionsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListContactFlowModuleVersions action. |
@@ -13506,6 +13583,7 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.PRIMARY_ATTRIBUTE">PRIMARY_ATTRIBUTE</a></code> | <code>string</code> | Condition key: connect:PrimaryAttribute/${PrimaryAttribute} (String). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.PutTimeOffBalanceConditionKeys">PutTimeOffBalanceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutTimeOffBalance action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.PutUserStatusConditionKeys">PutUserStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutUserStatus action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.REFERENCE_TYPE">REFERENCE_TYPE</a></code> | <code>string</code> | Condition key: connect:ReferenceType (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.RejectTimeOffConditionKeys">RejectTimeOffConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RejectTimeOff action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ReleasePhoneNumberConditionKeys">ReleasePhoneNumberConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ReleasePhoneNumber action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ReplicateInstanceConditionKeys">ReplicateInstanceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ReplicateInstance action. |
@@ -13951,6 +14029,18 @@ public readonly AssociateFlowConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the AssociateFlow action.
+
+---
+
+##### `AssociateHoursOfOperationsConditionKeys`<sup>Required</sup> <a name="AssociateHoursOfOperationsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.AssociateHoursOfOperationsConditionKeys"></a>
+
+```typescript
+public readonly AssociateHoursOfOperationsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the AssociateHoursOfOperations action.
 
 ---
 
@@ -15754,6 +15844,18 @@ Condition keys applicable to the DisassociateFlow action.
 
 ---
 
+##### `DisassociateHoursOfOperationsConditionKeys`<sup>Required</sup> <a name="DisassociateHoursOfOperationsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.DisassociateHoursOfOperationsConditionKeys"></a>
+
+```typescript
+public readonly DisassociateHoursOfOperationsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DisassociateHoursOfOperations action.
+
+---
+
 ##### `DisassociateInstanceStorageConfigConditionKeys`<sup>Required</sup> <a name="DisassociateInstanceStorageConfigConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.DisassociateInstanceStorageConfigConditionKeys"></a>
 
 ```typescript
@@ -15934,6 +16036,18 @@ Condition key: connect:ExpressionValue (String).
 
 ---
 
+##### `FILE_USE_CASE_TYPE`<sup>Required</sup> <a name="FILE_USE_CASE_TYPE" id="@cdk_utils/iam.connect.ConnectConditions.property.FILE_USE_CASE_TYPE"></a>
+
+```typescript
+public readonly FILE_USE_CASE_TYPE: string;
+```
+
+- *Type:* string
+
+Condition key: connect:FileUseCaseType (ArrayOfString).
+
+---
+
 ##### `FLOW_TYPE`<sup>Required</sup> <a name="FLOW_TYPE" id="@cdk_utils/iam.connect.ConnectConditions.property.FLOW_TYPE"></a>
 
 ```typescript
@@ -16087,6 +16201,18 @@ public readonly ListBotsConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the ListBots action.
+
+---
+
+##### `ListChildHoursOfOperationsConditionKeys`<sup>Required</sup> <a name="ListChildHoursOfOperationsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.ListChildHoursOfOperationsConditionKeys"></a>
+
+```typescript
+public readonly ListChildHoursOfOperationsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListChildHoursOfOperations action.
 
 ---
 
@@ -16819,6 +16945,18 @@ public readonly PutUserStatusConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the PutUserStatus action.
+
+---
+
+##### `REFERENCE_TYPE`<sup>Required</sup> <a name="REFERENCE_TYPE" id="@cdk_utils/iam.connect.ConnectConditions.property.REFERENCE_TYPE"></a>
+
+```typescript
+public readonly REFERENCE_TYPE: string;
+```
+
+- *Type:* string
+
+Condition key: connect:ReferenceType (ArrayOfString).
 
 ---
 

@@ -1413,6 +1413,154 @@ Defaults to "*".
 
 ---
 
+### ContinuumTargetDomainArnComponents <a name="ContinuumTargetDomainArnComponents" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents"></a>
+
+Parsed components of a target-domain ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumTargetDomainArnComponents: continuum.ContinuumTargetDomainArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.property.targetDomainId">targetDomainId</a></code> | <code>string</code> | The TargetDomainId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `targetDomainId`<sup>Required</sup> <a name="targetDomainId" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnComponents.property.targetDomainId"></a>
+
+```typescript
+public readonly targetDomainId: string;
+```
+
+- *Type:* string
+
+The TargetDomainId component.
+
+---
+
+### ContinuumTargetDomainArnProps <a name="ContinuumTargetDomainArnProps" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps"></a>
+
+Properties for building a target-domain ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumTargetDomainArnProps: continuum.ContinuumTargetDomainArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.property.targetDomainId">targetDomainId</a></code> | <code>string</code> | The TargetDomainId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `targetDomainId`<sup>Required</sup> <a name="targetDomainId" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.property.targetDomainId"></a>
+
+```typescript
+public readonly targetDomainId: string;
+```
+
+- *Type:* string
+
+The TargetDomainId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### ContinuumActions <a name="ContinuumActions" id="@cdk_utils/iam.continuum.ContinuumActions"></a>
@@ -1459,19 +1607,32 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.AssociateCollector">AssociateCollector</a></code> | <code>string</code> | [Write] continuum:AssociateCollector. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchDeletePentests">BatchDeletePentests</a></code> | <code>string</code> | [Write] continuum:BatchDeletePentests. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestFindings">BatchGetPentestFindings</a></code> | <code>string</code> | [Read] continuum:BatchGetPentestFindings. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestJobContentMetadata">BatchGetPentestJobContentMetadata</a></code> | <code>string</code> | [Read] continuum:BatchGetPentestJobContentMetadata. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestJobs">BatchGetPentestJobs</a></code> | <code>string</code> | [Read] continuum:BatchGetPentestJobs. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestJobTasks">BatchGetPentestJobTasks</a></code> | <code>string</code> | [Read] continuum:BatchGetPentestJobTasks. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestLoginValidationRuns">BatchGetPentestLoginValidationRuns</a></code> | <code>string</code> | [Read] continuum:BatchGetPentestLoginValidationRuns. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentests">BatchGetPentests</a></code> | <code>string</code> | [Read] continuum:BatchGetPentests. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestThreatModelRuns">BatchGetPentestThreatModelRuns</a></code> | <code>string</code> | [Read] continuum:BatchGetPentestThreatModelRuns. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestThreats">BatchGetPentestThreats</a></code> | <code>string</code> | [Read] continuum:BatchGetPentestThreats. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetTargetDomains">BatchGetTargetDomains</a></code> | <code>string</code> | [Read] continuum:BatchGetTargetDomains. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateCodeFinding">CreateCodeFinding</a></code> | <code>string</code> | [Write] continuum:CreateCodeFinding. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateCodeScan">CreateCodeScan</a></code> | <code>string</code> | [Write] continuum:CreateCodeScan. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateCollector">CreateCollector</a></code> | <code>string</code> | [Write] continuum:CreateCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateEnvironment">CreateEnvironment</a></code> | <code>string</code> | [Write] continuum:CreateEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateIntegration">CreateIntegration</a></code> | <code>string</code> | [Write] continuum:CreateIntegration. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreatePackageDecision">CreatePackageDecision</a></code> | <code>string</code> | [Write] continuum:CreatePackageDecision. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreatePentest">CreatePentest</a></code> | <code>string</code> | [Write] continuum:CreatePentest. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicy">CreateSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:CreateSupplyChainPolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicyException">CreateSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:CreateSupplyChainPolicyException. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateTargetDomain">CreateTargetDomain</a></code> | <code>string</code> | [Write] continuum:CreateTargetDomain. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteCollector">DeleteCollector</a></code> | <code>string</code> | [Write] continuum:DeleteCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteEnvironment">DeleteEnvironment</a></code> | <code>string</code> | [Write] continuum:DeleteEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string</code> | [Write] continuum:DeleteIntegration. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteSupplyChainPolicy">DeleteSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:DeleteSupplyChainPolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteSupplyChainPolicyException">DeleteSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:DeleteSupplyChainPolicyException. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteTargetDomain">DeleteTargetDomain</a></code> | <code>string</code> | [Write] continuum:DeleteTargetDomain. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DisassociateCollector">DisassociateCollector</a></code> | <code>string</code> | [Write] continuum:DisassociateCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListAssociatedCollectors">ListAssociatedCollectors</a></code> | <code>string</code> | [List] continuum:ListAssociatedCollectors. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListAssociatedEnvironments">ListAssociatedEnvironments</a></code> | <code>string</code> | [List] continuum:ListAssociatedEnvironments. |
@@ -1484,19 +1645,43 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListEnvironments">ListEnvironments</a></code> | <code>string</code> | [List] continuum:ListEnvironments. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListIntegrations">ListIntegrations</a></code> | <code>string</code> | [List] continuum:ListIntegrations. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPackageDecisions">ListPackageDecisions</a></code> | <code>string</code> | [Read] continuum:ListPackageDecisions. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestActorMessages">ListPentestActorMessages</a></code> | <code>string</code> | [List] continuum:ListPentestActorMessages. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestDiscoveredDomains">ListPentestDiscoveredDomains</a></code> | <code>string</code> | [List] continuum:ListPentestDiscoveredDomains. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestDiscoveredEndpoints">ListPentestDiscoveredEndpoints</a></code> | <code>string</code> | [List] continuum:ListPentestDiscoveredEndpoints. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestFindings">ListPentestFindings</a></code> | <code>string</code> | [List] continuum:ListPentestFindings. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestIntegratedResources">ListPentestIntegratedResources</a></code> | <code>string</code> | [List] continuum:ListPentestIntegratedResources. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestJobs">ListPentestJobs</a></code> | <code>string</code> | [List] continuum:ListPentestJobs. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestJobTasks">ListPentestJobTasks</a></code> | <code>string</code> | [List] continuum:ListPentestJobTasks. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestResourcesFromIntegration">ListPentestResourcesFromIntegration</a></code> | <code>string</code> | [List] continuum:ListPentestResourcesFromIntegration. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentests">ListPentests</a></code> | <code>string</code> | [List] continuum:ListPentests. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestThreatModelRuns">ListPentestThreatModelRuns</a></code> | <code>string</code> | [List] continuum:ListPentestThreatModelRuns. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestThreats">ListPentestThreats</a></code> | <code>string</code> | [List] continuum:ListPentestThreats. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicies">ListSupplyChainPolicies</a></code> | <code>string</code> | [List] continuum:ListSupplyChainPolicies. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicyExceptions">ListSupplyChainPolicyExceptions</a></code> | <code>string</code> | [List] continuum:ListSupplyChainPolicyExceptions. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] continuum:ListTagsForResource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListTargetDomains">ListTargetDomains</a></code> | <code>string</code> | [List] continuum:ListTargetDomains. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [Write] continuum:PutResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartIntegrationAuthorization">StartIntegrationAuthorization</a></code> | <code>string</code> | [Write] continuum:StartIntegrationAuthorization. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestCodeRemediation">StartPentestCodeRemediation</a></code> | <code>string</code> | [Write] continuum:StartPentestCodeRemediation. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestJob">StartPentestJob</a></code> | <code>string</code> | [Write] continuum:StartPentestJob. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestLoginValidationRun">StartPentestLoginValidationRun</a></code> | <code>string</code> | [Write] continuum:StartPentestLoginValidationRun. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestThreatModelRun">StartPentestThreatModelRun</a></code> | <code>string</code> | [Write] continuum:StartPentestThreatModelRun. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StopPentestJob">StopPentestJob</a></code> | <code>string</code> | [Write] continuum:StopPentestJob. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StopPentestThreatModelRun">StopPentestThreatModelRun</a></code> | <code>string</code> | [Write] continuum:StopPentestThreatModelRun. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] continuum:TagResource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] continuum:UntagResource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateCollector">UpdateCollector</a></code> | <code>string</code> | [Write] continuum:UpdateCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateEnvironment">UpdateEnvironment</a></code> | <code>string</code> | [Write] continuum:UpdateEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateIntegration">UpdateIntegration</a></code> | <code>string</code> | [Write] continuum:UpdateIntegration. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentest">UpdatePentest</a></code> | <code>string</code> | [Write] continuum:UpdatePentest. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestDiscoveredDomains">UpdatePentestDiscoveredDomains</a></code> | <code>string</code> | [Write] continuum:UpdatePentestDiscoveredDomains. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestFinding">UpdatePentestFinding</a></code> | <code>string</code> | [Write] continuum:UpdatePentestFinding. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestIntegratedResources">UpdatePentestIntegratedResources</a></code> | <code>string</code> | [Write] continuum:UpdatePentestIntegratedResources. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicy">UpdateSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:UpdateSupplyChainPolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicyException">UpdateSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:UpdateSupplyChainPolicyException. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateTargetDomain">UpdateTargetDomain</a></code> | <code>string</code> | [Write] continuum:UpdateTargetDomain. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.VerifyTargetDomain">VerifyTargetDomain</a></code> | <code>string</code> | [Write] continuum:VerifyTargetDomain. |
 
 ---
 
@@ -1740,6 +1925,126 @@ public readonly AssociateCollector: string;
 
 ---
 
+##### `BatchDeletePentests`<sup>Required</sup> <a name="BatchDeletePentests" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchDeletePentests"></a>
+
+```typescript
+public readonly BatchDeletePentests: string;
+```
+
+- *Type:* string
+
+[Write] continuum:BatchDeletePentests.
+
+---
+
+##### `BatchGetPentestFindings`<sup>Required</sup> <a name="BatchGetPentestFindings" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestFindings"></a>
+
+```typescript
+public readonly BatchGetPentestFindings: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetPentestFindings.
+
+---
+
+##### `BatchGetPentestJobContentMetadata`<sup>Required</sup> <a name="BatchGetPentestJobContentMetadata" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestJobContentMetadata"></a>
+
+```typescript
+public readonly BatchGetPentestJobContentMetadata: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetPentestJobContentMetadata.
+
+---
+
+##### `BatchGetPentestJobs`<sup>Required</sup> <a name="BatchGetPentestJobs" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestJobs"></a>
+
+```typescript
+public readonly BatchGetPentestJobs: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetPentestJobs.
+
+---
+
+##### `BatchGetPentestJobTasks`<sup>Required</sup> <a name="BatchGetPentestJobTasks" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestJobTasks"></a>
+
+```typescript
+public readonly BatchGetPentestJobTasks: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetPentestJobTasks.
+
+---
+
+##### `BatchGetPentestLoginValidationRuns`<sup>Required</sup> <a name="BatchGetPentestLoginValidationRuns" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestLoginValidationRuns"></a>
+
+```typescript
+public readonly BatchGetPentestLoginValidationRuns: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetPentestLoginValidationRuns.
+
+---
+
+##### `BatchGetPentests`<sup>Required</sup> <a name="BatchGetPentests" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentests"></a>
+
+```typescript
+public readonly BatchGetPentests: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetPentests.
+
+---
+
+##### `BatchGetPentestThreatModelRuns`<sup>Required</sup> <a name="BatchGetPentestThreatModelRuns" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestThreatModelRuns"></a>
+
+```typescript
+public readonly BatchGetPentestThreatModelRuns: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetPentestThreatModelRuns.
+
+---
+
+##### `BatchGetPentestThreats`<sup>Required</sup> <a name="BatchGetPentestThreats" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetPentestThreats"></a>
+
+```typescript
+public readonly BatchGetPentestThreats: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetPentestThreats.
+
+---
+
+##### `BatchGetTargetDomains`<sup>Required</sup> <a name="BatchGetTargetDomains" id="@cdk_utils/iam.continuum.ContinuumActions.property.BatchGetTargetDomains"></a>
+
+```typescript
+public readonly BatchGetTargetDomains: string;
+```
+
+- *Type:* string
+
+[Read] continuum:BatchGetTargetDomains.
+
+---
+
 ##### `CreateCodeFinding`<sup>Required</sup> <a name="CreateCodeFinding" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreateCodeFinding"></a>
 
 ```typescript
@@ -1812,6 +2117,18 @@ public readonly CreatePackageDecision: string;
 
 ---
 
+##### `CreatePentest`<sup>Required</sup> <a name="CreatePentest" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreatePentest"></a>
+
+```typescript
+public readonly CreatePentest: string;
+```
+
+- *Type:* string
+
+[Write] continuum:CreatePentest.
+
+---
+
 ##### `CreateSupplyChainPolicy`<sup>Required</sup> <a name="CreateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicy"></a>
 
 ```typescript
@@ -1833,6 +2150,18 @@ public readonly CreateSupplyChainPolicyException: string;
 - *Type:* string
 
 [Write] continuum:CreateSupplyChainPolicyException.
+
+---
+
+##### `CreateTargetDomain`<sup>Required</sup> <a name="CreateTargetDomain" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreateTargetDomain"></a>
+
+```typescript
+public readonly CreateTargetDomain: string;
+```
+
+- *Type:* string
+
+[Write] continuum:CreateTargetDomain.
 
 ---
 
@@ -1893,6 +2222,18 @@ public readonly DeleteSupplyChainPolicyException: string;
 - *Type:* string
 
 [Write] continuum:DeleteSupplyChainPolicyException.
+
+---
+
+##### `DeleteTargetDomain`<sup>Required</sup> <a name="DeleteTargetDomain" id="@cdk_utils/iam.continuum.ContinuumActions.property.DeleteTargetDomain"></a>
+
+```typescript
+public readonly DeleteTargetDomain: string;
+```
+
+- *Type:* string
+
+[Write] continuum:DeleteTargetDomain.
 
 ---
 
@@ -2040,6 +2381,138 @@ public readonly ListPackageDecisions: string;
 
 ---
 
+##### `ListPentestActorMessages`<sup>Required</sup> <a name="ListPentestActorMessages" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestActorMessages"></a>
+
+```typescript
+public readonly ListPentestActorMessages: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestActorMessages.
+
+---
+
+##### `ListPentestDiscoveredDomains`<sup>Required</sup> <a name="ListPentestDiscoveredDomains" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestDiscoveredDomains"></a>
+
+```typescript
+public readonly ListPentestDiscoveredDomains: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestDiscoveredDomains.
+
+---
+
+##### `ListPentestDiscoveredEndpoints`<sup>Required</sup> <a name="ListPentestDiscoveredEndpoints" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestDiscoveredEndpoints"></a>
+
+```typescript
+public readonly ListPentestDiscoveredEndpoints: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestDiscoveredEndpoints.
+
+---
+
+##### `ListPentestFindings`<sup>Required</sup> <a name="ListPentestFindings" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestFindings"></a>
+
+```typescript
+public readonly ListPentestFindings: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestFindings.
+
+---
+
+##### `ListPentestIntegratedResources`<sup>Required</sup> <a name="ListPentestIntegratedResources" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestIntegratedResources"></a>
+
+```typescript
+public readonly ListPentestIntegratedResources: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestIntegratedResources.
+
+---
+
+##### `ListPentestJobs`<sup>Required</sup> <a name="ListPentestJobs" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestJobs"></a>
+
+```typescript
+public readonly ListPentestJobs: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestJobs.
+
+---
+
+##### `ListPentestJobTasks`<sup>Required</sup> <a name="ListPentestJobTasks" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestJobTasks"></a>
+
+```typescript
+public readonly ListPentestJobTasks: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestJobTasks.
+
+---
+
+##### `ListPentestResourcesFromIntegration`<sup>Required</sup> <a name="ListPentestResourcesFromIntegration" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestResourcesFromIntegration"></a>
+
+```typescript
+public readonly ListPentestResourcesFromIntegration: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestResourcesFromIntegration.
+
+---
+
+##### `ListPentests`<sup>Required</sup> <a name="ListPentests" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentests"></a>
+
+```typescript
+public readonly ListPentests: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentests.
+
+---
+
+##### `ListPentestThreatModelRuns`<sup>Required</sup> <a name="ListPentestThreatModelRuns" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestThreatModelRuns"></a>
+
+```typescript
+public readonly ListPentestThreatModelRuns: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestThreatModelRuns.
+
+---
+
+##### `ListPentestThreats`<sup>Required</sup> <a name="ListPentestThreats" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestThreats"></a>
+
+```typescript
+public readonly ListPentestThreats: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPentestThreats.
+
+---
+
 ##### `ListSupplyChainPolicies`<sup>Required</sup> <a name="ListSupplyChainPolicies" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicies"></a>
 
 ```typescript
@@ -2076,6 +2549,18 @@ public readonly ListTagsForResource: string;
 
 ---
 
+##### `ListTargetDomains`<sup>Required</sup> <a name="ListTargetDomains" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListTargetDomains"></a>
+
+```typescript
+public readonly ListTargetDomains: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListTargetDomains.
+
+---
+
 ##### `PutResourcePolicy`<sup>Required</sup> <a name="PutResourcePolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.PutResourcePolicy"></a>
 
 ```typescript
@@ -2109,6 +2594,78 @@ public readonly StartIntegrationAuthorization: string;
 - *Type:* string
 
 [Write] continuum:StartIntegrationAuthorization.
+
+---
+
+##### `StartPentestCodeRemediation`<sup>Required</sup> <a name="StartPentestCodeRemediation" id="@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestCodeRemediation"></a>
+
+```typescript
+public readonly StartPentestCodeRemediation: string;
+```
+
+- *Type:* string
+
+[Write] continuum:StartPentestCodeRemediation.
+
+---
+
+##### `StartPentestJob`<sup>Required</sup> <a name="StartPentestJob" id="@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestJob"></a>
+
+```typescript
+public readonly StartPentestJob: string;
+```
+
+- *Type:* string
+
+[Write] continuum:StartPentestJob.
+
+---
+
+##### `StartPentestLoginValidationRun`<sup>Required</sup> <a name="StartPentestLoginValidationRun" id="@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestLoginValidationRun"></a>
+
+```typescript
+public readonly StartPentestLoginValidationRun: string;
+```
+
+- *Type:* string
+
+[Write] continuum:StartPentestLoginValidationRun.
+
+---
+
+##### `StartPentestThreatModelRun`<sup>Required</sup> <a name="StartPentestThreatModelRun" id="@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestThreatModelRun"></a>
+
+```typescript
+public readonly StartPentestThreatModelRun: string;
+```
+
+- *Type:* string
+
+[Write] continuum:StartPentestThreatModelRun.
+
+---
+
+##### `StopPentestJob`<sup>Required</sup> <a name="StopPentestJob" id="@cdk_utils/iam.continuum.ContinuumActions.property.StopPentestJob"></a>
+
+```typescript
+public readonly StopPentestJob: string;
+```
+
+- *Type:* string
+
+[Write] continuum:StopPentestJob.
+
+---
+
+##### `StopPentestThreatModelRun`<sup>Required</sup> <a name="StopPentestThreatModelRun" id="@cdk_utils/iam.continuum.ContinuumActions.property.StopPentestThreatModelRun"></a>
+
+```typescript
+public readonly StopPentestThreatModelRun: string;
+```
+
+- *Type:* string
+
+[Write] continuum:StopPentestThreatModelRun.
 
 ---
 
@@ -2172,6 +2729,54 @@ public readonly UpdateIntegration: string;
 
 ---
 
+##### `UpdatePentest`<sup>Required</sup> <a name="UpdatePentest" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentest"></a>
+
+```typescript
+public readonly UpdatePentest: string;
+```
+
+- *Type:* string
+
+[Write] continuum:UpdatePentest.
+
+---
+
+##### `UpdatePentestDiscoveredDomains`<sup>Required</sup> <a name="UpdatePentestDiscoveredDomains" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestDiscoveredDomains"></a>
+
+```typescript
+public readonly UpdatePentestDiscoveredDomains: string;
+```
+
+- *Type:* string
+
+[Write] continuum:UpdatePentestDiscoveredDomains.
+
+---
+
+##### `UpdatePentestFinding`<sup>Required</sup> <a name="UpdatePentestFinding" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestFinding"></a>
+
+```typescript
+public readonly UpdatePentestFinding: string;
+```
+
+- *Type:* string
+
+[Write] continuum:UpdatePentestFinding.
+
+---
+
+##### `UpdatePentestIntegratedResources`<sup>Required</sup> <a name="UpdatePentestIntegratedResources" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestIntegratedResources"></a>
+
+```typescript
+public readonly UpdatePentestIntegratedResources: string;
+```
+
+- *Type:* string
+
+[Write] continuum:UpdatePentestIntegratedResources.
+
+---
+
 ##### `UpdateSupplyChainPolicy`<sup>Required</sup> <a name="UpdateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicy"></a>
 
 ```typescript
@@ -2193,6 +2798,30 @@ public readonly UpdateSupplyChainPolicyException: string;
 - *Type:* string
 
 [Write] continuum:UpdateSupplyChainPolicyException.
+
+---
+
+##### `UpdateTargetDomain`<sup>Required</sup> <a name="UpdateTargetDomain" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdateTargetDomain"></a>
+
+```typescript
+public readonly UpdateTargetDomain: string;
+```
+
+- *Type:* string
+
+[Write] continuum:UpdateTargetDomain.
+
+---
+
+##### `VerifyTargetDomain`<sup>Required</sup> <a name="VerifyTargetDomain" id="@cdk_utils/iam.continuum.ContinuumActions.property.VerifyTargetDomain"></a>
+
+```typescript
+public readonly VerifyTargetDomain: string;
+```
+
+- *Type:* string
+
+[Write] continuum:VerifyTargetDomain.
 
 ---
 
@@ -2355,6 +2984,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateIntegrationConditionKeys">CreateIntegrationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateIntegration action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateSupplyChainPolicyConditionKeys">CreateSupplyChainPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSupplyChainPolicy action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateSupplyChainPolicyExceptionConditionKeys">CreateSupplyChainPolicyExceptionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSupplyChainPolicyException action. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateTargetDomainConditionKeys">CreateTargetDomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTargetDomain action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.DisassociateCollectorConditionKeys">DisassociateCollectorConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisassociateCollector action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.ENVIRONMENT_ARN">ENVIRONMENT_ARN</a></code> | <code>string</code> | Condition key: continuum:EnvironmentArn (ARN). |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.REPOSITORY_NAME">REPOSITORY_NAME</a></code> | <code>string</code> | Condition key: continuum:RepositoryName (ArrayOfString). |
@@ -2482,6 +3112,18 @@ public readonly CreateSupplyChainPolicyExceptionConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateSupplyChainPolicyException action.
+
+---
+
+##### `CreateTargetDomainConditionKeys`<sup>Required</sup> <a name="CreateTargetDomainConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.CreateTargetDomainConditionKeys"></a>
+
+```typescript
+public readonly CreateTargetDomainConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateTargetDomain action.
 
 ---
 
@@ -3309,6 +3951,7 @@ new continuum.ContinuumResources()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainManagedPolicyArn">isValidSupplyChainManagedPolicyArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-managed-policy resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyArn">isValidSupplyChainPolicyArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-policy resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyExceptionArn">isValidSupplyChainPolicyExceptionArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-policy-exception resource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidTargetDomainArn">isValidTargetDomainArn</a></code> | Validates whether a string is a valid ARN for the target-domain resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseCodeFindingsArn">parseCodeFindingsArn</a></code> | Parses a code-findings ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseCodeIssuesArn">parseCodeIssuesArn</a></code> | Parses a code-issues ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseCodeScansArn">parseCodeScansArn</a></code> | Parses a code-scans ARN into its components. |
@@ -3318,9 +3961,11 @@ new continuum.ContinuumResources()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainManagedPolicyArn">parseSupplyChainManagedPolicyArn</a></code> | Parses a supply-chain-managed-policy ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyArn">parseSupplyChainPolicyArn</a></code> | Parses a supply-chain-policy ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyExceptionArn">parseSupplyChainPolicyExceptionArn</a></code> | Parses a supply-chain-policy-exception ARN into its components. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseTargetDomainArn">parseTargetDomainArn</a></code> | Parses a target-domain ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainManagedPolicy">supplyChainManagedPolicy</a></code> | Builds an ARN for the supply-chain-managed-policy resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicy">supplyChainPolicy</a></code> | Builds an ARN for the supply-chain-policy resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicyException">supplyChainPolicyException</a></code> | Builds an ARN for the supply-chain-policy-exception resource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.targetDomain">targetDomain</a></code> | Builds an ARN for the target-domain resource. |
 
 ---
 
@@ -3564,6 +4209,22 @@ Validates whether a string is a valid ARN for the supply-chain-policy-exception 
 
 ---
 
+##### `isValidTargetDomainArn` <a name="isValidTargetDomainArn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidTargetDomainArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.isValidTargetDomainArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the target-domain resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidTargetDomainArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseCodeFindingsArn` <a name="parseCodeFindingsArn" id="@cdk_utils/iam.continuum.ContinuumResources.parseCodeFindingsArn"></a>
 
 ```typescript
@@ -3708,6 +4369,22 @@ Parses a supply-chain-policy-exception ARN into its components.
 
 ---
 
+##### `parseTargetDomainArn` <a name="parseTargetDomainArn" id="@cdk_utils/iam.continuum.ContinuumResources.parseTargetDomainArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.parseTargetDomainArn(arn: string)
+```
+
+Parses a target-domain ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.parseTargetDomainArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `supplyChainManagedPolicy` <a name="supplyChainManagedPolicy" id="@cdk_utils/iam.continuum.ContinuumResources.supplyChainManagedPolicy"></a>
 
 ```typescript
@@ -3753,6 +4430,22 @@ Builds an ARN for the supply-chain-policy-exception resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicyException.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.continuum.ContinuumSupplyChainPolicyExceptionArnProps">ContinuumSupplyChainPolicyExceptionArnProps</a>
+
+---
+
+##### `targetDomain` <a name="targetDomain" id="@cdk_utils/iam.continuum.ContinuumResources.targetDomain"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.targetDomain(props: ContinuumTargetDomainArnProps)
+```
+
+Builds an ARN for the target-domain resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.continuum.ContinuumResources.targetDomain.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.continuum.ContinuumTargetDomainArnProps">ContinuumTargetDomainArnProps</a>
 
 ---
 

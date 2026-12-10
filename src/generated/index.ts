@@ -104,6 +104,8 @@ export * as cloudshell from "./services/cloudshell";
 export * as cloudtrail from "./services/cloudtrail";
 export * as cloudtrail_data from "./services/cloudtrail-data";
 export * as cloudwatch from "./services/cloudwatch";
+export * as coda from "./services/coda";
+export * as coda_access from "./services/coda-access";
 export * as codeartifact from "./services/codeartifact";
 export * as codebuild from "./services/codebuild";
 export * as codecatalyst from "./services/codecatalyst";

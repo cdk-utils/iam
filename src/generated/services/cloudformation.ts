@@ -63,6 +63,8 @@ export class CloudFormationActions {
 	static readonly DeleteStackInstances = "cloudformation:DeleteStackInstances";
 	/** [Write] cloudformation:DeleteStackSet */
 	static readonly DeleteStackSet = "cloudformation:DeleteStackSet";
+	/** [PermissionManagement] cloudformation:DeleteTypePolicy */
+	static readonly DeleteTypePolicy = "cloudformation:DeleteTypePolicy";
 	/** [Write] cloudformation:DeregisterType */
 	static readonly DeregisterType = "cloudformation:DeregisterType";
 	/** [Read] cloudformation:DescribeAccountLimits */
@@ -147,6 +149,8 @@ export class CloudFormationActions {
 	/** [Read] cloudformation:GetTemplateSummary */
 	static readonly actionGetTemplateSummary =
 		"cloudformation:GetTemplateSummary";
+	/** [Read] cloudformation:GetTypePolicy */
+	static readonly actionGetTypePolicy = "cloudformation:GetTypePolicy";
 	/** [Write] cloudformation:ImportStacksToStackSet */
 	static readonly ImportStacksToStackSet =
 		"cloudformation:ImportStacksToStackSet";
@@ -209,6 +213,8 @@ export class CloudFormationActions {
 	static readonly ListTypes = "cloudformation:ListTypes";
 	/** [Write] cloudformation:PublishType */
 	static readonly PublishType = "cloudformation:PublishType";
+	/** [PermissionManagement] cloudformation:PutTypePolicy */
+	static readonly PutTypePolicy = "cloudformation:PutTypePolicy";
 	/** [Write] cloudformation:RecordHandlerProgress */
 	static readonly RecordHandlerProgress =
 		"cloudformation:RecordHandlerProgress";
@@ -293,6 +299,7 @@ export class CloudFormationActions {
 		CloudFormationActions.actionGetStackPolicy,
 		CloudFormationActions.actionGetTemplate,
 		CloudFormationActions.actionGetTemplateSummary,
+		CloudFormationActions.actionGetTypePolicy,
 		CloudFormationActions.ListResourceRequests,
 		CloudFormationActions.ListResources,
 		CloudFormationActions.ValidateTemplate,
@@ -372,6 +379,8 @@ export class CloudFormationActions {
 	];
 	/** All permission-management-level actions. */
 	static readonly AllPermissionManagementActions: string[] = [
+		CloudFormationActions.DeleteTypePolicy,
+		CloudFormationActions.PutTypePolicy,
 		CloudFormationActions.actionSetStackPolicy,
 	];
 	/** All tagging-level actions. */
@@ -996,6 +1005,10 @@ export class CloudFormationOperations {
 	];
 	/** IAM actions required for the DeleteStackSet API call. */
 	static readonly DeleteStackSet: string[] = ["cloudformation:DeleteStackSet"];
+	/** IAM actions required for the DeleteTypePolicy API call. */
+	static readonly DeleteTypePolicy: string[] = [
+		"cloudformation:DeleteTypePolicy",
+	];
 	/** IAM actions required for the DeregisterType API call. */
 	static readonly DeregisterType: string[] = ["cloudformation:DeregisterType"];
 	/** IAM actions required for the DescribeAccountLimits API call. */
@@ -1127,6 +1140,8 @@ export class CloudFormationOperations {
 	static readonly opGetTemplateSummary: string[] = [
 		"cloudformation:GetTemplateSummary",
 	];
+	/** IAM actions required for the GetTypePolicy API call. */
+	static readonly opGetTypePolicy: string[] = ["cloudformation:GetTypePolicy"];
 	/** IAM actions required for the ImportStacksToStackSet API call. */
 	static readonly ImportStacksToStackSet: string[] = [
 		"cloudformation:ImportStacksToStackSet",
@@ -1215,6 +1230,8 @@ export class CloudFormationOperations {
 	static readonly ListTypes: string[] = ["cloudformation:ListTypes"];
 	/** IAM actions required for the PublishType API call. */
 	static readonly PublishType: string[] = ["cloudformation:PublishType"];
+	/** IAM actions required for the PutTypePolicy API call. */
+	static readonly PutTypePolicy: string[] = ["cloudformation:PutTypePolicy"];
 	/** IAM actions required for the RecordHandlerProgress API call. */
 	static readonly RecordHandlerProgress: string[] = [
 		"cloudformation:RecordHandlerProgress",
@@ -1331,7 +1348,6 @@ export class CloudFormationConditions {
 	];
 	/** Condition keys applicable to the CreateStackInstances action. */
 	static readonly CreateStackInstancesConditionKeys: string[] = [
-		"aws:TagKeys",
 		"cloudformation:TargetRegion",
 	];
 	/** Condition keys applicable to the CreateStackSet action. */

@@ -1095,6 +1095,7 @@ new social_messaging.SocialMessagingOperations()
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.DeleteWhatsAppFlow">DeleteWhatsAppFlow</a></code> | <code>string[]</code> | IAM actions required for the DeleteWhatsAppFlow API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.DeleteWhatsAppMessageMedia">DeleteWhatsAppMessageMedia</a></code> | <code>string[]</code> | IAM actions required for the DeleteWhatsAppMessageMedia API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.DeleteWhatsAppMessageTemplate">DeleteWhatsAppMessageTemplate</a></code> | <code>string[]</code> | IAM actions required for the DeleteWhatsAppMessageTemplate API call. |
+| <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.DeleteWhatsAppUsername">DeleteWhatsAppUsername</a></code> | <code>string[]</code> | IAM actions required for the DeleteWhatsAppUsername API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.DeprecateWhatsAppFlow">DeprecateWhatsAppFlow</a></code> | <code>string[]</code> | IAM actions required for the DeprecateWhatsAppFlow API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.DisassociateWhatsAppBusinessAccount">DisassociateWhatsAppBusinessAccount</a></code> | <code>string[]</code> | IAM actions required for the DisassociateWhatsAppBusinessAccount API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.ListLinkedWhatsAppBusinessAccounts">ListLinkedWhatsAppBusinessAccounts</a></code> | <code>string[]</code> | IAM actions required for the ListLinkedWhatsAppBusinessAccounts API call. |
@@ -1103,6 +1104,7 @@ new social_messaging.SocialMessagingOperations()
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.ListWhatsAppFlows">ListWhatsAppFlows</a></code> | <code>string[]</code> | IAM actions required for the ListWhatsAppFlows API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.ListWhatsAppMessageTemplates">ListWhatsAppMessageTemplates</a></code> | <code>string[]</code> | IAM actions required for the ListWhatsAppMessageTemplates API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.ListWhatsAppTemplateLibrary">ListWhatsAppTemplateLibrary</a></code> | <code>string[]</code> | IAM actions required for the ListWhatsAppTemplateLibrary API call. |
+| <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.ListWhatsAppUsernameSuggestions">ListWhatsAppUsernameSuggestions</a></code> | <code>string[]</code> | IAM actions required for the ListWhatsAppUsernameSuggestions API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.opGetLinkedWhatsAppBusinessAccount">opGetLinkedWhatsAppBusinessAccount</a></code> | <code>string[]</code> | IAM actions required for the GetLinkedWhatsAppBusinessAccount API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.opGetLinkedWhatsAppBusinessAccountPhoneNumber">opGetLinkedWhatsAppBusinessAccountPhoneNumber</a></code> | <code>string[]</code> | IAM actions required for the GetLinkedWhatsAppBusinessAccountPhoneNumber API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.opGetWhatsAppBusinessPublicKey">opGetWhatsAppBusinessPublicKey</a></code> | <code>string[]</code> | IAM actions required for the GetWhatsAppBusinessPublicKey API call. |
@@ -1124,6 +1126,7 @@ new social_messaging.SocialMessagingOperations()
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.UpdateWhatsAppFlow">UpdateWhatsAppFlow</a></code> | <code>string[]</code> | IAM actions required for the UpdateWhatsAppFlow API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.UpdateWhatsAppFlowAssets">UpdateWhatsAppFlowAssets</a></code> | <code>string[]</code> | IAM actions required for the UpdateWhatsAppFlowAssets API call. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.UpdateWhatsAppMessageTemplate">UpdateWhatsAppMessageTemplate</a></code> | <code>string[]</code> | IAM actions required for the UpdateWhatsAppMessageTemplate API call. |
+| <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.UpdateWhatsAppUsername">UpdateWhatsAppUsername</a></code> | <code>string[]</code> | IAM actions required for the UpdateWhatsAppUsername API call. |
 
 ---
 
@@ -1235,6 +1238,18 @@ IAM actions required for the DeleteWhatsAppMessageTemplate API call.
 
 ---
 
+##### `DeleteWhatsAppUsername`<sup>Required</sup> <a name="DeleteWhatsAppUsername" id="@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.DeleteWhatsAppUsername"></a>
+
+```typescript
+public readonly DeleteWhatsAppUsername: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteWhatsAppUsername API call.
+
+---
+
 ##### `DeprecateWhatsAppFlow`<sup>Required</sup> <a name="DeprecateWhatsAppFlow" id="@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.DeprecateWhatsAppFlow"></a>
 
 ```typescript
@@ -1328,6 +1343,18 @@ public readonly ListWhatsAppTemplateLibrary: string[];
 - *Type:* string[]
 
 IAM actions required for the ListWhatsAppTemplateLibrary API call.
+
+---
+
+##### `ListWhatsAppUsernameSuggestions`<sup>Required</sup> <a name="ListWhatsAppUsernameSuggestions" id="@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.ListWhatsAppUsernameSuggestions"></a>
+
+```typescript
+public readonly ListWhatsAppUsernameSuggestions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListWhatsAppUsernameSuggestions API call.
 
 ---
 
@@ -1580,6 +1607,18 @@ public readonly UpdateWhatsAppMessageTemplate: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateWhatsAppMessageTemplate API call.
+
+---
+
+##### `UpdateWhatsAppUsername`<sup>Required</sup> <a name="UpdateWhatsAppUsername" id="@cdk_utils/iam.social_messaging.SocialMessagingOperations.property.UpdateWhatsAppUsername"></a>
+
+```typescript
+public readonly UpdateWhatsAppUsername: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateWhatsAppUsername API call.
 
 ---
 

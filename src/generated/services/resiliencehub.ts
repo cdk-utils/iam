@@ -1404,7 +1404,9 @@ export class ResiliencehubOperations {
 		"resiliencehub:PutDraftAppVersionTemplate",
 	];
 	/** IAM actions required for the PutScoringConfiguration API call. */
-	static readonly PutScoringConfiguration: string[] = [];
+	static readonly PutScoringConfiguration: string[] = [
+		"resiliencehub:PutScoringConfiguration",
+	];
 	/** IAM actions required for the PutTestSources API call. */
 	static readonly PutTestSources: string[] = ["resiliencehub:PutTestSources"];
 	/** IAM actions required for the RejectResourceGroupingRecommendations API call. */
