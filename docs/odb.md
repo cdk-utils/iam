@@ -1567,6 +1567,7 @@ new odb.OdbActions()
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.ListAutonomousDatabaseCharacterSets">ListAutonomousDatabaseCharacterSets</a></code> | <code>string</code> | [List] odb:ListAutonomousDatabaseCharacterSets. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.ListAutonomousDatabaseClones">ListAutonomousDatabaseClones</a></code> | <code>string</code> | [List] odb:ListAutonomousDatabaseClones. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.ListAutonomousDatabasePeers">ListAutonomousDatabasePeers</a></code> | <code>string</code> | [List] odb:ListAutonomousDatabasePeers. |
+| <code><a href="#@cdk_utils/iam.odb.OdbActions.property.ListAutonomousDatabaseRefreshableClones">ListAutonomousDatabaseRefreshableClones</a></code> | <code>string</code> | [List] odb:ListAutonomousDatabaseRefreshableClones. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.ListAutonomousDatabases">ListAutonomousDatabases</a></code> | <code>string</code> | [List] odb:ListAutonomousDatabases. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.ListAutonomousDatabaseVersions">ListAutonomousDatabaseVersions</a></code> | <code>string</code> | [List] odb:ListAutonomousDatabaseVersions. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.ListAutonomousVirtualMachines">ListAutonomousVirtualMachines</a></code> | <code>string</code> | [List] odb:ListAutonomousVirtualMachines. |
@@ -1592,6 +1593,7 @@ new odb.OdbActions()
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.ShrinkAutonomousDatabase">ShrinkAutonomousDatabase</a></code> | <code>string</code> | [Write] odb:ShrinkAutonomousDatabase. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.StartAutonomousDatabase">StartAutonomousDatabase</a></code> | <code>string</code> | [Write] odb:StartAutonomousDatabase. |
+| <code><a href="#@cdk_utils/iam.odb.OdbActions.property.StartAutonomousDatabaseRefresh">StartAutonomousDatabaseRefresh</a></code> | <code>string</code> | [Write] odb:StartAutonomousDatabaseRefresh. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.StartDbNode">StartDbNode</a></code> | <code>string</code> | [Write] odb:StartDbNode. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.StopAutonomousDatabase">StopAutonomousDatabase</a></code> | <code>string</code> | [Write] odb:StopAutonomousDatabase. |
 | <code><a href="#@cdk_utils/iam.odb.OdbActions.property.StopDbNode">StopDbNode</a></code> | <code>string</code> | [Write] odb:StopDbNode. |
@@ -2310,6 +2312,18 @@ public readonly ListAutonomousDatabasePeers: string;
 
 ---
 
+##### `ListAutonomousDatabaseRefreshableClones`<sup>Required</sup> <a name="ListAutonomousDatabaseRefreshableClones" id="@cdk_utils/iam.odb.OdbActions.property.ListAutonomousDatabaseRefreshableClones"></a>
+
+```typescript
+public readonly ListAutonomousDatabaseRefreshableClones: string;
+```
+
+- *Type:* string
+
+[List] odb:ListAutonomousDatabaseRefreshableClones.
+
+---
+
 ##### `ListAutonomousDatabases`<sup>Required</sup> <a name="ListAutonomousDatabases" id="@cdk_utils/iam.odb.OdbActions.property.ListAutonomousDatabases"></a>
 
 ```typescript
@@ -2607,6 +2621,18 @@ public readonly StartAutonomousDatabase: string;
 - *Type:* string
 
 [Write] odb:StartAutonomousDatabase.
+
+---
+
+##### `StartAutonomousDatabaseRefresh`<sup>Required</sup> <a name="StartAutonomousDatabaseRefresh" id="@cdk_utils/iam.odb.OdbActions.property.StartAutonomousDatabaseRefresh"></a>
+
+```typescript
+public readonly StartAutonomousDatabaseRefresh: string;
+```
+
+- *Type:* string
+
+[Write] odb:StartAutonomousDatabaseRefresh.
 
 ---
 

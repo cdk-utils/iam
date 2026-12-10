@@ -38,6 +38,8 @@ export class EsActions {
 	/** [Write] es:CancelElasticsearchServiceSoftwareUpdate */
 	static readonly CancelElasticsearchServiceSoftwareUpdate =
 		"es:CancelElasticsearchServiceSoftwareUpdate";
+	/** [Write] es:CancelIngestionJob */
+	static readonly CancelIngestionJob = "es:CancelIngestionJob";
 	/** [Write] es:CancelServiceSoftwareUpdate */
 	static readonly CancelServiceSoftwareUpdate =
 		"es:CancelServiceSoftwareUpdate";
@@ -54,6 +56,10 @@ export class EsActions {
 		"es:CreateElasticsearchServiceRole";
 	/** [Write] es:CreateIndex */
 	static readonly CreateIndex = "es:CreateIndex";
+	/** [Write] es:CreateIngestionJob */
+	static readonly CreateIngestionJob = "es:CreateIngestionJob";
+	/** [Write] es:CreateIngestionStream */
+	static readonly CreateIngestionStream = "es:CreateIngestionStream";
 	/** [Write] es:CreateOutboundConnection */
 	static readonly CreateOutboundConnection = "es:CreateOutboundConnection";
 	/** [Write] es:CreateOutboundCrossClusterSearchConnection */
@@ -86,6 +92,8 @@ export class EsActions {
 		"es:DeleteInboundCrossClusterSearchConnection";
 	/** [Write] es:DeleteIndex */
 	static readonly DeleteIndex = "es:DeleteIndex";
+	/** [Write] es:DeleteIngestionStream */
+	static readonly DeleteIngestionStream = "es:DeleteIngestionStream";
 	/** [Write] es:DeleteOutboundConnection */
 	static readonly DeleteOutboundConnection = "es:DeleteOutboundConnection";
 	/** [Write] es:DeleteOutboundCrossClusterSearchConnection */
@@ -205,6 +213,10 @@ export class EsActions {
 		"es:GetDomainMaintenanceStatus";
 	/** [Read] es:GetIndex */
 	static readonly actionGetIndex = "es:GetIndex";
+	/** [Read] es:GetIngestionJob */
+	static readonly actionGetIngestionJob = "es:GetIngestionJob";
+	/** [Read] es:GetIngestionStream */
+	static readonly actionGetIngestionStream = "es:GetIngestionStream";
 	/** [Read] es:GetMigration */
 	static readonly actionGetMigration = "es:GetMigration";
 	/** [Read] es:GetPackageVersionHistory */
@@ -238,6 +250,10 @@ export class EsActions {
 		"es:ListElasticsearchInstanceTypes";
 	/** [List] es:ListElasticsearchVersions */
 	static readonly ListElasticsearchVersions = "es:ListElasticsearchVersions";
+	/** [List] es:ListIngestionJobs */
+	static readonly ListIngestionJobs = "es:ListIngestionJobs";
+	/** [List] es:ListIngestionStreams */
+	static readonly ListIngestionStreams = "es:ListIngestionStreams";
 	/** [List] es:ListInsights */
 	static readonly ListInsights = "es:ListInsights";
 	/** [List] es:ListInstanceTypeDetails */
@@ -352,6 +368,8 @@ export class EsActions {
 		EsActions.actionGetDirectQueryDataSource,
 		EsActions.actionGetDomainMaintenanceStatus,
 		EsActions.actionGetIndex,
+		EsActions.actionGetIngestionJob,
+		EsActions.actionGetIngestionStream,
 		EsActions.actionGetMigration,
 		EsActions.actionGetPackageVersionHistory,
 		EsActions.actionGetUpgradeHistory,
@@ -371,12 +389,15 @@ export class EsActions {
 		EsActions.AuthorizeVpcEndpointAccess,
 		EsActions.CancelDomainConfigChange,
 		EsActions.CancelElasticsearchServiceSoftwareUpdate,
+		EsActions.CancelIngestionJob,
 		EsActions.CancelServiceSoftwareUpdate,
 		EsActions.CreateApplication,
 		EsActions.CreateDomain,
 		EsActions.CreateElasticsearchDomain,
 		EsActions.CreateElasticsearchServiceRole,
 		EsActions.CreateIndex,
+		EsActions.CreateIngestionJob,
+		EsActions.CreateIngestionStream,
 		EsActions.CreateOutboundConnection,
 		EsActions.CreateOutboundCrossClusterSearchConnection,
 		EsActions.CreatePackage,
@@ -391,6 +412,7 @@ export class EsActions {
 		EsActions.DeleteInboundConnection,
 		EsActions.DeleteInboundCrossClusterSearchConnection,
 		EsActions.DeleteIndex,
+		EsActions.DeleteIngestionStream,
 		EsActions.DeleteOutboundConnection,
 		EsActions.DeleteOutboundCrossClusterSearchConnection,
 		EsActions.DeletePackage,
@@ -461,6 +483,8 @@ export class EsActions {
 		EsActions.ListElasticsearchInstanceTypeDetails,
 		EsActions.ListElasticsearchInstanceTypes,
 		EsActions.ListElasticsearchVersions,
+		EsActions.ListIngestionJobs,
+		EsActions.ListIngestionStreams,
 		EsActions.ListInsights,
 		EsActions.ListInstanceTypeDetails,
 		EsActions.ListMigrations,
@@ -585,6 +609,70 @@ export interface EsEsRoleArnComponents {
 }
 
 /**
+ * Properties for building a ingestion-job ARN.
+ */
+export interface EsIngestionJobArnProps {
+	/** The DomainName component of the ARN. */
+	readonly domainName: string;
+	/** The IngestionJobId component of the ARN. */
+	readonly ingestionJobId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a ingestion-job ARN.
+ */
+export interface EsIngestionJobArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DomainName component. */
+	readonly domainName: string;
+	/** The IngestionJobId component. */
+	readonly ingestionJobId: string;
+}
+
+/**
+ * Properties for building a ingestion-stream ARN.
+ */
+export interface EsIngestionStreamArnProps {
+	/** The DomainName component of the ARN. */
+	readonly domainName: string;
+	/** The IngestionStreamId component of the ARN. */
+	readonly ingestionStreamId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a ingestion-stream ARN.
+ */
+export interface EsIngestionStreamArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DomainName component. */
+	readonly domainName: string;
+	/** The IngestionStreamId component. */
+	readonly ingestionStreamId: string;
+}
+
+/**
  * Properties for building a opensearchservice_role ARN.
  */
 export interface EsOpensearchserviceRoleArnProps {
@@ -612,6 +700,10 @@ const DomainArnRegex =
 	/^arn:(?<partition>[^:]+):es:(?<region>[^:]*):(?<account>[^:]*):domain\/(?<domainName>[^:/?]+)$/;
 const EsRoleArnRegex =
 	/^arn:(?<partition>[^:]+):iam::(?<account>[^:]*):role\/aws-service-role\/es\.amazonaws\.com\/AWSServiceRoleForAmazonOpenSearchService$/;
+const IngestionJobArnRegex =
+	/^arn:(?<partition>[^:]+):es:(?<region>[^:]*):(?<account>[^:]*):domain\/(?<domainName>[^:/?]+)\/ingestion-job\/(?<ingestionJobId>[^:/?]+)$/;
+const IngestionStreamArnRegex =
+	/^arn:(?<partition>[^:]+):es:(?<region>[^:]*):(?<account>[^:]*):domain\/(?<domainName>[^:/?]+)\/ingestion-stream\/(?<ingestionStreamId>[^:/?]+)$/;
 const OpensearchserviceRoleArnRegex =
 	/^arn:(?<partition>[^:]+):iam::(?<account>[^:]*):role\/aws-service-role\/opensearchservice\.amazonaws\.com\/AWSServiceRoleForAmazonOpenSearchService$/;
 
@@ -738,6 +830,70 @@ export class EsResources {
 		return {
 			partition: match.groups.partition,
 			account: match.groups.account,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the ingestion-job resource.
+	 */
+	static ingestionJob(props: EsIngestionJobArnProps): string {
+		return `arn:${props.partition ?? "aws"}:es:${props.region ?? "*"}:${props.account ?? "*"}:domain/${props.domainName}/ingestion-job/${props.ingestionJobId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the ingestion-job resource.
+	 */
+	static isValidIngestionJobArn(arn: string): boolean {
+		return IngestionJobArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a ingestion-job ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseIngestionJobArn(arn: string): EsIngestionJobArnComponents {
+		const match = IngestionJobArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid ingestion-job ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			domainName: match.groups!.domainName,
+			ingestionJobId: match.groups!.ingestionJobId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the ingestion-stream resource.
+	 */
+	static ingestionStream(props: EsIngestionStreamArnProps): string {
+		return `arn:${props.partition ?? "aws"}:es:${props.region ?? "*"}:${props.account ?? "*"}:domain/${props.domainName}/ingestion-stream/${props.ingestionStreamId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the ingestion-stream resource.
+	 */
+	static isValidIngestionStreamArn(arn: string): boolean {
+		return IngestionStreamArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a ingestion-stream ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseIngestionStreamArn(arn: string): EsIngestionStreamArnComponents {
+		const match = IngestionStreamArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid ingestion-stream ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			domainName: match.groups!.domainName,
+			ingestionStreamId: match.groups!.ingestionStreamId,
 		};
 	}
 
@@ -1010,6 +1166,16 @@ export class EsConditions {
 		"aws:TagKeys",
 		"es:SecurityGroupIds",
 		"es:SubnetIds",
+	];
+	/** Condition keys applicable to the CreateIngestionJob action. */
+	static readonly CreateIngestionJobConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateIngestionStream action. */
+	static readonly CreateIngestionStreamConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
 	];
 	/** Condition keys applicable to the RemoveTags action. */
 	static readonly RemoveTagsConditionKeys: string[] = ["aws:TagKeys"];

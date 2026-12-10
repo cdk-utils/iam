@@ -1139,6 +1139,27 @@
       }
     },
     {
+      "Name": "ListAutonomousDatabaseRefreshableClones",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "autonomous-database"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListAutonomousDatabaseVersions",
       "Annotations": {
         "Properties": {
@@ -1619,6 +1640,26 @@
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "autonomous-database"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartAutonomousDatabaseRefresh",
+      "Annotations": {
+        "Properties": {
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2905,6 +2946,12 @@
     },
     {
       "Name": "ListAutonomousDatabaseRefreshableClones",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAutonomousDatabaseRefreshableClones",
+          "Service": "odb"
+        }
+      ],
       "SDK": [
         {
           "Name": "odb",

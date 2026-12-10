@@ -266,6 +266,8 @@ export class EndUserMessagingResources {
  * API operation to required IAM actions mapping for end-user-messaging.
  */
 export class EndUserMessagingOperations {
+	/** IAM actions required for the CreateAgreementAcceptance API call. */
+	static readonly CreateAgreementAcceptance: string[] = [];
 	/** IAM actions required for the CreateBrandProfile API call. */
 	static readonly CreateBrandProfile: string[] = [];
 	/** IAM actions required for the CreateBrandProfileAttributes API call. */
@@ -276,12 +278,18 @@ export class EndUserMessagingOperations {
 	static readonly CreateNotifyCodeConfiguration: string[] = [];
 	/** IAM actions required for the CreateRegistrationsFromBrandProfile API call. */
 	static readonly CreateRegistrationsFromBrandProfile: string[] = [];
+	/** IAM actions required for the DeleteAgreementAcceptance API call. */
+	static readonly DeleteAgreementAcceptance: string[] = [];
 	/** IAM actions required for the DeleteBrandProfile API call. */
 	static readonly DeleteBrandProfile: string[] = [];
 	/** IAM actions required for the DeleteBrandProfileAttribute API call. */
 	static readonly DeleteBrandProfileAttribute: string[] = [];
 	/** IAM actions required for the DeleteNotifyCodeConfiguration API call. */
 	static readonly DeleteNotifyCodeConfiguration: string[] = [];
+	/** IAM actions required for the GetAgreement API call. */
+	static readonly opGetAgreement: string[] = [];
+	/** IAM actions required for the GetAgreementAcceptance API call. */
+	static readonly opGetAgreementAcceptance: string[] = [];
 	/** IAM actions required for the GetBrandProfile API call. */
 	static readonly opGetBrandProfile: string[] = [];
 	/** IAM actions required for the GetBrandProfileAttribute API call. */
@@ -290,6 +298,10 @@ export class EndUserMessagingOperations {
 	static readonly opGetJob: string[] = [];
 	/** IAM actions required for the GetNotifyCodeConfiguration API call. */
 	static readonly opGetNotifyCodeConfiguration: string[] = [];
+	/** IAM actions required for the ListAgreementAcceptances API call. */
+	static readonly ListAgreementAcceptances: string[] = [];
+	/** IAM actions required for the ListAgreements API call. */
+	static readonly ListAgreements: string[] = [];
 	/** IAM actions required for the ListBrandProfileAttributes API call. */
 	static readonly ListBrandProfileAttributes: string[] = [];
 	/** IAM actions required for the ListBrandProfiles API call. */
@@ -308,6 +320,8 @@ export class EndUserMessagingOperations {
 	static readonly TagResource: string[] = [];
 	/** IAM actions required for the UntagResource API call. */
 	static readonly UntagResource: string[] = [];
+	/** IAM actions required for the UpdateAgreementAcceptance API call. */
+	static readonly UpdateAgreementAcceptance: string[] = [];
 	/** IAM actions required for the UpdateBrandProfile API call. */
 	static readonly UpdateBrandProfile: string[] = [];
 	/** IAM actions required for the UpdateBrandProfileAttribute API call. */

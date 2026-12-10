@@ -29,6 +29,7 @@
       "Name": "AcknowledgeQueueRecords",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1536,6 +1537,10 @@
     {
       "Name": "AcknowledgeQueueRecords",
       "AuthorizedActions": [
+        {
+          "Name": "AcknowledgeQueueRecords",
+          "Service": "kinesis"
+        },
         {
           "Name": "AcknowledgeQueueRecords",
           "Service": "kinesis"

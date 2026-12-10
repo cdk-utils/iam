@@ -14,6 +14,29 @@ export class ContinuumActions {
 
 	/** [Write] continuum:AssociateCollector */
 	static readonly AssociateCollector = "continuum:AssociateCollector";
+	/** [Write] continuum:BatchDeletePentests */
+	static readonly BatchDeletePentests = "continuum:BatchDeletePentests";
+	/** [Read] continuum:BatchGetPentestFindings */
+	static readonly BatchGetPentestFindings = "continuum:BatchGetPentestFindings";
+	/** [Read] continuum:BatchGetPentestJobContentMetadata */
+	static readonly BatchGetPentestJobContentMetadata =
+		"continuum:BatchGetPentestJobContentMetadata";
+	/** [Read] continuum:BatchGetPentestJobTasks */
+	static readonly BatchGetPentestJobTasks = "continuum:BatchGetPentestJobTasks";
+	/** [Read] continuum:BatchGetPentestJobs */
+	static readonly BatchGetPentestJobs = "continuum:BatchGetPentestJobs";
+	/** [Read] continuum:BatchGetPentestLoginValidationRuns */
+	static readonly BatchGetPentestLoginValidationRuns =
+		"continuum:BatchGetPentestLoginValidationRuns";
+	/** [Read] continuum:BatchGetPentestThreatModelRuns */
+	static readonly BatchGetPentestThreatModelRuns =
+		"continuum:BatchGetPentestThreatModelRuns";
+	/** [Read] continuum:BatchGetPentestThreats */
+	static readonly BatchGetPentestThreats = "continuum:BatchGetPentestThreats";
+	/** [Read] continuum:BatchGetPentests */
+	static readonly BatchGetPentests = "continuum:BatchGetPentests";
+	/** [Read] continuum:BatchGetTargetDomains */
+	static readonly BatchGetTargetDomains = "continuum:BatchGetTargetDomains";
 	/** [Write] continuum:CreateCodeFinding */
 	static readonly CreateCodeFinding = "continuum:CreateCodeFinding";
 	/** [Write] continuum:CreateCodeScan */
@@ -26,11 +49,15 @@ export class ContinuumActions {
 	static readonly CreateIntegration = "continuum:CreateIntegration";
 	/** [Write] continuum:CreatePackageDecision */
 	static readonly CreatePackageDecision = "continuum:CreatePackageDecision";
+	/** [Write] continuum:CreatePentest */
+	static readonly CreatePentest = "continuum:CreatePentest";
 	/** [Write] continuum:CreateSupplyChainPolicy */
 	static readonly CreateSupplyChainPolicy = "continuum:CreateSupplyChainPolicy";
 	/** [Write] continuum:CreateSupplyChainPolicyException */
 	static readonly CreateSupplyChainPolicyException =
 		"continuum:CreateSupplyChainPolicyException";
+	/** [Write] continuum:CreateTargetDomain */
+	static readonly CreateTargetDomain = "continuum:CreateTargetDomain";
 	/** [Write] continuum:DeleteCollector */
 	static readonly DeleteCollector = "continuum:DeleteCollector";
 	/** [Write] continuum:DeleteEnvironment */
@@ -42,6 +69,8 @@ export class ContinuumActions {
 	/** [Write] continuum:DeleteSupplyChainPolicyException */
 	static readonly DeleteSupplyChainPolicyException =
 		"continuum:DeleteSupplyChainPolicyException";
+	/** [Write] continuum:DeleteTargetDomain */
+	static readonly DeleteTargetDomain = "continuum:DeleteTargetDomain";
 	/** [Write] continuum:DisassociateCollector */
 	static readonly DisassociateCollector = "continuum:DisassociateCollector";
 	/** [Read] continuum:GetCodeFinding */
@@ -99,6 +128,34 @@ export class ContinuumActions {
 	static readonly ListIntegrations = "continuum:ListIntegrations";
 	/** [Read] continuum:ListPackageDecisions */
 	static readonly ListPackageDecisions = "continuum:ListPackageDecisions";
+	/** [List] continuum:ListPentestActorMessages */
+	static readonly ListPentestActorMessages =
+		"continuum:ListPentestActorMessages";
+	/** [List] continuum:ListPentestDiscoveredDomains */
+	static readonly ListPentestDiscoveredDomains =
+		"continuum:ListPentestDiscoveredDomains";
+	/** [List] continuum:ListPentestDiscoveredEndpoints */
+	static readonly ListPentestDiscoveredEndpoints =
+		"continuum:ListPentestDiscoveredEndpoints";
+	/** [List] continuum:ListPentestFindings */
+	static readonly ListPentestFindings = "continuum:ListPentestFindings";
+	/** [List] continuum:ListPentestIntegratedResources */
+	static readonly ListPentestIntegratedResources =
+		"continuum:ListPentestIntegratedResources";
+	/** [List] continuum:ListPentestJobTasks */
+	static readonly ListPentestJobTasks = "continuum:ListPentestJobTasks";
+	/** [List] continuum:ListPentestJobs */
+	static readonly ListPentestJobs = "continuum:ListPentestJobs";
+	/** [List] continuum:ListPentestResourcesFromIntegration */
+	static readonly ListPentestResourcesFromIntegration =
+		"continuum:ListPentestResourcesFromIntegration";
+	/** [List] continuum:ListPentestThreatModelRuns */
+	static readonly ListPentestThreatModelRuns =
+		"continuum:ListPentestThreatModelRuns";
+	/** [List] continuum:ListPentestThreats */
+	static readonly ListPentestThreats = "continuum:ListPentestThreats";
+	/** [List] continuum:ListPentests */
+	static readonly ListPentests = "continuum:ListPentests";
 	/** [List] continuum:ListSupplyChainPolicies */
 	static readonly ListSupplyChainPolicies = "continuum:ListSupplyChainPolicies";
 	/** [List] continuum:ListSupplyChainPolicyExceptions */
@@ -106,11 +163,29 @@ export class ContinuumActions {
 		"continuum:ListSupplyChainPolicyExceptions";
 	/** [Read] continuum:ListTagsForResource */
 	static readonly ListTagsForResource = "continuum:ListTagsForResource";
+	/** [List] continuum:ListTargetDomains */
+	static readonly ListTargetDomains = "continuum:ListTargetDomains";
 	/** [Write] continuum:PutResourcePolicy */
 	static readonly PutResourcePolicy = "continuum:PutResourcePolicy";
 	/** [Write] continuum:StartIntegrationAuthorization */
 	static readonly StartIntegrationAuthorization =
 		"continuum:StartIntegrationAuthorization";
+	/** [Write] continuum:StartPentestCodeRemediation */
+	static readonly StartPentestCodeRemediation =
+		"continuum:StartPentestCodeRemediation";
+	/** [Write] continuum:StartPentestJob */
+	static readonly StartPentestJob = "continuum:StartPentestJob";
+	/** [Write] continuum:StartPentestLoginValidationRun */
+	static readonly StartPentestLoginValidationRun =
+		"continuum:StartPentestLoginValidationRun";
+	/** [Write] continuum:StartPentestThreatModelRun */
+	static readonly StartPentestThreatModelRun =
+		"continuum:StartPentestThreatModelRun";
+	/** [Write] continuum:StopPentestJob */
+	static readonly StopPentestJob = "continuum:StopPentestJob";
+	/** [Write] continuum:StopPentestThreatModelRun */
+	static readonly StopPentestThreatModelRun =
+		"continuum:StopPentestThreatModelRun";
 	/** [Tagging] continuum:TagResource */
 	static readonly TagResource = "continuum:TagResource";
 	/** [Tagging] continuum:UntagResource */
@@ -121,14 +196,37 @@ export class ContinuumActions {
 	static readonly UpdateEnvironment = "continuum:UpdateEnvironment";
 	/** [Write] continuum:UpdateIntegration */
 	static readonly UpdateIntegration = "continuum:UpdateIntegration";
+	/** [Write] continuum:UpdatePentest */
+	static readonly UpdatePentest = "continuum:UpdatePentest";
+	/** [Write] continuum:UpdatePentestDiscoveredDomains */
+	static readonly UpdatePentestDiscoveredDomains =
+		"continuum:UpdatePentestDiscoveredDomains";
+	/** [Write] continuum:UpdatePentestFinding */
+	static readonly UpdatePentestFinding = "continuum:UpdatePentestFinding";
+	/** [Write] continuum:UpdatePentestIntegratedResources */
+	static readonly UpdatePentestIntegratedResources =
+		"continuum:UpdatePentestIntegratedResources";
 	/** [Write] continuum:UpdateSupplyChainPolicy */
 	static readonly UpdateSupplyChainPolicy = "continuum:UpdateSupplyChainPolicy";
 	/** [Write] continuum:UpdateSupplyChainPolicyException */
 	static readonly UpdateSupplyChainPolicyException =
 		"continuum:UpdateSupplyChainPolicyException";
+	/** [Write] continuum:UpdateTargetDomain */
+	static readonly UpdateTargetDomain = "continuum:UpdateTargetDomain";
+	/** [Write] continuum:VerifyTargetDomain */
+	static readonly VerifyTargetDomain = "continuum:VerifyTargetDomain";
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
+		ContinuumActions.BatchGetPentestFindings,
+		ContinuumActions.BatchGetPentestJobContentMetadata,
+		ContinuumActions.BatchGetPentestJobTasks,
+		ContinuumActions.BatchGetPentestJobs,
+		ContinuumActions.BatchGetPentestLoginValidationRuns,
+		ContinuumActions.BatchGetPentestThreatModelRuns,
+		ContinuumActions.BatchGetPentestThreats,
+		ContinuumActions.BatchGetPentests,
+		ContinuumActions.BatchGetTargetDomains,
 		ContinuumActions.actionGetCodeFinding,
 		ContinuumActions.actionGetCodeIssue,
 		ContinuumActions.actionGetCodeIssueArtifact,
@@ -150,27 +248,43 @@ export class ContinuumActions {
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
 		ContinuumActions.AssociateCollector,
+		ContinuumActions.BatchDeletePentests,
 		ContinuumActions.CreateCodeFinding,
 		ContinuumActions.CreateCodeScan,
 		ContinuumActions.CreateCollector,
 		ContinuumActions.CreateEnvironment,
 		ContinuumActions.CreateIntegration,
 		ContinuumActions.CreatePackageDecision,
+		ContinuumActions.CreatePentest,
 		ContinuumActions.CreateSupplyChainPolicy,
 		ContinuumActions.CreateSupplyChainPolicyException,
+		ContinuumActions.CreateTargetDomain,
 		ContinuumActions.DeleteCollector,
 		ContinuumActions.DeleteEnvironment,
 		ContinuumActions.DeleteIntegration,
 		ContinuumActions.DeleteSupplyChainPolicy,
 		ContinuumActions.DeleteSupplyChainPolicyException,
+		ContinuumActions.DeleteTargetDomain,
 		ContinuumActions.DisassociateCollector,
 		ContinuumActions.PutResourcePolicy,
 		ContinuumActions.StartIntegrationAuthorization,
+		ContinuumActions.StartPentestCodeRemediation,
+		ContinuumActions.StartPentestJob,
+		ContinuumActions.StartPentestLoginValidationRun,
+		ContinuumActions.StartPentestThreatModelRun,
+		ContinuumActions.StopPentestJob,
+		ContinuumActions.StopPentestThreatModelRun,
 		ContinuumActions.UpdateCollector,
 		ContinuumActions.UpdateEnvironment,
 		ContinuumActions.UpdateIntegration,
+		ContinuumActions.UpdatePentest,
+		ContinuumActions.UpdatePentestDiscoveredDomains,
+		ContinuumActions.UpdatePentestFinding,
+		ContinuumActions.UpdatePentestIntegratedResources,
 		ContinuumActions.UpdateSupplyChainPolicy,
 		ContinuumActions.UpdateSupplyChainPolicyException,
+		ContinuumActions.UpdateTargetDomain,
+		ContinuumActions.VerifyTargetDomain,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
@@ -183,8 +297,20 @@ export class ContinuumActions {
 		ContinuumActions.ListCollectors,
 		ContinuumActions.ListEnvironments,
 		ContinuumActions.ListIntegrations,
+		ContinuumActions.ListPentestActorMessages,
+		ContinuumActions.ListPentestDiscoveredDomains,
+		ContinuumActions.ListPentestDiscoveredEndpoints,
+		ContinuumActions.ListPentestFindings,
+		ContinuumActions.ListPentestIntegratedResources,
+		ContinuumActions.ListPentestJobTasks,
+		ContinuumActions.ListPentestJobs,
+		ContinuumActions.ListPentestResourcesFromIntegration,
+		ContinuumActions.ListPentestThreatModelRuns,
+		ContinuumActions.ListPentestThreats,
+		ContinuumActions.ListPentests,
 		ContinuumActions.ListSupplyChainPolicies,
 		ContinuumActions.ListSupplyChainPolicyExceptions,
+		ContinuumActions.ListTargetDomains,
 	];
 	/** All permission-management-level actions. */
 	static readonly AllPermissionManagementActions: string[] = [];
@@ -459,6 +585,34 @@ export interface ContinuumSupplyChainPolicyExceptionArnComponents {
 	readonly policyExceptionId: string;
 }
 
+/**
+ * Properties for building a target-domain ARN.
+ */
+export interface ContinuumTargetDomainArnProps {
+	/** The TargetDomainId component of the ARN. */
+	readonly targetDomainId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a target-domain ARN.
+ */
+export interface ContinuumTargetDomainArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The TargetDomainId component. */
+	readonly targetDomainId: string;
+}
+
 const CodeFindingsArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):environments\/(?<environmentId>[^:/?]+)\/code-findings\/(?<findingId>[^:/?]+)$/;
 const CodeIssuesArnRegex =
@@ -477,6 +631,8 @@ const SupplyChainPolicyArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):supply-chain-policy\/(?<policyId>[^:/?]+)$/;
 const SupplyChainPolicyExceptionArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):supply-chain-policy-exception\/(?<policyExceptionId>[^:/?]+)$/;
+const TargetDomainArnRegex =
+	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):target-domain\/(?<targetDomainId>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for continuum resources.
@@ -773,6 +929,37 @@ export class ContinuumResources {
 			policyExceptionId: match.groups!.policyExceptionId,
 		};
 	}
+
+	/**
+	 * Builds an ARN for the target-domain resource.
+	 */
+	static targetDomain(props: ContinuumTargetDomainArnProps): string {
+		return `arn:${props.partition ?? "aws"}:continuum:${props.region ?? "*"}:${props.account ?? "*"}:target-domain/${props.targetDomainId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the target-domain resource.
+	 */
+	static isValidTargetDomainArn(arn: string): boolean {
+		return TargetDomainArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a target-domain ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseTargetDomainArn(arn: string): ContinuumTargetDomainArnComponents {
+		const match = TargetDomainArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid target-domain ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			targetDomainId: match.groups!.targetDomainId,
+		};
+	}
 }
 
 /**
@@ -963,6 +1150,8 @@ export class ContinuumConditions {
 	];
 	/** Condition keys applicable to the CreateIntegration action. */
 	static readonly CreateIntegrationConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
 		"continuum:S3BucketName",
 	];
 	/** Condition keys applicable to the CreateSupplyChainPolicy action. */
@@ -972,6 +1161,11 @@ export class ContinuumConditions {
 	];
 	/** Condition keys applicable to the CreateSupplyChainPolicyException action. */
 	static readonly CreateSupplyChainPolicyExceptionConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateTargetDomain action. */
+	static readonly CreateTargetDomainConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];

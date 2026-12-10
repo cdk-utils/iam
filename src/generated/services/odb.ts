@@ -143,6 +143,9 @@ export class OdbActions {
 	/** [List] odb:ListAutonomousDatabasePeers */
 	static readonly ListAutonomousDatabasePeers =
 		"odb:ListAutonomousDatabasePeers";
+	/** [List] odb:ListAutonomousDatabaseRefreshableClones */
+	static readonly ListAutonomousDatabaseRefreshableClones =
+		"odb:ListAutonomousDatabaseRefreshableClones";
 	/** [List] odb:ListAutonomousDatabaseVersions */
 	static readonly ListAutonomousDatabaseVersions =
 		"odb:ListAutonomousDatabaseVersions";
@@ -196,6 +199,9 @@ export class OdbActions {
 	static readonly ShrinkAutonomousDatabase = "odb:ShrinkAutonomousDatabase";
 	/** [Write] odb:StartAutonomousDatabase */
 	static readonly StartAutonomousDatabase = "odb:StartAutonomousDatabase";
+	/** [Write] odb:StartAutonomousDatabaseRefresh */
+	static readonly StartAutonomousDatabaseRefresh =
+		"odb:StartAutonomousDatabaseRefresh";
 	/** [Write] odb:StartDbNode */
 	static readonly StartDbNode = "odb:StartDbNode";
 	/** [Write] odb:StopAutonomousDatabase */
@@ -303,6 +309,7 @@ export class OdbActions {
 		OdbActions.RestoreAutonomousDatabase,
 		OdbActions.ShrinkAutonomousDatabase,
 		OdbActions.StartAutonomousDatabase,
+		OdbActions.StartAutonomousDatabaseRefresh,
 		OdbActions.StartDbNode,
 		OdbActions.StopAutonomousDatabase,
 		OdbActions.StopDbNode,
@@ -327,6 +334,7 @@ export class OdbActions {
 		OdbActions.ListAutonomousDatabaseCharacterSets,
 		OdbActions.ListAutonomousDatabaseClones,
 		OdbActions.ListAutonomousDatabasePeers,
+		OdbActions.ListAutonomousDatabaseRefreshableClones,
 		OdbActions.ListAutonomousDatabaseVersions,
 		OdbActions.ListAutonomousDatabases,
 		OdbActions.ListAutonomousVirtualMachines,
@@ -1171,7 +1179,9 @@ export class OdbOperations {
 		"odb:ListAutonomousDatabasePeers",
 	];
 	/** IAM actions required for the ListAutonomousDatabaseRefreshableClones API call. */
-	static readonly ListAutonomousDatabaseRefreshableClones: string[] = [];
+	static readonly ListAutonomousDatabaseRefreshableClones: string[] = [
+		"odb:ListAutonomousDatabaseRefreshableClones",
+	];
 	/** IAM actions required for the ListAutonomousDatabaseVersions API call. */
 	static readonly ListAutonomousDatabaseVersions: string[] = [
 		"odb:ListAutonomousDatabaseVersions",

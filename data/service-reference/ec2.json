@@ -37670,6 +37670,26 @@
       ]
     },
     {
+      "Name": "DisableAwsOrganizationsFeature",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "disable_aws_organizations_feature",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DisableAwsOrganizationsManagement",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "disable_aws_organizations_management",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DisableCapacityManager",
       "AuthorizedActions": [
         {
@@ -38346,6 +38366,26 @@
       ]
     },
     {
+      "Name": "EnableAwsOrganizationsFeature",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "enable_aws_organizations_feature",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "EnableAwsOrganizationsManagement",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "enable_aws_organizations_management",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "EnableCapacityManager",
       "AuthorizedActions": [
         {
@@ -38857,6 +38897,16 @@
         {
           "Name": "ec2",
           "Method": "get_aws_network_performance_data",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAwsOrganizationsFeatureState",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "get_aws_organizations_feature_state",
           "Package": "Boto3"
         }
       ]

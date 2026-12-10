@@ -226,6 +226,8 @@ export class InterconnectOperations {
 	static readonly opGetConnection: string[] = ["interconnect:GetConnection"];
 	/** IAM actions required for the GetEnvironment API call. */
 	static readonly opGetEnvironment: string[] = ["interconnect:GetEnvironment"];
+	/** IAM actions required for the GetPartnerAvailabilitySearch API call. */
+	static readonly opGetPartnerAvailabilitySearch: string[] = [];
 	/** IAM actions required for the ListAttachPoints API call. */
 	static readonly ListAttachPoints: string[] = [
 		"interconnect:ListAttachPoints",
@@ -236,10 +238,14 @@ export class InterconnectOperations {
 	static readonly ListEnvironments: string[] = [
 		"interconnect:ListEnvironments",
 	];
+	/** IAM actions required for the ListPartnerAvailabilitySearches API call. */
+	static readonly ListPartnerAvailabilitySearches: string[] = [];
 	/** IAM actions required for the ListTagsForResource API call. */
 	static readonly ListTagsForResource: string[] = [
 		"interconnect:ListTagsForResource",
 	];
+	/** IAM actions required for the StartPartnerAvailabilitySearch API call. */
+	static readonly StartPartnerAvailabilitySearch: string[] = [];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["interconnect:TagResource"];
 	/** IAM actions required for the UntagResource API call. */

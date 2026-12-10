@@ -29,6 +29,9 @@ export class S3vectorsActions {
 	static readonly actionGetIndex = "s3vectors:GetIndex";
 	/** [Read] s3vectors:GetVectorBucket */
 	static readonly actionGetVectorBucket = "s3vectors:GetVectorBucket";
+	/** [Read] s3vectors:GetVectorBucketLogging */
+	static readonly actionGetVectorBucketLogging =
+		"s3vectors:GetVectorBucketLogging";
 	/** [Read] s3vectors:GetVectorBucketPolicy */
 	static readonly actionGetVectorBucketPolicy =
 		"s3vectors:GetVectorBucketPolicy";
@@ -45,6 +48,8 @@ export class S3vectorsActions {
 	/** [Write] s3vectors:PutVectorBucketDefaultIndexMode */
 	static readonly PutVectorBucketDefaultIndexMode =
 		"s3vectors:PutVectorBucketDefaultIndexMode";
+	/** [Write] s3vectors:PutVectorBucketLogging */
+	static readonly PutVectorBucketLogging = "s3vectors:PutVectorBucketLogging";
 	/** [PermissionManagement] s3vectors:PutVectorBucketPolicy */
 	static readonly PutVectorBucketPolicy = "s3vectors:PutVectorBucketPolicy";
 	/** [Write] s3vectors:PutVectors */
@@ -65,6 +70,7 @@ export class S3vectorsActions {
 	static readonly AllReadActions: string[] = [
 		S3vectorsActions.actionGetIndex,
 		S3vectorsActions.actionGetVectorBucket,
+		S3vectorsActions.actionGetVectorBucketLogging,
 		S3vectorsActions.actionGetVectorBucketPolicy,
 		S3vectorsActions.actionGetVectors,
 		S3vectorsActions.QueryVectors,
@@ -77,6 +83,7 @@ export class S3vectorsActions {
 		S3vectorsActions.DeleteVectorBucket,
 		S3vectorsActions.DeleteVectors,
 		S3vectorsActions.PutVectorBucketDefaultIndexMode,
+		S3vectorsActions.PutVectorBucketLogging,
 		S3vectorsActions.PutVectors,
 		S3vectorsActions.UpdateIndexMode,
 		S3vectorsActions.UpdateMetadataConfiguration,
@@ -253,6 +260,8 @@ export class S3vectorsOperations {
 	static readonly opGetIndex: string[] = [];
 	/** IAM actions required for the GetVectorBucket API call. */
 	static readonly opGetVectorBucket: string[] = [];
+	/** IAM actions required for the GetVectorBucketLogging API call. */
+	static readonly opGetVectorBucketLogging: string[] = [];
 	/** IAM actions required for the GetVectorBucketPolicy API call. */
 	static readonly opGetVectorBucketPolicy: string[] = [];
 	/** IAM actions required for the GetVectors API call. */
@@ -267,6 +276,8 @@ export class S3vectorsOperations {
 	static readonly ListVectors: string[] = [];
 	/** IAM actions required for the PutVectorBucketDefaultIndexMode API call. */
 	static readonly PutVectorBucketDefaultIndexMode: string[] = [];
+	/** IAM actions required for the PutVectorBucketLogging API call. */
+	static readonly PutVectorBucketLogging: string[] = [];
 	/** IAM actions required for the PutVectorBucketPolicy API call. */
 	static readonly PutVectorBucketPolicy: string[] = [];
 	/** IAM actions required for the PutVectors API call. */
@@ -335,6 +346,11 @@ export class S3vectorsConditions {
 		"aws:ResourceTag/${TagKey}",
 		"s3vectors:VectorBucketTag/${TagKey}",
 	];
+	/** Condition keys applicable to the GetVectorBucketLogging action. */
+	static readonly actionGetVectorBucketLoggingConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"s3vectors:VectorBucketTag/${TagKey}",
+	];
 	/** Condition keys applicable to the GetVectorBucketPolicy action. */
 	static readonly actionGetVectorBucketPolicyConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
@@ -362,6 +378,11 @@ export class S3vectorsConditions {
 	];
 	/** Condition keys applicable to the PutVectorBucketDefaultIndexMode action. */
 	static readonly PutVectorBucketDefaultIndexModeConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"s3vectors:VectorBucketTag/${TagKey}",
+	];
+	/** Condition keys applicable to the PutVectorBucketLogging action. */
+	static readonly PutVectorBucketLoggingConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 		"s3vectors:VectorBucketTag/${TagKey}",
 	];

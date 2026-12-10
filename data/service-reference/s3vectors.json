@@ -203,6 +203,30 @@
       }
     },
     {
+      "Name": "GetVectorBucketLogging",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "s3vectors:VectorBucketTag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "VectorBucket"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetVectorBucketPolicy",
       "ActionConditionKeys": [
         "aws:ResourceTag/${TagKey}",
@@ -342,6 +366,30 @@
     },
     {
       "Name": "PutVectorBucketDefaultIndexMode",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "s3vectors:VectorBucketTag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "VectorBucket"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutVectorBucketLogging",
       "ActionConditionKeys": [
         "aws:ResourceTag/${TagKey}",
         "s3vectors:VectorBucketTag/${TagKey}"
@@ -662,6 +710,16 @@
       ]
     },
     {
+      "Name": "GetVectorBucketLogging",
+      "SDK": [
+        {
+          "Name": "s3vectors",
+          "Method": "get_vector_bucket_logging",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetVectorBucketPolicy",
       "SDK": [
         {
@@ -727,6 +785,16 @@
         {
           "Name": "s3vectors",
           "Method": "put_vector_bucket_default_index_mode",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutVectorBucketLogging",
+      "SDK": [
+        {
+          "Name": "s3vectors",
+          "Method": "put_vector_bucket_logging",
           "Package": "Boto3"
         }
       ]

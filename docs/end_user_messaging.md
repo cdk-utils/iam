@@ -969,20 +969,26 @@ new end_user_messaging.EndUserMessagingOperations()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.CreateAgreementAcceptance">CreateAgreementAcceptance</a></code> | <code>string[]</code> | IAM actions required for the CreateAgreementAcceptance API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.CreateBrandProfile">CreateBrandProfile</a></code> | <code>string[]</code> | IAM actions required for the CreateBrandProfile API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.CreateBrandProfileAttributes">CreateBrandProfileAttributes</a></code> | <code>string[]</code> | IAM actions required for the CreateBrandProfileAttributes API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.CreateBrandProfileFromRegistration">CreateBrandProfileFromRegistration</a></code> | <code>string[]</code> | IAM actions required for the CreateBrandProfileFromRegistration API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.CreateNotifyCodeConfiguration">CreateNotifyCodeConfiguration</a></code> | <code>string[]</code> | IAM actions required for the CreateNotifyCodeConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.CreateRegistrationsFromBrandProfile">CreateRegistrationsFromBrandProfile</a></code> | <code>string[]</code> | IAM actions required for the CreateRegistrationsFromBrandProfile API call. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.DeleteAgreementAcceptance">DeleteAgreementAcceptance</a></code> | <code>string[]</code> | IAM actions required for the DeleteAgreementAcceptance API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.DeleteBrandProfile">DeleteBrandProfile</a></code> | <code>string[]</code> | IAM actions required for the DeleteBrandProfile API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.DeleteBrandProfileAttribute">DeleteBrandProfileAttribute</a></code> | <code>string[]</code> | IAM actions required for the DeleteBrandProfileAttribute API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.DeleteNotifyCodeConfiguration">DeleteNotifyCodeConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DeleteNotifyCodeConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListAgreementAcceptances">ListAgreementAcceptances</a></code> | <code>string[]</code> | IAM actions required for the ListAgreementAcceptances API call. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListAgreements">ListAgreements</a></code> | <code>string[]</code> | IAM actions required for the ListAgreements API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListBrandProfileAttributes">ListBrandProfileAttributes</a></code> | <code>string[]</code> | IAM actions required for the ListBrandProfileAttributes API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListBrandProfiles">ListBrandProfiles</a></code> | <code>string[]</code> | IAM actions required for the ListBrandProfiles API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListJobs">ListJobs</a></code> | <code>string[]</code> | IAM actions required for the ListJobs API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListNotifyCodeConfigurations">ListNotifyCodeConfigurations</a></code> | <code>string[]</code> | IAM actions required for the ListNotifyCodeConfigurations API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListRegistrationsFromBrandProfile">ListRegistrationsFromBrandProfile</a></code> | <code>string[]</code> | IAM actions required for the ListRegistrationsFromBrandProfile API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.opGetAgreement">opGetAgreement</a></code> | <code>string[]</code> | IAM actions required for the GetAgreement API call. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.opGetAgreementAcceptance">opGetAgreementAcceptance</a></code> | <code>string[]</code> | IAM actions required for the GetAgreementAcceptance API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.opGetBrandProfile">opGetBrandProfile</a></code> | <code>string[]</code> | IAM actions required for the GetBrandProfile API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.opGetBrandProfileAttribute">opGetBrandProfileAttribute</a></code> | <code>string[]</code> | IAM actions required for the GetBrandProfileAttribute API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.opGetJob">opGetJob</a></code> | <code>string[]</code> | IAM actions required for the GetJob API call. |
@@ -990,12 +996,25 @@ new end_user_messaging.EndUserMessagingOperations()
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.SendNotifyCodeVerification">SendNotifyCodeVerification</a></code> | <code>string[]</code> | IAM actions required for the SendNotifyCodeVerification API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.UpdateAgreementAcceptance">UpdateAgreementAcceptance</a></code> | <code>string[]</code> | IAM actions required for the UpdateAgreementAcceptance API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.UpdateBrandProfile">UpdateBrandProfile</a></code> | <code>string[]</code> | IAM actions required for the UpdateBrandProfile API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.UpdateBrandProfileAttribute">UpdateBrandProfileAttribute</a></code> | <code>string[]</code> | IAM actions required for the UpdateBrandProfileAttribute API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.UpdateBrandProfileFromRegistration">UpdateBrandProfileFromRegistration</a></code> | <code>string[]</code> | IAM actions required for the UpdateBrandProfileFromRegistration API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.UpdateNotifyCodeConfiguration">UpdateNotifyCodeConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateNotifyCodeConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.UpdateRegistrationsFromBrandProfile">UpdateRegistrationsFromBrandProfile</a></code> | <code>string[]</code> | IAM actions required for the UpdateRegistrationsFromBrandProfile API call. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ValidateNotifyCodeVerification">ValidateNotifyCodeVerification</a></code> | <code>string[]</code> | IAM actions required for the ValidateNotifyCodeVerification API call. |
+
+---
+
+##### `CreateAgreementAcceptance`<sup>Required</sup> <a name="CreateAgreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.CreateAgreementAcceptance"></a>
+
+```typescript
+public readonly CreateAgreementAcceptance: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateAgreementAcceptance API call.
 
 ---
 
@@ -1059,6 +1078,18 @@ IAM actions required for the CreateRegistrationsFromBrandProfile API call.
 
 ---
 
+##### `DeleteAgreementAcceptance`<sup>Required</sup> <a name="DeleteAgreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.DeleteAgreementAcceptance"></a>
+
+```typescript
+public readonly DeleteAgreementAcceptance: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAgreementAcceptance API call.
+
+---
+
 ##### `DeleteBrandProfile`<sup>Required</sup> <a name="DeleteBrandProfile" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.DeleteBrandProfile"></a>
 
 ```typescript
@@ -1092,6 +1123,30 @@ public readonly DeleteNotifyCodeConfiguration: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteNotifyCodeConfiguration API call.
+
+---
+
+##### `ListAgreementAcceptances`<sup>Required</sup> <a name="ListAgreementAcceptances" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListAgreementAcceptances"></a>
+
+```typescript
+public readonly ListAgreementAcceptances: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAgreementAcceptances API call.
+
+---
+
+##### `ListAgreements`<sup>Required</sup> <a name="ListAgreements" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.ListAgreements"></a>
+
+```typescript
+public readonly ListAgreements: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAgreements API call.
 
 ---
 
@@ -1164,6 +1219,30 @@ public readonly ListTagsForResource: string[];
 - *Type:* string[]
 
 IAM actions required for the ListTagsForResource API call.
+
+---
+
+##### `opGetAgreement`<sup>Required</sup> <a name="opGetAgreement" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.opGetAgreement"></a>
+
+```typescript
+public readonly opGetAgreement: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAgreement API call.
+
+---
+
+##### `opGetAgreementAcceptance`<sup>Required</sup> <a name="opGetAgreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.opGetAgreementAcceptance"></a>
+
+```typescript
+public readonly opGetAgreementAcceptance: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAgreementAcceptance API call.
 
 ---
 
@@ -1248,6 +1327,18 @@ public readonly UntagResource: string[];
 - *Type:* string[]
 
 IAM actions required for the UntagResource API call.
+
+---
+
+##### `UpdateAgreementAcceptance`<sup>Required</sup> <a name="UpdateAgreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingOperations.property.UpdateAgreementAcceptance"></a>
+
+```typescript
+public readonly UpdateAgreementAcceptance: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAgreementAcceptance API call.
 
 ---
 

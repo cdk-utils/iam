@@ -2821,6 +2821,7 @@ new lambda.LambdaActions()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetFunctionRecursionConfig">actionGetFunctionRecursionConfig</a></code> | <code>string</code> | [Read] lambda:GetFunctionRecursionConfig. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetFunctionScalingConfig">actionGetFunctionScalingConfig</a></code> | <code>string</code> | [Read] lambda:GetFunctionScalingConfig. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetFunctionUrlConfig">actionGetFunctionUrlConfig</a></code> | <code>string</code> | [Read] lambda:GetFunctionUrlConfig. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetLayer">actionGetLayer</a></code> | <code>string</code> | [Read] lambda:GetLayer. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetLayerVersion">actionGetLayerVersion</a></code> | <code>string</code> | [Read] lambda:GetLayerVersion. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetLayerVersionPolicy">actionGetLayerVersionPolicy</a></code> | <code>string</code> | [Read] lambda:GetLayerVersionPolicy. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetMicrovm">actionGetMicrovm</a></code> | <code>string</code> | [Read] lambda:GetMicrovm. |
@@ -2856,6 +2857,7 @@ new lambda.LambdaActions()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CreateEventSourceMapping">CreateEventSourceMapping</a></code> | <code>string</code> | [Write] lambda:CreateEventSourceMapping. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CreateFunction">CreateFunction</a></code> | <code>string</code> | [Write] lambda:CreateFunction. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CreateFunctionUrlConfig">CreateFunctionUrlConfig</a></code> | <code>string</code> | [Write] lambda:CreateFunctionUrlConfig. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CreateLayer">CreateLayer</a></code> | <code>string</code> | [Write] lambda:CreateLayer. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CreateMicrovmAuthToken">CreateMicrovmAuthToken</a></code> | <code>string</code> | [Write] lambda:CreateMicrovmAuthToken. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CreateMicrovmImage">CreateMicrovmImage</a></code> | <code>string</code> | [Write] lambda:CreateMicrovmImage. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CreateMicrovmShellAuthToken">CreateMicrovmShellAuthToken</a></code> | <code>string</code> | [Write] lambda:CreateMicrovmShellAuthToken. |
@@ -2876,6 +2878,7 @@ new lambda.LambdaActions()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.DeleteFunctionConcurrency">DeleteFunctionConcurrency</a></code> | <code>string</code> | [Write] lambda:DeleteFunctionConcurrency. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.DeleteFunctionEventInvokeConfig">DeleteFunctionEventInvokeConfig</a></code> | <code>string</code> | [Write] lambda:DeleteFunctionEventInvokeConfig. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.DeleteFunctionUrlConfig">DeleteFunctionUrlConfig</a></code> | <code>string</code> | [Write] lambda:DeleteFunctionUrlConfig. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.DeleteLayer">DeleteLayer</a></code> | <code>string</code> | [Write] lambda:DeleteLayer. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.DeleteLayerVersion">DeleteLayerVersion</a></code> | <code>string</code> | [Write] lambda:DeleteLayerVersion. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.DeleteMicrovmImage">DeleteMicrovmImage</a></code> | <code>string</code> | [Write] lambda:DeleteMicrovmImage. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.DeleteMicrovmImageVersion">DeleteMicrovmImageVersion</a></code> | <code>string</code> | [Write] lambda:DeleteMicrovmImageVersion. |
@@ -2960,6 +2963,7 @@ new lambda.LambdaActions()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.UpdateFunctionConfiguration">UpdateFunctionConfiguration</a></code> | <code>string</code> | [Write] lambda:UpdateFunctionConfiguration. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.UpdateFunctionEventInvokeConfig">UpdateFunctionEventInvokeConfig</a></code> | <code>string</code> | [Write] lambda:UpdateFunctionEventInvokeConfig. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.UpdateFunctionUrlConfig">UpdateFunctionUrlConfig</a></code> | <code>string</code> | [Write] lambda:UpdateFunctionUrlConfig. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.UpdateLayer">UpdateLayer</a></code> | <code>string</code> | [Write] lambda:UpdateLayer. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.UpdateMicrovmImage">UpdateMicrovmImage</a></code> | <code>string</code> | [Write] lambda:UpdateMicrovmImage. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.UpdateMicrovmImageVersion">UpdateMicrovmImageVersion</a></code> | <code>string</code> | [Write] lambda:UpdateMicrovmImageVersion. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.UpdateNetworkConnector">UpdateNetworkConnector</a></code> | <code>string</code> | [Write] lambda:UpdateNetworkConnector. |
@@ -3159,6 +3163,18 @@ public readonly actionGetFunctionUrlConfig: string;
 - *Type:* string
 
 [Read] lambda:GetFunctionUrlConfig.
+
+---
+
+##### `actionGetLayer`<sup>Required</sup> <a name="actionGetLayer" id="@cdk_utils/iam.lambda.LambdaActions.property.actionGetLayer"></a>
+
+```typescript
+public readonly actionGetLayer: string;
+```
+
+- *Type:* string
+
+[Read] lambda:GetLayer.
 
 ---
 
@@ -3582,6 +3598,18 @@ public readonly CreateFunctionUrlConfig: string;
 
 ---
 
+##### `CreateLayer`<sup>Required</sup> <a name="CreateLayer" id="@cdk_utils/iam.lambda.LambdaActions.property.CreateLayer"></a>
+
+```typescript
+public readonly CreateLayer: string;
+```
+
+- *Type:* string
+
+[Write] lambda:CreateLayer.
+
+---
+
 ##### `CreateMicrovmAuthToken`<sup>Required</sup> <a name="CreateMicrovmAuthToken" id="@cdk_utils/iam.lambda.LambdaActions.property.CreateMicrovmAuthToken"></a>
 
 ```typescript
@@ -3819,6 +3847,18 @@ public readonly DeleteFunctionUrlConfig: string;
 - *Type:* string
 
 [Write] lambda:DeleteFunctionUrlConfig.
+
+---
+
+##### `DeleteLayer`<sup>Required</sup> <a name="DeleteLayer" id="@cdk_utils/iam.lambda.LambdaActions.property.DeleteLayer"></a>
+
+```typescript
+public readonly DeleteLayer: string;
+```
+
+- *Type:* string
+
+[Write] lambda:DeleteLayer.
 
 ---
 
@@ -4830,6 +4870,18 @@ public readonly UpdateFunctionUrlConfig: string;
 
 ---
 
+##### `UpdateLayer`<sup>Required</sup> <a name="UpdateLayer" id="@cdk_utils/iam.lambda.LambdaActions.property.UpdateLayer"></a>
+
+```typescript
+public readonly UpdateLayer: string;
+```
+
+- *Type:* string
+
+[Write] lambda:UpdateLayer.
+
+---
+
 ##### `UpdateMicrovmImage`<sup>Required</sup> <a name="UpdateMicrovmImage" id="@cdk_utils/iam.lambda.LambdaActions.property.UpdateMicrovmImage"></a>
 
 ```typescript
@@ -5229,6 +5281,7 @@ Generates a condition block for `lambda:VpcIds`.
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.CreateEventSourceMappingConditionKeys">CreateEventSourceMappingConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateEventSourceMapping action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.CreateFunctionConditionKeys">CreateFunctionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateFunction action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.CreateFunctionUrlConfigConditionKeys">CreateFunctionUrlConfigConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateFunctionUrlConfig action. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.CreateLayerConditionKeys">CreateLayerConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLayer action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.CreateMicrovmImageConditionKeys">CreateMicrovmImageConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateMicrovmImage action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.CreateNetworkConnectorConditionKeys">CreateNetworkConnectorConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateNetworkConnector action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.CreateRuntimeConditionKeys">CreateRuntimeConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRuntime action. |
@@ -5419,6 +5472,18 @@ public readonly CreateFunctionUrlConfigConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateFunctionUrlConfig action.
+
+---
+
+##### `CreateLayerConditionKeys`<sup>Required</sup> <a name="CreateLayerConditionKeys" id="@cdk_utils/iam.lambda.LambdaConditions.property.CreateLayerConditionKeys"></a>
+
+```typescript
+public readonly CreateLayerConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateLayer action.
 
 ---
 
@@ -5864,6 +5929,7 @@ new lambda.LambdaOperations()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateEventSourceMapping">CreateEventSourceMapping</a></code> | <code>string[]</code> | IAM actions required for the CreateEventSourceMapping API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateFunction">CreateFunction</a></code> | <code>string[]</code> | IAM actions required for the CreateFunction API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateFunctionUrlConfig">CreateFunctionUrlConfig</a></code> | <code>string[]</code> | IAM actions required for the CreateFunctionUrlConfig API call. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateLayer">CreateLayer</a></code> | <code>string[]</code> | IAM actions required for the CreateLayer API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateMicrovmAuthToken">CreateMicrovmAuthToken</a></code> | <code>string[]</code> | IAM actions required for the CreateMicrovmAuthToken API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateMicrovmImage">CreateMicrovmImage</a></code> | <code>string[]</code> | IAM actions required for the CreateMicrovmImage API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateMicrovmShellAuthToken">CreateMicrovmShellAuthToken</a></code> | <code>string[]</code> | IAM actions required for the CreateMicrovmShellAuthToken API call. |
@@ -5884,6 +5950,7 @@ new lambda.LambdaOperations()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.DeleteFunctionConcurrency">DeleteFunctionConcurrency</a></code> | <code>string[]</code> | IAM actions required for the DeleteFunctionConcurrency API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.DeleteFunctionEventInvokeConfig">DeleteFunctionEventInvokeConfig</a></code> | <code>string[]</code> | IAM actions required for the DeleteFunctionEventInvokeConfig API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.DeleteFunctionUrlConfig">DeleteFunctionUrlConfig</a></code> | <code>string[]</code> | IAM actions required for the DeleteFunctionUrlConfig API call. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.DeleteLayer">DeleteLayer</a></code> | <code>string[]</code> | IAM actions required for the DeleteLayer API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.DeleteLayerVersion">DeleteLayerVersion</a></code> | <code>string[]</code> | IAM actions required for the DeleteLayerVersion API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.DeleteMicrovmImage">DeleteMicrovmImage</a></code> | <code>string[]</code> | IAM actions required for the DeleteMicrovmImage API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.DeleteMicrovmImageVersion">DeleteMicrovmImageVersion</a></code> | <code>string[]</code> | IAM actions required for the DeleteMicrovmImageVersion API call. |
@@ -5946,6 +6013,7 @@ new lambda.LambdaOperations()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetFunctionRecursionConfig">opGetFunctionRecursionConfig</a></code> | <code>string[]</code> | IAM actions required for the GetFunctionRecursionConfig API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetFunctionScalingConfig">opGetFunctionScalingConfig</a></code> | <code>string[]</code> | IAM actions required for the GetFunctionScalingConfig API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetFunctionUrlConfig">opGetFunctionUrlConfig</a></code> | <code>string[]</code> | IAM actions required for the GetFunctionUrlConfig API call. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetLayer">opGetLayer</a></code> | <code>string[]</code> | IAM actions required for the GetLayer API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetLayerVersion">opGetLayerVersion</a></code> | <code>string[]</code> | IAM actions required for the GetLayerVersion API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetLayerVersionByArn">opGetLayerVersionByArn</a></code> | <code>string[]</code> | IAM actions required for the GetLayerVersionByArn API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetLayerVersionPolicy">opGetLayerVersionPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetLayerVersionPolicy API call. |
@@ -5999,6 +6067,7 @@ new lambda.LambdaOperations()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.UpdateFunctionConfiguration">UpdateFunctionConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateFunctionConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.UpdateFunctionEventInvokeConfig">UpdateFunctionEventInvokeConfig</a></code> | <code>string[]</code> | IAM actions required for the UpdateFunctionEventInvokeConfig API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.UpdateFunctionUrlConfig">UpdateFunctionUrlConfig</a></code> | <code>string[]</code> | IAM actions required for the UpdateFunctionUrlConfig API call. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.UpdateLayer">UpdateLayer</a></code> | <code>string[]</code> | IAM actions required for the UpdateLayer API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.UpdateMicrovmImage">UpdateMicrovmImage</a></code> | <code>string[]</code> | IAM actions required for the UpdateMicrovmImage API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.UpdateMicrovmImageVersion">UpdateMicrovmImageVersion</a></code> | <code>string[]</code> | IAM actions required for the UpdateMicrovmImageVersion API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.UpdateNetworkConnector">UpdateNetworkConnector</a></code> | <code>string[]</code> | IAM actions required for the UpdateNetworkConnector API call. |
@@ -6127,6 +6196,18 @@ public readonly CreateFunctionUrlConfig: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateFunctionUrlConfig API call.
+
+---
+
+##### `CreateLayer`<sup>Required</sup> <a name="CreateLayer" id="@cdk_utils/iam.lambda.LambdaOperations.property.CreateLayer"></a>
+
+```typescript
+public readonly CreateLayer: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateLayer API call.
 
 ---
 
@@ -6367,6 +6448,18 @@ public readonly DeleteFunctionUrlConfig: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteFunctionUrlConfig API call.
+
+---
+
+##### `DeleteLayer`<sup>Required</sup> <a name="DeleteLayer" id="@cdk_utils/iam.lambda.LambdaOperations.property.DeleteLayer"></a>
+
+```typescript
+public readonly DeleteLayer: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteLayer API call.
 
 ---
 
@@ -7114,6 +7207,18 @@ IAM actions required for the GetFunctionUrlConfig API call.
 
 ---
 
+##### `opGetLayer`<sup>Required</sup> <a name="opGetLayer" id="@cdk_utils/iam.lambda.LambdaOperations.property.opGetLayer"></a>
+
+```typescript
+public readonly opGetLayer: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetLayer API call.
+
+---
+
 ##### `opGetLayerVersion`<sup>Required</sup> <a name="opGetLayerVersion" id="@cdk_utils/iam.lambda.LambdaOperations.property.opGetLayerVersion"></a>
 
 ```typescript
@@ -7747,6 +7852,18 @@ public readonly UpdateFunctionUrlConfig: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateFunctionUrlConfig API call.
+
+---
+
+##### `UpdateLayer`<sup>Required</sup> <a name="UpdateLayer" id="@cdk_utils/iam.lambda.LambdaOperations.property.UpdateLayer"></a>
+
+```typescript
+public readonly UpdateLayer: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateLayer API call.
 
 ---
 

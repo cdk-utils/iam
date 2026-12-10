@@ -10546,6 +10546,10 @@
       "Name": "GetProjectDataRetentionStorage",
       "AuthorizedActions": [
         {
+          "Name": "CallWithBearerToken",
+          "Service": "bedrock"
+        },
+        {
           "Name": "GetProjectDataRetentionStorage",
           "Service": "bedrock"
         }

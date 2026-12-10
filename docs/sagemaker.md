@@ -12777,6 +12777,7 @@ new sagemaker.SageMakerActions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateSharedModel">UpdateSharedModel</a></code> | <code>string</code> | [Write] sagemaker:UpdateSharedModel. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateSpace">UpdateSpace</a></code> | <code>string</code> | [Write] sagemaker:UpdateSpace. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateTrainingJob">UpdateTrainingJob</a></code> | <code>string</code> | [Write] sagemaker:UpdateTrainingJob. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateTrainingPlan">UpdateTrainingPlan</a></code> | <code>string</code> | [Write] sagemaker:UpdateTrainingPlan. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateTrial">UpdateTrial</a></code> | <code>string</code> | [Write] sagemaker:UpdateTrial. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateTrialComponent">UpdateTrialComponent</a></code> | <code>string</code> | [Write] sagemaker:UpdateTrialComponent. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateUserProfile">UpdateUserProfile</a></code> | <code>string</code> | [Write] sagemaker:UpdateUserProfile. |
@@ -18998,6 +18999,18 @@ public readonly UpdateTrainingJob: string;
 - *Type:* string
 
 [Write] sagemaker:UpdateTrainingJob.
+
+---
+
+##### `UpdateTrainingPlan`<sup>Required</sup> <a name="UpdateTrainingPlan" id="@cdk_utils/iam.sagemaker.SageMakerActions.property.UpdateTrainingPlan"></a>
+
+```typescript
+public readonly UpdateTrainingPlan: string;
+```
+
+- *Type:* string
+
+[Write] sagemaker:UpdateTrainingPlan.
 
 ---
 

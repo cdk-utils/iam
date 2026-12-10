@@ -2713,6 +2713,10 @@
         {
           "Name": "CreateConfiguredAudienceModelAssociation",
           "Service": "cleanrooms"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "cleanrooms"
         }
       ],
       "SDK": [

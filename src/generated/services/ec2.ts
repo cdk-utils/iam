@@ -12138,6 +12138,10 @@ export class EC2Operations {
 	static readonly DisableAwsNetworkPerformanceMetricSubscription: string[] = [
 		"ec2:DisableAwsNetworkPerformanceMetricSubscription",
 	];
+	/** IAM actions required for the DisableAwsOrganizationsFeature API call. */
+	static readonly DisableAwsOrganizationsFeature: string[] = [];
+	/** IAM actions required for the DisableAwsOrganizationsManagement API call. */
+	static readonly DisableAwsOrganizationsManagement: string[] = [];
 	/** IAM actions required for the DisableCapacityManager API call. */
 	static readonly DisableCapacityManager: string[] = [
 		"ec2:DisableCapacityManager",
@@ -12298,6 +12302,10 @@ export class EC2Operations {
 	static readonly EnableAwsNetworkPerformanceMetricSubscription: string[] = [
 		"ec2:EnableAwsNetworkPerformanceMetricSubscription",
 	];
+	/** IAM actions required for the EnableAwsOrganizationsFeature API call. */
+	static readonly EnableAwsOrganizationsFeature: string[] = [];
+	/** IAM actions required for the EnableAwsOrganizationsManagement API call. */
+	static readonly EnableAwsOrganizationsManagement: string[] = [];
 	/** IAM actions required for the EnableCapacityManager API call. */
 	static readonly EnableCapacityManager: string[] = [
 		"ec2:EnableCapacityManager",
@@ -12412,6 +12420,8 @@ export class EC2Operations {
 	static readonly opGetAwsNetworkPerformanceData: string[] = [
 		"ec2:GetAwsNetworkPerformanceData",
 	];
+	/** IAM actions required for the GetAwsOrganizationsFeatureState API call. */
+	static readonly opGetAwsOrganizationsFeatureState: string[] = [];
 	/** IAM actions required for the GetCapacityManagerAttributes API call. */
 	static readonly opGetCapacityManagerAttributes: string[] = [
 		"ec2:GetCapacityManagerAttributes",

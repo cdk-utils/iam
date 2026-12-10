@@ -1,0 +1,74 @@
+{
+  "Name": "coda-access",
+  "ServiceName": "CODA Access",
+  "Actions": [
+    {
+      "Name": "IssueGrantContext",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "capability-grant"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    }
+  ],
+  "ConditionKeys": [
+    {
+      "Name": "aws:ResourceTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "coda:CapabilityArn",
+      "Types": [
+        "ARN"
+      ]
+    },
+    {
+      "Name": "coda:DelegationArn",
+      "Types": [
+        "ARN"
+      ]
+    },
+    {
+      "Name": "coda:GrantType",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "coda:LinkedAccountId",
+      "Types": [
+        "String"
+      ]
+    }
+  ],
+  "Resources": [
+    {
+      "Name": "capability-grant",
+      "ARNFormats": [
+        "arn:${Partition}:coda::${Account}:capability-grant/${CapabilityGrantId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "coda:CapabilityArn",
+        "coda:DelegationArn",
+        "coda:GrantType",
+        "coda:LinkedAccountId"
+      ]
+    }
+  ],
+  "Version": "v1.5"
+}
