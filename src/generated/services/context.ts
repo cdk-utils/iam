@@ -709,6 +709,7 @@ export class ContextOperations {
 	/** IAM actions required for the CreateAgentContext API call. */
 	static readonly CreateAgentContext: string[] = [
 		"context:CreateAgentContext",
+		"context:PassConnection",
 		"context:TagResource",
 	];
 	/** IAM actions required for the CreateChangeSet API call. */
@@ -716,6 +717,7 @@ export class ContextOperations {
 	/** IAM actions required for the CreateConnection API call. */
 	static readonly CreateConnection: string[] = [
 		"context:CreateConnection",
+		"iam:PassRole",
 		"context:TagResource",
 	];
 	/** IAM actions required for the CreateCurationPolicy API call. */
@@ -843,7 +845,10 @@ export class ContextOperations {
 	/** IAM actions required for the UpdateChangeSet API call. */
 	static readonly UpdateChangeSet: string[] = ["context:UpdateChangeSet"];
 	/** IAM actions required for the UpdateConnection API call. */
-	static readonly UpdateConnection: string[] = ["context:UpdateConnection"];
+	static readonly UpdateConnection: string[] = [
+		"iam:PassRole",
+		"context:UpdateConnection",
+	];
 	/** IAM actions required for the UpdateCurationPolicy API call. */
 	static readonly UpdateCurationPolicy: string[] = [
 		"context:UpdateCurationPolicy",

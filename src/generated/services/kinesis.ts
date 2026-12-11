@@ -719,6 +719,7 @@ export class KinesisOperations {
 	/** IAM actions required for the UpdateQueueRecordsVisibility API call. */
 	static readonly UpdateQueueRecordsVisibility: string[] = [
 		"kinesis:UpdateQueueRecordsVisibility",
+		"kinesis:UpdateQueueRecordsVisibility",
 	];
 	/** IAM actions required for the UpdateShardCount API call. */
 	static readonly UpdateShardCount: string[] = ["kinesis:UpdateShardCount"];

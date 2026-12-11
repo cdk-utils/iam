@@ -4119,6 +4119,7 @@ new glue.GlueActions()
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SearchAssets">SearchAssets</a></code> | <code>string</code> | [Read] glue:SearchAssets. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SearchTables">SearchTables</a></code> | <code>string</code> | [Read] glue:SearchTables. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SendFeedback">SendFeedback</a></code> | <code>string</code> | [Write] glue:SendFeedback. |
+| <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SendMetadata">SendMetadata</a></code> | <code>string</code> | [Write] glue:SendMetadata. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SendRecipeAction">SendRecipeAction</a></code> | <code>string</code> | [PermissionManagement] glue:SendRecipeAction. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.glue.GlueActions.property.StartBlueprintRun">StartBlueprintRun</a></code> | <code>string</code> | [Write] glue:StartBlueprintRun. |
@@ -7620,6 +7621,18 @@ public readonly SendFeedback: string;
 - *Type:* string
 
 [Write] glue:SendFeedback.
+
+---
+
+##### `SendMetadata`<sup>Required</sup> <a name="SendMetadata" id="@cdk_utils/iam.glue.GlueActions.property.SendMetadata"></a>
+
+```typescript
+public readonly SendMetadata: string;
+```
+
+- *Type:* string
+
+[Write] glue:SendMetadata.
 
 ---
 

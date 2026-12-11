@@ -365,6 +365,7 @@ new dsql.DsqlActions()
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.CreateCluster">CreateCluster</a></code> | <code>string</code> | [Write] dsql:CreateCluster. |
+| <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.CreateClusterFromSource">CreateClusterFromSource</a></code> | <code>string</code> | [Write] dsql:CreateClusterFromSource. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.CreateStream">CreateStream</a></code> | <code>string</code> | [Write] dsql:CreateStream. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.DbConnect">DbConnect</a></code> | <code>string</code> | [Write] dsql:DbConnect. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.DbConnectAdmin">DbConnectAdmin</a></code> | <code>string</code> | [Write] dsql:DbConnectAdmin. |
@@ -387,6 +388,7 @@ new dsql.DsqlActions()
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] dsql:TagResource. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] dsql:UntagResource. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UpdateCluster">UpdateCluster</a></code> | <code>string</code> | [Write] dsql:UpdateCluster. |
+| <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UpdateClusterRecoveryConfiguration">UpdateClusterRecoveryConfiguration</a></code> | <code>string</code> | [Write] dsql:UpdateClusterRecoveryConfiguration. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UpdateStream">UpdateStream</a></code> | <code>string</code> | [Write] dsql:UpdateStream. |
 
 ---
@@ -556,6 +558,18 @@ public readonly CreateCluster: string;
 - *Type:* string
 
 [Write] dsql:CreateCluster.
+
+---
+
+##### `CreateClusterFromSource`<sup>Required</sup> <a name="CreateClusterFromSource" id="@cdk_utils/iam.dsql.DsqlActions.property.CreateClusterFromSource"></a>
+
+```typescript
+public readonly CreateClusterFromSource: string;
+```
+
+- *Type:* string
+
+[Write] dsql:CreateClusterFromSource.
 
 ---
 
@@ -820,6 +834,18 @@ public readonly UpdateCluster: string;
 - *Type:* string
 
 [Write] dsql:UpdateCluster.
+
+---
+
+##### `UpdateClusterRecoveryConfiguration`<sup>Required</sup> <a name="UpdateClusterRecoveryConfiguration" id="@cdk_utils/iam.dsql.DsqlActions.property.UpdateClusterRecoveryConfiguration"></a>
+
+```typescript
+public readonly UpdateClusterRecoveryConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] dsql:UpdateClusterRecoveryConfiguration.
 
 ---
 

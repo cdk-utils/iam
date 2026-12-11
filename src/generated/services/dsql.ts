@@ -19,6 +19,8 @@ export class DsqlActions {
 		"dsql:AllowVendedLogDeliveryForResource";
 	/** [Write] dsql:CreateCluster */
 	static readonly CreateCluster = "dsql:CreateCluster";
+	/** [Write] dsql:CreateClusterFromSource */
+	static readonly CreateClusterFromSource = "dsql:CreateClusterFromSource";
 	/** [Write] dsql:CreateStream */
 	static readonly CreateStream = "dsql:CreateStream";
 	/** [Write] dsql:DbConnect */
@@ -74,6 +76,9 @@ export class DsqlActions {
 	static readonly UntagResource = "dsql:UntagResource";
 	/** [Write] dsql:UpdateCluster */
 	static readonly UpdateCluster = "dsql:UpdateCluster";
+	/** [Write] dsql:UpdateClusterRecoveryConfiguration */
+	static readonly UpdateClusterRecoveryConfiguration =
+		"dsql:UpdateClusterRecoveryConfiguration";
 	/** [Write] dsql:UpdateStream */
 	static readonly UpdateStream = "dsql:UpdateStream";
 
@@ -91,6 +96,7 @@ export class DsqlActions {
 	static readonly AllWriteActions: string[] = [
 		DsqlActions.AddPeerCluster,
 		DsqlActions.CreateCluster,
+		DsqlActions.CreateClusterFromSource,
 		DsqlActions.CreateStream,
 		DsqlActions.DbConnect,
 		DsqlActions.DbConnectAdmin,
@@ -107,6 +113,7 @@ export class DsqlActions {
 		DsqlActions.StopBackupJob,
 		DsqlActions.StopRestoreJob,
 		DsqlActions.UpdateCluster,
+		DsqlActions.UpdateClusterRecoveryConfiguration,
 		DsqlActions.UpdateStream,
 	];
 	/** All list-level actions. */
@@ -266,11 +273,13 @@ export class DsqlOperations {
 	static readonly CreateCluster: string[] = [
 		"dsql:AddPeerCluster",
 		"dsql:CreateCluster",
+		"dsql:CreateClusterFromSource",
 		"dsql:DeleteClusterPolicy",
 		"dsql:PutClusterPolicy",
 		"dsql:PutMultiRegionProperties",
 		"dsql:PutWitnessRegion",
 		"dsql:TagResource",
+		"dsql:UpdateClusterRecoveryConfiguration",
 	];
 	/** IAM actions required for the CreateStream API call. */
 	static readonly CreateStream: string[] = [
@@ -317,6 +326,7 @@ export class DsqlOperations {
 		"dsql:PutWitnessRegion",
 		"dsql:RemovePeerCluster",
 		"dsql:UpdateCluster",
+		"dsql:UpdateClusterRecoveryConfiguration",
 	];
 }
 
