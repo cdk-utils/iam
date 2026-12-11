@@ -1379,6 +1379,7 @@
       "Name": "UpdateQueueRecordsVisibility",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2394,6 +2395,10 @@
     {
       "Name": "UpdateQueueRecordsVisibility",
       "AuthorizedActions": [
+        {
+          "Name": "UpdateQueueRecordsVisibility",
+          "Service": "kinesis"
+        },
         {
           "Name": "UpdateQueueRecordsVisibility",
           "Service": "kinesis"

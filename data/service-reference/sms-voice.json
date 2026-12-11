@@ -2626,6 +2626,15 @@
         {
           "Name": "CreateConfigurationSetEventDestination",
           "Service": "sms-voice"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "sms-voice.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
         }
       ],
       "SDK": [

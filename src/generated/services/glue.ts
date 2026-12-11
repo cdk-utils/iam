@@ -632,6 +632,8 @@ export class GlueActions {
 	static readonly SearchTables = "glue:SearchTables";
 	/** [Write] glue:SendFeedback */
 	static readonly SendFeedback = "glue:SendFeedback";
+	/** [Write] glue:SendMetadata */
+	static readonly SendMetadata = "glue:SendMetadata";
 	/** [PermissionManagement] glue:SendRecipeAction */
 	static readonly SendRecipeAction = "glue:SendRecipeAction";
 	/** [Write] glue:StartBlueprintRun */
@@ -1007,6 +1009,7 @@ export class GlueActions {
 		GlueActions.ResumeWorkflowRun,
 		GlueActions.RunStatement,
 		GlueActions.SendFeedback,
+		GlueActions.SendMetadata,
 		GlueActions.StartBlueprintRun,
 		GlueActions.StartColumnStatisticsTaskRun,
 		GlueActions.StartColumnStatisticsTaskRunSchedule,

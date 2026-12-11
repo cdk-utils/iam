@@ -8197,6 +8197,14 @@
           "Service": "rds"
         },
         {
+          "Name": "DisableVpcNetworking",
+          "Service": "rds"
+        },
+        {
+          "Name": "EnableInternetAccessGateway",
+          "Service": "rds"
+        },
+        {
           "Name": "EnableVpcNetworking",
           "Service": "rds"
         },
@@ -8261,6 +8269,10 @@
     {
       "Name": "ModifyDBClusterGroup",
       "AuthorizedActions": [
+        {
+          "Name": "ModifyDBCluster",
+          "Service": "rds"
+        },
         {
           "Name": "ModifyDBClusterGroup",
           "Service": "rds"

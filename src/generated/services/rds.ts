@@ -3130,6 +3130,8 @@ export class RDSOperations {
 	/** IAM actions required for the ModifyDBCluster API call. */
 	static readonly ModifyDBCluster: string[] = [
 		"rds:DisableInternetAccessGateway",
+		"rds:DisableVpcNetworking",
+		"rds:EnableInternetAccessGateway",
 		"rds:EnableVpcNetworking",
 		"rds:ModifyDBCluster",
 		"rds:ModifyDBInstance",
@@ -3140,7 +3142,10 @@ export class RDSOperations {
 		"rds:ModifyDBClusterEndpoint",
 	];
 	/** IAM actions required for the ModifyDBClusterGroup API call. */
-	static readonly ModifyDBClusterGroup: string[] = ["rds:ModifyDBClusterGroup"];
+	static readonly ModifyDBClusterGroup: string[] = [
+		"rds:ModifyDBCluster",
+		"rds:ModifyDBClusterGroup",
+	];
 	/** IAM actions required for the ModifyDBClusterParameterGroup API call. */
 	static readonly ModifyDBClusterParameterGroup: string[] = [
 		"rds:ModifyDBClusterParameterGroup",
