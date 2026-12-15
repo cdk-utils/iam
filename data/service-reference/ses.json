@@ -6044,6 +6044,14 @@
         {
           "Name": "CreateImportJob",
           "Service": "ses"
+        },
+        {
+          "Name": "GetEmailAddressInsights",
+          "Service": "ses"
+        },
+        {
+          "Name": "GetSuppressedDestination",
+          "Service": "ses"
         }
       ],
       "SDK": [
@@ -7868,6 +7876,10 @@
     {
       "Name": "ListContacts",
       "AuthorizedActions": [
+        {
+          "Name": "GetContact",
+          "Service": "ses"
+        },
         {
           "Name": "ListContacts",
           "Service": "ses"

@@ -3236,19 +3236,30 @@ new continuum.ContinuumOperations()
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.AssociateCollector">AssociateCollector</a></code> | <code>string[]</code> | IAM actions required for the AssociateCollector API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.BatchDeletePentests">BatchDeletePentests</a></code> | <code>string[]</code> | IAM actions required for the BatchDeletePentests API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestFindings">BatchGetPentestFindings</a></code> | <code>string[]</code> | IAM actions required for the BatchGetPentestFindings API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestJobs">BatchGetPentestJobs</a></code> | <code>string[]</code> | IAM actions required for the BatchGetPentestJobs API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestJobTasks">BatchGetPentestJobTasks</a></code> | <code>string[]</code> | IAM actions required for the BatchGetPentestJobTasks API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentests">BatchGetPentests</a></code> | <code>string[]</code> | IAM actions required for the BatchGetPentests API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestThreatModelRuns">BatchGetPentestThreatModelRuns</a></code> | <code>string[]</code> | IAM actions required for the BatchGetPentestThreatModelRuns API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestThreats">BatchGetPentestThreats</a></code> | <code>string[]</code> | IAM actions required for the BatchGetPentestThreats API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetTargetDomains">BatchGetTargetDomains</a></code> | <code>string[]</code> | IAM actions required for the BatchGetTargetDomains API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateCodeFinding">CreateCodeFinding</a></code> | <code>string[]</code> | IAM actions required for the CreateCodeFinding API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateCodeScan">CreateCodeScan</a></code> | <code>string[]</code> | IAM actions required for the CreateCodeScan API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateCollector">CreateCollector</a></code> | <code>string[]</code> | IAM actions required for the CreateCollector API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateEnvironment">CreateEnvironment</a></code> | <code>string[]</code> | IAM actions required for the CreateEnvironment API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateIntegration">CreateIntegration</a></code> | <code>string[]</code> | IAM actions required for the CreateIntegration API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreatePackageDecision">CreatePackageDecision</a></code> | <code>string[]</code> | IAM actions required for the CreatePackageDecision API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreatePentest">CreatePentest</a></code> | <code>string[]</code> | IAM actions required for the CreatePentest API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateSupplyChainPolicy">CreateSupplyChainPolicy</a></code> | <code>string[]</code> | IAM actions required for the CreateSupplyChainPolicy API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateSupplyChainPolicyException">CreateSupplyChainPolicyException</a></code> | <code>string[]</code> | IAM actions required for the CreateSupplyChainPolicyException API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.CreateTargetDomain">CreateTargetDomain</a></code> | <code>string[]</code> | IAM actions required for the CreateTargetDomain API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteCollector">DeleteCollector</a></code> | <code>string[]</code> | IAM actions required for the DeleteCollector API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteEnvironment">DeleteEnvironment</a></code> | <code>string[]</code> | IAM actions required for the DeleteEnvironment API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string[]</code> | IAM actions required for the DeleteIntegration API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteSupplyChainPolicy">DeleteSupplyChainPolicy</a></code> | <code>string[]</code> | IAM actions required for the DeleteSupplyChainPolicy API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteSupplyChainPolicyException">DeleteSupplyChainPolicyException</a></code> | <code>string[]</code> | IAM actions required for the DeleteSupplyChainPolicyException API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteTargetDomain">DeleteTargetDomain</a></code> | <code>string[]</code> | IAM actions required for the DeleteTargetDomain API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.DisassociateCollector">DisassociateCollector</a></code> | <code>string[]</code> | IAM actions required for the DisassociateCollector API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListAssociatedCollectors">ListAssociatedCollectors</a></code> | <code>string[]</code> | IAM actions required for the ListAssociatedCollectors API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListAssociatedEnvironments">ListAssociatedEnvironments</a></code> | <code>string[]</code> | IAM actions required for the ListAssociatedEnvironments API call. |
@@ -3261,9 +3272,19 @@ new continuum.ContinuumOperations()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListEnvironments">ListEnvironments</a></code> | <code>string[]</code> | IAM actions required for the ListEnvironments API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListIntegrations">ListIntegrations</a></code> | <code>string[]</code> | IAM actions required for the ListIntegrations API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPackageDecisions">ListPackageDecisions</a></code> | <code>string[]</code> | IAM actions required for the ListPackageDecisions API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestActorMessages">ListPentestActorMessages</a></code> | <code>string[]</code> | IAM actions required for the ListPentestActorMessages API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestDiscoveredEndpoints">ListPentestDiscoveredEndpoints</a></code> | <code>string[]</code> | IAM actions required for the ListPentestDiscoveredEndpoints API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestFindings">ListPentestFindings</a></code> | <code>string[]</code> | IAM actions required for the ListPentestFindings API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestIntegratedResources">ListPentestIntegratedResources</a></code> | <code>string[]</code> | IAM actions required for the ListPentestIntegratedResources API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestJobs">ListPentestJobs</a></code> | <code>string[]</code> | IAM actions required for the ListPentestJobs API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestJobTasks">ListPentestJobTasks</a></code> | <code>string[]</code> | IAM actions required for the ListPentestJobTasks API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentests">ListPentests</a></code> | <code>string[]</code> | IAM actions required for the ListPentests API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestThreatModelRuns">ListPentestThreatModelRuns</a></code> | <code>string[]</code> | IAM actions required for the ListPentestThreatModelRuns API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestThreats">ListPentestThreats</a></code> | <code>string[]</code> | IAM actions required for the ListPentestThreats API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListSupplyChainPolicies">ListSupplyChainPolicies</a></code> | <code>string[]</code> | IAM actions required for the ListSupplyChainPolicies API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListSupplyChainPolicyExceptions">ListSupplyChainPolicyExceptions</a></code> | <code>string[]</code> | IAM actions required for the ListSupplyChainPolicyExceptions API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.ListTargetDomains">ListTargetDomains</a></code> | <code>string[]</code> | IAM actions required for the ListTargetDomains API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetCodeFinding">opGetCodeFinding</a></code> | <code>string[]</code> | IAM actions required for the GetCodeFinding API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetCodeIssue">opGetCodeIssue</a></code> | <code>string[]</code> | IAM actions required for the GetCodeIssue API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetCodeIssueArtifact">opGetCodeIssueArtifact</a></code> | <code>string[]</code> | IAM actions required for the GetCodeIssueArtifact API call. |
@@ -3280,13 +3301,23 @@ new continuum.ContinuumOperations()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.opGetVulnerability">opGetVulnerability</a></code> | <code>string[]</code> | IAM actions required for the GetVulnerability API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the PutResourcePolicy API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.StartIntegrationAuthorization">StartIntegrationAuthorization</a></code> | <code>string[]</code> | IAM actions required for the StartIntegrationAuthorization API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.StartPentestCodeRemediation">StartPentestCodeRemediation</a></code> | <code>string[]</code> | IAM actions required for the StartPentestCodeRemediation API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.StartPentestJob">StartPentestJob</a></code> | <code>string[]</code> | IAM actions required for the StartPentestJob API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.StartPentestThreatModelRun">StartPentestThreatModelRun</a></code> | <code>string[]</code> | IAM actions required for the StartPentestThreatModelRun API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.StopPentestJob">StopPentestJob</a></code> | <code>string[]</code> | IAM actions required for the StopPentestJob API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.StopPentestThreatModelRun">StopPentestThreatModelRun</a></code> | <code>string[]</code> | IAM actions required for the StopPentestThreatModelRun API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateCollector">UpdateCollector</a></code> | <code>string[]</code> | IAM actions required for the UpdateCollector API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateEnvironment">UpdateEnvironment</a></code> | <code>string[]</code> | IAM actions required for the UpdateEnvironment API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateIntegration">UpdateIntegration</a></code> | <code>string[]</code> | IAM actions required for the UpdateIntegration API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdatePentest">UpdatePentest</a></code> | <code>string[]</code> | IAM actions required for the UpdatePentest API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdatePentestFinding">UpdatePentestFinding</a></code> | <code>string[]</code> | IAM actions required for the UpdatePentestFinding API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdatePentestIntegratedResources">UpdatePentestIntegratedResources</a></code> | <code>string[]</code> | IAM actions required for the UpdatePentestIntegratedResources API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateSupplyChainPolicy">UpdateSupplyChainPolicy</a></code> | <code>string[]</code> | IAM actions required for the UpdateSupplyChainPolicy API call. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateSupplyChainPolicyException">UpdateSupplyChainPolicyException</a></code> | <code>string[]</code> | IAM actions required for the UpdateSupplyChainPolicyException API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateTargetDomain">UpdateTargetDomain</a></code> | <code>string[]</code> | IAM actions required for the UpdateTargetDomain API call. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumOperations.property.VerifyTargetDomain">VerifyTargetDomain</a></code> | <code>string[]</code> | IAM actions required for the VerifyTargetDomain API call. |
 
 ---
 
@@ -3299,6 +3330,102 @@ public readonly AssociateCollector: string[];
 - *Type:* string[]
 
 IAM actions required for the AssociateCollector API call.
+
+---
+
+##### `BatchDeletePentests`<sup>Required</sup> <a name="BatchDeletePentests" id="@cdk_utils/iam.continuum.ContinuumOperations.property.BatchDeletePentests"></a>
+
+```typescript
+public readonly BatchDeletePentests: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchDeletePentests API call.
+
+---
+
+##### `BatchGetPentestFindings`<sup>Required</sup> <a name="BatchGetPentestFindings" id="@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestFindings"></a>
+
+```typescript
+public readonly BatchGetPentestFindings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetPentestFindings API call.
+
+---
+
+##### `BatchGetPentestJobs`<sup>Required</sup> <a name="BatchGetPentestJobs" id="@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestJobs"></a>
+
+```typescript
+public readonly BatchGetPentestJobs: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetPentestJobs API call.
+
+---
+
+##### `BatchGetPentestJobTasks`<sup>Required</sup> <a name="BatchGetPentestJobTasks" id="@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestJobTasks"></a>
+
+```typescript
+public readonly BatchGetPentestJobTasks: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetPentestJobTasks API call.
+
+---
+
+##### `BatchGetPentests`<sup>Required</sup> <a name="BatchGetPentests" id="@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentests"></a>
+
+```typescript
+public readonly BatchGetPentests: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetPentests API call.
+
+---
+
+##### `BatchGetPentestThreatModelRuns`<sup>Required</sup> <a name="BatchGetPentestThreatModelRuns" id="@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestThreatModelRuns"></a>
+
+```typescript
+public readonly BatchGetPentestThreatModelRuns: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetPentestThreatModelRuns API call.
+
+---
+
+##### `BatchGetPentestThreats`<sup>Required</sup> <a name="BatchGetPentestThreats" id="@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetPentestThreats"></a>
+
+```typescript
+public readonly BatchGetPentestThreats: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetPentestThreats API call.
+
+---
+
+##### `BatchGetTargetDomains`<sup>Required</sup> <a name="BatchGetTargetDomains" id="@cdk_utils/iam.continuum.ContinuumOperations.property.BatchGetTargetDomains"></a>
+
+```typescript
+public readonly BatchGetTargetDomains: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetTargetDomains API call.
 
 ---
 
@@ -3374,6 +3501,18 @@ IAM actions required for the CreatePackageDecision API call.
 
 ---
 
+##### `CreatePentest`<sup>Required</sup> <a name="CreatePentest" id="@cdk_utils/iam.continuum.ContinuumOperations.property.CreatePentest"></a>
+
+```typescript
+public readonly CreatePentest: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreatePentest API call.
+
+---
+
 ##### `CreateSupplyChainPolicy`<sup>Required</sup> <a name="CreateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumOperations.property.CreateSupplyChainPolicy"></a>
 
 ```typescript
@@ -3395,6 +3534,18 @@ public readonly CreateSupplyChainPolicyException: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateSupplyChainPolicyException API call.
+
+---
+
+##### `CreateTargetDomain`<sup>Required</sup> <a name="CreateTargetDomain" id="@cdk_utils/iam.continuum.ContinuumOperations.property.CreateTargetDomain"></a>
+
+```typescript
+public readonly CreateTargetDomain: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateTargetDomain API call.
 
 ---
 
@@ -3455,6 +3606,18 @@ public readonly DeleteSupplyChainPolicyException: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteSupplyChainPolicyException API call.
+
+---
+
+##### `DeleteTargetDomain`<sup>Required</sup> <a name="DeleteTargetDomain" id="@cdk_utils/iam.continuum.ContinuumOperations.property.DeleteTargetDomain"></a>
+
+```typescript
+public readonly DeleteTargetDomain: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteTargetDomain API call.
 
 ---
 
@@ -3602,6 +3765,114 @@ IAM actions required for the ListPackageDecisions API call.
 
 ---
 
+##### `ListPentestActorMessages`<sup>Required</sup> <a name="ListPentestActorMessages" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestActorMessages"></a>
+
+```typescript
+public readonly ListPentestActorMessages: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentestActorMessages API call.
+
+---
+
+##### `ListPentestDiscoveredEndpoints`<sup>Required</sup> <a name="ListPentestDiscoveredEndpoints" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestDiscoveredEndpoints"></a>
+
+```typescript
+public readonly ListPentestDiscoveredEndpoints: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentestDiscoveredEndpoints API call.
+
+---
+
+##### `ListPentestFindings`<sup>Required</sup> <a name="ListPentestFindings" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestFindings"></a>
+
+```typescript
+public readonly ListPentestFindings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentestFindings API call.
+
+---
+
+##### `ListPentestIntegratedResources`<sup>Required</sup> <a name="ListPentestIntegratedResources" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestIntegratedResources"></a>
+
+```typescript
+public readonly ListPentestIntegratedResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentestIntegratedResources API call.
+
+---
+
+##### `ListPentestJobs`<sup>Required</sup> <a name="ListPentestJobs" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestJobs"></a>
+
+```typescript
+public readonly ListPentestJobs: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentestJobs API call.
+
+---
+
+##### `ListPentestJobTasks`<sup>Required</sup> <a name="ListPentestJobTasks" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestJobTasks"></a>
+
+```typescript
+public readonly ListPentestJobTasks: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentestJobTasks API call.
+
+---
+
+##### `ListPentests`<sup>Required</sup> <a name="ListPentests" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentests"></a>
+
+```typescript
+public readonly ListPentests: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentests API call.
+
+---
+
+##### `ListPentestThreatModelRuns`<sup>Required</sup> <a name="ListPentestThreatModelRuns" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestThreatModelRuns"></a>
+
+```typescript
+public readonly ListPentestThreatModelRuns: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentestThreatModelRuns API call.
+
+---
+
+##### `ListPentestThreats`<sup>Required</sup> <a name="ListPentestThreats" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListPentestThreats"></a>
+
+```typescript
+public readonly ListPentestThreats: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPentestThreats API call.
+
+---
+
 ##### `ListSupplyChainPolicies`<sup>Required</sup> <a name="ListSupplyChainPolicies" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListSupplyChainPolicies"></a>
 
 ```typescript
@@ -3635,6 +3906,18 @@ public readonly ListTagsForResource: string[];
 - *Type:* string[]
 
 IAM actions required for the ListTagsForResource API call.
+
+---
+
+##### `ListTargetDomains`<sup>Required</sup> <a name="ListTargetDomains" id="@cdk_utils/iam.continuum.ContinuumOperations.property.ListTargetDomains"></a>
+
+```typescript
+public readonly ListTargetDomains: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTargetDomains API call.
 
 ---
 
@@ -3830,6 +4113,66 @@ IAM actions required for the StartIntegrationAuthorization API call.
 
 ---
 
+##### `StartPentestCodeRemediation`<sup>Required</sup> <a name="StartPentestCodeRemediation" id="@cdk_utils/iam.continuum.ContinuumOperations.property.StartPentestCodeRemediation"></a>
+
+```typescript
+public readonly StartPentestCodeRemediation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartPentestCodeRemediation API call.
+
+---
+
+##### `StartPentestJob`<sup>Required</sup> <a name="StartPentestJob" id="@cdk_utils/iam.continuum.ContinuumOperations.property.StartPentestJob"></a>
+
+```typescript
+public readonly StartPentestJob: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartPentestJob API call.
+
+---
+
+##### `StartPentestThreatModelRun`<sup>Required</sup> <a name="StartPentestThreatModelRun" id="@cdk_utils/iam.continuum.ContinuumOperations.property.StartPentestThreatModelRun"></a>
+
+```typescript
+public readonly StartPentestThreatModelRun: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartPentestThreatModelRun API call.
+
+---
+
+##### `StopPentestJob`<sup>Required</sup> <a name="StopPentestJob" id="@cdk_utils/iam.continuum.ContinuumOperations.property.StopPentestJob"></a>
+
+```typescript
+public readonly StopPentestJob: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StopPentestJob API call.
+
+---
+
+##### `StopPentestThreatModelRun`<sup>Required</sup> <a name="StopPentestThreatModelRun" id="@cdk_utils/iam.continuum.ContinuumOperations.property.StopPentestThreatModelRun"></a>
+
+```typescript
+public readonly StopPentestThreatModelRun: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StopPentestThreatModelRun API call.
+
+---
+
 ##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.continuum.ContinuumOperations.property.TagResource"></a>
 
 ```typescript
@@ -3890,6 +4233,42 @@ IAM actions required for the UpdateIntegration API call.
 
 ---
 
+##### `UpdatePentest`<sup>Required</sup> <a name="UpdatePentest" id="@cdk_utils/iam.continuum.ContinuumOperations.property.UpdatePentest"></a>
+
+```typescript
+public readonly UpdatePentest: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdatePentest API call.
+
+---
+
+##### `UpdatePentestFinding`<sup>Required</sup> <a name="UpdatePentestFinding" id="@cdk_utils/iam.continuum.ContinuumOperations.property.UpdatePentestFinding"></a>
+
+```typescript
+public readonly UpdatePentestFinding: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdatePentestFinding API call.
+
+---
+
+##### `UpdatePentestIntegratedResources`<sup>Required</sup> <a name="UpdatePentestIntegratedResources" id="@cdk_utils/iam.continuum.ContinuumOperations.property.UpdatePentestIntegratedResources"></a>
+
+```typescript
+public readonly UpdatePentestIntegratedResources: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdatePentestIntegratedResources API call.
+
+---
+
 ##### `UpdateSupplyChainPolicy`<sup>Required</sup> <a name="UpdateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateSupplyChainPolicy"></a>
 
 ```typescript
@@ -3911,6 +4290,30 @@ public readonly UpdateSupplyChainPolicyException: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateSupplyChainPolicyException API call.
+
+---
+
+##### `UpdateTargetDomain`<sup>Required</sup> <a name="UpdateTargetDomain" id="@cdk_utils/iam.continuum.ContinuumOperations.property.UpdateTargetDomain"></a>
+
+```typescript
+public readonly UpdateTargetDomain: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateTargetDomain API call.
+
+---
+
+##### `VerifyTargetDomain`<sup>Required</sup> <a name="VerifyTargetDomain" id="@cdk_utils/iam.continuum.ContinuumOperations.property.VerifyTargetDomain"></a>
+
+```typescript
+public readonly VerifyTargetDomain: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the VerifyTargetDomain API call.
 
 ---
 

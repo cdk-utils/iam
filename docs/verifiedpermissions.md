@@ -866,6 +866,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.verifiedpermissions.VerifiedpermissionsConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.verifiedpermissions.VerifiedpermissionsConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.verifiedpermissions.VerifiedpermissionsConditions.property.CreatePolicyStoreConditionKeys">CreatePolicyStoreConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreatePolicyStore action. |
+| <code><a href="#@cdk_utils/iam.verifiedpermissions.VerifiedpermissionsConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
 | <code><a href="#@cdk_utils/iam.verifiedpermissions.VerifiedpermissionsConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.verifiedpermissions.VerifiedpermissionsConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 
@@ -916,6 +917,18 @@ public readonly CreatePolicyStoreConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreatePolicyStore action.
+
+---
+
+##### `ListTagsForResourceConditionKeys`<sup>Required</sup> <a name="ListTagsForResourceConditionKeys" id="@cdk_utils/iam.verifiedpermissions.VerifiedpermissionsConditions.property.ListTagsForResourceConditionKeys"></a>
+
+```typescript
+public readonly ListTagsForResourceConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListTagsForResource action.
 
 ---
 

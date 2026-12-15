@@ -1083,6 +1083,10 @@ export class ResiliencehubOperations {
 		"resiliencehub:CreateTest",
 		"iam:PassRole",
 	];
+	/** IAM actions required for the CreateTestTemplate API call. */
+	static readonly CreateTestTemplate: string[] = ["resiliencehub:TagResource"];
+	/** IAM actions required for the CreateTestTemplateVersion API call. */
+	static readonly CreateTestTemplateVersion: string[] = [];
 	/** IAM actions required for the CreateUserJourney API call. */
 	static readonly CreateUserJourney: string[] = [
 		"resiliencehub:CreateUserJourney",
@@ -1139,6 +1143,8 @@ export class ResiliencehubOperations {
 	static readonly DeleteTestSources: string[] = [
 		"resiliencehub:DeleteTestSources",
 	];
+	/** IAM actions required for the DeleteTestTemplate API call. */
+	static readonly DeleteTestTemplate: string[] = [];
 	/** IAM actions required for the DeleteUserJourney API call. */
 	static readonly DeleteUserJourney: string[] = [
 		"resiliencehub:DeleteUserJourney",
@@ -1381,6 +1387,8 @@ export class ResiliencehubOperations {
 	static readonly ListTestRuns: string[] = ["resiliencehub:ListTestRuns"];
 	/** IAM actions required for the ListTestSources API call. */
 	static readonly ListTestSources: string[] = ["resiliencehub:ListTestSources"];
+	/** IAM actions required for the ListTestTemplateVersions API call. */
+	static readonly ListTestTemplateVersions: string[] = [];
 	/** IAM actions required for the ListTestTemplates API call. */
 	static readonly ListTestTemplates: string[] = [
 		"resiliencehub:ListTestTemplates",
@@ -1499,6 +1507,8 @@ export class ResiliencehubOperations {
 		"iam:PassRole",
 		"resiliencehub:UpdateTest",
 	];
+	/** IAM actions required for the UpdateTestTemplate API call. */
+	static readonly UpdateTestTemplate: string[] = [];
 	/** IAM actions required for the UpdateUserJourney API call. */
 	static readonly UpdateUserJourney: string[] = [
 		"resiliencehub:UpdateUserJourney",

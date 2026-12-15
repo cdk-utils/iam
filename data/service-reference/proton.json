@@ -366,7 +366,6 @@
       "Name": "CreateServiceSyncConfig",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2692,12 +2691,6 @@
     },
     {
       "Name": "CreateServiceSyncConfig",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateServiceSyncConfig",
-          "Service": "proton"
-        }
-      ],
       "SDK": [
         {
           "Name": "proton",
@@ -2731,6 +2724,10 @@
       "AuthorizedActions": [
         {
           "Name": "CreateServiceTemplateVersion",
+          "Service": "proton"
+        },
+        {
+          "Name": "TagResource",
           "Service": "proton"
         }
       ],

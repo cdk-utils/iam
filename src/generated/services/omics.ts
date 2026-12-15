@@ -238,6 +238,8 @@ export class OmicsActions {
 	static readonly UpdateWorkflowVersion = "omics:UpdateWorkflowVersion";
 	/** [Write] omics:UploadReadSetPart */
 	static readonly UploadReadSetPart = "omics:UploadReadSetPart";
+	/** [Write] omics:UseConfiguration */
+	static readonly UseConfiguration = "omics:UseConfiguration";
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
@@ -322,6 +324,7 @@ export class OmicsActions {
 		OmicsActions.UpdateWorkflow,
 		OmicsActions.UpdateWorkflowVersion,
 		OmicsActions.UploadReadSetPart,
+		OmicsActions.UseConfiguration,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [

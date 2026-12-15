@@ -351,13 +351,21 @@ export class VerifiedpermissionsConditions {
 		"aws:ResourceTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the ListTagsForResource action. */
+	static readonly ListTagsForResourceConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+	];
 	/** Condition keys applicable to the TagResource action. */
 	static readonly TagResourceConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
+		"aws:ResourceTag/${TagKey}",
 		"aws:TagKeys",
 	];
 	/** Condition keys applicable to the UntagResource action. */
-	static readonly UntagResourceConditionKeys: string[] = ["aws:TagKeys"];
+	static readonly UntagResourceConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"aws:TagKeys",
+	];
 
 	/** Condition key: aws:RequestTag/${TagKey} (String) */
 	static readonly AWS_REQUEST_TAG = "aws:RequestTag/${TagKey}";

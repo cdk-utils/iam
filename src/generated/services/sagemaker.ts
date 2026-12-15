@@ -7884,6 +7884,7 @@ export class SageMakerOperations {
 	/** IAM actions required for the ImportHubContent API call. */
 	static readonly ImportHubContent: string[] = [
 		"sagemaker:AddTags",
+		"sagemaker:DescribeHubContent",
 		"sagemaker:ImportHubContent",
 		"iam:PassRole",
 	];

@@ -1502,9 +1502,7 @@ export class ProtonOperations {
 		"proton:TagResource",
 	];
 	/** IAM actions required for the CreateServiceSyncConfig API call. */
-	static readonly CreateServiceSyncConfig: string[] = [
-		"proton:CreateServiceSyncConfig",
-	];
+	static readonly CreateServiceSyncConfig: string[] = [];
 	/** IAM actions required for the CreateServiceTemplate API call. */
 	static readonly CreateServiceTemplate: string[] = [
 		"proton:CreateServiceTemplate",
@@ -1513,6 +1511,7 @@ export class ProtonOperations {
 	/** IAM actions required for the CreateServiceTemplateVersion API call. */
 	static readonly CreateServiceTemplateVersion: string[] = [
 		"proton:CreateServiceTemplateVersion",
+		"proton:TagResource",
 	];
 	/** IAM actions required for the CreateTemplateSyncConfig API call. */
 	static readonly CreateTemplateSyncConfig: string[] = [

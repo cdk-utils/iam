@@ -2121,6 +2121,7 @@ export class LambdaOperations {
 	];
 	/** IAM actions required for the PutRuntimeManagementConfig API call. */
 	static readonly PutRuntimeManagementConfig: string[] = [
+		"lambda:AssociateRuntimeVersion",
 		"lambda:PutRuntimeManagementConfig",
 	];
 	/** IAM actions required for the RemoveEventSource API call. */

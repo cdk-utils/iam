@@ -2233,6 +2233,7 @@ new iotsitewise.IotsitewiseActions()
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.DeleteDataset">DeleteDataset</a></code> | <code>string</code> | [Write] iotsitewise:DeleteDataset. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.DeleteGateway">DeleteGateway</a></code> | <code>string</code> | [Write] iotsitewise:DeleteGateway. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.DeletePipeline">DeletePipeline</a></code> | <code>string</code> | [Write] iotsitewise:DeletePipeline. |
+| <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.DeletePipelineExecutionArtifacts">DeletePipelineExecutionArtifacts</a></code> | <code>string</code> | [Write] iotsitewise:DeletePipelineExecutionArtifacts. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.DeletePortal">DeletePortal</a></code> | <code>string</code> | [Write] iotsitewise:DeletePortal. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.DeleteProject">DeleteProject</a></code> | <code>string</code> | [Write] iotsitewise:DeleteProject. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.DeleteTask">DeleteTask</a></code> | <code>string</code> | [Write] iotsitewise:DeleteTask. |
@@ -2314,6 +2315,7 @@ new iotsitewise.IotsitewiseActions()
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.PutDefaultEncryptionConfiguration">PutDefaultEncryptionConfiguration</a></code> | <code>string</code> | [Write] iotsitewise:PutDefaultEncryptionConfiguration. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.PutLoggingOptions">PutLoggingOptions</a></code> | <code>string</code> | [Write] iotsitewise:PutLoggingOptions. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.PutStorageConfiguration">PutStorageConfiguration</a></code> | <code>string</code> | [Write] iotsitewise:PutStorageConfiguration. |
+| <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.RedrivePipelineExecution">RedrivePipelineExecution</a></code> | <code>string</code> | [Write] iotsitewise:RedrivePipelineExecution. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.StartPipelineExecution">StartPipelineExecution</a></code> | <code>string</code> | [Write] iotsitewise:StartPipelineExecution. |
 | <code><a href="#@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.StartQuery">StartQuery</a></code> | <code>string</code> | [Write] iotsitewise:StartQuery. |
@@ -2984,6 +2986,18 @@ public readonly DeletePipeline: string;
 - *Type:* string
 
 [Write] iotsitewise:DeletePipeline.
+
+---
+
+##### `DeletePipelineExecutionArtifacts`<sup>Required</sup> <a name="DeletePipelineExecutionArtifacts" id="@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.DeletePipelineExecutionArtifacts"></a>
+
+```typescript
+public readonly DeletePipelineExecutionArtifacts: string;
+```
+
+- *Type:* string
+
+[Write] iotsitewise:DeletePipelineExecutionArtifacts.
 
 ---
 
@@ -3956,6 +3970,18 @@ public readonly PutStorageConfiguration: string;
 - *Type:* string
 
 [Write] iotsitewise:PutStorageConfiguration.
+
+---
+
+##### `RedrivePipelineExecution`<sup>Required</sup> <a name="RedrivePipelineExecution" id="@cdk_utils/iam.iotsitewise.IotsitewiseActions.property.RedrivePipelineExecution"></a>
+
+```typescript
+public readonly RedrivePipelineExecution: string;
+```
+
+- *Type:* string
+
+[Write] iotsitewise:RedrivePipelineExecution.
 
 ---
 
