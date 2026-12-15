@@ -332,6 +332,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4515,6 +4516,16 @@
     },
     {
       "Name": "CreateOmniSlo",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateOmniSlo",
+          "Service": "cloudwatch"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "cloudwatch"
+        }
+      ],
       "SDK": [
         {
           "Name": "cloudwatchomni",

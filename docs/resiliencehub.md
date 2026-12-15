@@ -3317,6 +3317,8 @@ new resiliencehub.ResiliencehubOperations()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateServiceFunctionResources">CreateServiceFunctionResources</a></code> | <code>string[]</code> | IAM actions required for the CreateServiceFunctionResources API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateSystem">CreateSystem</a></code> | <code>string[]</code> | IAM actions required for the CreateSystem API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateTest">CreateTest</a></code> | <code>string[]</code> | IAM actions required for the CreateTest API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateTestTemplate">CreateTestTemplate</a></code> | <code>string[]</code> | IAM actions required for the CreateTestTemplate API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateTestTemplateVersion">CreateTestTemplateVersion</a></code> | <code>string[]</code> | IAM actions required for the CreateTestTemplateVersion API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateUserJourney">CreateUserJourney</a></code> | <code>string[]</code> | IAM actions required for the CreateUserJourney API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DeleteApp">DeleteApp</a></code> | <code>string[]</code> | IAM actions required for the DeleteApp API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DeleteAppAssessment">DeleteAppAssessment</a></code> | <code>string[]</code> | IAM actions required for the DeleteAppAssessment API call. |
@@ -3334,6 +3336,7 @@ new resiliencehub.ResiliencehubOperations()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DeleteSystem">DeleteSystem</a></code> | <code>string[]</code> | IAM actions required for the DeleteSystem API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DeleteTest">DeleteTest</a></code> | <code>string[]</code> | IAM actions required for the DeleteTest API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DeleteTestSources">DeleteTestSources</a></code> | <code>string[]</code> | IAM actions required for the DeleteTestSources API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DeleteTestTemplate">DeleteTestTemplate</a></code> | <code>string[]</code> | IAM actions required for the DeleteTestTemplate API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DeleteUserJourney">DeleteUserJourney</a></code> | <code>string[]</code> | IAM actions required for the DeleteUserJourney API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DescribeApp">DescribeApp</a></code> | <code>string[]</code> | IAM actions required for the DescribeApp API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DescribeAppAssessment">DescribeAppAssessment</a></code> | <code>string[]</code> | IAM actions required for the DescribeAppAssessment API call. |
@@ -3394,6 +3397,7 @@ new resiliencehub.ResiliencehubOperations()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListTests">ListTests</a></code> | <code>string[]</code> | IAM actions required for the ListTests API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListTestSources">ListTestSources</a></code> | <code>string[]</code> | IAM actions required for the ListTestSources API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListTestTemplates">ListTestTemplates</a></code> | <code>string[]</code> | IAM actions required for the ListTestTemplates API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListTestTemplateVersions">ListTestTemplateVersions</a></code> | <code>string[]</code> | IAM actions required for the ListTestTemplateVersions API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListUnsupportedAppVersionResources">ListUnsupportedAppVersionResources</a></code> | <code>string[]</code> | IAM actions required for the ListUnsupportedAppVersionResources API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListUserJourneys">ListUserJourneys</a></code> | <code>string[]</code> | IAM actions required for the ListUserJourneys API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.opGetDependencyInsights">opGetDependencyInsights</a></code> | <code>string[]</code> | IAM actions required for the GetDependencyInsights API call. |
@@ -3436,6 +3440,7 @@ new resiliencehub.ResiliencehubOperations()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.UpdateServiceFunction">UpdateServiceFunction</a></code> | <code>string[]</code> | IAM actions required for the UpdateServiceFunction API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.UpdateSystem">UpdateSystem</a></code> | <code>string[]</code> | IAM actions required for the UpdateSystem API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.UpdateTest">UpdateTest</a></code> | <code>string[]</code> | IAM actions required for the UpdateTest API call. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.UpdateTestTemplate">UpdateTestTemplate</a></code> | <code>string[]</code> | IAM actions required for the UpdateTestTemplate API call. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.UpdateUserJourney">UpdateUserJourney</a></code> | <code>string[]</code> | IAM actions required for the UpdateUserJourney API call. |
 
 ---
@@ -3644,6 +3649,30 @@ IAM actions required for the CreateTest API call.
 
 ---
 
+##### `CreateTestTemplate`<sup>Required</sup> <a name="CreateTestTemplate" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateTestTemplate"></a>
+
+```typescript
+public readonly CreateTestTemplate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateTestTemplate API call.
+
+---
+
+##### `CreateTestTemplateVersion`<sup>Required</sup> <a name="CreateTestTemplateVersion" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateTestTemplateVersion"></a>
+
+```typescript
+public readonly CreateTestTemplateVersion: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateTestTemplateVersion API call.
+
+---
+
 ##### `CreateUserJourney`<sup>Required</sup> <a name="CreateUserJourney" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.CreateUserJourney"></a>
 
 ```typescript
@@ -3845,6 +3874,18 @@ public readonly DeleteTestSources: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteTestSources API call.
+
+---
+
+##### `DeleteTestTemplate`<sup>Required</sup> <a name="DeleteTestTemplate" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.DeleteTestTemplate"></a>
+
+```typescript
+public readonly DeleteTestTemplate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteTestTemplate API call.
 
 ---
 
@@ -4568,6 +4609,18 @@ IAM actions required for the ListTestTemplates API call.
 
 ---
 
+##### `ListTestTemplateVersions`<sup>Required</sup> <a name="ListTestTemplateVersions" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListTestTemplateVersions"></a>
+
+```typescript
+public readonly ListTestTemplateVersions: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTestTemplateVersions API call.
+
+---
+
 ##### `ListUnsupportedAppVersionResources`<sup>Required</sup> <a name="ListUnsupportedAppVersionResources" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.ListUnsupportedAppVersionResources"></a>
 
 ```typescript
@@ -5069,6 +5122,18 @@ public readonly UpdateTest: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateTest API call.
+
+---
+
+##### `UpdateTestTemplate`<sup>Required</sup> <a name="UpdateTestTemplate" id="@cdk_utils/iam.resiliencehub.ResiliencehubOperations.property.UpdateTestTemplate"></a>
+
+```typescript
+public readonly UpdateTestTemplate: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateTestTemplate API call.
 
 ---
 

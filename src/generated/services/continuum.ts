@@ -971,6 +971,36 @@ export class ContinuumOperations {
 		"continuum:AssociateCollector",
 		"iam:PassRole",
 	];
+	/** IAM actions required for the BatchDeletePentests API call. */
+	static readonly BatchDeletePentests: string[] = [
+		"continuum:BatchDeletePentests",
+	];
+	/** IAM actions required for the BatchGetPentestFindings API call. */
+	static readonly BatchGetPentestFindings: string[] = [
+		"continuum:BatchGetPentestFindings",
+	];
+	/** IAM actions required for the BatchGetPentestJobTasks API call. */
+	static readonly BatchGetPentestJobTasks: string[] = [
+		"continuum:BatchGetPentestJobTasks",
+	];
+	/** IAM actions required for the BatchGetPentestJobs API call. */
+	static readonly BatchGetPentestJobs: string[] = [
+		"continuum:BatchGetPentestJobs",
+	];
+	/** IAM actions required for the BatchGetPentestThreatModelRuns API call. */
+	static readonly BatchGetPentestThreatModelRuns: string[] = [
+		"continuum:BatchGetPentestThreatModelRuns",
+	];
+	/** IAM actions required for the BatchGetPentestThreats API call. */
+	static readonly BatchGetPentestThreats: string[] = [
+		"continuum:BatchGetPentestThreats",
+	];
+	/** IAM actions required for the BatchGetPentests API call. */
+	static readonly BatchGetPentests: string[] = ["continuum:BatchGetPentests"];
+	/** IAM actions required for the BatchGetTargetDomains API call. */
+	static readonly BatchGetTargetDomains: string[] = [
+		"continuum:BatchGetTargetDomains",
+	];
 	/** IAM actions required for the CreateCodeFinding API call. */
 	static readonly CreateCodeFinding: string[] = ["continuum:CreateCodeFinding"];
 	/** IAM actions required for the CreateCodeScan API call. */
@@ -993,6 +1023,8 @@ export class ContinuumOperations {
 	];
 	/** IAM actions required for the CreatePackageDecision API call. */
 	static readonly CreatePackageDecision: string[] = [];
+	/** IAM actions required for the CreatePentest API call. */
+	static readonly CreatePentest: string[] = ["continuum:CreatePentest"];
 	/** IAM actions required for the CreateSupplyChainPolicy API call. */
 	static readonly CreateSupplyChainPolicy: string[] = [
 		"continuum:CreateSupplyChainPolicy",
@@ -1001,6 +1033,11 @@ export class ContinuumOperations {
 	/** IAM actions required for the CreateSupplyChainPolicyException API call. */
 	static readonly CreateSupplyChainPolicyException: string[] = [
 		"continuum:CreateSupplyChainPolicyException",
+		"continuum:TagResource",
+	];
+	/** IAM actions required for the CreateTargetDomain API call. */
+	static readonly CreateTargetDomain: string[] = [
+		"continuum:CreateTargetDomain",
 		"continuum:TagResource",
 	];
 	/** IAM actions required for the DeleteCollector API call. */
@@ -1016,6 +1053,10 @@ export class ContinuumOperations {
 	/** IAM actions required for the DeleteSupplyChainPolicyException API call. */
 	static readonly DeleteSupplyChainPolicyException: string[] = [
 		"continuum:DeleteSupplyChainPolicyException",
+	];
+	/** IAM actions required for the DeleteTargetDomain API call. */
+	static readonly DeleteTargetDomain: string[] = [
+		"continuum:DeleteTargetDomain",
 	];
 	/** IAM actions required for the DisassociateCollector API call. */
 	static readonly DisassociateCollector: string[] = [
@@ -1089,6 +1130,38 @@ export class ContinuumOperations {
 	static readonly ListIntegrations: string[] = ["continuum:ListIntegrations"];
 	/** IAM actions required for the ListPackageDecisions API call. */
 	static readonly ListPackageDecisions: string[] = [];
+	/** IAM actions required for the ListPentestActorMessages API call. */
+	static readonly ListPentestActorMessages: string[] = [
+		"continuum:ListPentestActorMessages",
+	];
+	/** IAM actions required for the ListPentestDiscoveredEndpoints API call. */
+	static readonly ListPentestDiscoveredEndpoints: string[] = [
+		"continuum:ListPentestDiscoveredEndpoints",
+	];
+	/** IAM actions required for the ListPentestFindings API call. */
+	static readonly ListPentestFindings: string[] = [
+		"continuum:ListPentestFindings",
+	];
+	/** IAM actions required for the ListPentestIntegratedResources API call. */
+	static readonly ListPentestIntegratedResources: string[] = [
+		"continuum:ListPentestIntegratedResources",
+	];
+	/** IAM actions required for the ListPentestJobTasks API call. */
+	static readonly ListPentestJobTasks: string[] = [
+		"continuum:ListPentestJobTasks",
+	];
+	/** IAM actions required for the ListPentestJobs API call. */
+	static readonly ListPentestJobs: string[] = ["continuum:ListPentestJobs"];
+	/** IAM actions required for the ListPentestThreatModelRuns API call. */
+	static readonly ListPentestThreatModelRuns: string[] = [
+		"continuum:ListPentestThreatModelRuns",
+	];
+	/** IAM actions required for the ListPentestThreats API call. */
+	static readonly ListPentestThreats: string[] = [
+		"continuum:ListPentestThreats",
+	];
+	/** IAM actions required for the ListPentests API call. */
+	static readonly ListPentests: string[] = ["continuum:ListPentests"];
 	/** IAM actions required for the ListSupplyChainPolicies API call. */
 	static readonly ListSupplyChainPolicies: string[] = [
 		"continuum:ListSupplyChainPolicies",
@@ -1101,11 +1174,29 @@ export class ContinuumOperations {
 	static readonly ListTagsForResource: string[] = [
 		"continuum:ListTagsForResource",
 	];
+	/** IAM actions required for the ListTargetDomains API call. */
+	static readonly ListTargetDomains: string[] = ["continuum:ListTargetDomains"];
 	/** IAM actions required for the PutResourcePolicy API call. */
 	static readonly PutResourcePolicy: string[] = ["continuum:PutResourcePolicy"];
 	/** IAM actions required for the StartIntegrationAuthorization API call. */
 	static readonly StartIntegrationAuthorization: string[] = [
 		"continuum:StartIntegrationAuthorization",
+	];
+	/** IAM actions required for the StartPentestCodeRemediation API call. */
+	static readonly StartPentestCodeRemediation: string[] = [
+		"continuum:StartPentestCodeRemediation",
+	];
+	/** IAM actions required for the StartPentestJob API call. */
+	static readonly StartPentestJob: string[] = ["continuum:StartPentestJob"];
+	/** IAM actions required for the StartPentestThreatModelRun API call. */
+	static readonly StartPentestThreatModelRun: string[] = [
+		"continuum:StartPentestThreatModelRun",
+	];
+	/** IAM actions required for the StopPentestJob API call. */
+	static readonly StopPentestJob: string[] = ["continuum:StopPentestJob"];
+	/** IAM actions required for the StopPentestThreatModelRun API call. */
+	static readonly StopPentestThreatModelRun: string[] = [
+		"continuum:StopPentestThreatModelRun",
 	];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["continuum:TagResource"];
@@ -1126,6 +1217,16 @@ export class ContinuumOperations {
 		"iam:PassRole",
 		"continuum:UpdateIntegration",
 	];
+	/** IAM actions required for the UpdatePentest API call. */
+	static readonly UpdatePentest: string[] = ["continuum:UpdatePentest"];
+	/** IAM actions required for the UpdatePentestFinding API call. */
+	static readonly UpdatePentestFinding: string[] = [
+		"continuum:UpdatePentestFinding",
+	];
+	/** IAM actions required for the UpdatePentestIntegratedResources API call. */
+	static readonly UpdatePentestIntegratedResources: string[] = [
+		"continuum:UpdatePentestIntegratedResources",
+	];
 	/** IAM actions required for the UpdateSupplyChainPolicy API call. */
 	static readonly UpdateSupplyChainPolicy: string[] = [
 		"continuum:UpdateSupplyChainPolicy",
@@ -1133,6 +1234,14 @@ export class ContinuumOperations {
 	/** IAM actions required for the UpdateSupplyChainPolicyException API call. */
 	static readonly UpdateSupplyChainPolicyException: string[] = [
 		"continuum:UpdateSupplyChainPolicyException",
+	];
+	/** IAM actions required for the UpdateTargetDomain API call. */
+	static readonly UpdateTargetDomain: string[] = [
+		"continuum:UpdateTargetDomain",
+	];
+	/** IAM actions required for the VerifyTargetDomain API call. */
+	static readonly VerifyTargetDomain: string[] = [
+		"continuum:VerifyTargetDomain",
 	];
 }
 

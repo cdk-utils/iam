@@ -2172,7 +2172,10 @@ export class CloudWatchOperations {
 		"cloudwatch:TagResource",
 	];
 	/** IAM actions required for the CreateOmniSlo API call. */
-	static readonly CreateOmniSlo: string[] = [];
+	static readonly CreateOmniSlo: string[] = [
+		"cloudwatch:CreateOmniSlo",
+		"cloudwatch:TagResource",
+	];
 	/** IAM actions required for the CreateOneTimeDeepLinkCode API call. */
 	static readonly CreateOneTimeDeepLinkCode: string[] = [
 		"cloudwatch:CreateOneTimeDeepLinkCode",

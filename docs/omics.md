@@ -2467,6 +2467,7 @@ new omics.OmicsActions()
 | <code><a href="#@cdk_utils/iam.omics.OmicsActions.property.UpdateWorkflow">UpdateWorkflow</a></code> | <code>string</code> | [Write] omics:UpdateWorkflow. |
 | <code><a href="#@cdk_utils/iam.omics.OmicsActions.property.UpdateWorkflowVersion">UpdateWorkflowVersion</a></code> | <code>string</code> | [Write] omics:UpdateWorkflowVersion. |
 | <code><a href="#@cdk_utils/iam.omics.OmicsActions.property.UploadReadSetPart">UploadReadSetPart</a></code> | <code>string</code> | [Write] omics:UploadReadSetPart. |
+| <code><a href="#@cdk_utils/iam.omics.OmicsActions.property.UseConfiguration">UseConfiguration</a></code> | <code>string</code> | [Write] omics:UseConfiguration. |
 
 ---
 
@@ -3835,6 +3836,18 @@ public readonly UploadReadSetPart: string;
 - *Type:* string
 
 [Write] omics:UploadReadSetPart.
+
+---
+
+##### `UseConfiguration`<sup>Required</sup> <a name="UseConfiguration" id="@cdk_utils/iam.omics.OmicsActions.property.UseConfiguration"></a>
+
+```typescript
+public readonly UseConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] omics:UseConfiguration.
 
 ---
 

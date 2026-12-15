@@ -708,8 +708,10 @@ export class ContextOperations {
 	static readonly CancelTask: string[] = ["context:CancelTask"];
 	/** IAM actions required for the CreateAgentContext API call. */
 	static readonly CreateAgentContext: string[] = [
+		"context:AssociateCurationPolicy",
 		"context:CreateAgentContext",
 		"context:PassConnection",
+		"iam:PassRole",
 		"context:TagResource",
 	];
 	/** IAM actions required for the CreateChangeSet API call. */
@@ -841,7 +843,11 @@ export class ContextOperations {
 	/** IAM actions required for the UntagResource API call. */
 	static readonly UntagResource: string[] = ["context:UntagResource"];
 	/** IAM actions required for the UpdateAgentContext API call. */
-	static readonly UpdateAgentContext: string[] = ["context:UpdateAgentContext"];
+	static readonly UpdateAgentContext: string[] = [
+		"context:PassConnection",
+		"iam:PassRole",
+		"context:UpdateAgentContext",
+	];
 	/** IAM actions required for the UpdateChangeSet API call. */
 	static readonly UpdateChangeSet: string[] = ["context:UpdateChangeSet"];
 	/** IAM actions required for the UpdateConnection API call. */

@@ -1952,6 +1952,134 @@
       ]
     },
     {
+      "Name": "BatchDeletePentests",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchDeletePentests",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "batch_delete_pentests",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetPentestFindings",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetPentestFindings",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "batch_get_pentest_findings",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetPentestJobTasks",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetPentestJobTasks",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "batch_get_pentest_job_tasks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetPentestJobs",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetPentestJobs",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "batch_get_pentest_jobs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetPentestThreatModelRuns",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetPentestThreatModelRuns",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "batch_get_pentest_threat_model_runs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetPentestThreats",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetPentestThreats",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "batch_get_pentest_threats",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetPentests",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetPentests",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "batch_get_pentests",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetTargetDomains",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchGetTargetDomains",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "batch_get_target_domains",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateCodeFinding",
       "AuthorizedActions": [
         {
@@ -2073,6 +2201,22 @@
       ]
     },
     {
+      "Name": "CreatePentest",
+      "AuthorizedActions": [
+        {
+          "Name": "CreatePentest",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "create_pentest",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateSupplyChainPolicy",
       "AuthorizedActions": [
         {
@@ -2108,6 +2252,26 @@
         {
           "Name": "continuum",
           "Method": "create_supply_chain_policy_exception",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateTargetDomain",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateTargetDomain",
+          "Service": "continuum"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "create_target_domain",
           "Package": "Boto3"
         }
       ]
@@ -2188,6 +2352,22 @@
         {
           "Name": "continuum",
           "Method": "delete_supply_chain_policy_exception",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteTargetDomain",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteTargetDomain",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "delete_target_domain",
           "Package": "Boto3"
         }
       ]
@@ -2585,6 +2765,150 @@
       ]
     },
     {
+      "Name": "ListPentestActorMessages",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentestActorMessages",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentest_actor_messages",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPentestDiscoveredEndpoints",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentestDiscoveredEndpoints",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentest_discovered_endpoints",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPentestFindings",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentestFindings",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentest_findings",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPentestIntegratedResources",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentestIntegratedResources",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentest_integrated_resources",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPentestJobTasks",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentestJobTasks",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentest_job_tasks",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPentestJobs",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentestJobs",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentest_jobs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPentestThreatModelRuns",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentestThreatModelRuns",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentest_threat_model_runs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPentestThreats",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentestThreats",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentest_threats",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPentests",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPentests",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_pentests",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListSupplyChainPolicies",
       "AuthorizedActions": [
         {
@@ -2633,6 +2957,22 @@
       ]
     },
     {
+      "Name": "ListTargetDomains",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTargetDomains",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "list_target_domains",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "PutResourcePolicy",
       "AuthorizedActions": [
         {
@@ -2660,6 +3000,86 @@
         {
           "Name": "continuum",
           "Method": "start_integration_authorization",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartPentestCodeRemediation",
+      "AuthorizedActions": [
+        {
+          "Name": "StartPentestCodeRemediation",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "start_pentest_code_remediation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartPentestJob",
+      "AuthorizedActions": [
+        {
+          "Name": "StartPentestJob",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "start_pentest_job",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartPentestThreatModelRun",
+      "AuthorizedActions": [
+        {
+          "Name": "StartPentestThreatModelRun",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "start_pentest_threat_model_run",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StopPentestJob",
+      "AuthorizedActions": [
+        {
+          "Name": "StopPentestJob",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "stop_pentest_job",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StopPentestThreatModelRun",
+      "AuthorizedActions": [
+        {
+          "Name": "StopPentestThreatModelRun",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "stop_pentest_threat_model_run",
           "Package": "Boto3"
         }
       ]
@@ -2772,6 +3192,54 @@
       ]
     },
     {
+      "Name": "UpdatePentest",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdatePentest",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "update_pentest",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdatePentestFinding",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdatePentestFinding",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "update_pentest_finding",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdatePentestIntegratedResources",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdatePentestIntegratedResources",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "update_pentest_integrated_resources",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "UpdateSupplyChainPolicy",
       "AuthorizedActions": [
         {
@@ -2799,6 +3267,38 @@
         {
           "Name": "continuum",
           "Method": "update_supply_chain_policy_exception",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateTargetDomain",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateTargetDomain",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "update_target_domain",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "VerifyTargetDomain",
+      "AuthorizedActions": [
+        {
+          "Name": "VerifyTargetDomain",
+          "Service": "continuum"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "continuum",
+          "Method": "verify_target_domain",
           "Package": "Boto3"
         }
       ]

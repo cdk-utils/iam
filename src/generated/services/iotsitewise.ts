@@ -110,6 +110,9 @@ export class IotsitewiseActions {
 	static readonly DeleteGateway = "iotsitewise:DeleteGateway";
 	/** [Write] iotsitewise:DeletePipeline */
 	static readonly DeletePipeline = "iotsitewise:DeletePipeline";
+	/** [Write] iotsitewise:DeletePipelineExecutionArtifacts */
+	static readonly DeletePipelineExecutionArtifacts =
+		"iotsitewise:DeletePipelineExecutionArtifacts";
 	/** [Write] iotsitewise:DeletePortal */
 	static readonly DeletePortal = "iotsitewise:DeletePortal";
 	/** [Write] iotsitewise:DeleteProject */
@@ -313,6 +316,9 @@ export class IotsitewiseActions {
 	/** [Write] iotsitewise:PutStorageConfiguration */
 	static readonly PutStorageConfiguration =
 		"iotsitewise:PutStorageConfiguration";
+	/** [Write] iotsitewise:RedrivePipelineExecution */
+	static readonly RedrivePipelineExecution =
+		"iotsitewise:RedrivePipelineExecution";
 	/** [Write] iotsitewise:StartPipelineExecution */
 	static readonly StartPipelineExecution = "iotsitewise:StartPipelineExecution";
 	/** [Write] iotsitewise:StartQuery */
@@ -447,6 +453,7 @@ export class IotsitewiseActions {
 		IotsitewiseActions.DeleteDataset,
 		IotsitewiseActions.DeleteGateway,
 		IotsitewiseActions.DeletePipeline,
+		IotsitewiseActions.DeletePipelineExecutionArtifacts,
 		IotsitewiseActions.DeletePortal,
 		IotsitewiseActions.DeleteProject,
 		IotsitewiseActions.DeleteTask,
@@ -460,6 +467,7 @@ export class IotsitewiseActions {
 		IotsitewiseActions.PutDefaultEncryptionConfiguration,
 		IotsitewiseActions.PutLoggingOptions,
 		IotsitewiseActions.PutStorageConfiguration,
+		IotsitewiseActions.RedrivePipelineExecution,
 		IotsitewiseActions.StartPipelineExecution,
 		IotsitewiseActions.StartQuery,
 		IotsitewiseActions.StartSearch,
@@ -1581,7 +1589,9 @@ export class IotsitewiseOperations {
 	/** IAM actions required for the DeletePipeline API call. */
 	static readonly DeletePipeline: string[] = ["iotsitewise:DeletePipeline"];
 	/** IAM actions required for the DeletePipelineExecutionArtifacts API call. */
-	static readonly DeletePipelineExecutionArtifacts: string[] = [];
+	static readonly DeletePipelineExecutionArtifacts: string[] = [
+		"iotsitewise:DeletePipelineExecutionArtifacts",
+	];
 	/** IAM actions required for the DeletePortal API call. */
 	static readonly DeletePortal: string[] = ["iotsitewise:DeletePortal"];
 	/** IAM actions required for the DeleteProject API call. */
@@ -1860,7 +1870,9 @@ export class IotsitewiseOperations {
 		"iotsitewise:PutStorageConfiguration",
 	];
 	/** IAM actions required for the RedrivePipelineExecution API call. */
-	static readonly RedrivePipelineExecution: string[] = [];
+	static readonly RedrivePipelineExecution: string[] = [
+		"iotsitewise:RedrivePipelineExecution",
+	];
 	/** IAM actions required for the StartPipelineExecution API call. */
 	static readonly StartPipelineExecution: string[] = [
 		"iotsitewise:StartPipelineExecution",

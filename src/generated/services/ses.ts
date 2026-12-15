@@ -2158,7 +2158,11 @@ export class SesOperations {
 	/** IAM actions required for the CreateExportJob API call. */
 	static readonly CreateExportJob: string[] = ["ses:CreateExportJob"];
 	/** IAM actions required for the CreateImportJob API call. */
-	static readonly CreateImportJob: string[] = ["ses:CreateImportJob"];
+	static readonly CreateImportJob: string[] = [
+		"ses:CreateImportJob",
+		"ses:GetEmailAddressInsights",
+		"ses:GetSuppressedDestination",
+	];
 	/** IAM actions required for the CreateIngressPoint API call. */
 	static readonly CreateIngressPoint: string[] = [
 		"ses:CreateIngressPoint",
@@ -2470,7 +2474,10 @@ export class SesOperations {
 	/** IAM actions required for the ListContactLists API call. */
 	static readonly ListContactLists: string[] = ["ses:ListContactLists"];
 	/** IAM actions required for the ListContacts API call. */
-	static readonly ListContacts: string[] = ["ses:ListContacts"];
+	static readonly ListContacts: string[] = [
+		"ses:GetContact",
+		"ses:ListContacts",
+	];
 	/** IAM actions required for the ListCustomVerificationEmailTemplates API call. */
 	static readonly ListCustomVerificationEmailTemplates: string[] = [
 		"ses:ListCustomVerificationEmailTemplates",

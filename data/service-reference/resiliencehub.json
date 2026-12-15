@@ -3478,6 +3478,32 @@
       ]
     },
     {
+      "Name": "CreateTestTemplate",
+      "AuthorizedActions": [
+        {
+          "Name": "TagResource",
+          "Service": "resiliencehub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "resiliencehubv2",
+          "Method": "create_test_template",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateTestTemplateVersion",
+      "SDK": [
+        {
+          "Name": "resiliencehubv2",
+          "Method": "create_test_template_version",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateUserJourney",
       "AuthorizedActions": [
         {
@@ -3745,6 +3771,16 @@
         {
           "Name": "resiliencehubv2",
           "Method": "delete_test_sources",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteTestTemplate",
+      "SDK": [
+        {
+          "Name": "resiliencehubv2",
+          "Method": "delete_test_template",
           "Package": "Boto3"
         }
       ]
@@ -4867,6 +4903,16 @@
       ]
     },
     {
+      "Name": "ListTestTemplateVersions",
+      "SDK": [
+        {
+          "Name": "resiliencehubv2",
+          "Method": "list_test_template_versions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListTestTemplates",
       "AuthorizedActions": [
         {
@@ -5431,6 +5477,16 @@
         {
           "Name": "resiliencehubv2",
           "Method": "update_test",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateTestTemplate",
+      "SDK": [
+        {
+          "Name": "resiliencehubv2",
+          "Method": "update_test_template",
           "Package": "Boto3"
         }
       ]

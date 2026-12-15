@@ -1098,6 +1098,30 @@
       }
     },
     {
+      "Name": "DeletePipelineExecutionArtifacts",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "pipeline",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeletePortal",
       "Annotations": {
         "Properties": {
@@ -3288,6 +3312,30 @@
       }
     },
     {
+      "Name": "RedrivePipelineExecution",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "pipeline",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "StartPipelineExecution",
       "Annotations": {
         "Properties": {
@@ -4842,6 +4890,12 @@
     },
     {
       "Name": "DeletePipelineExecutionArtifacts",
+      "AuthorizedActions": [
+        {
+          "Name": "DeletePipelineExecutionArtifacts",
+          "Service": "iotsitewise"
+        }
+      ],
       "SDK": [
         {
           "Name": "iotsitewise",
@@ -6253,6 +6307,12 @@
     },
     {
       "Name": "RedrivePipelineExecution",
+      "AuthorizedActions": [
+        {
+          "Name": "RedrivePipelineExecution",
+          "Service": "iotsitewise"
+        }
+      ],
       "SDK": [
         {
           "Name": "iotsitewise",
