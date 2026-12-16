@@ -60,6 +60,9 @@ export class UserSubscriptionsActions {
 	static readonly ListClaims = "user-subscriptions:ListClaims";
 	/** [List] user-subscriptions:ListEntitlements */
 	static readonly ListEntitlements = "user-subscriptions:ListEntitlements";
+	/** [List] user-subscriptions:ListSeatAssignments */
+	static readonly ListSeatAssignments =
+		"user-subscriptions:ListSeatAssignments";
 	/** [List] user-subscriptions:ListUsageLimits */
 	static readonly ListUsageLimits = "user-subscriptions:ListUsageLimits";
 	/** [List] user-subscriptions:ListUsagesAndLimits */
@@ -109,6 +112,7 @@ export class UserSubscriptionsActions {
 		UserSubscriptionsActions.ListClaimAddOns,
 		UserSubscriptionsActions.ListClaims,
 		UserSubscriptionsActions.ListEntitlements,
+		UserSubscriptionsActions.ListSeatAssignments,
 		UserSubscriptionsActions.ListUsageLimits,
 		UserSubscriptionsActions.ListUsagesAndLimits,
 		UserSubscriptionsActions.ListUserSubscriptions,

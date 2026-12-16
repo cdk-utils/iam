@@ -54,6 +54,7 @@ new user_subscriptions.UserSubscriptionsActions()
 | <code><a href="#@cdk_utils/iam.user_subscriptions.UserSubscriptionsActions.property.ListClaimAddOns">ListClaimAddOns</a></code> | <code>string</code> | [List] user-subscriptions:ListClaimAddOns. |
 | <code><a href="#@cdk_utils/iam.user_subscriptions.UserSubscriptionsActions.property.ListClaims">ListClaims</a></code> | <code>string</code> | [List] user-subscriptions:ListClaims. |
 | <code><a href="#@cdk_utils/iam.user_subscriptions.UserSubscriptionsActions.property.ListEntitlements">ListEntitlements</a></code> | <code>string</code> | [List] user-subscriptions:ListEntitlements. |
+| <code><a href="#@cdk_utils/iam.user_subscriptions.UserSubscriptionsActions.property.ListSeatAssignments">ListSeatAssignments</a></code> | <code>string</code> | [List] user-subscriptions:ListSeatAssignments. |
 | <code><a href="#@cdk_utils/iam.user_subscriptions.UserSubscriptionsActions.property.ListUsageLimits">ListUsageLimits</a></code> | <code>string</code> | [List] user-subscriptions:ListUsageLimits. |
 | <code><a href="#@cdk_utils/iam.user_subscriptions.UserSubscriptionsActions.property.ListUsagesAndLimits">ListUsagesAndLimits</a></code> | <code>string</code> | [List] user-subscriptions:ListUsagesAndLimits. |
 | <code><a href="#@cdk_utils/iam.user_subscriptions.UserSubscriptionsActions.property.ListUserSubscriptions">ListUserSubscriptions</a></code> | <code>string</code> | [List] user-subscriptions:ListUserSubscriptions. |
@@ -371,6 +372,18 @@ public readonly ListEntitlements: string;
 - *Type:* string
 
 [List] user-subscriptions:ListEntitlements.
+
+---
+
+##### `ListSeatAssignments`<sup>Required</sup> <a name="ListSeatAssignments" id="@cdk_utils/iam.user_subscriptions.UserSubscriptionsActions.property.ListSeatAssignments"></a>
+
+```typescript
+public readonly ListSeatAssignments: string;
+```
+
+- *Type:* string
+
+[List] user-subscriptions:ListSeatAssignments.
 
 ---
 
