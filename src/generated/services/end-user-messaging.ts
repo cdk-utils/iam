@@ -12,6 +12,9 @@ export class EndUserMessagingActions {
 	/** The IAM service prefix. */
 	static readonly SERVICE_PREFIX = "end-user-messaging";
 
+	/** [Write] end-user-messaging:CreateAgreementAcceptance */
+	static readonly CreateAgreementAcceptance =
+		"end-user-messaging:CreateAgreementAcceptance";
 	/** [Write] end-user-messaging:CreateBrandProfile */
 	static readonly CreateBrandProfile = "end-user-messaging:CreateBrandProfile";
 	/** [Write] end-user-messaging:CreateBrandProfileAttributes */
@@ -26,6 +29,9 @@ export class EndUserMessagingActions {
 	/** [Write] end-user-messaging:CreateRegistrationsFromBrandProfile */
 	static readonly CreateRegistrationsFromBrandProfile =
 		"end-user-messaging:CreateRegistrationsFromBrandProfile";
+	/** [Write] end-user-messaging:DeleteAgreementAcceptance */
+	static readonly DeleteAgreementAcceptance =
+		"end-user-messaging:DeleteAgreementAcceptance";
 	/** [Write] end-user-messaging:DeleteBrandProfile */
 	static readonly DeleteBrandProfile = "end-user-messaging:DeleteBrandProfile";
 	/** [Write] end-user-messaging:DeleteBrandProfileAttribute */
@@ -34,6 +40,11 @@ export class EndUserMessagingActions {
 	/** [Write] end-user-messaging:DeleteNotifyCodeConfiguration */
 	static readonly DeleteNotifyCodeConfiguration =
 		"end-user-messaging:DeleteNotifyCodeConfiguration";
+	/** [Read] end-user-messaging:GetAgreement */
+	static readonly actionGetAgreement = "end-user-messaging:GetAgreement";
+	/** [Read] end-user-messaging:GetAgreementAcceptance */
+	static readonly actionGetAgreementAcceptance =
+		"end-user-messaging:GetAgreementAcceptance";
 	/** [Read] end-user-messaging:GetBrandProfile */
 	static readonly actionGetBrandProfile = "end-user-messaging:GetBrandProfile";
 	/** [Read] end-user-messaging:GetBrandProfileAttribute */
@@ -44,6 +55,11 @@ export class EndUserMessagingActions {
 	/** [Read] end-user-messaging:GetNotifyCodeConfiguration */
 	static readonly actionGetNotifyCodeConfiguration =
 		"end-user-messaging:GetNotifyCodeConfiguration";
+	/** [List] end-user-messaging:ListAgreementAcceptances */
+	static readonly ListAgreementAcceptances =
+		"end-user-messaging:ListAgreementAcceptances";
+	/** [List] end-user-messaging:ListAgreements */
+	static readonly ListAgreements = "end-user-messaging:ListAgreements";
 	/** [List] end-user-messaging:ListBrandProfileAttributes */
 	static readonly ListBrandProfileAttributes =
 		"end-user-messaging:ListBrandProfileAttributes";
@@ -67,6 +83,9 @@ export class EndUserMessagingActions {
 	static readonly TagResource = "end-user-messaging:TagResource";
 	/** [Tagging] end-user-messaging:UntagResource */
 	static readonly UntagResource = "end-user-messaging:UntagResource";
+	/** [Write] end-user-messaging:UpdateAgreementAcceptance */
+	static readonly UpdateAgreementAcceptance =
+		"end-user-messaging:UpdateAgreementAcceptance";
 	/** [Write] end-user-messaging:UpdateBrandProfile */
 	static readonly UpdateBrandProfile = "end-user-messaging:UpdateBrandProfile";
 	/** [Write] end-user-messaging:UpdateBrandProfileAttribute */
@@ -87,6 +106,8 @@ export class EndUserMessagingActions {
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
+		EndUserMessagingActions.actionGetAgreement,
+		EndUserMessagingActions.actionGetAgreementAcceptance,
 		EndUserMessagingActions.actionGetBrandProfile,
 		EndUserMessagingActions.actionGetBrandProfileAttribute,
 		EndUserMessagingActions.actionGetJob,
@@ -95,15 +116,18 @@ export class EndUserMessagingActions {
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
+		EndUserMessagingActions.CreateAgreementAcceptance,
 		EndUserMessagingActions.CreateBrandProfile,
 		EndUserMessagingActions.CreateBrandProfileAttributes,
 		EndUserMessagingActions.CreateBrandProfileFromRegistration,
 		EndUserMessagingActions.CreateNotifyCodeConfiguration,
 		EndUserMessagingActions.CreateRegistrationsFromBrandProfile,
+		EndUserMessagingActions.DeleteAgreementAcceptance,
 		EndUserMessagingActions.DeleteBrandProfile,
 		EndUserMessagingActions.DeleteBrandProfileAttribute,
 		EndUserMessagingActions.DeleteNotifyCodeConfiguration,
 		EndUserMessagingActions.SendNotifyCodeVerification,
+		EndUserMessagingActions.UpdateAgreementAcceptance,
 		EndUserMessagingActions.UpdateBrandProfile,
 		EndUserMessagingActions.UpdateBrandProfileAttribute,
 		EndUserMessagingActions.UpdateBrandProfileFromRegistration,
@@ -113,6 +137,8 @@ export class EndUserMessagingActions {
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
+		EndUserMessagingActions.ListAgreementAcceptances,
+		EndUserMessagingActions.ListAgreements,
 		EndUserMessagingActions.ListBrandProfileAttributes,
 		EndUserMessagingActions.ListBrandProfiles,
 		EndUserMessagingActions.ListJobs,
@@ -126,6 +152,30 @@ export class EndUserMessagingActions {
 		EndUserMessagingActions.TagResource,
 		EndUserMessagingActions.UntagResource,
 	];
+}
+
+/**
+ * Properties for building a agreement-acceptance ARN.
+ */
+export interface EndUserMessagingAgreementAcceptanceArnProps {
+	/** The ResourceId component of the ARN. */
+	readonly resourceId: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a agreement-acceptance ARN.
+ */
+export interface EndUserMessagingAgreementAcceptanceArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The ResourceId component. */
+	readonly resourceId: string;
 }
 
 /**
@@ -184,6 +234,8 @@ export interface EndUserMessagingNotifyCodeConfigurationArnComponents {
 	readonly resourceId: string;
 }
 
+const AgreementAcceptanceArnRegex =
+	/^arn:(?<partition>[^:]+):end-user-messaging::(?<account>[^:]*):agreement-acceptance\/(?<resourceId>[^:/?]+)$/;
 const BrandProfileArnRegex =
 	/^arn:(?<partition>[^:]+):end-user-messaging:(?<region>[^:]*):(?<account>[^:]*):brand-profile\/(?<resourceId>[^:/?]+)$/;
 const NotifyCodeConfigurationArnRegex =
@@ -193,6 +245,40 @@ const NotifyCodeConfigurationArnRegex =
  * ARN builders, validators, and parsers for end-user-messaging resources.
  */
 export class EndUserMessagingResources {
+	/**
+	 * Builds an ARN for the agreement-acceptance resource.
+	 */
+	static agreementAcceptance(
+		props: EndUserMessagingAgreementAcceptanceArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:end-user-messaging::${props.account ?? "*"}:agreement-acceptance/${props.resourceId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the agreement-acceptance resource.
+	 */
+	static isValidAgreementAcceptanceArn(arn: string): boolean {
+		return AgreementAcceptanceArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a agreement-acceptance ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAgreementAcceptanceArn(
+		arn: string,
+	): EndUserMessagingAgreementAcceptanceArnComponents {
+		const match = AgreementAcceptanceArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid agreement-acceptance ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			account: match.groups.account,
+			resourceId: match.groups!.resourceId,
+		};
+	}
+
 	/**
 	 * Builds an ARN for the brand-profile resource.
 	 */
@@ -340,6 +426,11 @@ export class EndUserMessagingOperations {
  * Condition key constants and builders for end-user-messaging.
  */
 export class EndUserMessagingConditions {
+	/** Condition keys applicable to the CreateAgreementAcceptance action. */
+	static readonly CreateAgreementAcceptanceConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the CreateBrandProfile action. */
 	static readonly CreateBrandProfileConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",

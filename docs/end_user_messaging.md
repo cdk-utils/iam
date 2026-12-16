@@ -3,6 +3,126 @@
 
 ## Structs <a name="Structs" id="Structs"></a>
 
+### EndUserMessagingAgreementAcceptanceArnComponents <a name="EndUserMessagingAgreementAcceptanceArnComponents" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents"></a>
+
+Parsed components of a agreement-acceptance ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents.Initializer"></a>
+
+```typescript
+import { end_user_messaging } from '@cdk_utils/iam'
+
+const endUserMessagingAgreementAcceptanceArnComponents: end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents.property.resourceId">resourceId</a></code> | <code>string</code> | The ResourceId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `resourceId`<sup>Required</sup> <a name="resourceId" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnComponents.property.resourceId"></a>
+
+```typescript
+public readonly resourceId: string;
+```
+
+- *Type:* string
+
+The ResourceId component.
+
+---
+
+### EndUserMessagingAgreementAcceptanceArnProps <a name="EndUserMessagingAgreementAcceptanceArnProps" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps"></a>
+
+Properties for building a agreement-acceptance ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps.Initializer"></a>
+
+```typescript
+import { end_user_messaging } from '@cdk_utils/iam'
+
+const endUserMessagingAgreementAcceptanceArnProps: end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps.property.resourceId">resourceId</a></code> | <code>string</code> | The ResourceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+
+---
+
+##### `resourceId`<sup>Required</sup> <a name="resourceId" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps.property.resourceId"></a>
+
+```typescript
+public readonly resourceId: string;
+```
+
+- *Type:* string
+
+The ResourceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
 ### EndUserMessagingBrandProfileArnComponents <a name="EndUserMessagingBrandProfileArnComponents" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingBrandProfileArnComponents"></a>
 
 Parsed components of a brand-profile ARN.
@@ -325,6 +445,8 @@ new end_user_messaging.EndUserMessagingActions()
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.actionGetAgreement">actionGetAgreement</a></code> | <code>string</code> | [Read] end-user-messaging:GetAgreement. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.actionGetAgreementAcceptance">actionGetAgreementAcceptance</a></code> | <code>string</code> | [Read] end-user-messaging:GetAgreementAcceptance. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.actionGetBrandProfile">actionGetBrandProfile</a></code> | <code>string</code> | [Read] end-user-messaging:GetBrandProfile. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.actionGetBrandProfileAttribute">actionGetBrandProfileAttribute</a></code> | <code>string</code> | [Read] end-user-messaging:GetBrandProfileAttribute. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.actionGetJob">actionGetJob</a></code> | <code>string</code> | [Read] end-user-messaging:GetJob. |
@@ -334,14 +456,18 @@ new end_user_messaging.EndUserMessagingActions()
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.AllReadActions">AllReadActions</a></code> | <code>string[]</code> | All read-level actions. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.CreateAgreementAcceptance">CreateAgreementAcceptance</a></code> | <code>string</code> | [Write] end-user-messaging:CreateAgreementAcceptance. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.CreateBrandProfile">CreateBrandProfile</a></code> | <code>string</code> | [Write] end-user-messaging:CreateBrandProfile. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.CreateBrandProfileAttributes">CreateBrandProfileAttributes</a></code> | <code>string</code> | [Write] end-user-messaging:CreateBrandProfileAttributes. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.CreateBrandProfileFromRegistration">CreateBrandProfileFromRegistration</a></code> | <code>string</code> | [Write] end-user-messaging:CreateBrandProfileFromRegistration. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.CreateNotifyCodeConfiguration">CreateNotifyCodeConfiguration</a></code> | <code>string</code> | [Write] end-user-messaging:CreateNotifyCodeConfiguration. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.CreateRegistrationsFromBrandProfile">CreateRegistrationsFromBrandProfile</a></code> | <code>string</code> | [Write] end-user-messaging:CreateRegistrationsFromBrandProfile. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.DeleteAgreementAcceptance">DeleteAgreementAcceptance</a></code> | <code>string</code> | [Write] end-user-messaging:DeleteAgreementAcceptance. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.DeleteBrandProfile">DeleteBrandProfile</a></code> | <code>string</code> | [Write] end-user-messaging:DeleteBrandProfile. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.DeleteBrandProfileAttribute">DeleteBrandProfileAttribute</a></code> | <code>string</code> | [Write] end-user-messaging:DeleteBrandProfileAttribute. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.DeleteNotifyCodeConfiguration">DeleteNotifyCodeConfiguration</a></code> | <code>string</code> | [Write] end-user-messaging:DeleteNotifyCodeConfiguration. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.ListAgreementAcceptances">ListAgreementAcceptances</a></code> | <code>string</code> | [List] end-user-messaging:ListAgreementAcceptances. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.ListAgreements">ListAgreements</a></code> | <code>string</code> | [List] end-user-messaging:ListAgreements. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.ListBrandProfileAttributes">ListBrandProfileAttributes</a></code> | <code>string</code> | [List] end-user-messaging:ListBrandProfileAttributes. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.ListBrandProfiles">ListBrandProfiles</a></code> | <code>string</code> | [List] end-user-messaging:ListBrandProfiles. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.ListJobs">ListJobs</a></code> | <code>string</code> | [List] end-user-messaging:ListJobs. |
@@ -352,12 +478,37 @@ new end_user_messaging.EndUserMessagingActions()
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] end-user-messaging:TagResource. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] end-user-messaging:UntagResource. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.UpdateAgreementAcceptance">UpdateAgreementAcceptance</a></code> | <code>string</code> | [Write] end-user-messaging:UpdateAgreementAcceptance. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.UpdateBrandProfile">UpdateBrandProfile</a></code> | <code>string</code> | [Write] end-user-messaging:UpdateBrandProfile. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.UpdateBrandProfileAttribute">UpdateBrandProfileAttribute</a></code> | <code>string</code> | [Write] end-user-messaging:UpdateBrandProfileAttribute. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.UpdateBrandProfileFromRegistration">UpdateBrandProfileFromRegistration</a></code> | <code>string</code> | [Write] end-user-messaging:UpdateBrandProfileFromRegistration. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.UpdateNotifyCodeConfiguration">UpdateNotifyCodeConfiguration</a></code> | <code>string</code> | [Write] end-user-messaging:UpdateNotifyCodeConfiguration. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.UpdateRegistrationsFromBrandProfile">UpdateRegistrationsFromBrandProfile</a></code> | <code>string</code> | [Write] end-user-messaging:UpdateRegistrationsFromBrandProfile. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.ValidateNotifyCodeVerification">ValidateNotifyCodeVerification</a></code> | <code>string</code> | [Write] end-user-messaging:ValidateNotifyCodeVerification. |
+
+---
+
+##### `actionGetAgreement`<sup>Required</sup> <a name="actionGetAgreement" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.actionGetAgreement"></a>
+
+```typescript
+public readonly actionGetAgreement: string;
+```
+
+- *Type:* string
+
+[Read] end-user-messaging:GetAgreement.
+
+---
+
+##### `actionGetAgreementAcceptance`<sup>Required</sup> <a name="actionGetAgreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.actionGetAgreementAcceptance"></a>
+
+```typescript
+public readonly actionGetAgreementAcceptance: string;
+```
+
+- *Type:* string
+
+[Read] end-user-messaging:GetAgreementAcceptance.
 
 ---
 
@@ -469,6 +620,18 @@ All write-level actions.
 
 ---
 
+##### `CreateAgreementAcceptance`<sup>Required</sup> <a name="CreateAgreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.CreateAgreementAcceptance"></a>
+
+```typescript
+public readonly CreateAgreementAcceptance: string;
+```
+
+- *Type:* string
+
+[Write] end-user-messaging:CreateAgreementAcceptance.
+
+---
+
 ##### `CreateBrandProfile`<sup>Required</sup> <a name="CreateBrandProfile" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.CreateBrandProfile"></a>
 
 ```typescript
@@ -529,6 +692,18 @@ public readonly CreateRegistrationsFromBrandProfile: string;
 
 ---
 
+##### `DeleteAgreementAcceptance`<sup>Required</sup> <a name="DeleteAgreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.DeleteAgreementAcceptance"></a>
+
+```typescript
+public readonly DeleteAgreementAcceptance: string;
+```
+
+- *Type:* string
+
+[Write] end-user-messaging:DeleteAgreementAcceptance.
+
+---
+
 ##### `DeleteBrandProfile`<sup>Required</sup> <a name="DeleteBrandProfile" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.DeleteBrandProfile"></a>
 
 ```typescript
@@ -562,6 +737,30 @@ public readonly DeleteNotifyCodeConfiguration: string;
 - *Type:* string
 
 [Write] end-user-messaging:DeleteNotifyCodeConfiguration.
+
+---
+
+##### `ListAgreementAcceptances`<sup>Required</sup> <a name="ListAgreementAcceptances" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.ListAgreementAcceptances"></a>
+
+```typescript
+public readonly ListAgreementAcceptances: string;
+```
+
+- *Type:* string
+
+[List] end-user-messaging:ListAgreementAcceptances.
+
+---
+
+##### `ListAgreements`<sup>Required</sup> <a name="ListAgreements" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.ListAgreements"></a>
+
+```typescript
+public readonly ListAgreements: string;
+```
+
+- *Type:* string
+
+[List] end-user-messaging:ListAgreements.
 
 ---
 
@@ -682,6 +881,18 @@ public readonly UntagResource: string;
 - *Type:* string
 
 [Tagging] end-user-messaging:UntagResource.
+
+---
+
+##### `UpdateAgreementAcceptance`<sup>Required</sup> <a name="UpdateAgreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingActions.property.UpdateAgreementAcceptance"></a>
+
+```typescript
+public readonly UpdateAgreementAcceptance: string;
+```
+
+- *Type:* string
+
+[Write] end-user-messaging:UpdateAgreementAcceptance.
 
 ---
 
@@ -841,6 +1052,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingConditions.property.CreateAgreementAcceptanceConditionKeys">CreateAgreementAcceptanceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgreementAcceptance action. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingConditions.property.CreateBrandProfileConditionKeys">CreateBrandProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateBrandProfile action. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingConditions.property.CreateBrandProfileFromRegistrationConditionKeys">CreateBrandProfileFromRegistrationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateBrandProfileFromRegistration action. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingConditions.property.CreateNotifyCodeConfigurationConditionKeys">CreateNotifyCodeConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateNotifyCodeConfiguration action. |
@@ -882,6 +1094,18 @@ public readonly AWS_TAG_KEYS: string;
 - *Type:* string
 
 Condition key: aws:TagKeys (ArrayOfString).
+
+---
+
+##### `CreateAgreementAcceptanceConditionKeys`<sup>Required</sup> <a name="CreateAgreementAcceptanceConditionKeys" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingConditions.property.CreateAgreementAcceptanceConditionKeys"></a>
+
+```typescript
+public readonly CreateAgreementAcceptanceConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAgreementAcceptance action.
 
 ---
 
@@ -1436,12 +1660,31 @@ new end_user_messaging.EndUserMessagingResources()
 
 | **Name** | **Description** |
 | --- | --- |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.agreementAcceptance">agreementAcceptance</a></code> | Builds an ARN for the agreement-acceptance resource. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.brandProfile">brandProfile</a></code> | Builds an ARN for the brand-profile resource. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.isValidAgreementAcceptanceArn">isValidAgreementAcceptanceArn</a></code> | Validates whether a string is a valid ARN for the agreement-acceptance resource. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.isValidBrandProfileArn">isValidBrandProfileArn</a></code> | Validates whether a string is a valid ARN for the brand-profile resource. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.isValidNotifyCodeConfigurationArn">isValidNotifyCodeConfigurationArn</a></code> | Validates whether a string is a valid ARN for the notify-code-configuration resource. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.notifyCodeConfiguration">notifyCodeConfiguration</a></code> | Builds an ARN for the notify-code-configuration resource. |
+| <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.parseAgreementAcceptanceArn">parseAgreementAcceptanceArn</a></code> | Parses a agreement-acceptance ARN into its components. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.parseBrandProfileArn">parseBrandProfileArn</a></code> | Parses a brand-profile ARN into its components. |
 | <code><a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.parseNotifyCodeConfigurationArn">parseNotifyCodeConfigurationArn</a></code> | Parses a notify-code-configuration ARN into its components. |
+
+---
+
+##### `agreementAcceptance` <a name="agreementAcceptance" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.agreementAcceptance"></a>
+
+```typescript
+import { end_user_messaging } from '@cdk_utils/iam'
+
+end_user_messaging.EndUserMessagingResources.agreementAcceptance(props: EndUserMessagingAgreementAcceptanceArnProps)
+```
+
+Builds an ARN for the agreement-acceptance resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.agreementAcceptance.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingAgreementAcceptanceArnProps">EndUserMessagingAgreementAcceptanceArnProps</a>
 
 ---
 
@@ -1458,6 +1701,22 @@ Builds an ARN for the brand-profile resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.brandProfile.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingBrandProfileArnProps">EndUserMessagingBrandProfileArnProps</a>
+
+---
+
+##### `isValidAgreementAcceptanceArn` <a name="isValidAgreementAcceptanceArn" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.isValidAgreementAcceptanceArn"></a>
+
+```typescript
+import { end_user_messaging } from '@cdk_utils/iam'
+
+end_user_messaging.EndUserMessagingResources.isValidAgreementAcceptanceArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the agreement-acceptance resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.isValidAgreementAcceptanceArn.parameter.arn"></a>
+
+- *Type:* string
 
 ---
 
@@ -1506,6 +1765,22 @@ Builds an ARN for the notify-code-configuration resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.notifyCodeConfiguration.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.end_user_messaging.EndUserMessagingNotifyCodeConfigurationArnProps">EndUserMessagingNotifyCodeConfigurationArnProps</a>
+
+---
+
+##### `parseAgreementAcceptanceArn` <a name="parseAgreementAcceptanceArn" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.parseAgreementAcceptanceArn"></a>
+
+```typescript
+import { end_user_messaging } from '@cdk_utils/iam'
+
+end_user_messaging.EndUserMessagingResources.parseAgreementAcceptanceArn(arn: string)
+```
+
+Parses a agreement-acceptance ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.end_user_messaging.EndUserMessagingResources.parseAgreementAcceptanceArn.parameter.arn"></a>
+
+- *Type:* string
 
 ---
 

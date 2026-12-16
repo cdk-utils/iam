@@ -347,6 +347,7 @@ new social_messaging.SocialMessagingActions()
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.DeleteWhatsAppFlow">DeleteWhatsAppFlow</a></code> | <code>string</code> | [Write] social-messaging:DeleteWhatsAppFlow. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.DeleteWhatsAppMessageMedia">DeleteWhatsAppMessageMedia</a></code> | <code>string</code> | [Write] social-messaging:DeleteWhatsAppMessageMedia. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.DeleteWhatsAppMessageTemplate">DeleteWhatsAppMessageTemplate</a></code> | <code>string</code> | [Write] social-messaging:DeleteWhatsAppMessageTemplate. |
+| <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.DeleteWhatsAppUsername">DeleteWhatsAppUsername</a></code> | <code>string</code> | [Write] social-messaging:DeleteWhatsAppUsername. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.DeprecateWhatsAppFlow">DeprecateWhatsAppFlow</a></code> | <code>string</code> | [Write] social-messaging:DeprecateWhatsAppFlow. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.DisassociateWhatsAppBusinessAccount">DisassociateWhatsAppBusinessAccount</a></code> | <code>string</code> | [Write] social-messaging:DisassociateWhatsAppBusinessAccount. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.ListLinkedWhatsAppBusinessAccounts">ListLinkedWhatsAppBusinessAccounts</a></code> | <code>string</code> | [List] social-messaging:ListLinkedWhatsAppBusinessAccounts. |
@@ -355,6 +356,7 @@ new social_messaging.SocialMessagingActions()
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.ListWhatsAppFlows">ListWhatsAppFlows</a></code> | <code>string</code> | [List] social-messaging:ListWhatsAppFlows. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.ListWhatsAppMessageTemplates">ListWhatsAppMessageTemplates</a></code> | <code>string</code> | [List] social-messaging:ListWhatsAppMessageTemplates. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.ListWhatsAppTemplateLibrary">ListWhatsAppTemplateLibrary</a></code> | <code>string</code> | [List] social-messaging:ListWhatsAppTemplateLibrary. |
+| <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.ListWhatsAppUsernameSuggestions">ListWhatsAppUsernameSuggestions</a></code> | <code>string</code> | [Read] social-messaging:ListWhatsAppUsernameSuggestions. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.PostWhatsAppMessageMedia">PostWhatsAppMessageMedia</a></code> | <code>string</code> | [Write] social-messaging:PostWhatsAppMessageMedia. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.PublishWhatsAppFlow">PublishWhatsAppFlow</a></code> | <code>string</code> | [Write] social-messaging:PublishWhatsAppFlow. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.PutWhatsAppBusinessAccountEventDestinations">PutWhatsAppBusinessAccountEventDestinations</a></code> | <code>string</code> | [Write] social-messaging:PutWhatsAppBusinessAccountEventDestinations. |
@@ -369,6 +371,7 @@ new social_messaging.SocialMessagingActions()
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.UpdateWhatsAppFlow">UpdateWhatsAppFlow</a></code> | <code>string</code> | [Write] social-messaging:UpdateWhatsAppFlow. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.UpdateWhatsAppFlowAssets">UpdateWhatsAppFlowAssets</a></code> | <code>string</code> | [Write] social-messaging:UpdateWhatsAppFlowAssets. |
 | <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.UpdateWhatsAppMessageTemplate">UpdateWhatsAppMessageTemplate</a></code> | <code>string</code> | [Write] social-messaging:UpdateWhatsAppMessageTemplate. |
+| <code><a href="#@cdk_utils/iam.social_messaging.SocialMessagingActions.property.UpdateWhatsAppUsername">UpdateWhatsAppUsername</a></code> | <code>string</code> | [Write] social-messaging:UpdateWhatsAppUsername. |
 
 ---
 
@@ -636,6 +639,18 @@ public readonly DeleteWhatsAppMessageTemplate: string;
 
 ---
 
+##### `DeleteWhatsAppUsername`<sup>Required</sup> <a name="DeleteWhatsAppUsername" id="@cdk_utils/iam.social_messaging.SocialMessagingActions.property.DeleteWhatsAppUsername"></a>
+
+```typescript
+public readonly DeleteWhatsAppUsername: string;
+```
+
+- *Type:* string
+
+[Write] social-messaging:DeleteWhatsAppUsername.
+
+---
+
 ##### `DeprecateWhatsAppFlow`<sup>Required</sup> <a name="DeprecateWhatsAppFlow" id="@cdk_utils/iam.social_messaging.SocialMessagingActions.property.DeprecateWhatsAppFlow"></a>
 
 ```typescript
@@ -729,6 +744,18 @@ public readonly ListWhatsAppTemplateLibrary: string;
 - *Type:* string
 
 [List] social-messaging:ListWhatsAppTemplateLibrary.
+
+---
+
+##### `ListWhatsAppUsernameSuggestions`<sup>Required</sup> <a name="ListWhatsAppUsernameSuggestions" id="@cdk_utils/iam.social_messaging.SocialMessagingActions.property.ListWhatsAppUsernameSuggestions"></a>
+
+```typescript
+public readonly ListWhatsAppUsernameSuggestions: string;
+```
+
+- *Type:* string
+
+[Read] social-messaging:ListWhatsAppUsernameSuggestions.
 
 ---
 
@@ -897,6 +924,18 @@ public readonly UpdateWhatsAppMessageTemplate: string;
 - *Type:* string
 
 [Write] social-messaging:UpdateWhatsAppMessageTemplate.
+
+---
+
+##### `UpdateWhatsAppUsername`<sup>Required</sup> <a name="UpdateWhatsAppUsername" id="@cdk_utils/iam.social_messaging.SocialMessagingActions.property.UpdateWhatsAppUsername"></a>
+
+```typescript
+public readonly UpdateWhatsAppUsername: string;
+```
+
+- *Type:* string
+
+[Write] social-messaging:UpdateWhatsAppUsername.
 
 ---
 

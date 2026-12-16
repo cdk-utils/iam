@@ -967,6 +967,48 @@
       }
     },
     {
+      "Name": "GetPrincipalOffer",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "PrincipalOffer"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetPrincipalOfferTerms",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "PrincipalOffer"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetProduct",
       "Annotations": {
         "Properties": {
@@ -2555,6 +2597,38 @@
       ]
     },
     {
+      "Name": "BatchGetOffer",
+      "AuthorizedActions": [
+        {
+          "Name": "GetOffer",
+          "Service": "aws-marketplace"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "marketplace-discovery",
+          "Method": "batch_get_offer",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchGetProduct",
+      "AuthorizedActions": [
+        {
+          "Name": "GetProduct",
+          "Service": "aws-marketplace"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "marketplace-discovery",
+          "Method": "batch_get_product",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "BatchMeterUsage",
       "AuthorizedActions": [
         {
@@ -3102,6 +3176,38 @@
         {
           "Name": "marketplace-discovery",
           "Method": "get_offer_terms",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetPrincipalOffer",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPrincipalOffer",
+          "Service": "aws-marketplace"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "marketplace-discovery",
+          "Method": "get_principal_offer",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetPrincipalOfferTerms",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPrincipalOfferTerms",
+          "Service": "aws-marketplace"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "marketplace-discovery",
+          "Method": "get_principal_offer_terms",
           "Package": "Boto3"
         }
       ]
@@ -3909,6 +4015,12 @@
       "Name": "OfferSet",
       "ARNFormats": [
         "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/offerSet/${OfferSetId}"
+      ]
+    },
+    {
+      "Name": "PrincipalOffer",
+      "ARNFormats": [
+        "arn:${Partition}:aws-marketplace:::catalog/${CatalogName}/principalOffer/${PrincipalOfferId}"
       ]
     },
     {

@@ -43,6 +43,7 @@ export * as application_transformation from "./services/application-transformati
 export * as applicationinsights from "./services/applicationinsights";
 export * as appmesh from "./services/appmesh";
 export * as appmesh_preview from "./services/appmesh-preview";
+export * as appmonetization from "./services/appmonetization";
 export * as apprunner from "./services/apprunner";
 export * as appstream from "./services/appstream";
 export * as appstudio from "./services/appstudio";

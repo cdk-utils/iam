@@ -1512,6 +1512,514 @@ Condition keys applicable to the UntagResource action.
 
 ---
 
+### CodaOperations <a name="CodaOperations" id="@cdk_utils/iam.coda.CodaOperations"></a>
+
+API operation to required IAM actions mapping for coda.
+
+#### Initializers <a name="Initializers" id="@cdk_utils/iam.coda.CodaOperations.Initializer"></a>
+
+```typescript
+import { coda } from '@cdk_utils/iam'
+
+new coda.CodaOperations()
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+
+---
+
+
+
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.AcceptDelegation">AcceptDelegation</a></code> | <code>string[]</code> | IAM actions required for the AcceptDelegation API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.AcceptDelegationRenewal">AcceptDelegationRenewal</a></code> | <code>string[]</code> | IAM actions required for the AcceptDelegationRenewal API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.AssociateCapabilityGrant">AssociateCapabilityGrant</a></code> | <code>string[]</code> | IAM actions required for the AssociateCapabilityGrant API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.CancelDelegation">CancelDelegation</a></code> | <code>string[]</code> | IAM actions required for the CancelDelegation API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.CreateAccessGroup">CreateAccessGroup</a></code> | <code>string[]</code> | IAM actions required for the CreateAccessGroup API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.CreateCapability">CreateCapability</a></code> | <code>string[]</code> | IAM actions required for the CreateCapability API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.CreateDelegation">CreateDelegation</a></code> | <code>string[]</code> | IAM actions required for the CreateDelegation API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.CreateDelegationRenewal">CreateDelegationRenewal</a></code> | <code>string[]</code> | IAM actions required for the CreateDelegationRenewal API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.CreatePackage">CreatePackage</a></code> | <code>string[]</code> | IAM actions required for the CreatePackage API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.DeleteAccessGroup">DeleteAccessGroup</a></code> | <code>string[]</code> | IAM actions required for the DeleteAccessGroup API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.DeleteCapability">DeleteCapability</a></code> | <code>string[]</code> | IAM actions required for the DeleteCapability API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.DeletePackage">DeletePackage</a></code> | <code>string[]</code> | IAM actions required for the DeletePackage API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.DisassociateCapabilityGrant">DisassociateCapabilityGrant</a></code> | <code>string[]</code> | IAM actions required for the DisassociateCapabilityGrant API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.ListAccessGroups">ListAccessGroups</a></code> | <code>string[]</code> | IAM actions required for the ListAccessGroups API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.ListCapabilities">ListCapabilities</a></code> | <code>string[]</code> | IAM actions required for the ListCapabilities API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.ListCapabilityGrants">ListCapabilityGrants</a></code> | <code>string[]</code> | IAM actions required for the ListCapabilityGrants API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.ListDelegations">ListDelegations</a></code> | <code>string[]</code> | IAM actions required for the ListDelegations API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.ListLinkedAccounts">ListLinkedAccounts</a></code> | <code>string[]</code> | IAM actions required for the ListLinkedAccounts API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.ListPackages">ListPackages</a></code> | <code>string[]</code> | IAM actions required for the ListPackages API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.opGetAccessGroup">opGetAccessGroup</a></code> | <code>string[]</code> | IAM actions required for the GetAccessGroup API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.opGetAccessGroupPolicy">opGetAccessGroupPolicy</a></code> | <code>string[]</code> | IAM actions required for the GetAccessGroupPolicy API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.opGetCapability">opGetCapability</a></code> | <code>string[]</code> | IAM actions required for the GetCapability API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.opGetCapabilityGrant">opGetCapabilityGrant</a></code> | <code>string[]</code> | IAM actions required for the GetCapabilityGrant API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.opGetDelegation">opGetDelegation</a></code> | <code>string[]</code> | IAM actions required for the GetDelegation API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.opGetLinkedAccount">opGetLinkedAccount</a></code> | <code>string[]</code> | IAM actions required for the GetLinkedAccount API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.opGetPackage">opGetPackage</a></code> | <code>string[]</code> | IAM actions required for the GetPackage API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.opGetSettings">opGetSettings</a></code> | <code>string[]</code> | IAM actions required for the GetSettings API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.PutAccessGroupPolicy">PutAccessGroupPolicy</a></code> | <code>string[]</code> | IAM actions required for the PutAccessGroupPolicy API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.RejectDelegation">RejectDelegation</a></code> | <code>string[]</code> | IAM actions required for the RejectDelegation API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.RejectDelegationRenewal">RejectDelegationRenewal</a></code> | <code>string[]</code> | IAM actions required for the RejectDelegationRenewal API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.RevokeDelegation">RevokeDelegation</a></code> | <code>string[]</code> | IAM actions required for the RevokeDelegation API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.UpdateAccessGroup">UpdateAccessGroup</a></code> | <code>string[]</code> | IAM actions required for the UpdateAccessGroup API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.UpdateLinkedAccount">UpdateLinkedAccount</a></code> | <code>string[]</code> | IAM actions required for the UpdateLinkedAccount API call. |
+| <code><a href="#@cdk_utils/iam.coda.CodaOperations.property.UpdateSettings">UpdateSettings</a></code> | <code>string[]</code> | IAM actions required for the UpdateSettings API call. |
+
+---
+
+##### `AcceptDelegation`<sup>Required</sup> <a name="AcceptDelegation" id="@cdk_utils/iam.coda.CodaOperations.property.AcceptDelegation"></a>
+
+```typescript
+public readonly AcceptDelegation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AcceptDelegation API call.
+
+---
+
+##### `AcceptDelegationRenewal`<sup>Required</sup> <a name="AcceptDelegationRenewal" id="@cdk_utils/iam.coda.CodaOperations.property.AcceptDelegationRenewal"></a>
+
+```typescript
+public readonly AcceptDelegationRenewal: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AcceptDelegationRenewal API call.
+
+---
+
+##### `AssociateCapabilityGrant`<sup>Required</sup> <a name="AssociateCapabilityGrant" id="@cdk_utils/iam.coda.CodaOperations.property.AssociateCapabilityGrant"></a>
+
+```typescript
+public readonly AssociateCapabilityGrant: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateCapabilityGrant API call.
+
+---
+
+##### `CancelDelegation`<sup>Required</sup> <a name="CancelDelegation" id="@cdk_utils/iam.coda.CodaOperations.property.CancelDelegation"></a>
+
+```typescript
+public readonly CancelDelegation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CancelDelegation API call.
+
+---
+
+##### `CreateAccessGroup`<sup>Required</sup> <a name="CreateAccessGroup" id="@cdk_utils/iam.coda.CodaOperations.property.CreateAccessGroup"></a>
+
+```typescript
+public readonly CreateAccessGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateAccessGroup API call.
+
+---
+
+##### `CreateCapability`<sup>Required</sup> <a name="CreateCapability" id="@cdk_utils/iam.coda.CodaOperations.property.CreateCapability"></a>
+
+```typescript
+public readonly CreateCapability: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateCapability API call.
+
+---
+
+##### `CreateDelegation`<sup>Required</sup> <a name="CreateDelegation" id="@cdk_utils/iam.coda.CodaOperations.property.CreateDelegation"></a>
+
+```typescript
+public readonly CreateDelegation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDelegation API call.
+
+---
+
+##### `CreateDelegationRenewal`<sup>Required</sup> <a name="CreateDelegationRenewal" id="@cdk_utils/iam.coda.CodaOperations.property.CreateDelegationRenewal"></a>
+
+```typescript
+public readonly CreateDelegationRenewal: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDelegationRenewal API call.
+
+---
+
+##### `CreatePackage`<sup>Required</sup> <a name="CreatePackage" id="@cdk_utils/iam.coda.CodaOperations.property.CreatePackage"></a>
+
+```typescript
+public readonly CreatePackage: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreatePackage API call.
+
+---
+
+##### `DeleteAccessGroup`<sup>Required</sup> <a name="DeleteAccessGroup" id="@cdk_utils/iam.coda.CodaOperations.property.DeleteAccessGroup"></a>
+
+```typescript
+public readonly DeleteAccessGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAccessGroup API call.
+
+---
+
+##### `DeleteCapability`<sup>Required</sup> <a name="DeleteCapability" id="@cdk_utils/iam.coda.CodaOperations.property.DeleteCapability"></a>
+
+```typescript
+public readonly DeleteCapability: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteCapability API call.
+
+---
+
+##### `DeletePackage`<sup>Required</sup> <a name="DeletePackage" id="@cdk_utils/iam.coda.CodaOperations.property.DeletePackage"></a>
+
+```typescript
+public readonly DeletePackage: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeletePackage API call.
+
+---
+
+##### `DisassociateCapabilityGrant`<sup>Required</sup> <a name="DisassociateCapabilityGrant" id="@cdk_utils/iam.coda.CodaOperations.property.DisassociateCapabilityGrant"></a>
+
+```typescript
+public readonly DisassociateCapabilityGrant: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateCapabilityGrant API call.
+
+---
+
+##### `ListAccessGroups`<sup>Required</sup> <a name="ListAccessGroups" id="@cdk_utils/iam.coda.CodaOperations.property.ListAccessGroups"></a>
+
+```typescript
+public readonly ListAccessGroups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAccessGroups API call.
+
+---
+
+##### `ListCapabilities`<sup>Required</sup> <a name="ListCapabilities" id="@cdk_utils/iam.coda.CodaOperations.property.ListCapabilities"></a>
+
+```typescript
+public readonly ListCapabilities: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListCapabilities API call.
+
+---
+
+##### `ListCapabilityGrants`<sup>Required</sup> <a name="ListCapabilityGrants" id="@cdk_utils/iam.coda.CodaOperations.property.ListCapabilityGrants"></a>
+
+```typescript
+public readonly ListCapabilityGrants: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListCapabilityGrants API call.
+
+---
+
+##### `ListDelegations`<sup>Required</sup> <a name="ListDelegations" id="@cdk_utils/iam.coda.CodaOperations.property.ListDelegations"></a>
+
+```typescript
+public readonly ListDelegations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDelegations API call.
+
+---
+
+##### `ListLinkedAccounts`<sup>Required</sup> <a name="ListLinkedAccounts" id="@cdk_utils/iam.coda.CodaOperations.property.ListLinkedAccounts"></a>
+
+```typescript
+public readonly ListLinkedAccounts: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListLinkedAccounts API call.
+
+---
+
+##### `ListPackages`<sup>Required</sup> <a name="ListPackages" id="@cdk_utils/iam.coda.CodaOperations.property.ListPackages"></a>
+
+```typescript
+public readonly ListPackages: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListPackages API call.
+
+---
+
+##### `ListTagsForResource`<sup>Required</sup> <a name="ListTagsForResource" id="@cdk_utils/iam.coda.CodaOperations.property.ListTagsForResource"></a>
+
+```typescript
+public readonly ListTagsForResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTagsForResource API call.
+
+---
+
+##### `opGetAccessGroup`<sup>Required</sup> <a name="opGetAccessGroup" id="@cdk_utils/iam.coda.CodaOperations.property.opGetAccessGroup"></a>
+
+```typescript
+public readonly opGetAccessGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAccessGroup API call.
+
+---
+
+##### `opGetAccessGroupPolicy`<sup>Required</sup> <a name="opGetAccessGroupPolicy" id="@cdk_utils/iam.coda.CodaOperations.property.opGetAccessGroupPolicy"></a>
+
+```typescript
+public readonly opGetAccessGroupPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetAccessGroupPolicy API call.
+
+---
+
+##### `opGetCapability`<sup>Required</sup> <a name="opGetCapability" id="@cdk_utils/iam.coda.CodaOperations.property.opGetCapability"></a>
+
+```typescript
+public readonly opGetCapability: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetCapability API call.
+
+---
+
+##### `opGetCapabilityGrant`<sup>Required</sup> <a name="opGetCapabilityGrant" id="@cdk_utils/iam.coda.CodaOperations.property.opGetCapabilityGrant"></a>
+
+```typescript
+public readonly opGetCapabilityGrant: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetCapabilityGrant API call.
+
+---
+
+##### `opGetDelegation`<sup>Required</sup> <a name="opGetDelegation" id="@cdk_utils/iam.coda.CodaOperations.property.opGetDelegation"></a>
+
+```typescript
+public readonly opGetDelegation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetDelegation API call.
+
+---
+
+##### `opGetLinkedAccount`<sup>Required</sup> <a name="opGetLinkedAccount" id="@cdk_utils/iam.coda.CodaOperations.property.opGetLinkedAccount"></a>
+
+```typescript
+public readonly opGetLinkedAccount: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetLinkedAccount API call.
+
+---
+
+##### `opGetPackage`<sup>Required</sup> <a name="opGetPackage" id="@cdk_utils/iam.coda.CodaOperations.property.opGetPackage"></a>
+
+```typescript
+public readonly opGetPackage: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetPackage API call.
+
+---
+
+##### `opGetSettings`<sup>Required</sup> <a name="opGetSettings" id="@cdk_utils/iam.coda.CodaOperations.property.opGetSettings"></a>
+
+```typescript
+public readonly opGetSettings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetSettings API call.
+
+---
+
+##### `PutAccessGroupPolicy`<sup>Required</sup> <a name="PutAccessGroupPolicy" id="@cdk_utils/iam.coda.CodaOperations.property.PutAccessGroupPolicy"></a>
+
+```typescript
+public readonly PutAccessGroupPolicy: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutAccessGroupPolicy API call.
+
+---
+
+##### `RejectDelegation`<sup>Required</sup> <a name="RejectDelegation" id="@cdk_utils/iam.coda.CodaOperations.property.RejectDelegation"></a>
+
+```typescript
+public readonly RejectDelegation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RejectDelegation API call.
+
+---
+
+##### `RejectDelegationRenewal`<sup>Required</sup> <a name="RejectDelegationRenewal" id="@cdk_utils/iam.coda.CodaOperations.property.RejectDelegationRenewal"></a>
+
+```typescript
+public readonly RejectDelegationRenewal: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RejectDelegationRenewal API call.
+
+---
+
+##### `RevokeDelegation`<sup>Required</sup> <a name="RevokeDelegation" id="@cdk_utils/iam.coda.CodaOperations.property.RevokeDelegation"></a>
+
+```typescript
+public readonly RevokeDelegation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the RevokeDelegation API call.
+
+---
+
+##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.coda.CodaOperations.property.TagResource"></a>
+
+```typescript
+public readonly TagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the TagResource API call.
+
+---
+
+##### `UntagResource`<sup>Required</sup> <a name="UntagResource" id="@cdk_utils/iam.coda.CodaOperations.property.UntagResource"></a>
+
+```typescript
+public readonly UntagResource: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UntagResource API call.
+
+---
+
+##### `UpdateAccessGroup`<sup>Required</sup> <a name="UpdateAccessGroup" id="@cdk_utils/iam.coda.CodaOperations.property.UpdateAccessGroup"></a>
+
+```typescript
+public readonly UpdateAccessGroup: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAccessGroup API call.
+
+---
+
+##### `UpdateLinkedAccount`<sup>Required</sup> <a name="UpdateLinkedAccount" id="@cdk_utils/iam.coda.CodaOperations.property.UpdateLinkedAccount"></a>
+
+```typescript
+public readonly UpdateLinkedAccount: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateLinkedAccount API call.
+
+---
+
+##### `UpdateSettings`<sup>Required</sup> <a name="UpdateSettings" id="@cdk_utils/iam.coda.CodaOperations.property.UpdateSettings"></a>
+
+```typescript
+public readonly UpdateSettings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateSettings API call.
+
+---
+
 ### CodaResources <a name="CodaResources" id="@cdk_utils/iam.coda.CodaResources"></a>
 
 ARN builders, validators, and parsers for coda resources.

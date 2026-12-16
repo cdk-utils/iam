@@ -1251,7 +1251,9 @@ export class OdbOperations {
 		"odb:StartAutonomousDatabase",
 	];
 	/** IAM actions required for the StartAutonomousDatabaseRefresh API call. */
-	static readonly StartAutonomousDatabaseRefresh: string[] = [];
+	static readonly StartAutonomousDatabaseRefresh: string[] = [
+		"odb:StartAutonomousDatabaseRefresh",
+	];
 	/** IAM actions required for the StartDbNode API call. */
 	static readonly StartDbNode: string[] = ["odb:StartDbNode"];
 	/** IAM actions required for the StopAutonomousDatabase API call. */

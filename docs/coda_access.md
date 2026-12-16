@@ -358,6 +358,46 @@ Condition key: coda:LinkedAccountId (String).
 
 ---
 
+### CodaAccessOperations <a name="CodaAccessOperations" id="@cdk_utils/iam.coda_access.CodaAccessOperations"></a>
+
+API operation to required IAM actions mapping for coda-access.
+
+#### Initializers <a name="Initializers" id="@cdk_utils/iam.coda_access.CodaAccessOperations.Initializer"></a>
+
+```typescript
+import { coda_access } from '@cdk_utils/iam'
+
+new coda_access.CodaAccessOperations()
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+
+---
+
+
+
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.coda_access.CodaAccessOperations.property.IssueGrantContext">IssueGrantContext</a></code> | <code>string[]</code> | IAM actions required for the IssueGrantContext API call. |
+
+---
+
+##### `IssueGrantContext`<sup>Required</sup> <a name="IssueGrantContext" id="@cdk_utils/iam.coda_access.CodaAccessOperations.property.IssueGrantContext"></a>
+
+```typescript
+public readonly IssueGrantContext: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the IssueGrantContext API call.
+
+---
+
 ### CodaAccessResources <a name="CodaAccessResources" id="@cdk_utils/iam.coda_access.CodaAccessResources"></a>
 
 ARN builders, validators, and parsers for coda-access resources.

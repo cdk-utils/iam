@@ -487,6 +487,114 @@ export class CodaResources {
 }
 
 /**
+ * API operation to required IAM actions mapping for coda.
+ */
+export class CodaOperations {
+	/** IAM actions required for the AcceptDelegation API call. */
+	static readonly AcceptDelegation: string[] = ["coda:AcceptDelegation"];
+	/** IAM actions required for the AcceptDelegationRenewal API call. */
+	static readonly AcceptDelegationRenewal: string[] = [
+		"coda:AcceptDelegationRenewal",
+	];
+	/** IAM actions required for the AssociateCapabilityGrant API call. */
+	static readonly AssociateCapabilityGrant: string[] = [
+		"coda:AssociateCapabilityGrant",
+	];
+	/** IAM actions required for the CancelDelegation API call. */
+	static readonly CancelDelegation: string[] = ["coda:CancelDelegation"];
+	/** IAM actions required for the CreateAccessGroup API call. */
+	static readonly CreateAccessGroup: string[] = [
+		"coda:CreateAccessGroup",
+		"coda:TagResource",
+	];
+	/** IAM actions required for the CreateCapability API call. */
+	static readonly CreateCapability: string[] = [
+		"coda:CreateCapability",
+		"coda:TagResource",
+	];
+	/** IAM actions required for the CreateDelegation API call. */
+	static readonly CreateDelegation: string[] = [
+		"coda:CreateDelegation",
+		"coda:TagResource",
+	];
+	/** IAM actions required for the CreateDelegationRenewal API call. */
+	static readonly CreateDelegationRenewal: string[] = [
+		"coda:CreateDelegationRenewal",
+	];
+	/** IAM actions required for the CreatePackage API call. */
+	static readonly CreatePackage: string[] = [
+		"coda:CreatePackage",
+		"coda:TagResource",
+	];
+	/** IAM actions required for the DeleteAccessGroup API call. */
+	static readonly DeleteAccessGroup: string[] = ["coda:DeleteAccessGroup"];
+	/** IAM actions required for the DeleteCapability API call. */
+	static readonly DeleteCapability: string[] = ["coda:DeleteCapability"];
+	/** IAM actions required for the DeletePackage API call. */
+	static readonly DeletePackage: string[] = ["coda:DeletePackage"];
+	/** IAM actions required for the DisassociateCapabilityGrant API call. */
+	static readonly DisassociateCapabilityGrant: string[] = [
+		"coda:DisassociateCapabilityGrant",
+	];
+	/** IAM actions required for the GetAccessGroup API call. */
+	static readonly opGetAccessGroup: string[] = ["coda:GetAccessGroup"];
+	/** IAM actions required for the GetAccessGroupPolicy API call. */
+	static readonly opGetAccessGroupPolicy: string[] = [
+		"coda:GetAccessGroupPolicy",
+	];
+	/** IAM actions required for the GetCapability API call. */
+	static readonly opGetCapability: string[] = ["coda:GetCapability"];
+	/** IAM actions required for the GetCapabilityGrant API call. */
+	static readonly opGetCapabilityGrant: string[] = ["coda:GetCapabilityGrant"];
+	/** IAM actions required for the GetDelegation API call. */
+	static readonly opGetDelegation: string[] = ["coda:GetDelegation"];
+	/** IAM actions required for the GetLinkedAccount API call. */
+	static readonly opGetLinkedAccount: string[] = ["coda:GetLinkedAccount"];
+	/** IAM actions required for the GetPackage API call. */
+	static readonly opGetPackage: string[] = ["coda:GetPackage"];
+	/** IAM actions required for the GetSettings API call. */
+	static readonly opGetSettings: string[] = ["coda:GetSettings"];
+	/** IAM actions required for the ListAccessGroups API call. */
+	static readonly ListAccessGroups: string[] = ["coda:ListAccessGroups"];
+	/** IAM actions required for the ListCapabilities API call. */
+	static readonly ListCapabilities: string[] = ["coda:ListCapabilities"];
+	/** IAM actions required for the ListCapabilityGrants API call. */
+	static readonly ListCapabilityGrants: string[] = [
+		"coda:ListCapabilityGrants",
+	];
+	/** IAM actions required for the ListDelegations API call. */
+	static readonly ListDelegations: string[] = ["coda:ListDelegations"];
+	/** IAM actions required for the ListLinkedAccounts API call. */
+	static readonly ListLinkedAccounts: string[] = ["coda:ListLinkedAccounts"];
+	/** IAM actions required for the ListPackages API call. */
+	static readonly ListPackages: string[] = ["coda:ListPackages"];
+	/** IAM actions required for the ListTagsForResource API call. */
+	static readonly ListTagsForResource: string[] = ["coda:ListTagsForResource"];
+	/** IAM actions required for the PutAccessGroupPolicy API call. */
+	static readonly PutAccessGroupPolicy: string[] = [
+		"coda:PutAccessGroupPolicy",
+	];
+	/** IAM actions required for the RejectDelegation API call. */
+	static readonly RejectDelegation: string[] = ["coda:RejectDelegation"];
+	/** IAM actions required for the RejectDelegationRenewal API call. */
+	static readonly RejectDelegationRenewal: string[] = [
+		"coda:RejectDelegationRenewal",
+	];
+	/** IAM actions required for the RevokeDelegation API call. */
+	static readonly RevokeDelegation: string[] = ["coda:RevokeDelegation"];
+	/** IAM actions required for the TagResource API call. */
+	static readonly TagResource: string[] = ["coda:TagResource"];
+	/** IAM actions required for the UntagResource API call. */
+	static readonly UntagResource: string[] = ["coda:UntagResource"];
+	/** IAM actions required for the UpdateAccessGroup API call. */
+	static readonly UpdateAccessGroup: string[] = ["coda:UpdateAccessGroup"];
+	/** IAM actions required for the UpdateLinkedAccount API call. */
+	static readonly UpdateLinkedAccount: string[] = ["coda:UpdateLinkedAccount"];
+	/** IAM actions required for the UpdateSettings API call. */
+	static readonly UpdateSettings: string[] = ["coda:UpdateSettings"];
+}
+
+/**
  * Condition key constants and builders for coda.
  */
 export class CodaConditions {

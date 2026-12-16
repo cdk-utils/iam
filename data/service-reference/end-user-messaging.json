@@ -3,6 +3,25 @@
   "ServiceName": "End User Messaging",
   "Actions": [
     {
+      "Name": "CreateAgreementAcceptance",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateBrandProfile",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -100,6 +119,26 @@
       }
     },
     {
+      "Name": "DeleteAgreementAcceptance",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agreement-acceptance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteBrandProfile",
       "Annotations": {
         "Properties": {
@@ -152,6 +191,41 @@
       "Resources": [
         {
           "Name": "notify-code-configuration"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgreement",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAgreementAcceptance",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agreement-acceptance"
         }
       ],
       "SupportedBy": {
@@ -229,6 +303,36 @@
           "Name": "notify-code-configuration"
         }
       ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListAgreementAcceptances",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListAgreements",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -331,6 +435,9 @@
       },
       "Resources": [
         {
+          "Name": "agreement-acceptance"
+        },
+        {
           "Name": "brand-profile"
         },
         {
@@ -379,6 +486,9 @@
       },
       "Resources": [
         {
+          "Name": "agreement-acceptance"
+        },
+        {
           "Name": "brand-profile"
         },
         {
@@ -406,10 +516,33 @@
       },
       "Resources": [
         {
+          "Name": "agreement-acceptance"
+        },
+        {
           "Name": "brand-profile"
         },
         {
           "Name": "notify-code-configuration"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateAgreementAcceptance",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "agreement-acceptance"
         }
       ],
       "SupportedBy": {
@@ -896,6 +1029,15 @@
     }
   ],
   "Resources": [
+    {
+      "Name": "agreement-acceptance",
+      "ARNFormats": [
+        "arn:${Partition}:end-user-messaging::${Account}:agreement-acceptance/${ResourceId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
     {
       "Name": "brand-profile",
       "ARNFormats": [

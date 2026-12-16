@@ -54,6 +54,11 @@ export class ResiliencehubActions {
 	static readonly CreateSystem = "resiliencehub:CreateSystem";
 	/** [Write] resiliencehub:CreateTest */
 	static readonly CreateTest = "resiliencehub:CreateTest";
+	/** [Write] resiliencehub:CreateTestTemplate */
+	static readonly CreateTestTemplate = "resiliencehub:CreateTestTemplate";
+	/** [Write] resiliencehub:CreateTestTemplateVersion */
+	static readonly CreateTestTemplateVersion =
+		"resiliencehub:CreateTestTemplateVersion";
 	/** [Write] resiliencehub:CreateUserJourney */
 	static readonly CreateUserJourney = "resiliencehub:CreateUserJourney";
 	/** [Write] resiliencehub:DeleteApp */
@@ -93,6 +98,8 @@ export class ResiliencehubActions {
 	static readonly DeleteTest = "resiliencehub:DeleteTest";
 	/** [Write] resiliencehub:DeleteTestSources */
 	static readonly DeleteTestSources = "resiliencehub:DeleteTestSources";
+	/** [Write] resiliencehub:DeleteTestTemplate */
+	static readonly DeleteTestTemplate = "resiliencehub:DeleteTestTemplate";
 	/** [Write] resiliencehub:DeleteUserJourney */
 	static readonly DeleteUserJourney = "resiliencehub:DeleteUserJourney";
 	/** [Read] resiliencehub:DescribeApp */
@@ -263,6 +270,9 @@ export class ResiliencehubActions {
 	static readonly ListTestRuns = "resiliencehub:ListTestRuns";
 	/** [Read] resiliencehub:ListTestSources */
 	static readonly ListTestSources = "resiliencehub:ListTestSources";
+	/** [Read] resiliencehub:ListTestTemplateVersions */
+	static readonly ListTestTemplateVersions =
+		"resiliencehub:ListTestTemplateVersions";
 	/** [Read] resiliencehub:ListTestTemplates */
 	static readonly ListTestTemplates = "resiliencehub:ListTestTemplates";
 	/** [Read] resiliencehub:ListTests */
@@ -342,6 +352,8 @@ export class ResiliencehubActions {
 	static readonly UpdateSystem = "resiliencehub:UpdateSystem";
 	/** [Write] resiliencehub:UpdateTest */
 	static readonly UpdateTest = "resiliencehub:UpdateTest";
+	/** [Write] resiliencehub:UpdateTestTemplate */
+	static readonly UpdateTestTemplate = "resiliencehub:UpdateTestTemplate";
 	/** [Write] resiliencehub:UpdateUserJourney */
 	static readonly UpdateUserJourney = "resiliencehub:UpdateUserJourney";
 
@@ -393,6 +405,7 @@ export class ResiliencehubActions {
 		ResiliencehubActions.ListTestRunSources,
 		ResiliencehubActions.ListTestRuns,
 		ResiliencehubActions.ListTestSources,
+		ResiliencehubActions.ListTestTemplateVersions,
 		ResiliencehubActions.ListTestTemplates,
 		ResiliencehubActions.ListTests,
 		ResiliencehubActions.ListUserJourneys,
@@ -416,6 +429,8 @@ export class ResiliencehubActions {
 		ResiliencehubActions.CreateServiceFunctionResources,
 		ResiliencehubActions.CreateSystem,
 		ResiliencehubActions.CreateTest,
+		ResiliencehubActions.CreateTestTemplate,
+		ResiliencehubActions.CreateTestTemplateVersion,
 		ResiliencehubActions.CreateUserJourney,
 		ResiliencehubActions.DeleteApp,
 		ResiliencehubActions.DeleteAppAssessment,
@@ -433,6 +448,7 @@ export class ResiliencehubActions {
 		ResiliencehubActions.DeleteSystem,
 		ResiliencehubActions.DeleteTest,
 		ResiliencehubActions.DeleteTestSources,
+		ResiliencehubActions.DeleteTestTemplate,
 		ResiliencehubActions.DeleteUserJourney,
 		ResiliencehubActions.ImportApp,
 		ResiliencehubActions.ImportPolicy,
@@ -464,6 +480,7 @@ export class ResiliencehubActions {
 		ResiliencehubActions.UpdateServiceFunction,
 		ResiliencehubActions.UpdateSystem,
 		ResiliencehubActions.UpdateTest,
+		ResiliencehubActions.UpdateTestTemplate,
 		ResiliencehubActions.UpdateUserJourney,
 	];
 	/** All list-level actions. */
@@ -1084,9 +1101,14 @@ export class ResiliencehubOperations {
 		"iam:PassRole",
 	];
 	/** IAM actions required for the CreateTestTemplate API call. */
-	static readonly CreateTestTemplate: string[] = ["resiliencehub:TagResource"];
+	static readonly CreateTestTemplate: string[] = [
+		"resiliencehub:CreateTestTemplate",
+		"resiliencehub:TagResource",
+	];
 	/** IAM actions required for the CreateTestTemplateVersion API call. */
-	static readonly CreateTestTemplateVersion: string[] = [];
+	static readonly CreateTestTemplateVersion: string[] = [
+		"resiliencehub:CreateTestTemplateVersion",
+	];
 	/** IAM actions required for the CreateUserJourney API call. */
 	static readonly CreateUserJourney: string[] = [
 		"resiliencehub:CreateUserJourney",
@@ -1144,7 +1166,9 @@ export class ResiliencehubOperations {
 		"resiliencehub:DeleteTestSources",
 	];
 	/** IAM actions required for the DeleteTestTemplate API call. */
-	static readonly DeleteTestTemplate: string[] = [];
+	static readonly DeleteTestTemplate: string[] = [
+		"resiliencehub:DeleteTestTemplate",
+	];
 	/** IAM actions required for the DeleteUserJourney API call. */
 	static readonly DeleteUserJourney: string[] = [
 		"resiliencehub:DeleteUserJourney",
@@ -1388,7 +1412,9 @@ export class ResiliencehubOperations {
 	/** IAM actions required for the ListTestSources API call. */
 	static readonly ListTestSources: string[] = ["resiliencehub:ListTestSources"];
 	/** IAM actions required for the ListTestTemplateVersions API call. */
-	static readonly ListTestTemplateVersions: string[] = [];
+	static readonly ListTestTemplateVersions: string[] = [
+		"resiliencehub:ListTestTemplateVersions",
+	];
 	/** IAM actions required for the ListTestTemplates API call. */
 	static readonly ListTestTemplates: string[] = [
 		"resiliencehub:ListTestTemplates",
@@ -1508,7 +1534,9 @@ export class ResiliencehubOperations {
 		"resiliencehub:UpdateTest",
 	];
 	/** IAM actions required for the UpdateTestTemplate API call. */
-	static readonly UpdateTestTemplate: string[] = [];
+	static readonly UpdateTestTemplate: string[] = [
+		"resiliencehub:UpdateTestTemplate",
+	];
 	/** IAM actions required for the UpdateUserJourney API call. */
 	static readonly UpdateUserJourney: string[] = [
 		"resiliencehub:UpdateUserJourney",

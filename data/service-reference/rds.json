@@ -5784,6 +5784,10 @@
           "Service": "rds"
         },
         {
+          "Name": "EnableVpcNetworking",
+          "Service": "rds"
+        },
+        {
           "Name": "PassRole",
           "Context": {
             "iam:PassedToService": [

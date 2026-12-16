@@ -120,6 +120,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -136,6 +141,14 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "api"
+        },
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -178,6 +191,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "datasource"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -220,6 +238,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "function"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -257,6 +280,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -273,6 +301,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -313,6 +346,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -329,6 +367,14 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "api"
+        },
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -369,6 +415,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "datasource"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -409,6 +460,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "function"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -449,6 +505,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -480,6 +541,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -674,6 +740,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -735,6 +806,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -775,6 +851,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "datasource"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -831,6 +912,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "function"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -871,6 +957,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -887,6 +978,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -903,6 +999,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -934,6 +1035,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -971,6 +1077,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1033,6 +1144,14 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "api"
+        },
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1092,6 +1211,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1127,6 +1251,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1159,6 +1288,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1175,6 +1309,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1255,6 +1394,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1287,6 +1431,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1372,6 +1521,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1502,6 +1656,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1518,6 +1677,14 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "api"
+        },
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1558,6 +1725,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "datasource"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1598,6 +1770,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "function"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1638,6 +1815,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1675,6 +1857,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "graphqlapi"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true

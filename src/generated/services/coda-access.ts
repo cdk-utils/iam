@@ -94,6 +94,16 @@ export class CodaAccessResources {
 }
 
 /**
+ * API operation to required IAM actions mapping for coda-access.
+ */
+export class CodaAccessOperations {
+	/** IAM actions required for the IssueGrantContext API call. */
+	static readonly IssueGrantContext: string[] = [
+		"coda-access:IssueGrantContext",
+	];
+}
+
+/**
  * Condition key constants and builders for coda-access.
  */
 export class CodaAccessConditions {
