@@ -329,15 +329,27 @@ new q.QActions()
 | <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetArtifactActionResult">actionGetArtifactActionResult</a></code> | <code>string</code> | [Read] q:GetArtifactActionResult. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetConnector">actionGetConnector</a></code> | <code>string</code> | [Read] q:GetConnector. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetConversation">actionGetConversation</a></code> | <code>string</code> | [Read] q:GetConversation. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetCrewIdentity">actionGetCrewIdentity</a></code> | <code>string</code> | [Read] q:GetCrewIdentity. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetEffectiveEnterpriseManagementResource">actionGetEffectiveEnterpriseManagementResource</a></code> | <code>string</code> | [Read] q:GetEffectiveEnterpriseManagementResource. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetEnterpriseManagementResource">actionGetEnterpriseManagementResource</a></code> | <code>string</code> | [Read] q:GetEnterpriseManagementResource. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetEnterpriseManagementResourceFile">actionGetEnterpriseManagementResourceFile</a></code> | <code>string</code> | [Read] q:GetEnterpriseManagementResourceFile. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetIdentityMetadata">actionGetIdentityMetadata</a></code> | <code>string</code> | [Read] q:GetIdentityMetadata. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetPaymentModelEligibility">actionGetPaymentModelEligibility</a></code> | <code>string</code> | [Read] q:GetPaymentModelEligibility. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetPlugin">actionGetPlugin</a></code> | <code>string</code> | [Read] q:GetPlugin. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetPrivateConnection">actionGetPrivateConnection</a></code> | <code>string</code> | [Read] q:GetPrivateConnection. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetPrivateConnectionOptions">actionGetPrivateConnectionOptions</a></code> | <code>string</code> | [Read] q:GetPrivateConnectionOptions. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetTroubleshootingResults">actionGetTroubleshootingResults</a></code> | <code>string</code> | [Read] q:GetTroubleshootingResults. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionGetVpcConnection">actionGetVpcConnection</a></code> | <code>string</code> | [Read] q:GetVpcConnection. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.actionSetUsageLimit">actionSetUsageLimit</a></code> | <code>string</code> | [Write] q:SetUsageLimit. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.AllPermissionManagementActions">AllPermissionManagementActions</a></code> | <code>string[]</code> | All permission-management-level actions. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.AllReadActions">AllReadActions</a></code> | <code>string[]</code> | All read-level actions. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.AllTaggingActions">AllTaggingActions</a></code> | <code>string[]</code> | All tagging-level actions. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.AssignSeats">AssignSeats</a></code> | <code>string</code> | [Write] q:AssignSeats. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.AssociateConnectorResource">AssociateConnectorResource</a></code> | <code>string</code> | [Write] q:AssociateConnectorResource. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.AssociateCrewAccess">AssociateCrewAccess</a></code> | <code>string</code> | [Write] q:AssociateCrewAccess. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.AssociateEnterpriseManagementResource">AssociateEnterpriseManagementResource</a></code> | <code>string</code> | [Write] q:AssociateEnterpriseManagementResource. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.AssociateLoginDomain">AssociateLoginDomain</a></code> | <code>string</code> | [Write] q:AssociateLoginDomain. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.BatchDescribeGroups">BatchDescribeGroups</a></code> | <code>string</code> | [Read] q:BatchDescribeGroups. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.BatchDescribeUsers">BatchDescribeUsers</a></code> | <code>string</code> | [Read] q:BatchDescribeUsers. |
@@ -346,29 +358,61 @@ new q.QActions()
 | <code><a href="#@cdk_utils/iam.q.QActions.property.CreateArtifact">CreateArtifact</a></code> | <code>string</code> | [Write] q:CreateArtifact. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.CreateAssignment">CreateAssignment</a></code> | <code>string</code> | [Write] q:CreateAssignment. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.CreateAuthGrant">CreateAuthGrant</a></code> | <code>string</code> | [Write] q:CreateAuthGrant. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.CreateCrewApiKey">CreateCrewApiKey</a></code> | <code>string</code> | [Write] q:CreateCrewApiKey. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.CreateCrewIdentity">CreateCrewIdentity</a></code> | <code>string</code> | [Write] q:CreateCrewIdentity. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.CreateEnterpriseManagementResource">CreateEnterpriseManagementResource</a></code> | <code>string</code> | [Write] q:CreateEnterpriseManagementResource. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.CreateOAuthAppConnection">CreateOAuthAppConnection</a></code> | <code>string</code> | [Write] q:CreateOAuthAppConnection. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.CreatePlugin">CreatePlugin</a></code> | <code>string</code> | [Write] q:CreatePlugin. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.CreatePrivateConnection">CreatePrivateConnection</a></code> | <code>string</code> | [Write] q:CreatePrivateConnection. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.CreateScimAccessToken">CreateScimAccessToken</a></code> | <code>string</code> | [Write] q:CreateScimAccessToken. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.CreateVpcConnection">CreateVpcConnection</a></code> | <code>string</code> | [Write] q:CreateVpcConnection. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteAssignment">DeleteAssignment</a></code> | <code>string</code> | [Write] q:DeleteAssignment. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteConversation">DeleteConversation</a></code> | <code>string</code> | [Write] q:DeleteConversation. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteCrewApiKey">DeleteCrewApiKey</a></code> | <code>string</code> | [Write] q:DeleteCrewApiKey. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteCrewIdentity">DeleteCrewIdentity</a></code> | <code>string</code> | [Write] q:DeleteCrewIdentity. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteEnterpriseManagementResource">DeleteEnterpriseManagementResource</a></code> | <code>string</code> | [Write] q:DeleteEnterpriseManagementResource. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteEnterpriseManagementResourceDraft">DeleteEnterpriseManagementResourceDraft</a></code> | <code>string</code> | [Write] q:DeleteEnterpriseManagementResourceDraft. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteEnterpriseManagementResourceFile">DeleteEnterpriseManagementResourceFile</a></code> | <code>string</code> | [Write] q:DeleteEnterpriseManagementResourceFile. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteOAuthAppConnection">DeleteOAuthAppConnection</a></code> | <code>string</code> | [Write] q:DeleteOAuthAppConnection. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.DeletePlugin">DeletePlugin</a></code> | <code>string</code> | [Write] q:DeletePlugin. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DeletePrivateConnection">DeletePrivateConnection</a></code> | <code>string</code> | [Write] q:DeletePrivateConnection. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteScimAccessToken">DeleteScimAccessToken</a></code> | <code>string</code> | [Write] q:DeleteScimAccessToken. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteSeats">DeleteSeats</a></code> | <code>string</code> | [Write] q:DeleteSeats. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DeleteVpcConnection">DeleteVpcConnection</a></code> | <code>string</code> | [Write] q:DeleteVpcConnection. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DisassociateCrewAccess">DisassociateCrewAccess</a></code> | <code>string</code> | [Write] q:DisassociateCrewAccess. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DisassociateEnterpriseManagementResource">DisassociateEnterpriseManagementResource</a></code> | <code>string</code> | [Write] q:DisassociateEnterpriseManagementResource. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.DisassociateLoginDomain">DisassociateLoginDomain</a></code> | <code>string</code> | [Write] q:DisassociateLoginDomain. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.DiscoverVpc">DiscoverVpc</a></code> | <code>string</code> | [Write] q:DiscoverVpc. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.GenerateCodeFromCommands">GenerateCodeFromCommands</a></code> | <code>string</code> | [Read] q:GenerateCodeFromCommands. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.GenerateCodeRecommendations">GenerateCodeRecommendations</a></code> | <code>string</code> | [Read] q:GenerateCodeRecommendations. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListAssignments">ListAssignments</a></code> | <code>string</code> | [List] q:ListAssignments. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListConversations">ListConversations</a></code> | <code>string</code> | [Read] q:ListConversations. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListCreditPurchases">ListCreditPurchases</a></code> | <code>string</code> | [List] q:ListCreditPurchases. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListCrewAccess">ListCrewAccess</a></code> | <code>string</code> | [List] q:ListCrewAccess. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListCrewApiKeys">ListCrewApiKeys</a></code> | <code>string</code> | [List] q:ListCrewApiKeys. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListCrewIdentities">ListCrewIdentities</a></code> | <code>string</code> | [List] q:ListCrewIdentities. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListDashboardMetrics">ListDashboardMetrics</a></code> | <code>string</code> | [List] q:ListDashboardMetrics. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListEnterpriseManagementResourceFiles">ListEnterpriseManagementResourceFiles</a></code> | <code>string</code> | [List] q:ListEnterpriseManagementResourceFiles. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListEnterpriseManagementResourceRevisions">ListEnterpriseManagementResourceRevisions</a></code> | <code>string</code> | [List] q:ListEnterpriseManagementResourceRevisions. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListEnterpriseManagementResources">ListEnterpriseManagementResources</a></code> | <code>string</code> | [List] q:ListEnterpriseManagementResources. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListGroups">ListGroups</a></code> | <code>string</code> | [List] q:ListGroups. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListLoginDomains">ListLoginDomains</a></code> | <code>string</code> | [List] q:ListLoginDomains. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListPluginProviders">ListPluginProviders</a></code> | <code>string</code> | [List] q:ListPluginProviders. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListPlugins">ListPlugins</a></code> | <code>string</code> | [List] q:ListPlugins. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListPrivateConnections">ListPrivateConnections</a></code> | <code>string</code> | [List] q:ListPrivateConnections. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListScimAccessTokens">ListScimAccessTokens</a></code> | <code>string</code> | [List] q:ListScimAccessTokens. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [List] q:ListTagsForResource. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListUsageLimits">ListUsageLimits</a></code> | <code>string</code> | [List] q:ListUsageLimits. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.ListUsers">ListUsers</a></code> | <code>string</code> | [List] q:ListUsers. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ListVpcConnections">ListVpcConnections</a></code> | <code>string</code> | [List] q:ListVpcConnections. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.PassRequest">PassRequest</a></code> | <code>string</code> | [Write] q:PassRequest. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.PerformArtifactAction">PerformArtifactAction</a></code> | <code>string</code> | [Write] q:PerformArtifactAction. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.PublishEnterpriseManagementResource">PublishEnterpriseManagementResource</a></code> | <code>string</code> | [Write] q:PublishEnterpriseManagementResource. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.PurchaseCredits">PurchaseCredits</a></code> | <code>string</code> | [Write] q:PurchaseCredits. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.PutEnterpriseManagementResourceFiles">PutEnterpriseManagementResourceFiles</a></code> | <code>string</code> | [Write] q:PutEnterpriseManagementResourceFiles. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.RejectConnector">RejectConnector</a></code> | <code>string</code> | [Write] q:RejectConnector. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.RestoreEnterpriseManagementResource">RestoreEnterpriseManagementResource</a></code> | <code>string</code> | [Write] q:RestoreEnterpriseManagementResource. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.RotateCrewApiKey">RotateCrewApiKey</a></code> | <code>string</code> | [Write] q:RotateCrewApiKey. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.SendEvent">SendEvent</a></code> | <code>string</code> | [Write] q:SendEvent. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.SendMessage">SendMessage</a></code> | <code>string</code> | [Write] q:SendMessage. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
@@ -380,10 +424,15 @@ new q.QActions()
 | <code><a href="#@cdk_utils/iam.q.QActions.property.UpdateAssignment">UpdateAssignment</a></code> | <code>string</code> | [Write] q:UpdateAssignment. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.UpdateAuthGrant">UpdateAuthGrant</a></code> | <code>string</code> | [Write] q:UpdateAuthGrant. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.UpdateConversation">UpdateConversation</a></code> | <code>string</code> | [Write] q:UpdateConversation. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.UpdateCrewIdentity">UpdateCrewIdentity</a></code> | <code>string</code> | [Write] q:UpdateCrewIdentity. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.UpdateCrewWorkloadIdentity">UpdateCrewWorkloadIdentity</a></code> | <code>string</code> | [Write] q:UpdateCrewWorkloadIdentity. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.UpdateEnterpriseManagementResource">UpdateEnterpriseManagementResource</a></code> | <code>string</code> | [Write] q:UpdateEnterpriseManagementResource. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.UpdateOAuthAppConnection">UpdateOAuthAppConnection</a></code> | <code>string</code> | [Write] q:UpdateOAuthAppConnection. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.UpdatePlugin">UpdatePlugin</a></code> | <code>string</code> | [Write] q:UpdatePlugin. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.UpdatePrivateConnectionCertificate">UpdatePrivateConnectionCertificate</a></code> | <code>string</code> | [Write] q:UpdatePrivateConnectionCertificate. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.UpdateTroubleshootingCommandResult">UpdateTroubleshootingCommandResult</a></code> | <code>string</code> | [Write] q:UpdateTroubleshootingCommandResult. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.UsePlugin">UsePlugin</a></code> | <code>string</code> | [Write] q:UsePlugin. |
+| <code><a href="#@cdk_utils/iam.q.QActions.property.ValidateEnterpriseManagementResource">ValidateEnterpriseManagementResource</a></code> | <code>string</code> | [Read] q:ValidateEnterpriseManagementResource. |
 | <code><a href="#@cdk_utils/iam.q.QActions.property.VerifyOAuthAppConnection">VerifyOAuthAppConnection</a></code> | <code>string</code> | [Write] q:VerifyOAuthAppConnection. |
 
 ---
@@ -436,6 +485,54 @@ public readonly actionGetConversation: string;
 
 ---
 
+##### `actionGetCrewIdentity`<sup>Required</sup> <a name="actionGetCrewIdentity" id="@cdk_utils/iam.q.QActions.property.actionGetCrewIdentity"></a>
+
+```typescript
+public readonly actionGetCrewIdentity: string;
+```
+
+- *Type:* string
+
+[Read] q:GetCrewIdentity.
+
+---
+
+##### `actionGetEffectiveEnterpriseManagementResource`<sup>Required</sup> <a name="actionGetEffectiveEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.actionGetEffectiveEnterpriseManagementResource"></a>
+
+```typescript
+public readonly actionGetEffectiveEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Read] q:GetEffectiveEnterpriseManagementResource.
+
+---
+
+##### `actionGetEnterpriseManagementResource`<sup>Required</sup> <a name="actionGetEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.actionGetEnterpriseManagementResource"></a>
+
+```typescript
+public readonly actionGetEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Read] q:GetEnterpriseManagementResource.
+
+---
+
+##### `actionGetEnterpriseManagementResourceFile`<sup>Required</sup> <a name="actionGetEnterpriseManagementResourceFile" id="@cdk_utils/iam.q.QActions.property.actionGetEnterpriseManagementResourceFile"></a>
+
+```typescript
+public readonly actionGetEnterpriseManagementResourceFile: string;
+```
+
+- *Type:* string
+
+[Read] q:GetEnterpriseManagementResourceFile.
+
+---
+
 ##### `actionGetIdentityMetadata`<sup>Required</sup> <a name="actionGetIdentityMetadata" id="@cdk_utils/iam.q.QActions.property.actionGetIdentityMetadata"></a>
 
 ```typescript
@@ -445,6 +542,18 @@ public readonly actionGetIdentityMetadata: string;
 - *Type:* string
 
 [Read] q:GetIdentityMetadata.
+
+---
+
+##### `actionGetPaymentModelEligibility`<sup>Required</sup> <a name="actionGetPaymentModelEligibility" id="@cdk_utils/iam.q.QActions.property.actionGetPaymentModelEligibility"></a>
+
+```typescript
+public readonly actionGetPaymentModelEligibility: string;
+```
+
+- *Type:* string
+
+[Read] q:GetPaymentModelEligibility.
 
 ---
 
@@ -460,6 +569,30 @@ public readonly actionGetPlugin: string;
 
 ---
 
+##### `actionGetPrivateConnection`<sup>Required</sup> <a name="actionGetPrivateConnection" id="@cdk_utils/iam.q.QActions.property.actionGetPrivateConnection"></a>
+
+```typescript
+public readonly actionGetPrivateConnection: string;
+```
+
+- *Type:* string
+
+[Read] q:GetPrivateConnection.
+
+---
+
+##### `actionGetPrivateConnectionOptions`<sup>Required</sup> <a name="actionGetPrivateConnectionOptions" id="@cdk_utils/iam.q.QActions.property.actionGetPrivateConnectionOptions"></a>
+
+```typescript
+public readonly actionGetPrivateConnectionOptions: string;
+```
+
+- *Type:* string
+
+[Read] q:GetPrivateConnectionOptions.
+
+---
+
 ##### `actionGetTroubleshootingResults`<sup>Required</sup> <a name="actionGetTroubleshootingResults" id="@cdk_utils/iam.q.QActions.property.actionGetTroubleshootingResults"></a>
 
 ```typescript
@@ -469,6 +602,30 @@ public readonly actionGetTroubleshootingResults: string;
 - *Type:* string
 
 [Read] q:GetTroubleshootingResults.
+
+---
+
+##### `actionGetVpcConnection`<sup>Required</sup> <a name="actionGetVpcConnection" id="@cdk_utils/iam.q.QActions.property.actionGetVpcConnection"></a>
+
+```typescript
+public readonly actionGetVpcConnection: string;
+```
+
+- *Type:* string
+
+[Read] q:GetVpcConnection.
+
+---
+
+##### `actionSetUsageLimit`<sup>Required</sup> <a name="actionSetUsageLimit" id="@cdk_utils/iam.q.QActions.property.actionSetUsageLimit"></a>
+
+```typescript
+public readonly actionSetUsageLimit: string;
+```
+
+- *Type:* string
+
+[Write] q:SetUsageLimit.
 
 ---
 
@@ -532,6 +689,18 @@ All write-level actions.
 
 ---
 
+##### `AssignSeats`<sup>Required</sup> <a name="AssignSeats" id="@cdk_utils/iam.q.QActions.property.AssignSeats"></a>
+
+```typescript
+public readonly AssignSeats: string;
+```
+
+- *Type:* string
+
+[Write] q:AssignSeats.
+
+---
+
 ##### `AssociateConnectorResource`<sup>Required</sup> <a name="AssociateConnectorResource" id="@cdk_utils/iam.q.QActions.property.AssociateConnectorResource"></a>
 
 ```typescript
@@ -541,6 +710,30 @@ public readonly AssociateConnectorResource: string;
 - *Type:* string
 
 [Write] q:AssociateConnectorResource.
+
+---
+
+##### `AssociateCrewAccess`<sup>Required</sup> <a name="AssociateCrewAccess" id="@cdk_utils/iam.q.QActions.property.AssociateCrewAccess"></a>
+
+```typescript
+public readonly AssociateCrewAccess: string;
+```
+
+- *Type:* string
+
+[Write] q:AssociateCrewAccess.
+
+---
+
+##### `AssociateEnterpriseManagementResource`<sup>Required</sup> <a name="AssociateEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.AssociateEnterpriseManagementResource"></a>
+
+```typescript
+public readonly AssociateEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Write] q:AssociateEnterpriseManagementResource.
 
 ---
 
@@ -640,6 +833,42 @@ public readonly CreateAuthGrant: string;
 
 ---
 
+##### `CreateCrewApiKey`<sup>Required</sup> <a name="CreateCrewApiKey" id="@cdk_utils/iam.q.QActions.property.CreateCrewApiKey"></a>
+
+```typescript
+public readonly CreateCrewApiKey: string;
+```
+
+- *Type:* string
+
+[Write] q:CreateCrewApiKey.
+
+---
+
+##### `CreateCrewIdentity`<sup>Required</sup> <a name="CreateCrewIdentity" id="@cdk_utils/iam.q.QActions.property.CreateCrewIdentity"></a>
+
+```typescript
+public readonly CreateCrewIdentity: string;
+```
+
+- *Type:* string
+
+[Write] q:CreateCrewIdentity.
+
+---
+
+##### `CreateEnterpriseManagementResource`<sup>Required</sup> <a name="CreateEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.CreateEnterpriseManagementResource"></a>
+
+```typescript
+public readonly CreateEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Write] q:CreateEnterpriseManagementResource.
+
+---
+
 ##### `CreateOAuthAppConnection`<sup>Required</sup> <a name="CreateOAuthAppConnection" id="@cdk_utils/iam.q.QActions.property.CreateOAuthAppConnection"></a>
 
 ```typescript
@@ -664,6 +893,18 @@ public readonly CreatePlugin: string;
 
 ---
 
+##### `CreatePrivateConnection`<sup>Required</sup> <a name="CreatePrivateConnection" id="@cdk_utils/iam.q.QActions.property.CreatePrivateConnection"></a>
+
+```typescript
+public readonly CreatePrivateConnection: string;
+```
+
+- *Type:* string
+
+[Write] q:CreatePrivateConnection.
+
+---
+
 ##### `CreateScimAccessToken`<sup>Required</sup> <a name="CreateScimAccessToken" id="@cdk_utils/iam.q.QActions.property.CreateScimAccessToken"></a>
 
 ```typescript
@@ -673,6 +914,18 @@ public readonly CreateScimAccessToken: string;
 - *Type:* string
 
 [Write] q:CreateScimAccessToken.
+
+---
+
+##### `CreateVpcConnection`<sup>Required</sup> <a name="CreateVpcConnection" id="@cdk_utils/iam.q.QActions.property.CreateVpcConnection"></a>
+
+```typescript
+public readonly CreateVpcConnection: string;
+```
+
+- *Type:* string
+
+[Write] q:CreateVpcConnection.
 
 ---
 
@@ -700,6 +953,66 @@ public readonly DeleteConversation: string;
 
 ---
 
+##### `DeleteCrewApiKey`<sup>Required</sup> <a name="DeleteCrewApiKey" id="@cdk_utils/iam.q.QActions.property.DeleteCrewApiKey"></a>
+
+```typescript
+public readonly DeleteCrewApiKey: string;
+```
+
+- *Type:* string
+
+[Write] q:DeleteCrewApiKey.
+
+---
+
+##### `DeleteCrewIdentity`<sup>Required</sup> <a name="DeleteCrewIdentity" id="@cdk_utils/iam.q.QActions.property.DeleteCrewIdentity"></a>
+
+```typescript
+public readonly DeleteCrewIdentity: string;
+```
+
+- *Type:* string
+
+[Write] q:DeleteCrewIdentity.
+
+---
+
+##### `DeleteEnterpriseManagementResource`<sup>Required</sup> <a name="DeleteEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.DeleteEnterpriseManagementResource"></a>
+
+```typescript
+public readonly DeleteEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Write] q:DeleteEnterpriseManagementResource.
+
+---
+
+##### `DeleteEnterpriseManagementResourceDraft`<sup>Required</sup> <a name="DeleteEnterpriseManagementResourceDraft" id="@cdk_utils/iam.q.QActions.property.DeleteEnterpriseManagementResourceDraft"></a>
+
+```typescript
+public readonly DeleteEnterpriseManagementResourceDraft: string;
+```
+
+- *Type:* string
+
+[Write] q:DeleteEnterpriseManagementResourceDraft.
+
+---
+
+##### `DeleteEnterpriseManagementResourceFile`<sup>Required</sup> <a name="DeleteEnterpriseManagementResourceFile" id="@cdk_utils/iam.q.QActions.property.DeleteEnterpriseManagementResourceFile"></a>
+
+```typescript
+public readonly DeleteEnterpriseManagementResourceFile: string;
+```
+
+- *Type:* string
+
+[Write] q:DeleteEnterpriseManagementResourceFile.
+
+---
+
 ##### `DeleteOAuthAppConnection`<sup>Required</sup> <a name="DeleteOAuthAppConnection" id="@cdk_utils/iam.q.QActions.property.DeleteOAuthAppConnection"></a>
 
 ```typescript
@@ -724,6 +1037,18 @@ public readonly DeletePlugin: string;
 
 ---
 
+##### `DeletePrivateConnection`<sup>Required</sup> <a name="DeletePrivateConnection" id="@cdk_utils/iam.q.QActions.property.DeletePrivateConnection"></a>
+
+```typescript
+public readonly DeletePrivateConnection: string;
+```
+
+- *Type:* string
+
+[Write] q:DeletePrivateConnection.
+
+---
+
 ##### `DeleteScimAccessToken`<sup>Required</sup> <a name="DeleteScimAccessToken" id="@cdk_utils/iam.q.QActions.property.DeleteScimAccessToken"></a>
 
 ```typescript
@@ -736,6 +1061,54 @@ public readonly DeleteScimAccessToken: string;
 
 ---
 
+##### `DeleteSeats`<sup>Required</sup> <a name="DeleteSeats" id="@cdk_utils/iam.q.QActions.property.DeleteSeats"></a>
+
+```typescript
+public readonly DeleteSeats: string;
+```
+
+- *Type:* string
+
+[Write] q:DeleteSeats.
+
+---
+
+##### `DeleteVpcConnection`<sup>Required</sup> <a name="DeleteVpcConnection" id="@cdk_utils/iam.q.QActions.property.DeleteVpcConnection"></a>
+
+```typescript
+public readonly DeleteVpcConnection: string;
+```
+
+- *Type:* string
+
+[Write] q:DeleteVpcConnection.
+
+---
+
+##### `DisassociateCrewAccess`<sup>Required</sup> <a name="DisassociateCrewAccess" id="@cdk_utils/iam.q.QActions.property.DisassociateCrewAccess"></a>
+
+```typescript
+public readonly DisassociateCrewAccess: string;
+```
+
+- *Type:* string
+
+[Write] q:DisassociateCrewAccess.
+
+---
+
+##### `DisassociateEnterpriseManagementResource`<sup>Required</sup> <a name="DisassociateEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.DisassociateEnterpriseManagementResource"></a>
+
+```typescript
+public readonly DisassociateEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Write] q:DisassociateEnterpriseManagementResource.
+
+---
+
 ##### `DisassociateLoginDomain`<sup>Required</sup> <a name="DisassociateLoginDomain" id="@cdk_utils/iam.q.QActions.property.DisassociateLoginDomain"></a>
 
 ```typescript
@@ -745,6 +1118,18 @@ public readonly DisassociateLoginDomain: string;
 - *Type:* string
 
 [Write] q:DisassociateLoginDomain.
+
+---
+
+##### `DiscoverVpc`<sup>Required</sup> <a name="DiscoverVpc" id="@cdk_utils/iam.q.QActions.property.DiscoverVpc"></a>
+
+```typescript
+public readonly DiscoverVpc: string;
+```
+
+- *Type:* string
+
+[Write] q:DiscoverVpc.
 
 ---
 
@@ -772,6 +1157,18 @@ public readonly GenerateCodeRecommendations: string;
 
 ---
 
+##### `ListAssignments`<sup>Required</sup> <a name="ListAssignments" id="@cdk_utils/iam.q.QActions.property.ListAssignments"></a>
+
+```typescript
+public readonly ListAssignments: string;
+```
+
+- *Type:* string
+
+[List] q:ListAssignments.
+
+---
+
 ##### `ListConversations`<sup>Required</sup> <a name="ListConversations" id="@cdk_utils/iam.q.QActions.property.ListConversations"></a>
 
 ```typescript
@@ -784,6 +1181,54 @@ public readonly ListConversations: string;
 
 ---
 
+##### `ListCreditPurchases`<sup>Required</sup> <a name="ListCreditPurchases" id="@cdk_utils/iam.q.QActions.property.ListCreditPurchases"></a>
+
+```typescript
+public readonly ListCreditPurchases: string;
+```
+
+- *Type:* string
+
+[List] q:ListCreditPurchases.
+
+---
+
+##### `ListCrewAccess`<sup>Required</sup> <a name="ListCrewAccess" id="@cdk_utils/iam.q.QActions.property.ListCrewAccess"></a>
+
+```typescript
+public readonly ListCrewAccess: string;
+```
+
+- *Type:* string
+
+[List] q:ListCrewAccess.
+
+---
+
+##### `ListCrewApiKeys`<sup>Required</sup> <a name="ListCrewApiKeys" id="@cdk_utils/iam.q.QActions.property.ListCrewApiKeys"></a>
+
+```typescript
+public readonly ListCrewApiKeys: string;
+```
+
+- *Type:* string
+
+[List] q:ListCrewApiKeys.
+
+---
+
+##### `ListCrewIdentities`<sup>Required</sup> <a name="ListCrewIdentities" id="@cdk_utils/iam.q.QActions.property.ListCrewIdentities"></a>
+
+```typescript
+public readonly ListCrewIdentities: string;
+```
+
+- *Type:* string
+
+[List] q:ListCrewIdentities.
+
+---
+
 ##### `ListDashboardMetrics`<sup>Required</sup> <a name="ListDashboardMetrics" id="@cdk_utils/iam.q.QActions.property.ListDashboardMetrics"></a>
 
 ```typescript
@@ -793,6 +1238,42 @@ public readonly ListDashboardMetrics: string;
 - *Type:* string
 
 [List] q:ListDashboardMetrics.
+
+---
+
+##### `ListEnterpriseManagementResourceFiles`<sup>Required</sup> <a name="ListEnterpriseManagementResourceFiles" id="@cdk_utils/iam.q.QActions.property.ListEnterpriseManagementResourceFiles"></a>
+
+```typescript
+public readonly ListEnterpriseManagementResourceFiles: string;
+```
+
+- *Type:* string
+
+[List] q:ListEnterpriseManagementResourceFiles.
+
+---
+
+##### `ListEnterpriseManagementResourceRevisions`<sup>Required</sup> <a name="ListEnterpriseManagementResourceRevisions" id="@cdk_utils/iam.q.QActions.property.ListEnterpriseManagementResourceRevisions"></a>
+
+```typescript
+public readonly ListEnterpriseManagementResourceRevisions: string;
+```
+
+- *Type:* string
+
+[List] q:ListEnterpriseManagementResourceRevisions.
+
+---
+
+##### `ListEnterpriseManagementResources`<sup>Required</sup> <a name="ListEnterpriseManagementResources" id="@cdk_utils/iam.q.QActions.property.ListEnterpriseManagementResources"></a>
+
+```typescript
+public readonly ListEnterpriseManagementResources: string;
+```
+
+- *Type:* string
+
+[List] q:ListEnterpriseManagementResources.
 
 ---
 
@@ -844,6 +1325,18 @@ public readonly ListPlugins: string;
 
 ---
 
+##### `ListPrivateConnections`<sup>Required</sup> <a name="ListPrivateConnections" id="@cdk_utils/iam.q.QActions.property.ListPrivateConnections"></a>
+
+```typescript
+public readonly ListPrivateConnections: string;
+```
+
+- *Type:* string
+
+[List] q:ListPrivateConnections.
+
+---
+
 ##### `ListScimAccessTokens`<sup>Required</sup> <a name="ListScimAccessTokens" id="@cdk_utils/iam.q.QActions.property.ListScimAccessTokens"></a>
 
 ```typescript
@@ -868,6 +1361,18 @@ public readonly ListTagsForResource: string;
 
 ---
 
+##### `ListUsageLimits`<sup>Required</sup> <a name="ListUsageLimits" id="@cdk_utils/iam.q.QActions.property.ListUsageLimits"></a>
+
+```typescript
+public readonly ListUsageLimits: string;
+```
+
+- *Type:* string
+
+[List] q:ListUsageLimits.
+
+---
+
 ##### `ListUsers`<sup>Required</sup> <a name="ListUsers" id="@cdk_utils/iam.q.QActions.property.ListUsers"></a>
 
 ```typescript
@@ -877,6 +1382,18 @@ public readonly ListUsers: string;
 - *Type:* string
 
 [List] q:ListUsers.
+
+---
+
+##### `ListVpcConnections`<sup>Required</sup> <a name="ListVpcConnections" id="@cdk_utils/iam.q.QActions.property.ListVpcConnections"></a>
+
+```typescript
+public readonly ListVpcConnections: string;
+```
+
+- *Type:* string
+
+[List] q:ListVpcConnections.
 
 ---
 
@@ -904,6 +1421,42 @@ public readonly PerformArtifactAction: string;
 
 ---
 
+##### `PublishEnterpriseManagementResource`<sup>Required</sup> <a name="PublishEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.PublishEnterpriseManagementResource"></a>
+
+```typescript
+public readonly PublishEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Write] q:PublishEnterpriseManagementResource.
+
+---
+
+##### `PurchaseCredits`<sup>Required</sup> <a name="PurchaseCredits" id="@cdk_utils/iam.q.QActions.property.PurchaseCredits"></a>
+
+```typescript
+public readonly PurchaseCredits: string;
+```
+
+- *Type:* string
+
+[Write] q:PurchaseCredits.
+
+---
+
+##### `PutEnterpriseManagementResourceFiles`<sup>Required</sup> <a name="PutEnterpriseManagementResourceFiles" id="@cdk_utils/iam.q.QActions.property.PutEnterpriseManagementResourceFiles"></a>
+
+```typescript
+public readonly PutEnterpriseManagementResourceFiles: string;
+```
+
+- *Type:* string
+
+[Write] q:PutEnterpriseManagementResourceFiles.
+
+---
+
 ##### `RejectConnector`<sup>Required</sup> <a name="RejectConnector" id="@cdk_utils/iam.q.QActions.property.RejectConnector"></a>
 
 ```typescript
@@ -913,6 +1466,30 @@ public readonly RejectConnector: string;
 - *Type:* string
 
 [Write] q:RejectConnector.
+
+---
+
+##### `RestoreEnterpriseManagementResource`<sup>Required</sup> <a name="RestoreEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.RestoreEnterpriseManagementResource"></a>
+
+```typescript
+public readonly RestoreEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Write] q:RestoreEnterpriseManagementResource.
+
+---
+
+##### `RotateCrewApiKey`<sup>Required</sup> <a name="RotateCrewApiKey" id="@cdk_utils/iam.q.QActions.property.RotateCrewApiKey"></a>
+
+```typescript
+public readonly RotateCrewApiKey: string;
+```
+
+- *Type:* string
+
+[Write] q:RotateCrewApiKey.
 
 ---
 
@@ -1048,6 +1625,42 @@ public readonly UpdateConversation: string;
 
 ---
 
+##### `UpdateCrewIdentity`<sup>Required</sup> <a name="UpdateCrewIdentity" id="@cdk_utils/iam.q.QActions.property.UpdateCrewIdentity"></a>
+
+```typescript
+public readonly UpdateCrewIdentity: string;
+```
+
+- *Type:* string
+
+[Write] q:UpdateCrewIdentity.
+
+---
+
+##### `UpdateCrewWorkloadIdentity`<sup>Required</sup> <a name="UpdateCrewWorkloadIdentity" id="@cdk_utils/iam.q.QActions.property.UpdateCrewWorkloadIdentity"></a>
+
+```typescript
+public readonly UpdateCrewWorkloadIdentity: string;
+```
+
+- *Type:* string
+
+[Write] q:UpdateCrewWorkloadIdentity.
+
+---
+
+##### `UpdateEnterpriseManagementResource`<sup>Required</sup> <a name="UpdateEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.UpdateEnterpriseManagementResource"></a>
+
+```typescript
+public readonly UpdateEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Write] q:UpdateEnterpriseManagementResource.
+
+---
+
 ##### `UpdateOAuthAppConnection`<sup>Required</sup> <a name="UpdateOAuthAppConnection" id="@cdk_utils/iam.q.QActions.property.UpdateOAuthAppConnection"></a>
 
 ```typescript
@@ -1072,6 +1685,18 @@ public readonly UpdatePlugin: string;
 
 ---
 
+##### `UpdatePrivateConnectionCertificate`<sup>Required</sup> <a name="UpdatePrivateConnectionCertificate" id="@cdk_utils/iam.q.QActions.property.UpdatePrivateConnectionCertificate"></a>
+
+```typescript
+public readonly UpdatePrivateConnectionCertificate: string;
+```
+
+- *Type:* string
+
+[Write] q:UpdatePrivateConnectionCertificate.
+
+---
+
 ##### `UpdateTroubleshootingCommandResult`<sup>Required</sup> <a name="UpdateTroubleshootingCommandResult" id="@cdk_utils/iam.q.QActions.property.UpdateTroubleshootingCommandResult"></a>
 
 ```typescript
@@ -1093,6 +1718,18 @@ public readonly UsePlugin: string;
 - *Type:* string
 
 [Write] q:UsePlugin.
+
+---
+
+##### `ValidateEnterpriseManagementResource`<sup>Required</sup> <a name="ValidateEnterpriseManagementResource" id="@cdk_utils/iam.q.QActions.property.ValidateEnterpriseManagementResource"></a>
+
+```typescript
+public readonly ValidateEnterpriseManagementResource: string;
+```
+
+- *Type:* string
+
+[Read] q:ValidateEnterpriseManagementResource.
 
 ---
 

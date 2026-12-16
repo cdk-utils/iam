@@ -6,6 +6,7 @@
       "Name": "IssueGrantContext",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -52,6 +53,24 @@
       "Name": "coda:LinkedAccountId",
       "Types": [
         "String"
+      ]
+    }
+  ],
+  "Operations": [
+    {
+      "Name": "IssueGrantContext",
+      "AuthorizedActions": [
+        {
+          "Name": "IssueGrantContext",
+          "Service": "coda-access"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "coda-access",
+          "Method": "issue_grant_context",
+          "Package": "Boto3"
+        }
       ]
     }
   ],

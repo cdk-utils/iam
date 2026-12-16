@@ -37,6 +37,9 @@ export class SocialMessagingActions {
 	/** [Write] social-messaging:DeleteWhatsAppMessageTemplate */
 	static readonly DeleteWhatsAppMessageTemplate =
 		"social-messaging:DeleteWhatsAppMessageTemplate";
+	/** [Write] social-messaging:DeleteWhatsAppUsername */
+	static readonly DeleteWhatsAppUsername =
+		"social-messaging:DeleteWhatsAppUsername";
 	/** [Write] social-messaging:DeprecateWhatsAppFlow */
 	static readonly DeprecateWhatsAppFlow =
 		"social-messaging:DeprecateWhatsAppFlow";
@@ -82,6 +85,9 @@ export class SocialMessagingActions {
 	/** [List] social-messaging:ListWhatsAppTemplateLibrary */
 	static readonly ListWhatsAppTemplateLibrary =
 		"social-messaging:ListWhatsAppTemplateLibrary";
+	/** [Read] social-messaging:ListWhatsAppUsernameSuggestions */
+	static readonly ListWhatsAppUsernameSuggestions =
+		"social-messaging:ListWhatsAppUsernameSuggestions";
 	/** [Write] social-messaging:PostWhatsAppMessageMedia */
 	static readonly PostWhatsAppMessageMedia =
 		"social-messaging:PostWhatsAppMessageMedia";
@@ -116,6 +122,9 @@ export class SocialMessagingActions {
 	/** [Write] social-messaging:UpdateWhatsAppMessageTemplate */
 	static readonly UpdateWhatsAppMessageTemplate =
 		"social-messaging:UpdateWhatsAppMessageTemplate";
+	/** [Write] social-messaging:UpdateWhatsAppUsername */
+	static readonly UpdateWhatsAppUsername =
+		"social-messaging:UpdateWhatsAppUsername";
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
@@ -127,6 +136,7 @@ export class SocialMessagingActions {
 		SocialMessagingActions.actionGetWhatsAppFlowPreview,
 		SocialMessagingActions.actionGetWhatsAppMessageTemplate,
 		SocialMessagingActions.ListTagsForResource,
+		SocialMessagingActions.ListWhatsAppUsernameSuggestions,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
@@ -139,6 +149,7 @@ export class SocialMessagingActions {
 		SocialMessagingActions.DeleteWhatsAppFlow,
 		SocialMessagingActions.DeleteWhatsAppMessageMedia,
 		SocialMessagingActions.DeleteWhatsAppMessageTemplate,
+		SocialMessagingActions.DeleteWhatsAppUsername,
 		SocialMessagingActions.DeprecateWhatsAppFlow,
 		SocialMessagingActions.DisassociateWhatsAppBusinessAccount,
 		SocialMessagingActions.actionGetWhatsAppMessageMedia,
@@ -153,6 +164,7 @@ export class SocialMessagingActions {
 		SocialMessagingActions.UpdateWhatsAppFlow,
 		SocialMessagingActions.UpdateWhatsAppFlowAssets,
 		SocialMessagingActions.UpdateWhatsAppMessageTemplate,
+		SocialMessagingActions.UpdateWhatsAppUsername,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
@@ -344,7 +356,9 @@ export class SocialMessagingOperations {
 		"social-messaging:DeleteWhatsAppMessageTemplate",
 	];
 	/** IAM actions required for the DeleteWhatsAppUsername API call. */
-	static readonly DeleteWhatsAppUsername: string[] = [];
+	static readonly DeleteWhatsAppUsername: string[] = [
+		"social-messaging:DeleteWhatsAppUsername",
+	];
 	/** IAM actions required for the DeprecateWhatsAppFlow API call. */
 	static readonly DeprecateWhatsAppFlow: string[] = [
 		"social-messaging:DeprecateWhatsAppFlow",
@@ -410,7 +424,9 @@ export class SocialMessagingOperations {
 		"social-messaging:ListWhatsAppTemplateLibrary",
 	];
 	/** IAM actions required for the ListWhatsAppUsernameSuggestions API call. */
-	static readonly ListWhatsAppUsernameSuggestions: string[] = [];
+	static readonly ListWhatsAppUsernameSuggestions: string[] = [
+		"social-messaging:ListWhatsAppUsernameSuggestions",
+	];
 	/** IAM actions required for the PostWhatsAppMessageMedia API call. */
 	static readonly PostWhatsAppMessageMedia: string[] = [
 		"social-messaging:PostWhatsAppMessageMedia",
@@ -461,7 +477,9 @@ export class SocialMessagingOperations {
 		"social-messaging:UpdateWhatsAppMessageTemplate",
 	];
 	/** IAM actions required for the UpdateWhatsAppUsername API call. */
-	static readonly UpdateWhatsAppUsername: string[] = [];
+	static readonly UpdateWhatsAppUsername: string[] = [
+		"social-messaging:UpdateWhatsAppUsername",
+	];
 }
 
 /**

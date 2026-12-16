@@ -3902,6 +3902,7 @@ new securityhub.SecurityHubOperations()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateOrganizationConfiguration">UpdateOrganizationConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateOrganizationConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateSecurityControl">UpdateSecurityControl</a></code> | <code>string[]</code> | IAM actions required for the UpdateSecurityControl API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateSecurityHubConfiguration">UpdateSecurityHubConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateSecurityHubConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateSecurityHubV2">UpdateSecurityHubV2</a></code> | <code>string[]</code> | IAM actions required for the UpdateSecurityHubV2 API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateStandardsControl">UpdateStandardsControl</a></code> | <code>string[]</code> | IAM actions required for the UpdateStandardsControl API call. |
 
 ---
@@ -5403,6 +5404,18 @@ public readonly UpdateSecurityHubConfiguration: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateSecurityHubConfiguration API call.
+
+---
+
+##### `UpdateSecurityHubV2`<sup>Required</sup> <a name="UpdateSecurityHubV2" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateSecurityHubV2"></a>
+
+```typescript
+public readonly UpdateSecurityHubV2: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateSecurityHubV2 API call.
 
 ---
 

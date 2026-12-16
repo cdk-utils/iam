@@ -406,6 +406,61 @@
           "ConditionKeys": [
             "aws:ResourceTag/${TagKey}"
           ]
+        },
+        {
+          "Name": "test-template",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateTestTemplate",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "test-template",
+          "ConditionKeys": [
+            "aws:RequestTag/${TagKey}",
+            "aws:TagKeys"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateTestTemplateVersion",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "test-template",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
         }
       ],
       "SupportedBy": {
@@ -796,6 +851,30 @@
       "Resources": [
         {
           "Name": "service",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteTestTemplate",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "test-template",
           "ConditionKeys": [
             "aws:ResourceTag/${TagKey}"
           ]
@@ -1275,6 +1354,14 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "test-template",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -2148,6 +2235,9 @@
         },
         {
           "Name": "system"
+        },
+        {
+          "Name": "test-template"
         }
       ],
       "SupportedBy": {
@@ -2310,6 +2400,30 @@
       "Resources": [
         {
           "Name": "service",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListTestTemplateVersions",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "test-template",
           "ConditionKeys": [
             "aws:ResourceTag/${TagKey}"
           ]
@@ -2744,6 +2858,9 @@
         },
         {
           "Name": "system"
+        },
+        {
+          "Name": "test-template"
         }
       ],
       "SupportedBy": {
@@ -2786,6 +2903,9 @@
         },
         {
           "Name": "system"
+        },
+        {
+          "Name": "test-template"
         }
       ],
       "SupportedBy": {
@@ -3092,6 +3212,30 @@
       "Resources": [
         {
           "Name": "service",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateTestTemplate",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "test-template",
           "ConditionKeys": [
             "aws:ResourceTag/${TagKey}"
           ]
@@ -3481,6 +3625,10 @@
       "Name": "CreateTestTemplate",
       "AuthorizedActions": [
         {
+          "Name": "CreateTestTemplate",
+          "Service": "resiliencehub"
+        },
+        {
           "Name": "TagResource",
           "Service": "resiliencehub"
         }
@@ -3495,6 +3643,12 @@
     },
     {
       "Name": "CreateTestTemplateVersion",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateTestTemplateVersion",
+          "Service": "resiliencehub"
+        }
+      ],
       "SDK": [
         {
           "Name": "resiliencehubv2",
@@ -3777,6 +3931,12 @@
     },
     {
       "Name": "DeleteTestTemplate",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteTestTemplate",
+          "Service": "resiliencehub"
+        }
+      ],
       "SDK": [
         {
           "Name": "resiliencehubv2",
@@ -4904,6 +5064,12 @@
     },
     {
       "Name": "ListTestTemplateVersions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTestTemplateVersions",
+          "Service": "resiliencehub"
+        }
+      ],
       "SDK": [
         {
           "Name": "resiliencehubv2",
@@ -5483,6 +5649,12 @@
     },
     {
       "Name": "UpdateTestTemplate",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateTestTemplate",
+          "Service": "resiliencehub"
+        }
+      ],
       "SDK": [
         {
           "Name": "resiliencehubv2",
@@ -5576,6 +5748,9 @@
       "Name": "test-template",
       "ARNFormats": [
         "arn:${Partition}:resiliencehub:${Region}:${Account}:test-template/${TestTemplateId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
       ]
     }
   ],

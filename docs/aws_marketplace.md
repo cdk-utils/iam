@@ -2461,6 +2461,180 @@ Defaults to "*".
 
 ---
 
+### AWSMarketplacePrincipalOfferArnComponents <a name="AWSMarketplacePrincipalOfferArnComponents" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents"></a>
+
+Parsed components of a PrincipalOffer ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.Initializer"></a>
+
+```typescript
+import { aws_marketplace } from '@cdk_utils/iam'
+
+const aWSMarketplacePrincipalOfferArnComponents: aws_marketplace.AWSMarketplacePrincipalOfferArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.catalogName">catalogName</a></code> | <code>string</code> | The CatalogName component. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.principalOfferId">principalOfferId</a></code> | <code>string</code> | The PrincipalOfferId component. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `catalogName`<sup>Required</sup> <a name="catalogName" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.catalogName"></a>
+
+```typescript
+public readonly catalogName: string;
+```
+
+- *Type:* string
+
+The CatalogName component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `principalOfferId`<sup>Required</sup> <a name="principalOfferId" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.principalOfferId"></a>
+
+```typescript
+public readonly principalOfferId: string;
+```
+
+- *Type:* string
+
+The PrincipalOfferId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### AWSMarketplacePrincipalOfferArnProps <a name="AWSMarketplacePrincipalOfferArnProps" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps"></a>
+
+Properties for building a PrincipalOffer ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.Initializer"></a>
+
+```typescript
+import { aws_marketplace } from '@cdk_utils/iam'
+
+const aWSMarketplacePrincipalOfferArnProps: aws_marketplace.AWSMarketplacePrincipalOfferArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.catalogName">catalogName</a></code> | <code>string</code> | The CatalogName component of the ARN. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.principalOfferId">principalOfferId</a></code> | <code>string</code> | The PrincipalOfferId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `catalogName`<sup>Required</sup> <a name="catalogName" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.catalogName"></a>
+
+```typescript
+public readonly catalogName: string;
+```
+
+- *Type:* string
+
+The CatalogName component of the ARN.
+
+---
+
+##### `principalOfferId`<sup>Required</sup> <a name="principalOfferId" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.principalOfferId"></a>
+
+```typescript
+public readonly principalOfferId: string;
+```
+
+- *Type:* string
+
+The PrincipalOfferId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### AWSMarketplaceProductArnComponents <a name="AWSMarketplaceProductArnComponents" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceProductArnComponents"></a>
 
 Parsed components of a Product ARN.
@@ -3676,6 +3850,8 @@ new aws_marketplace.AWSMarketplaceActions()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetOffer">actionGetOffer</a></code> | <code>string</code> | [Read] aws-marketplace:GetOffer. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetOfferSet">actionGetOfferSet</a></code> | <code>string</code> | [Read] aws-marketplace:GetOfferSet. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetOfferTerms">actionGetOfferTerms</a></code> | <code>string</code> | [Read] aws-marketplace:GetOfferTerms. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetPrincipalOffer">actionGetPrincipalOffer</a></code> | <code>string</code> | [Read] aws-marketplace:GetPrincipalOffer. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetPrincipalOfferTerms">actionGetPrincipalOfferTerms</a></code> | <code>string</code> | [Read] aws-marketplace:GetPrincipalOfferTerms. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetProduct">actionGetProduct</a></code> | <code>string</code> | [Read] aws-marketplace:GetProduct. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetResourcePolicy">actionGetResourcePolicy</a></code> | <code>string</code> | [Read] aws-marketplace:GetResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetSellerDashboard">actionGetSellerDashboard</a></code> | <code>string</code> | [Read] aws-marketplace:GetSellerDashboard. |
@@ -4096,6 +4272,30 @@ public readonly actionGetOfferTerms: string;
 - *Type:* string
 
 [Read] aws-marketplace:GetOfferTerms.
+
+---
+
+##### `actionGetPrincipalOffer`<sup>Required</sup> <a name="actionGetPrincipalOffer" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetPrincipalOffer"></a>
+
+```typescript
+public readonly actionGetPrincipalOffer: string;
+```
+
+- *Type:* string
+
+[Read] aws-marketplace:GetPrincipalOffer.
+
+---
+
+##### `actionGetPrincipalOfferTerms`<sup>Required</sup> <a name="actionGetPrincipalOfferTerms" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceActions.property.actionGetPrincipalOfferTerms"></a>
+
+```typescript
+public readonly actionGetPrincipalOfferTerms: string;
+```
+
+- *Type:* string
+
+[Read] aws-marketplace:GetPrincipalOfferTerms.
 
 ---
 
@@ -6325,6 +6525,8 @@ new aws_marketplace.AWSMarketplaceOperations()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.AcceptAgreementRequest">AcceptAgreementRequest</a></code> | <code>string[]</code> | IAM actions required for the AcceptAgreementRequest API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.BatchCreateBillingAdjustmentRequest">BatchCreateBillingAdjustmentRequest</a></code> | <code>string[]</code> | IAM actions required for the BatchCreateBillingAdjustmentRequest API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.BatchDescribeEntities">BatchDescribeEntities</a></code> | <code>string[]</code> | IAM actions required for the BatchDescribeEntities API call. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.BatchGetOffer">BatchGetOffer</a></code> | <code>string[]</code> | IAM actions required for the BatchGetOffer API call. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.BatchGetProduct">BatchGetProduct</a></code> | <code>string[]</code> | IAM actions required for the BatchGetProduct API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.BatchMeterUsage">BatchMeterUsage</a></code> | <code>string[]</code> | IAM actions required for the BatchMeterUsage API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.CancelAgreement">CancelAgreement</a></code> | <code>string[]</code> | IAM actions required for the CancelAgreement API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.CancelAgreementCancellationRequest">CancelAgreementCancellationRequest</a></code> | <code>string[]</code> | IAM actions required for the CancelAgreementCancellationRequest API call. |
@@ -6375,6 +6577,8 @@ new aws_marketplace.AWSMarketplaceOperations()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetOffer">opGetOffer</a></code> | <code>string[]</code> | IAM actions required for the GetOffer API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetOfferSet">opGetOfferSet</a></code> | <code>string[]</code> | IAM actions required for the GetOfferSet API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetOfferTerms">opGetOfferTerms</a></code> | <code>string[]</code> | IAM actions required for the GetOfferTerms API call. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetPrincipalOffer">opGetPrincipalOffer</a></code> | <code>string[]</code> | IAM actions required for the GetPrincipalOffer API call. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetPrincipalOfferTerms">opGetPrincipalOfferTerms</a></code> | <code>string[]</code> | IAM actions required for the GetPrincipalOfferTerms API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetProduct">opGetProduct</a></code> | <code>string[]</code> | IAM actions required for the GetProduct API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetResourcePolicy">opGetResourcePolicy</a></code> | <code>string[]</code> | IAM actions required for the GetResourcePolicy API call. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.PutDeploymentParameter">PutDeploymentParameter</a></code> | <code>string[]</code> | IAM actions required for the PutDeploymentParameter API call. |
@@ -6468,6 +6672,30 @@ public readonly BatchDescribeEntities: string[];
 - *Type:* string[]
 
 IAM actions required for the BatchDescribeEntities API call.
+
+---
+
+##### `BatchGetOffer`<sup>Required</sup> <a name="BatchGetOffer" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.BatchGetOffer"></a>
+
+```typescript
+public readonly BatchGetOffer: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetOffer API call.
+
+---
+
+##### `BatchGetProduct`<sup>Required</sup> <a name="BatchGetProduct" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.BatchGetProduct"></a>
+
+```typescript
+public readonly BatchGetProduct: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchGetProduct API call.
 
 ---
 
@@ -7071,6 +7299,30 @@ IAM actions required for the GetOfferTerms API call.
 
 ---
 
+##### `opGetPrincipalOffer`<sup>Required</sup> <a name="opGetPrincipalOffer" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetPrincipalOffer"></a>
+
+```typescript
+public readonly opGetPrincipalOffer: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetPrincipalOffer API call.
+
+---
+
+##### `opGetPrincipalOfferTerms`<sup>Required</sup> <a name="opGetPrincipalOfferTerms" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetPrincipalOfferTerms"></a>
+
+```typescript
+public readonly opGetPrincipalOfferTerms: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetPrincipalOfferTerms API call.
+
+---
+
 ##### `opGetProduct`<sup>Required</sup> <a name="opGetProduct" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceOperations.property.opGetProduct"></a>
 
 ```typescript
@@ -7370,6 +7622,7 @@ new aws_marketplace.AWSMarketplaceResources()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidListingArn">isValidListingArn</a></code> | Validates whether a string is a valid ARN for the Listing resource. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidOfferArn">isValidOfferArn</a></code> | Validates whether a string is a valid ARN for the Offer resource. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidOfferSetArn">isValidOfferSetArn</a></code> | Validates whether a string is a valid ARN for the OfferSet resource. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidPrincipalOfferArn">isValidPrincipalOfferArn</a></code> | Validates whether a string is a valid ARN for the PrincipalOffer resource. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidProductArn">isValidProductArn</a></code> | Validates whether a string is a valid ARN for the Product resource. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidPurchaseOptionArn">isValidPurchaseOptionArn</a></code> | Validates whether a string is a valid ARN for the PurchaseOption resource. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidSellerDashboardArn">isValidSellerDashboardArn</a></code> | Validates whether a string is a valid ARN for the SellerDashboard resource. |
@@ -7394,6 +7647,7 @@ new aws_marketplace.AWSMarketplaceResources()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseListingArn">parseListingArn</a></code> | Parses a Listing ARN into its components. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseOfferArn">parseOfferArn</a></code> | Parses a Offer ARN into its components. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseOfferSetArn">parseOfferSetArn</a></code> | Parses a OfferSet ARN into its components. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parsePrincipalOfferArn">parsePrincipalOfferArn</a></code> | Parses a PrincipalOffer ARN into its components. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseProductArn">parseProductArn</a></code> | Parses a Product ARN into its components. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parsePurchaseOptionArn">parsePurchaseOptionArn</a></code> | Parses a PurchaseOption ARN into its components. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseSellerDashboardArn">parseSellerDashboardArn</a></code> | Parses a SellerDashboard ARN into its components. |
@@ -7401,6 +7655,7 @@ new aws_marketplace.AWSMarketplaceResources()
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseTaxComplianceProfileArn">parseTaxComplianceProfileArn</a></code> | Parses a TaxComplianceProfile ARN into its components. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseTaxComplianceProfileChangeTaskArn">parseTaxComplianceProfileChangeTaskArn</a></code> | Parses a TaxComplianceProfileChangeTask ARN into its components. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseVerificationEvidenceArn">parseVerificationEvidenceArn</a></code> | Parses a VerificationEvidence ARN into its components. |
+| <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.principalOffer">principalOffer</a></code> | Builds an ARN for the PrincipalOffer resource. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.product">product</a></code> | Builds an ARN for the Product resource. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.purchaseOption">purchaseOption</a></code> | Builds an ARN for the PurchaseOption resource. |
 | <code><a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.sellerDashboard">sellerDashboard</a></code> | Builds an ARN for the SellerDashboard resource. |
@@ -7811,6 +8066,22 @@ Validates whether a string is a valid ARN for the OfferSet resource.
 
 ---
 
+##### `isValidPrincipalOfferArn` <a name="isValidPrincipalOfferArn" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidPrincipalOfferArn"></a>
+
+```typescript
+import { aws_marketplace } from '@cdk_utils/iam'
+
+aws_marketplace.AWSMarketplaceResources.isValidPrincipalOfferArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the PrincipalOffer resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidPrincipalOfferArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `isValidProductArn` <a name="isValidProductArn" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.isValidProductArn"></a>
 
 ```typescript
@@ -8195,6 +8466,22 @@ Parses a OfferSet ARN into its components.
 
 ---
 
+##### `parsePrincipalOfferArn` <a name="parsePrincipalOfferArn" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parsePrincipalOfferArn"></a>
+
+```typescript
+import { aws_marketplace } from '@cdk_utils/iam'
+
+aws_marketplace.AWSMarketplaceResources.parsePrincipalOfferArn(arn: string)
+```
+
+Parses a PrincipalOffer ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parsePrincipalOfferArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseProductArn` <a name="parseProductArn" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseProductArn"></a>
 
 ```typescript
@@ -8304,6 +8591,22 @@ Parses a VerificationEvidence ARN into its components.
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.parseVerificationEvidenceArn.parameter.arn"></a>
 
 - *Type:* string
+
+---
+
+##### `principalOffer` <a name="principalOffer" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.principalOffer"></a>
+
+```typescript
+import { aws_marketplace } from '@cdk_utils/iam'
+
+aws_marketplace.AWSMarketplaceResources.principalOffer(props: AWSMarketplacePrincipalOfferArnProps)
+```
+
+Builds an ARN for the PrincipalOffer resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.aws_marketplace.AWSMarketplaceResources.principalOffer.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.aws_marketplace.AWSMarketplacePrincipalOfferArnProps">AWSMarketplacePrincipalOfferArnProps</a>
 
 ---
 

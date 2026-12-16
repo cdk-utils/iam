@@ -42,6 +42,7 @@ The following submodules are available:
 - [applicationinsights](./applicationinsights.md)
 - [appmesh](./appmesh.md)
 - [appmesh_preview](./appmesh_preview.md)
+- [appmonetization](./appmonetization.md)
 - [apprunner](./apprunner.md)
 - [appstream](./appstream.md)
 - [appstudio](./appstudio.md)

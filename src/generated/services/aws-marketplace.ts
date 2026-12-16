@@ -143,6 +143,11 @@ export class AWSMarketplaceActions {
 	static readonly actionGetOfferSet = "aws-marketplace:GetOfferSet";
 	/** [Read] aws-marketplace:GetOfferTerms */
 	static readonly actionGetOfferTerms = "aws-marketplace:GetOfferTerms";
+	/** [Read] aws-marketplace:GetPrincipalOffer */
+	static readonly actionGetPrincipalOffer = "aws-marketplace:GetPrincipalOffer";
+	/** [Read] aws-marketplace:GetPrincipalOfferTerms */
+	static readonly actionGetPrincipalOfferTerms =
+		"aws-marketplace:GetPrincipalOfferTerms";
 	/** [Read] aws-marketplace:GetProduct */
 	static readonly actionGetProduct = "aws-marketplace:GetProduct";
 	/** [Read] aws-marketplace:GetResourcePolicy */
@@ -346,6 +351,8 @@ export class AWSMarketplaceActions {
 		AWSMarketplaceActions.actionGetOffer,
 		AWSMarketplaceActions.actionGetOfferSet,
 		AWSMarketplaceActions.actionGetOfferTerms,
+		AWSMarketplaceActions.actionGetPrincipalOffer,
+		AWSMarketplaceActions.actionGetPrincipalOfferTerms,
 		AWSMarketplaceActions.actionGetProduct,
 		AWSMarketplaceActions.actionGetResourcePolicy,
 		AWSMarketplaceActions.actionGetSellerDashboard,
@@ -904,6 +911,38 @@ export interface AWSMarketplaceOfferSetArnComponents {
 }
 
 /**
+ * Properties for building a PrincipalOffer ARN.
+ */
+export interface AWSMarketplacePrincipalOfferArnProps {
+	/** The CatalogName component of the ARN. */
+	readonly catalogName: string;
+	/** The PrincipalOfferId component of the ARN. */
+	readonly principalOfferId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a PrincipalOffer ARN.
+ */
+export interface AWSMarketplacePrincipalOfferArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The CatalogName component. */
+	readonly catalogName: string;
+	/** The PrincipalOfferId component. */
+	readonly principalOfferId: string;
+}
+
+/**
  * Properties for building a Product ARN.
  */
 export interface AWSMarketplaceProductArnProps {
@@ -1147,6 +1186,8 @@ const OfferArnRegex =
 	/^arn:(?<partition>[^:]+):aws-marketplace:::catalog\/(?<catalogName>[^:/?]+)\/offer\/(?<offerId>[^:/?]+)$/;
 const OfferSetArnRegex =
 	/^arn:(?<partition>[^:]+):aws-marketplace:::catalog\/(?<catalogName>[^:/?]+)\/offerSet\/(?<offerSetId>[^:/?]+)$/;
+const PrincipalOfferArnRegex =
+	/^arn:(?<partition>[^:]+):aws-marketplace:::catalog\/(?<catalogName>[^:/?]+)\/principalOffer\/(?<principalOfferId>[^:/?]+)$/;
 const ProductArnRegex =
 	/^arn:(?<partition>[^:]+):aws-marketplace:::catalog\/(?<catalogName>[^:/?]+)\/product\/(?<productId>[^:/?]+)$/;
 const PurchaseOptionArnRegex =
@@ -1644,6 +1685,40 @@ export class AWSMarketplaceResources {
 	}
 
 	/**
+	 * Builds an ARN for the PrincipalOffer resource.
+	 */
+	static principalOffer(props: AWSMarketplacePrincipalOfferArnProps): string {
+		return `arn:${props.partition ?? "aws"}:aws-marketplace:::catalog/${props.catalogName}/principalOffer/${props.principalOfferId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the PrincipalOffer resource.
+	 */
+	static isValidPrincipalOfferArn(arn: string): boolean {
+		return PrincipalOfferArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a PrincipalOffer ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parsePrincipalOfferArn(
+		arn: string,
+	): AWSMarketplacePrincipalOfferArnComponents {
+		const match = PrincipalOfferArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid PrincipalOffer ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			catalogName: match.groups!.catalogName,
+			principalOfferId: match.groups!.principalOfferId,
+		};
+	}
+
+	/**
 	 * Builds an ARN for the Product resource.
 	 */
 	static product(props: AWSMarketplaceProductArnProps): string {
@@ -1916,6 +1991,10 @@ export class AWSMarketplaceOperations {
 	static readonly BatchDescribeEntities: string[] = [
 		"aws-marketplace:DescribeEntity",
 	];
+	/** IAM actions required for the BatchGetOffer API call. */
+	static readonly BatchGetOffer: string[] = ["aws-marketplace:GetOffer"];
+	/** IAM actions required for the BatchGetProduct API call. */
+	static readonly BatchGetProduct: string[] = ["aws-marketplace:GetProduct"];
 	/** IAM actions required for the BatchMeterUsage API call. */
 	static readonly BatchMeterUsage: string[] = [
 		"aws-marketplace:BatchMeterUsage",
@@ -2044,6 +2123,14 @@ export class AWSMarketplaceOperations {
 	static readonly opGetOfferSet: string[] = ["aws-marketplace:GetOfferSet"];
 	/** IAM actions required for the GetOfferTerms API call. */
 	static readonly opGetOfferTerms: string[] = ["aws-marketplace:GetOfferTerms"];
+	/** IAM actions required for the GetPrincipalOffer API call. */
+	static readonly opGetPrincipalOffer: string[] = [
+		"aws-marketplace:GetPrincipalOffer",
+	];
+	/** IAM actions required for the GetPrincipalOfferTerms API call. */
+	static readonly opGetPrincipalOfferTerms: string[] = [
+		"aws-marketplace:GetPrincipalOfferTerms",
+	];
 	/** IAM actions required for the GetProduct API call. */
 	static readonly opGetProduct: string[] = ["aws-marketplace:GetProduct"];
 	/** IAM actions required for the GetResourcePolicy API call. */

@@ -1,0 +1,1966 @@
+{
+  "Name": "appmonetization",
+  "ServiceName": "App Monetization",
+  "Actions": [
+    {
+      "Name": "AllowVendedLogDeliveryForResource",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ArchiveMetric",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "metrics"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ArchivePlan",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CancelSubscription",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateApp",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateAppPaymentRegistration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateBillingPortalSession",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateMetric",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateOneTimeCheckoutSession",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "one-time-price"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateOneTimePrice",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "metrics"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreatePlan",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "metrics"
+        },
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateSubscriptionCheckoutSession",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteApp",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteOneTimePrice",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "one-time-price"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteThirdPartyCost",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetApp",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAppInfraCostSummary",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAppPaymentRegistration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAppRevenueSummary",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAppSubscriptionSummary",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetAppUsageSummary",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "metrics"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetEntitlementDecision",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetMetric",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "metrics"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetMetricUsage",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetOneTimePrice",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "one-time-price"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetPlan",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetPlanRecommendation",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSubscription",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetSubscriptionHistory",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetThirdPartyCost",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListApps",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListMetrics",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListOneTimePrices",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListPlans",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListSubscriptions",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListTagsForResource",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "metrics"
+        },
+        {
+          "Name": "one-time-price"
+        },
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListThirdPartyCosts",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PublishDraft",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutAwsServiceEvent",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutCustomCharges",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutEvent",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": true,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "PutThirdPartyCost",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "TagResource",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "metrics"
+        },
+        {
+          "Name": "one-time-price"
+        },
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UntagResource",
+      "ActionConditionKeys": [
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": true,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        },
+        {
+          "Name": "metrics"
+        },
+        {
+          "Name": "one-time-price"
+        },
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateApp",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateAppPaymentRegistration",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "apps"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateMetric",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "metrics"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateOneTimePrice",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "metrics"
+        },
+        {
+          "Name": "one-time-price"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdatePlan",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "metrics"
+        },
+        {
+          "Name": "plans"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    }
+  ],
+  "ConditionKeys": [
+    {
+      "Name": "aws:RequestTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "aws:ResourceTag/${TagKey}",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "aws:TagKeys",
+      "Types": [
+        "ArrayOfString"
+      ]
+    }
+  ],
+  "Operations": [
+    {
+      "Name": "ArchiveMetric",
+      "AuthorizedActions": [
+        {
+          "Name": "ArchiveMetric",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "archive_metric",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ArchivePlan",
+      "AuthorizedActions": [
+        {
+          "Name": "ArchivePlan",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "archive_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CancelSubscription",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelSubscription",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "cancel_subscription",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateApp",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateApp",
+          "Service": "appmonetization"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "appmonetization.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "create_app",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateAppPaymentRegistration",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAppPaymentRegistration",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "create_app_payment_registration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateBillingPortalSession",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateBillingPortalSession",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "create_billing_portal_session",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateMetric",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateMetric",
+          "Service": "appmonetization"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "create_metric",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateOneTimeCheckoutSession",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateOneTimeCheckoutSession",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "create_one_time_checkout_session",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateOneTimePrice",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateOneTimePrice",
+          "Service": "appmonetization"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "create_one_time_price",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreatePlan",
+      "AuthorizedActions": [
+        {
+          "Name": "CreatePlan",
+          "Service": "appmonetization"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "create_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateSubscriptionCheckoutSession",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateSubscriptionCheckoutSession",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "create_subscription_checkout_session",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteApp",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteApp",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "delete_app",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteOneTimePrice",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteOneTimePrice",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "delete_one_time_price",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteThirdPartyCost",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteThirdPartyCost",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "delete_third_party_cost",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetApp",
+      "AuthorizedActions": [
+        {
+          "Name": "GetApp",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_app",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAppInfraCostSummary",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAppInfraCostSummary",
+          "Service": "appmonetization"
+        },
+        {
+          "Name": "GetCostAndUsage",
+          "Service": "ce"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_app_infra_cost_summary",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAppPaymentRegistration",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAppPaymentRegistration",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_app_payment_registration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAppRevenueSummary",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAppRevenueSummary",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_app_revenue_summary",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAppSubscriptionSummary",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAppSubscriptionSummary",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_app_subscription_summary",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetAppUsageSummary",
+      "AuthorizedActions": [
+        {
+          "Name": "GetAppUsageSummary",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_app_usage_summary",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetEntitlementDecision",
+      "AuthorizedActions": [
+        {
+          "Name": "GetEntitlementDecision",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_entitlement_decision",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetMetric",
+      "AuthorizedActions": [
+        {
+          "Name": "GetMetric",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_metric",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetMetricUsage",
+      "AuthorizedActions": [
+        {
+          "Name": "GetMetricUsage",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_metric_usage",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetOneTimePrice",
+      "AuthorizedActions": [
+        {
+          "Name": "GetOneTimePrice",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_one_time_price",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetPlan",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPlan",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_plan",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetPlanRecommendation",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPlanRecommendation",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_plan_recommendation",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSubscription",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSubscription",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_subscription",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetSubscriptionHistory",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSubscriptionHistory",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_subscription_history",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetThirdPartyCost",
+      "AuthorizedActions": [
+        {
+          "Name": "GetThirdPartyCost",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "get_third_party_cost",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListApps",
+      "AuthorizedActions": [
+        {
+          "Name": "ListApps",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "list_apps",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListMetrics",
+      "AuthorizedActions": [
+        {
+          "Name": "ListMetrics",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "list_metrics",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListOneTimePrices",
+      "AuthorizedActions": [
+        {
+          "Name": "ListOneTimePrices",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "list_one_time_prices",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListPlans",
+      "AuthorizedActions": [
+        {
+          "Name": "ListPlans",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "list_plans",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListSubscriptions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListSubscriptions",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "list_subscriptions",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListTagsForResource",
+      "AuthorizedActions": [
+        {
+          "Name": "ListTagsForResource",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "list_tags_for_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListThirdPartyCosts",
+      "AuthorizedActions": [
+        {
+          "Name": "ListThirdPartyCosts",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "list_third_party_costs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PublishDraft",
+      "AuthorizedActions": [
+        {
+          "Name": "PublishDraft",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "publish_draft",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutAwsServiceEvent",
+      "AuthorizedActions": [
+        {
+          "Name": "PutAwsServiceEvent",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "put_aws_service_event",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutCustomCharges",
+      "AuthorizedActions": [
+        {
+          "Name": "PutCustomCharges",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "put_custom_charges",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutEvent",
+      "AuthorizedActions": [
+        {
+          "Name": "PutEvent",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "put_event",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutThirdPartyCost",
+      "AuthorizedActions": [
+        {
+          "Name": "PutThirdPartyCost",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "put_third_party_cost",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "TagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "TagResource",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "tag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UntagResource",
+      "AuthorizedActions": [
+        {
+          "Name": "UntagResource",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "untag_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateApp",
+      "AuthorizedActions": [
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "appmonetization.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "UpdateApp",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "update_app",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateAppPaymentRegistration",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAppPaymentRegistration",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "update_app_payment_registration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateMetric",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateMetric",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "update_metric",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateOneTimePrice",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateOneTimePrice",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "update_one_time_price",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdatePlan",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdatePlan",
+          "Service": "appmonetization"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "appmonetization",
+          "Method": "update_plan",
+          "Package": "Boto3"
+        }
+      ]
+    }
+  ],
+  "Resources": [
+    {
+      "Name": "apps",
+      "ARNFormats": [
+        "arn:${Partition}:appmonetization:${Region}:${Account}:apps/${AppId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "metrics",
+      "ARNFormats": [
+        "arn:${Partition}:appmonetization:${Region}:${Account}:apps/${AppId}/metrics/${MetricId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "one-time-price",
+      "ARNFormats": [
+        "arn:${Partition}:appmonetization:${Region}:${Account}:apps/${AppId}/one-time-price/${OneTimePriceId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "plans",
+      "ARNFormats": [
+        "arn:${Partition}:appmonetization:${Region}:${Account}:apps/${AppId}/plans/${PlanId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    }
+  ],
+  "Version": "v1.5"
+}

@@ -3584,7 +3584,9 @@ export class BedrockAgentcoreOperations {
 	/** IAM actions required for the DeleteHarness API call. */
 	static readonly DeleteHarness: string[] = [
 		"bedrock-agentcore:DeleteAgentRuntime",
+		"bedrock-agentcore:DeleteAgentRuntimeEndpoint",
 		"bedrock-agentcore:DeleteHarness",
+		"bedrock-agentcore:GetAgentRuntime",
 	];
 	/** IAM actions required for the DeleteHarnessEndpoint API call. */
 	static readonly DeleteHarnessEndpoint: string[] = [
@@ -4247,6 +4249,7 @@ export class BedrockAgentcoreOperations {
 	static readonly UpdateHarness: string[] = [
 		"bedrock-agentcore:CreateAgentRuntime",
 		"bedrock-agentcore:CreateAgentRuntimeEndpoint",
+		"bedrock-agentcore:GetAgentRuntime",
 		"bedrock-agentcore:GetMemory",
 		"iam:PassRole",
 		"bedrock-agentcore:UpdateAgentRuntime",

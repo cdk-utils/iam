@@ -1597,6 +1597,10 @@ export class SecurityHubOperations {
 	static readonly UpdateSecurityHubConfiguration: string[] = [
 		"securityhub:UpdateSecurityHubConfiguration",
 	];
+	/** IAM actions required for the UpdateSecurityHubV2 API call. */
+	static readonly UpdateSecurityHubV2: string[] = [
+		"securityhub:UpdateSecurityHubV2",
+	];
 	/** IAM actions required for the UpdateStandardsControl API call. */
 	static readonly UpdateStandardsControl: string[] = [
 		"securityhub:UpdateStandardsControl",

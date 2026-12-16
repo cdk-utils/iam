@@ -1246,6 +1246,8 @@ new resiliencehub.ResiliencehubActions()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateServiceFunctionResources">CreateServiceFunctionResources</a></code> | <code>string</code> | [Write] resiliencehub:CreateServiceFunctionResources. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateSystem">CreateSystem</a></code> | <code>string</code> | [Write] resiliencehub:CreateSystem. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateTest">CreateTest</a></code> | <code>string</code> | [Write] resiliencehub:CreateTest. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateTestTemplate">CreateTestTemplate</a></code> | <code>string</code> | [Write] resiliencehub:CreateTestTemplate. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateTestTemplateVersion">CreateTestTemplateVersion</a></code> | <code>string</code> | [Write] resiliencehub:CreateTestTemplateVersion. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateUserJourney">CreateUserJourney</a></code> | <code>string</code> | [Write] resiliencehub:CreateUserJourney. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DeleteApp">DeleteApp</a></code> | <code>string</code> | [Write] resiliencehub:DeleteApp. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DeleteAppAssessment">DeleteAppAssessment</a></code> | <code>string</code> | [Write] resiliencehub:DeleteAppAssessment. |
@@ -1263,6 +1265,7 @@ new resiliencehub.ResiliencehubActions()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DeleteSystem">DeleteSystem</a></code> | <code>string</code> | [Write] resiliencehub:DeleteSystem. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DeleteTest">DeleteTest</a></code> | <code>string</code> | [Write] resiliencehub:DeleteTest. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DeleteTestSources">DeleteTestSources</a></code> | <code>string</code> | [Write] resiliencehub:DeleteTestSources. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DeleteTestTemplate">DeleteTestTemplate</a></code> | <code>string</code> | [Write] resiliencehub:DeleteTestTemplate. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DeleteUserJourney">DeleteUserJourney</a></code> | <code>string</code> | [Write] resiliencehub:DeleteUserJourney. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DescribeApp">DescribeApp</a></code> | <code>string</code> | [Read] resiliencehub:DescribeApp. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DescribeAppAssessment">DescribeAppAssessment</a></code> | <code>string</code> | [Read] resiliencehub:DescribeAppAssessment. |
@@ -1323,6 +1326,7 @@ new resiliencehub.ResiliencehubActions()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListTests">ListTests</a></code> | <code>string</code> | [Read] resiliencehub:ListTests. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListTestSources">ListTestSources</a></code> | <code>string</code> | [Read] resiliencehub:ListTestSources. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListTestTemplates">ListTestTemplates</a></code> | <code>string</code> | [Read] resiliencehub:ListTestTemplates. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListTestTemplateVersions">ListTestTemplateVersions</a></code> | <code>string</code> | [Read] resiliencehub:ListTestTemplateVersions. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListUnsupportedAppVersionResources">ListUnsupportedAppVersionResources</a></code> | <code>string</code> | [List] resiliencehub:ListUnsupportedAppVersionResources. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListUserJourneys">ListUserJourneys</a></code> | <code>string</code> | [Read] resiliencehub:ListUserJourneys. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.PublishAppVersion">PublishAppVersion</a></code> | <code>string</code> | [Write] resiliencehub:PublishAppVersion. |
@@ -1355,6 +1359,7 @@ new resiliencehub.ResiliencehubActions()
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.UpdateServiceFunction">UpdateServiceFunction</a></code> | <code>string</code> | [Write] resiliencehub:UpdateServiceFunction. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.UpdateSystem">UpdateSystem</a></code> | <code>string</code> | [Write] resiliencehub:UpdateSystem. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.UpdateTest">UpdateTest</a></code> | <code>string</code> | [Write] resiliencehub:UpdateTest. |
+| <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.UpdateTestTemplate">UpdateTestTemplate</a></code> | <code>string</code> | [Write] resiliencehub:UpdateTestTemplate. |
 | <code><a href="#@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.UpdateUserJourney">UpdateUserJourney</a></code> | <code>string</code> | [Write] resiliencehub:UpdateUserJourney. |
 
 ---
@@ -1755,6 +1760,30 @@ public readonly CreateTest: string;
 
 ---
 
+##### `CreateTestTemplate`<sup>Required</sup> <a name="CreateTestTemplate" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateTestTemplate"></a>
+
+```typescript
+public readonly CreateTestTemplate: string;
+```
+
+- *Type:* string
+
+[Write] resiliencehub:CreateTestTemplate.
+
+---
+
+##### `CreateTestTemplateVersion`<sup>Required</sup> <a name="CreateTestTemplateVersion" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateTestTemplateVersion"></a>
+
+```typescript
+public readonly CreateTestTemplateVersion: string;
+```
+
+- *Type:* string
+
+[Write] resiliencehub:CreateTestTemplateVersion.
+
+---
+
 ##### `CreateUserJourney`<sup>Required</sup> <a name="CreateUserJourney" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.CreateUserJourney"></a>
 
 ```typescript
@@ -1956,6 +1985,18 @@ public readonly DeleteTestSources: string;
 - *Type:* string
 
 [Write] resiliencehub:DeleteTestSources.
+
+---
+
+##### `DeleteTestTemplate`<sup>Required</sup> <a name="DeleteTestTemplate" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.DeleteTestTemplate"></a>
+
+```typescript
+public readonly DeleteTestTemplate: string;
+```
+
+- *Type:* string
+
+[Write] resiliencehub:DeleteTestTemplate.
 
 ---
 
@@ -2679,6 +2720,18 @@ public readonly ListTestTemplates: string;
 
 ---
 
+##### `ListTestTemplateVersions`<sup>Required</sup> <a name="ListTestTemplateVersions" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListTestTemplateVersions"></a>
+
+```typescript
+public readonly ListTestTemplateVersions: string;
+```
+
+- *Type:* string
+
+[Read] resiliencehub:ListTestTemplateVersions.
+
+---
+
 ##### `ListUnsupportedAppVersionResources`<sup>Required</sup> <a name="ListUnsupportedAppVersionResources" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.ListUnsupportedAppVersionResources"></a>
 
 ```typescript
@@ -3060,6 +3113,18 @@ public readonly UpdateTest: string;
 - *Type:* string
 
 [Write] resiliencehub:UpdateTest.
+
+---
+
+##### `UpdateTestTemplate`<sup>Required</sup> <a name="UpdateTestTemplate" id="@cdk_utils/iam.resiliencehub.ResiliencehubActions.property.UpdateTestTemplate"></a>
+
+```typescript
+public readonly UpdateTestTemplate: string;
+```
+
+- *Type:* string
+
+[Write] resiliencehub:UpdateTestTemplate.
 
 ---
 

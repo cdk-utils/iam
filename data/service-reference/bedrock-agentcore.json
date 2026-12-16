@@ -7714,7 +7714,15 @@
           "Service": "bedrock-agentcore"
         },
         {
+          "Name": "DeleteAgentRuntimeEndpoint",
+          "Service": "bedrock-agentcore"
+        },
+        {
           "Name": "DeleteHarness",
+          "Service": "bedrock-agentcore"
+        },
+        {
+          "Name": "GetAgentRuntime",
           "Service": "bedrock-agentcore"
         }
       ],
@@ -10608,6 +10616,10 @@
         },
         {
           "Name": "CreateAgentRuntimeEndpoint",
+          "Service": "bedrock-agentcore"
+        },
+        {
+          "Name": "GetAgentRuntime",
           "Service": "bedrock-agentcore"
         },
         {

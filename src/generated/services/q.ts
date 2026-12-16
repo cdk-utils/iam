@@ -12,8 +12,15 @@ export class QActions {
 	/** The IAM service prefix. */
 	static readonly SERVICE_PREFIX = "q";
 
+	/** [Write] q:AssignSeats */
+	static readonly AssignSeats = "q:AssignSeats";
 	/** [Write] q:AssociateConnectorResource */
 	static readonly AssociateConnectorResource = "q:AssociateConnectorResource";
+	/** [Write] q:AssociateCrewAccess */
+	static readonly AssociateCrewAccess = "q:AssociateCrewAccess";
+	/** [Write] q:AssociateEnterpriseManagementResource */
+	static readonly AssociateEnterpriseManagementResource =
+		"q:AssociateEnterpriseManagementResource";
 	/** [Write] q:AssociateLoginDomain */
 	static readonly AssociateLoginDomain = "q:AssociateLoginDomain";
 	/** [Read] q:BatchDescribeGroups */
@@ -30,24 +37,61 @@ export class QActions {
 	static readonly CreateAssignment = "q:CreateAssignment";
 	/** [Write] q:CreateAuthGrant */
 	static readonly CreateAuthGrant = "q:CreateAuthGrant";
+	/** [Write] q:CreateCrewApiKey */
+	static readonly CreateCrewApiKey = "q:CreateCrewApiKey";
+	/** [Write] q:CreateCrewIdentity */
+	static readonly CreateCrewIdentity = "q:CreateCrewIdentity";
+	/** [Write] q:CreateEnterpriseManagementResource */
+	static readonly CreateEnterpriseManagementResource =
+		"q:CreateEnterpriseManagementResource";
 	/** [Write] q:CreateOAuthAppConnection */
 	static readonly CreateOAuthAppConnection = "q:CreateOAuthAppConnection";
 	/** [Write] q:CreatePlugin */
 	static readonly CreatePlugin = "q:CreatePlugin";
+	/** [Write] q:CreatePrivateConnection */
+	static readonly CreatePrivateConnection = "q:CreatePrivateConnection";
 	/** [Write] q:CreateScimAccessToken */
 	static readonly CreateScimAccessToken = "q:CreateScimAccessToken";
+	/** [Write] q:CreateVpcConnection */
+	static readonly CreateVpcConnection = "q:CreateVpcConnection";
 	/** [Write] q:DeleteAssignment */
 	static readonly DeleteAssignment = "q:DeleteAssignment";
 	/** [Write] q:DeleteConversation */
 	static readonly DeleteConversation = "q:DeleteConversation";
+	/** [Write] q:DeleteCrewApiKey */
+	static readonly DeleteCrewApiKey = "q:DeleteCrewApiKey";
+	/** [Write] q:DeleteCrewIdentity */
+	static readonly DeleteCrewIdentity = "q:DeleteCrewIdentity";
+	/** [Write] q:DeleteEnterpriseManagementResource */
+	static readonly DeleteEnterpriseManagementResource =
+		"q:DeleteEnterpriseManagementResource";
+	/** [Write] q:DeleteEnterpriseManagementResourceDraft */
+	static readonly DeleteEnterpriseManagementResourceDraft =
+		"q:DeleteEnterpriseManagementResourceDraft";
+	/** [Write] q:DeleteEnterpriseManagementResourceFile */
+	static readonly DeleteEnterpriseManagementResourceFile =
+		"q:DeleteEnterpriseManagementResourceFile";
 	/** [Write] q:DeleteOAuthAppConnection */
 	static readonly DeleteOAuthAppConnection = "q:DeleteOAuthAppConnection";
 	/** [Write] q:DeletePlugin */
 	static readonly DeletePlugin = "q:DeletePlugin";
+	/** [Write] q:DeletePrivateConnection */
+	static readonly DeletePrivateConnection = "q:DeletePrivateConnection";
 	/** [Write] q:DeleteScimAccessToken */
 	static readonly DeleteScimAccessToken = "q:DeleteScimAccessToken";
+	/** [Write] q:DeleteSeats */
+	static readonly DeleteSeats = "q:DeleteSeats";
+	/** [Write] q:DeleteVpcConnection */
+	static readonly DeleteVpcConnection = "q:DeleteVpcConnection";
+	/** [Write] q:DisassociateCrewAccess */
+	static readonly DisassociateCrewAccess = "q:DisassociateCrewAccess";
+	/** [Write] q:DisassociateEnterpriseManagementResource */
+	static readonly DisassociateEnterpriseManagementResource =
+		"q:DisassociateEnterpriseManagementResource";
 	/** [Write] q:DisassociateLoginDomain */
 	static readonly DisassociateLoginDomain = "q:DisassociateLoginDomain";
+	/** [Write] q:DiscoverVpc */
+	static readonly DiscoverVpc = "q:DiscoverVpc";
 	/** [Read] q:GenerateCodeFromCommands */
 	static readonly GenerateCodeFromCommands = "q:GenerateCodeFromCommands";
 	/** [Read] q:GenerateCodeRecommendations */
@@ -60,17 +104,57 @@ export class QActions {
 	static readonly actionGetConnector = "q:GetConnector";
 	/** [Read] q:GetConversation */
 	static readonly actionGetConversation = "q:GetConversation";
+	/** [Read] q:GetCrewIdentity */
+	static readonly actionGetCrewIdentity = "q:GetCrewIdentity";
+	/** [Read] q:GetEffectiveEnterpriseManagementResource */
+	static readonly actionGetEffectiveEnterpriseManagementResource =
+		"q:GetEffectiveEnterpriseManagementResource";
+	/** [Read] q:GetEnterpriseManagementResource */
+	static readonly actionGetEnterpriseManagementResource =
+		"q:GetEnterpriseManagementResource";
+	/** [Read] q:GetEnterpriseManagementResourceFile */
+	static readonly actionGetEnterpriseManagementResourceFile =
+		"q:GetEnterpriseManagementResourceFile";
 	/** [Read] q:GetIdentityMetadata */
 	static readonly actionGetIdentityMetadata = "q:GetIdentityMetadata";
+	/** [Read] q:GetPaymentModelEligibility */
+	static readonly actionGetPaymentModelEligibility =
+		"q:GetPaymentModelEligibility";
 	/** [Read] q:GetPlugin */
 	static readonly actionGetPlugin = "q:GetPlugin";
+	/** [Read] q:GetPrivateConnection */
+	static readonly actionGetPrivateConnection = "q:GetPrivateConnection";
+	/** [Read] q:GetPrivateConnectionOptions */
+	static readonly actionGetPrivateConnectionOptions =
+		"q:GetPrivateConnectionOptions";
 	/** [Read] q:GetTroubleshootingResults */
 	static readonly actionGetTroubleshootingResults =
 		"q:GetTroubleshootingResults";
+	/** [Read] q:GetVpcConnection */
+	static readonly actionGetVpcConnection = "q:GetVpcConnection";
+	/** [List] q:ListAssignments */
+	static readonly ListAssignments = "q:ListAssignments";
 	/** [Read] q:ListConversations */
 	static readonly ListConversations = "q:ListConversations";
+	/** [List] q:ListCreditPurchases */
+	static readonly ListCreditPurchases = "q:ListCreditPurchases";
+	/** [List] q:ListCrewAccess */
+	static readonly ListCrewAccess = "q:ListCrewAccess";
+	/** [List] q:ListCrewApiKeys */
+	static readonly ListCrewApiKeys = "q:ListCrewApiKeys";
+	/** [List] q:ListCrewIdentities */
+	static readonly ListCrewIdentities = "q:ListCrewIdentities";
 	/** [List] q:ListDashboardMetrics */
 	static readonly ListDashboardMetrics = "q:ListDashboardMetrics";
+	/** [List] q:ListEnterpriseManagementResourceFiles */
+	static readonly ListEnterpriseManagementResourceFiles =
+		"q:ListEnterpriseManagementResourceFiles";
+	/** [List] q:ListEnterpriseManagementResourceRevisions */
+	static readonly ListEnterpriseManagementResourceRevisions =
+		"q:ListEnterpriseManagementResourceRevisions";
+	/** [List] q:ListEnterpriseManagementResources */
+	static readonly ListEnterpriseManagementResources =
+		"q:ListEnterpriseManagementResources";
 	/** [List] q:ListGroups */
 	static readonly ListGroups = "q:ListGroups";
 	/** [List] q:ListLoginDomains */
@@ -79,22 +163,43 @@ export class QActions {
 	static readonly ListPluginProviders = "q:ListPluginProviders";
 	/** [List] q:ListPlugins */
 	static readonly ListPlugins = "q:ListPlugins";
+	/** [List] q:ListPrivateConnections */
+	static readonly ListPrivateConnections = "q:ListPrivateConnections";
 	/** [List] q:ListScimAccessTokens */
 	static readonly ListScimAccessTokens = "q:ListScimAccessTokens";
 	/** [List] q:ListTagsForResource */
 	static readonly ListTagsForResource = "q:ListTagsForResource";
+	/** [List] q:ListUsageLimits */
+	static readonly ListUsageLimits = "q:ListUsageLimits";
 	/** [List] q:ListUsers */
 	static readonly ListUsers = "q:ListUsers";
+	/** [List] q:ListVpcConnections */
+	static readonly ListVpcConnections = "q:ListVpcConnections";
 	/** [Write] q:PassRequest */
 	static readonly PassRequest = "q:PassRequest";
 	/** [Write] q:PerformArtifactAction */
 	static readonly PerformArtifactAction = "q:PerformArtifactAction";
+	/** [Write] q:PublishEnterpriseManagementResource */
+	static readonly PublishEnterpriseManagementResource =
+		"q:PublishEnterpriseManagementResource";
+	/** [Write] q:PurchaseCredits */
+	static readonly PurchaseCredits = "q:PurchaseCredits";
+	/** [Write] q:PutEnterpriseManagementResourceFiles */
+	static readonly PutEnterpriseManagementResourceFiles =
+		"q:PutEnterpriseManagementResourceFiles";
 	/** [Write] q:RejectConnector */
 	static readonly RejectConnector = "q:RejectConnector";
+	/** [Write] q:RestoreEnterpriseManagementResource */
+	static readonly RestoreEnterpriseManagementResource =
+		"q:RestoreEnterpriseManagementResource";
+	/** [Write] q:RotateCrewApiKey */
+	static readonly RotateCrewApiKey = "q:RotateCrewApiKey";
 	/** [Write] q:SendEvent */
 	static readonly SendEvent = "q:SendEvent";
 	/** [Write] q:SendMessage */
 	static readonly SendMessage = "q:SendMessage";
+	/** [Write] q:SetUsageLimit */
+	static readonly actionSetUsageLimit = "q:SetUsageLimit";
 	/** [Write] q:StartConversation */
 	static readonly StartConversation = "q:StartConversation";
 	/** [Write] q:StartTroubleshootingAnalysis */
@@ -113,15 +218,28 @@ export class QActions {
 	static readonly UpdateAuthGrant = "q:UpdateAuthGrant";
 	/** [Write] q:UpdateConversation */
 	static readonly UpdateConversation = "q:UpdateConversation";
+	/** [Write] q:UpdateCrewIdentity */
+	static readonly UpdateCrewIdentity = "q:UpdateCrewIdentity";
+	/** [Write] q:UpdateCrewWorkloadIdentity */
+	static readonly UpdateCrewWorkloadIdentity = "q:UpdateCrewWorkloadIdentity";
+	/** [Write] q:UpdateEnterpriseManagementResource */
+	static readonly UpdateEnterpriseManagementResource =
+		"q:UpdateEnterpriseManagementResource";
 	/** [Write] q:UpdateOAuthAppConnection */
 	static readonly UpdateOAuthAppConnection = "q:UpdateOAuthAppConnection";
 	/** [Write] q:UpdatePlugin */
 	static readonly UpdatePlugin = "q:UpdatePlugin";
+	/** [Write] q:UpdatePrivateConnectionCertificate */
+	static readonly UpdatePrivateConnectionCertificate =
+		"q:UpdatePrivateConnectionCertificate";
 	/** [Write] q:UpdateTroubleshootingCommandResult */
 	static readonly UpdateTroubleshootingCommandResult =
 		"q:UpdateTroubleshootingCommandResult";
 	/** [Write] q:UsePlugin */
 	static readonly UsePlugin = "q:UsePlugin";
+	/** [Read] q:ValidateEnterpriseManagementResource */
+	static readonly ValidateEnterpriseManagementResource =
+		"q:ValidateEnterpriseManagementResource";
 	/** [Write] q:VerifyOAuthAppConnection */
 	static readonly VerifyOAuthAppConnection = "q:VerifyOAuthAppConnection";
 
@@ -137,54 +255,103 @@ export class QActions {
 		QActions.actionGetArtifactActionResult,
 		QActions.actionGetConnector,
 		QActions.actionGetConversation,
+		QActions.actionGetCrewIdentity,
+		QActions.actionGetEffectiveEnterpriseManagementResource,
+		QActions.actionGetEnterpriseManagementResource,
+		QActions.actionGetEnterpriseManagementResourceFile,
 		QActions.actionGetIdentityMetadata,
+		QActions.actionGetPaymentModelEligibility,
 		QActions.actionGetPlugin,
+		QActions.actionGetPrivateConnection,
+		QActions.actionGetPrivateConnectionOptions,
 		QActions.actionGetTroubleshootingResults,
+		QActions.actionGetVpcConnection,
 		QActions.ListConversations,
+		QActions.ValidateEnterpriseManagementResource,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
+		QActions.AssignSeats,
 		QActions.AssociateConnectorResource,
+		QActions.AssociateCrewAccess,
+		QActions.AssociateEnterpriseManagementResource,
 		QActions.AssociateLoginDomain,
 		QActions.CreateArtifact,
 		QActions.CreateAssignment,
 		QActions.CreateAuthGrant,
+		QActions.CreateCrewApiKey,
+		QActions.CreateCrewIdentity,
+		QActions.CreateEnterpriseManagementResource,
 		QActions.CreateOAuthAppConnection,
 		QActions.CreatePlugin,
+		QActions.CreatePrivateConnection,
 		QActions.CreateScimAccessToken,
+		QActions.CreateVpcConnection,
 		QActions.DeleteAssignment,
 		QActions.DeleteConversation,
+		QActions.DeleteCrewApiKey,
+		QActions.DeleteCrewIdentity,
+		QActions.DeleteEnterpriseManagementResource,
+		QActions.DeleteEnterpriseManagementResourceDraft,
+		QActions.DeleteEnterpriseManagementResourceFile,
 		QActions.DeleteOAuthAppConnection,
 		QActions.DeletePlugin,
+		QActions.DeletePrivateConnection,
 		QActions.DeleteScimAccessToken,
+		QActions.DeleteSeats,
+		QActions.DeleteVpcConnection,
+		QActions.DisassociateCrewAccess,
+		QActions.DisassociateEnterpriseManagementResource,
 		QActions.DisassociateLoginDomain,
+		QActions.DiscoverVpc,
 		QActions.PassRequest,
 		QActions.PerformArtifactAction,
+		QActions.PublishEnterpriseManagementResource,
+		QActions.PurchaseCredits,
+		QActions.PutEnterpriseManagementResourceFiles,
 		QActions.RejectConnector,
+		QActions.RestoreEnterpriseManagementResource,
+		QActions.RotateCrewApiKey,
 		QActions.SendEvent,
 		QActions.SendMessage,
+		QActions.actionSetUsageLimit,
 		QActions.StartConversation,
 		QActions.StartTroubleshootingAnalysis,
 		QActions.StartTroubleshootingResolutionExplanation,
 		QActions.UpdateAssignment,
 		QActions.UpdateAuthGrant,
 		QActions.UpdateConversation,
+		QActions.UpdateCrewIdentity,
+		QActions.UpdateCrewWorkloadIdentity,
+		QActions.UpdateEnterpriseManagementResource,
 		QActions.UpdateOAuthAppConnection,
 		QActions.UpdatePlugin,
+		QActions.UpdatePrivateConnectionCertificate,
 		QActions.UpdateTroubleshootingCommandResult,
 		QActions.UsePlugin,
 		QActions.VerifyOAuthAppConnection,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
+		QActions.ListAssignments,
+		QActions.ListCreditPurchases,
+		QActions.ListCrewAccess,
+		QActions.ListCrewApiKeys,
+		QActions.ListCrewIdentities,
 		QActions.ListDashboardMetrics,
+		QActions.ListEnterpriseManagementResourceFiles,
+		QActions.ListEnterpriseManagementResourceRevisions,
+		QActions.ListEnterpriseManagementResources,
 		QActions.ListGroups,
 		QActions.ListLoginDomains,
 		QActions.ListPluginProviders,
 		QActions.ListPlugins,
+		QActions.ListPrivateConnections,
 		QActions.ListScimAccessTokens,
 		QActions.ListTagsForResource,
+		QActions.ListUsageLimits,
 		QActions.ListUsers,
+		QActions.ListVpcConnections,
 	];
 	/** All permission-management-level actions. */
 	static readonly AllPermissionManagementActions: string[] = [];

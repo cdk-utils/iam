@@ -2848,6 +2848,7 @@
       "Name": "UpdateSecurityHubV2",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4971,6 +4972,22 @@
         {
           "Name": "securityhub",
           "Method": "update_security_hub_configuration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateSecurityHubV2",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateSecurityHubV2",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "update_security_hub_v2",
           "Package": "Boto3"
         }
       ]

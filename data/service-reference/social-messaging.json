@@ -192,6 +192,27 @@
       }
     },
     {
+      "Name": "DeleteWhatsAppUsername",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "phone-number-id"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeprecateWhatsAppFlow",
       "Annotations": {
         "Properties": {
@@ -518,6 +539,27 @@
       "Resources": [
         {
           "Name": "waba"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "ListWhatsAppUsernameSuggestions",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "phone-number-id"
         }
       ],
       "SupportedBy": {
@@ -812,6 +854,27 @@
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
       }
+    },
+    {
+      "Name": "UpdateWhatsAppUsername",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "phone-number-id"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
     }
   ],
   "ConditionKeys": [
@@ -994,6 +1057,12 @@
     },
     {
       "Name": "DeleteWhatsAppUsername",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteWhatsAppUsername",
+          "Service": "social-messaging"
+        }
+      ],
       "SDK": [
         {
           "Name": "socialmessaging",
@@ -1260,6 +1329,12 @@
     },
     {
       "Name": "ListWhatsAppUsernameSuggestions",
+      "AuthorizedActions": [
+        {
+          "Name": "ListWhatsAppUsernameSuggestions",
+          "Service": "social-messaging"
+        }
+      ],
       "SDK": [
         {
           "Name": "socialmessaging",
@@ -1487,6 +1562,12 @@
     },
     {
       "Name": "UpdateWhatsAppUsername",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateWhatsAppUsername",
+          "Service": "social-messaging"
+        }
+      ],
       "SDK": [
         {
           "Name": "socialmessaging",

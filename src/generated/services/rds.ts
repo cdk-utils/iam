@@ -2684,6 +2684,7 @@ export class RDSOperations {
 		"rds:CreateDBInstance",
 		"rds:DisableVpcNetworking",
 		"rds:EnableInternetAccessGateway",
+		"rds:EnableVpcNetworking",
 		"iam:PassRole",
 	];
 	/** IAM actions required for the CreateDBClusterEndpoint API call. */
