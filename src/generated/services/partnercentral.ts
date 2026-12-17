@@ -3151,7 +3151,9 @@ export class PartnercentralOperations {
 		"partnercentral:AssociateBenefitApplicationResource",
 	];
 	/** IAM actions required for the AssociateBusinessPlan API call. */
-	static readonly AssociateBusinessPlan: string[] = [];
+	static readonly AssociateBusinessPlan: string[] = [
+		"partnercentral:AssociateBusinessPlan",
+	];
 	/** IAM actions required for the AssociateOpportunity API call. */
 	static readonly AssociateOpportunity: string[] = [
 		"partnercentral:AssociateOpportunity",
@@ -3212,7 +3214,11 @@ export class PartnercentralOperations {
 		"partnercentral:TagResource",
 	];
 	/** IAM actions required for the CreateChannelContract API call. */
-	static readonly CreateChannelContract: string[] = [];
+	static readonly CreateChannelContract: string[] = [
+		"partnercentral:CreateChannelContract",
+		"partnercentral:GetProgramManagementAccount",
+		"partnercentral:GetRelationship",
+	];
 	/** IAM actions required for the CreateChannelHandshake API call. */
 	static readonly CreateChannelHandshake: string[] = [
 		"partnercentral:CreateChannelHandshake",

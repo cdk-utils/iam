@@ -1208,6 +1208,7 @@ new kms.KMSConditions()
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.multiRegionKeyType">multiRegionKeyType</a></code> | Generates a condition block for `kms:MultiRegionKeyType`. |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.policyName">policyName</a></code> | Generates a condition block for `kms:PolicyName`. |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.primaryRegion">primaryRegion</a></code> | Generates a condition block for `kms:PrimaryRegion`. |
+| <code><a href="#@cdk_utils/iam.kms.KMSConditions.recipientAttestationDocumentAgeInSeconds">recipientAttestationDocumentAgeInSeconds</a></code> | Generates a condition block for `kms:RecipientAttestationDocumentAgeInSeconds`. |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.recipientAttestationImageSha384">recipientAttestationImageSha384</a></code> | Generates a condition block for `kms:RecipientAttestation:ImageSha384`. |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.recipientAttestationNitroTpmpcr0">recipientAttestationNitroTpmpcr0</a></code> | Generates a condition block for `kms:RecipientAttestation:NitroTPMPCR0`. |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.recipientAttestationNitroTpmpcr1">recipientAttestationNitroTpmpcr1</a></code> | Generates a condition block for `kms:RecipientAttestation:NitroTPMPCR1`. |
@@ -1699,6 +1700,22 @@ Generates a condition block for `kms:PrimaryRegion`.
 ###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.kms.KMSConditions.primaryRegion.parameter.value"></a>
 
 - *Type:* string
+
+---
+
+##### `recipientAttestationDocumentAgeInSeconds` <a name="recipientAttestationDocumentAgeInSeconds" id="@cdk_utils/iam.kms.KMSConditions.recipientAttestationDocumentAgeInSeconds"></a>
+
+```typescript
+import { kms } from '@cdk_utils/iam'
+
+kms.KMSConditions.recipientAttestationDocumentAgeInSeconds(value: number)
+```
+
+Generates a condition block for `kms:RecipientAttestationDocumentAgeInSeconds`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.kms.KMSConditions.recipientAttestationDocumentAgeInSeconds.parameter.value"></a>
+
+- *Type:* number
 
 ---
 
@@ -2977,6 +2994,7 @@ Generates a condition block for `kms:WrappingKeySpec`.
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.property.PRIMARY_REGION">PRIMARY_REGION</a></code> | <code>string</code> | Condition key: kms:PrimaryRegion (String). |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.property.PutKeyPolicyConditionKeys">PutKeyPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutKeyPolicy action. |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.property.RE_ENCRYPT_ON_SAME_KEY">RE_ENCRYPT_ON_SAME_KEY</a></code> | <code>string</code> | Condition key: kms:ReEncryptOnSameKey (Bool). |
+| <code><a href="#@cdk_utils/iam.kms.KMSConditions.property.RECIPIENT_ATTESTATION_DOCUMENT_AGE_IN_SECONDS">RECIPIENT_ATTESTATION_DOCUMENT_AGE_IN_SECONDS</a></code> | <code>string</code> | Condition key: kms:RecipientAttestationDocumentAgeInSeconds (Numeric). |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.property.RECIPIENT_ATTESTATION_IMAGE_SHA384">RECIPIENT_ATTESTATION_IMAGE_SHA384</a></code> | <code>string</code> | Condition key: kms:RecipientAttestation:ImageSha384 (String). |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.property.RECIPIENT_ATTESTATION_NITRO_TPMPCR0">RECIPIENT_ATTESTATION_NITRO_TPMPCR0</a></code> | <code>string</code> | Condition key: kms:RecipientAttestation:NitroTPMPCR0 (String). |
 | <code><a href="#@cdk_utils/iam.kms.KMSConditions.property.RECIPIENT_ATTESTATION_NITRO_TPMPCR1">RECIPIENT_ATTESTATION_NITRO_TPMPCR1</a></code> | <code>string</code> | Condition key: kms:RecipientAttestation:NitroTPMPCR1 (String). |
@@ -3904,6 +3922,18 @@ public readonly RE_ENCRYPT_ON_SAME_KEY: string;
 - *Type:* string
 
 Condition key: kms:ReEncryptOnSameKey (Bool).
+
+---
+
+##### `RECIPIENT_ATTESTATION_DOCUMENT_AGE_IN_SECONDS`<sup>Required</sup> <a name="RECIPIENT_ATTESTATION_DOCUMENT_AGE_IN_SECONDS" id="@cdk_utils/iam.kms.KMSConditions.property.RECIPIENT_ATTESTATION_DOCUMENT_AGE_IN_SECONDS"></a>
+
+```typescript
+public readonly RECIPIENT_ATTESTATION_DOCUMENT_AGE_IN_SECONDS: string;
+```
+
+- *Type:* string
+
+Condition key: kms:RecipientAttestationDocumentAgeInSeconds (Numeric).
 
 ---
 

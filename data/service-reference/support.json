@@ -350,7 +350,7 @@
       "Name": "DownloadAttachment",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -608,7 +608,7 @@
       "Name": "UploadAttachment",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,

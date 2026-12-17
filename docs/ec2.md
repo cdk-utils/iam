@@ -43858,6 +43858,7 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ModifyPublicIpDnsNameOptions">ModifyPublicIpDnsNameOptions</a></code> | <code>string[]</code> | IAM actions required for the ModifyPublicIpDnsNameOptions API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ModifyReservedInstances">ModifyReservedInstances</a></code> | <code>string[]</code> | IAM actions required for the ModifyReservedInstances API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ModifyRouteServer">ModifyRouteServer</a></code> | <code>string[]</code> | IAM actions required for the ModifyRouteServer API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ModifySecurityGroupAttribute">ModifySecurityGroupAttribute</a></code> | <code>string[]</code> | IAM actions required for the ModifySecurityGroupAttribute API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ModifySecurityGroupRules">ModifySecurityGroupRules</a></code> | <code>string[]</code> | IAM actions required for the ModifySecurityGroupRules API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ModifySnapshotAttribute">ModifySnapshotAttribute</a></code> | <code>string[]</code> | IAM actions required for the ModifySnapshotAttribute API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ModifySnapshotTier">ModifySnapshotTier</a></code> | <code>string[]</code> | IAM actions required for the ModifySnapshotTier API call. |
@@ -44029,6 +44030,7 @@ new ec2.EC2Operations()
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ResetImageAttribute">ResetImageAttribute</a></code> | <code>string[]</code> | IAM actions required for the ResetImageAttribute API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ResetInstanceAttribute">ResetInstanceAttribute</a></code> | <code>string[]</code> | IAM actions required for the ResetInstanceAttribute API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ResetNetworkInterfaceAttribute">ResetNetworkInterfaceAttribute</a></code> | <code>string[]</code> | IAM actions required for the ResetNetworkInterfaceAttribute API call. |
+| <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ResetSecurityGroupAttribute">ResetSecurityGroupAttribute</a></code> | <code>string[]</code> | IAM actions required for the ResetSecurityGroupAttribute API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.ResetSnapshotAttribute">ResetSnapshotAttribute</a></code> | <code>string[]</code> | IAM actions required for the ResetSnapshotAttribute API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RestoreAddressToClassic">RestoreAddressToClassic</a></code> | <code>string[]</code> | IAM actions required for the RestoreAddressToClassic API call. |
 | <code><a href="#@cdk_utils/iam.ec2.EC2Operations.property.RestoreImageFromRecycleBin">RestoreImageFromRecycleBin</a></code> | <code>string[]</code> | IAM actions required for the RestoreImageFromRecycleBin API call. |
@@ -51988,6 +51990,18 @@ IAM actions required for the ModifyRouteServer API call.
 
 ---
 
+##### `ModifySecurityGroupAttribute`<sup>Required</sup> <a name="ModifySecurityGroupAttribute" id="@cdk_utils/iam.ec2.EC2Operations.property.ModifySecurityGroupAttribute"></a>
+
+```typescript
+public readonly ModifySecurityGroupAttribute: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ModifySecurityGroupAttribute API call.
+
+---
+
 ##### `ModifySecurityGroupRules`<sup>Required</sup> <a name="ModifySecurityGroupRules" id="@cdk_utils/iam.ec2.EC2Operations.property.ModifySecurityGroupRules"></a>
 
 ```typescript
@@ -54037,6 +54051,18 @@ public readonly ResetNetworkInterfaceAttribute: string[];
 - *Type:* string[]
 
 IAM actions required for the ResetNetworkInterfaceAttribute API call.
+
+---
+
+##### `ResetSecurityGroupAttribute`<sup>Required</sup> <a name="ResetSecurityGroupAttribute" id="@cdk_utils/iam.ec2.EC2Operations.property.ResetSecurityGroupAttribute"></a>
+
+```typescript
+public readonly ResetSecurityGroupAttribute: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ResetSecurityGroupAttribute API call.
 
 ---
 

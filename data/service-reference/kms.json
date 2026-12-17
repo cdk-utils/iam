@@ -167,7 +167,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -249,12 +249,13 @@
         "kms:RecipientAttestation:PCR8",
         "kms:RecipientAttestation:PCR8:ServiceName",
         "kms:RecipientAttestation:PCR9",
+        "kms:RecipientAttestationDocumentAgeInSeconds",
         "kms:RequestAlias",
         "kms:ViaService"
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -406,12 +407,13 @@
         "kms:RecipientAttestation:PCR8",
         "kms:RecipientAttestation:PCR8:ServiceName",
         "kms:RecipientAttestation:PCR9",
+        "kms:RecipientAttestationDocumentAgeInSeconds",
         "kms:RequestAlias",
         "kms:ViaService"
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -604,7 +606,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -633,7 +635,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -715,12 +717,13 @@
         "kms:RecipientAttestation:PCR8",
         "kms:RecipientAttestation:PCR8:ServiceName",
         "kms:RecipientAttestation:PCR9",
+        "kms:RecipientAttestationDocumentAgeInSeconds",
         "kms:RequestAlias",
         "kms:ViaService"
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -803,12 +806,13 @@
         "kms:RecipientAttestation:PCR8",
         "kms:RecipientAttestation:PCR8:ServiceName",
         "kms:RecipientAttestation:PCR9",
+        "kms:RecipientAttestationDocumentAgeInSeconds",
         "kms:RequestAlias",
         "kms:ViaService"
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -838,7 +842,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -867,7 +871,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -894,7 +898,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -972,7 +976,8 @@
         "kms:RecipientAttestation:PCR7",
         "kms:RecipientAttestation:PCR8",
         "kms:RecipientAttestation:PCR8:ServiceName",
-        "kms:RecipientAttestation:PCR9"
+        "kms:RecipientAttestation:PCR9",
+        "kms:RecipientAttestationDocumentAgeInSeconds"
       ],
       "Annotations": {
         "Properties": {
@@ -1341,7 +1346,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1371,7 +1376,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1531,7 +1536,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1730,7 +1735,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1757,7 +1762,7 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2302,6 +2307,12 @@
       "Name": "kms:RecipientAttestation:PCR9",
       "Types": [
         "String"
+      ]
+    },
+    {
+      "Name": "kms:RecipientAttestationDocumentAgeInSeconds",
+      "Types": [
+        "Numeric"
       ]
     },
     {

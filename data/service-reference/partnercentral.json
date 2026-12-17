@@ -192,6 +192,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -573,6 +574,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -5155,6 +5157,12 @@
     },
     {
       "Name": "AssociateBusinessPlan",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateBusinessPlan",
+          "Service": "partnercentral"
+        }
+      ],
       "SDK": [
         {
           "Name": "partnercentral-account",
@@ -5401,6 +5409,20 @@
     },
     {
       "Name": "CreateChannelContract",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateChannelContract",
+          "Service": "partnercentral"
+        },
+        {
+          "Name": "GetProgramManagementAccount",
+          "Service": "partnercentral"
+        },
+        {
+          "Name": "GetRelationship",
+          "Service": "partnercentral"
+        }
+      ],
       "SDK": [
         {
           "Name": "partnercentral-channel",

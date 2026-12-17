@@ -345,6 +345,7 @@ new codewhisperer.CodewhispererActions()
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererActions.property.ListProfiles">ListProfiles</a></code> | <code>string</code> | [List] codewhisperer:ListProfiles. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [List] codewhisperer:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
+| <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererActions.property.StartEnterpriseManagementOptIn">StartEnterpriseManagementOptIn</a></code> | <code>string</code> | [Write] codewhisperer:StartEnterpriseManagementOptIn. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] codewhisperer:TagResource. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererActions.property.TestOtelConnection">TestOtelConnection</a></code> | <code>string</code> | [Read] codewhisperer:TestOtelConnection. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] codewhisperer:UntagResource. |
@@ -593,6 +594,18 @@ The IAM service prefix.
 
 ---
 
+##### `StartEnterpriseManagementOptIn`<sup>Required</sup> <a name="StartEnterpriseManagementOptIn" id="@cdk_utils/iam.codewhisperer.CodewhispererActions.property.StartEnterpriseManagementOptIn"></a>
+
+```typescript
+public readonly StartEnterpriseManagementOptIn: string;
+```
+
+- *Type:* string
+
+[Write] codewhisperer:StartEnterpriseManagementOptIn.
+
+---
+
 ##### `TagResource`<sup>Required</sup> <a name="TagResource" id="@cdk_utils/iam.codewhisperer.CodewhispererActions.property.TagResource"></a>
 
 ```typescript
@@ -748,6 +761,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererConditions.property.ListCustomizationPermissionsConditionKeys">ListCustomizationPermissionsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListCustomizationPermissions action. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererConditions.property.ListCustomizationVersionsConditionKeys">ListCustomizationVersionsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListCustomizationVersions action. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
+| <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererConditions.property.StartEnterpriseManagementOptInConditionKeys">StartEnterpriseManagementOptInConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StartEnterpriseManagementOptIn action. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererConditions.property.TestOtelConnectionConditionKeys">TestOtelConnectionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TestOtelConnection action. |
 | <code><a href="#@cdk_utils/iam.codewhisperer.CodewhispererConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
@@ -921,6 +935,18 @@ public readonly ListTagsForResourceConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the ListTagsForResource action.
+
+---
+
+##### `StartEnterpriseManagementOptInConditionKeys`<sup>Required</sup> <a name="StartEnterpriseManagementOptInConditionKeys" id="@cdk_utils/iam.codewhisperer.CodewhispererConditions.property.StartEnterpriseManagementOptInConditionKeys"></a>
+
+```typescript
+public readonly StartEnterpriseManagementOptInConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the StartEnterpriseManagementOptIn action.
 
 ---
 

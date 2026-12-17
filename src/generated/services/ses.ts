@@ -2141,6 +2141,8 @@ export class SesOperations {
 		"ses:CreateDeliverabilityTestReport",
 		"ses:TagResource",
 	];
+	/** IAM actions required for the CreateDnsSetupUrl API call. */
+	static readonly CreateDnsSetupUrl: string[] = [];
 	/** IAM actions required for the CreateEmailIdentity API call. */
 	static readonly CreateEmailIdentity: string[] = [
 		"ses:CreateEmailIdentity",
@@ -2397,6 +2399,8 @@ export class SesOperations {
 	static readonly opGetEmailTemplate: string[] = ["ses:GetEmailTemplate"];
 	/** IAM actions required for the GetExportJob API call. */
 	static readonly opGetExportJob: string[] = ["ses:GetExportJob"];
+	/** IAM actions required for the GetHealth API call. */
+	static readonly opGetHealth: string[] = [];
 	/** IAM actions required for the GetIdentityDkimAttributes API call. */
 	static readonly opGetIdentityDkimAttributes: string[] = [
 		"ses:GetIdentityDkimAttributes",
@@ -2429,6 +2433,8 @@ export class SesOperations {
 	static readonly opGetMultiRegionEndpoint: string[] = [
 		"ses:GetMultiRegionEndpoint",
 	];
+	/** IAM actions required for the GetRecommendation API call. */
+	static readonly opGetRecommendation: string[] = [];
 	/** IAM actions required for the GetRelay API call. */
 	static readonly opGetRelay: string[] = ["ses:GetRelay"];
 	/** IAM actions required for the GetReputationEntity API call. */
@@ -2522,6 +2528,8 @@ export class SesOperations {
 	static readonly ListReceiptFilters: string[] = ["ses:ListReceiptFilters"];
 	/** IAM actions required for the ListReceiptRuleSets API call. */
 	static readonly ListReceiptRuleSets: string[] = ["ses:ListReceiptRuleSets"];
+	/** IAM actions required for the ListRecommendationEvents API call. */
+	static readonly ListRecommendationEvents: string[] = [];
 	/** IAM actions required for the ListRecommendations API call. */
 	static readonly ListRecommendations: string[] = ["ses:ListRecommendations"];
 	/** IAM actions required for the ListRelays API call. */
@@ -2783,6 +2791,8 @@ export class SesOperations {
 		"iam:PassRole",
 		"ses:UpdateReceiptRule",
 	];
+	/** IAM actions required for the UpdateRecommendation API call. */
+	static readonly UpdateRecommendation: string[] = [];
 	/** IAM actions required for the UpdateRelay API call. */
 	static readonly UpdateRelay: string[] = ["ses:UpdateRelay"];
 	/** IAM actions required for the UpdateReputationEntityCustomerManagedStatus API call. */
