@@ -41076,6 +41076,16 @@
       ]
     },
     {
+      "Name": "ModifySecurityGroupAttribute",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "modify_security_group_attribute",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ModifySecurityGroupRules",
       "AuthorizedActions": [
         {
@@ -42514,6 +42524,16 @@
         {
           "Name": "ec2",
           "Method": "reset_network_interface_attribute",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ResetSecurityGroupAttribute",
+      "SDK": [
+        {
+          "Name": "ec2",
+          "Method": "reset_security_group_attribute",
           "Package": "Boto3"
         }
       ]

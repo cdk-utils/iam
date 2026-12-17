@@ -91,6 +91,27 @@
       }
     },
     {
+      "Name": "CancelDurableExecutionJob",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "function"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CheckpointDurableExecution",
       "Annotations": {
         "Properties": {
@@ -1189,6 +1210,27 @@
       }
     },
     {
+      "Name": "GetDurableExecutionJob",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "function"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetDurableExecutionState",
       "Annotations": {
         "Properties": {
@@ -1955,6 +1997,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "ListDurableExecutionJobs",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "function"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2986,6 +3049,30 @@
       }
     },
     {
+      "Name": "StopDurableExecutionsByFunction",
+      "ActionConditionKeys": [
+        "lambda:ExecutionStatuses"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "function"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "SuspendMicrovm",
       "Annotations": {
         "Properties": {
@@ -3533,6 +3620,12 @@
       ]
     },
     {
+      "Name": "lambda:ExecutionStatuses",
+      "Types": [
+        "ArrayOfString"
+      ]
+    },
+    {
       "Name": "lambda:FunctionArn",
       "Types": [
         "ARN"
@@ -3649,6 +3742,22 @@
         {
           "Name": "lambda",
           "Method": "add_permission",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CancelDurableExecutionJob",
+      "AuthorizedActions": [
+        {
+          "Name": "CancelDurableExecutionJob",
+          "Service": "lambda"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "lambda",
+          "Method": "cancel_durable_execution_job",
           "Package": "Boto3"
         }
       ]
@@ -4533,6 +4642,22 @@
       ]
     },
     {
+      "Name": "GetDurableExecutionJob",
+      "AuthorizedActions": [
+        {
+          "Name": "GetDurableExecutionJob",
+          "Service": "lambda"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "lambda",
+          "Method": "get_durable_execution_job",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetDurableExecutionState",
       "AuthorizedActions": [
         {
@@ -5127,6 +5252,22 @@
         {
           "Name": "lambda",
           "Method": "list_code_signing_configs",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListDurableExecutionJobs",
+      "AuthorizedActions": [
+        {
+          "Name": "ListDurableExecutionJobs",
+          "Service": "lambda"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "lambda",
+          "Method": "list_durable_execution_jobs",
           "Package": "Boto3"
         }
       ]
@@ -5939,6 +6080,22 @@
         {
           "Name": "lambda",
           "Method": "stop_durable_execution",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StopDurableExecutionsByFunction",
+      "AuthorizedActions": [
+        {
+          "Name": "StopDurableExecutionsByFunction",
+          "Service": "lambda"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "lambda",
+          "Method": "stop_durable_executions_by_function",
           "Package": "Boto3"
         }
       ]

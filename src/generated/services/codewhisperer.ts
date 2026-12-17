@@ -46,6 +46,9 @@ export class CodewhispererActions {
 	static readonly ListProfiles = "codewhisperer:ListProfiles";
 	/** [List] codewhisperer:ListTagsForResource */
 	static readonly ListTagsForResource = "codewhisperer:ListTagsForResource";
+	/** [Write] codewhisperer:StartEnterpriseManagementOptIn */
+	static readonly StartEnterpriseManagementOptIn =
+		"codewhisperer:StartEnterpriseManagementOptIn";
 	/** [Tagging] codewhisperer:TagResource */
 	static readonly TagResource = "codewhisperer:TagResource";
 	/** [Read] codewhisperer:TestOtelConnection */
@@ -71,6 +74,7 @@ export class CodewhispererActions {
 		CodewhispererActions.DeleteCustomization,
 		CodewhispererActions.DeleteProfile,
 		CodewhispererActions.DisassociateCustomizationPermission,
+		CodewhispererActions.StartEnterpriseManagementOptIn,
 		CodewhispererActions.UpdateCustomization,
 		CodewhispererActions.UpdateProfile,
 	];
@@ -271,6 +275,10 @@ export class CodewhispererConditions {
 	];
 	/** Condition keys applicable to the ListTagsForResource action. */
 	static readonly ListTagsForResourceConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+	];
+	/** Condition keys applicable to the StartEnterpriseManagementOptIn action. */
+	static readonly StartEnterpriseManagementOptInConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 	];
 	/** Condition keys applicable to the TagResource action. */

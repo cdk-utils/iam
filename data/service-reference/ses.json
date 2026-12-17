@@ -1892,7 +1892,7 @@
       "Name": "GetArchiveMessageContent",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -5962,6 +5962,16 @@
       ]
     },
     {
+      "Name": "CreateDnsSetupUrl",
+      "SDK": [
+        {
+          "Name": "sesv2",
+          "Method": "create_dns_setup_url",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateEmailIdentity",
       "AuthorizedActions": [
         {
@@ -7416,6 +7426,16 @@
       ]
     },
     {
+      "Name": "GetHealth",
+      "SDK": [
+        {
+          "Name": "sesv2",
+          "Method": "get_health",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetIdentityDkimAttributes",
       "AuthorizedActions": [
         {
@@ -7571,6 +7591,16 @@
         {
           "Name": "sesv2",
           "Method": "get_multi_region_endpoint",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetRecommendation",
+      "SDK": [
+        {
+          "Name": "sesv2",
+          "Method": "get_recommendation",
           "Package": "Boto3"
         }
       ]
@@ -8170,6 +8200,16 @@
         {
           "Name": "ses",
           "Method": "list_receipt_rule_sets",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListRecommendationEvents",
+      "SDK": [
+        {
+          "Name": "sesv2",
+          "Method": "list_recommendation_events",
           "Package": "Boto3"
         }
       ]
@@ -9555,6 +9595,16 @@
         {
           "Name": "ses",
           "Method": "update_receipt_rule",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateRecommendation",
+      "SDK": [
+        {
+          "Name": "sesv2",
+          "Method": "update_recommendation",
           "Package": "Boto3"
         }
       ]

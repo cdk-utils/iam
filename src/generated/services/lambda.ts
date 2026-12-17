@@ -21,6 +21,9 @@ export class LambdaActions {
 	static readonly AssociateRuntimeAlias = "lambda:AssociateRuntimeAlias";
 	/** [Write] lambda:AssociateRuntimeVersion */
 	static readonly AssociateRuntimeVersion = "lambda:AssociateRuntimeVersion";
+	/** [Write] lambda:CancelDurableExecutionJob */
+	static readonly CancelDurableExecutionJob =
+		"lambda:CancelDurableExecutionJob";
 	/** [Write] lambda:CheckpointDurableExecution */
 	static readonly CheckpointDurableExecution =
 		"lambda:CheckpointDurableExecution";
@@ -133,6 +136,9 @@ export class LambdaActions {
 	/** [Read] lambda:GetDurableExecutionHistory */
 	static readonly actionGetDurableExecutionHistory =
 		"lambda:GetDurableExecutionHistory";
+	/** [Read] lambda:GetDurableExecutionJob */
+	static readonly actionGetDurableExecutionJob =
+		"lambda:GetDurableExecutionJob";
 	/** [Read] lambda:GetDurableExecutionState */
 	static readonly actionGetDurableExecutionState =
 		"lambda:GetDurableExecutionState";
@@ -218,6 +224,8 @@ export class LambdaActions {
 	static readonly ListCapacityProviders = "lambda:ListCapacityProviders";
 	/** [List] lambda:ListCodeSigningConfigs */
 	static readonly ListCodeSigningConfigs = "lambda:ListCodeSigningConfigs";
+	/** [List] lambda:ListDurableExecutionJobs */
+	static readonly ListDurableExecutionJobs = "lambda:ListDurableExecutionJobs";
 	/** [List] lambda:ListDurableExecutionsByFunction */
 	static readonly ListDurableExecutionsByFunction =
 		"lambda:ListDurableExecutionsByFunction";
@@ -332,6 +340,9 @@ export class LambdaActions {
 		"lambda:SendDurableExecutionCallbackSuccess";
 	/** [Write] lambda:StopDurableExecution */
 	static readonly StopDurableExecution = "lambda:StopDurableExecution";
+	/** [Write] lambda:StopDurableExecutionsByFunction */
+	static readonly StopDurableExecutionsByFunction =
+		"lambda:StopDurableExecutionsByFunction";
 	/** [Write] lambda:SuspendMicrovm */
 	static readonly SuspendMicrovm = "lambda:SuspendMicrovm";
 	/** [Tagging] lambda:TagResource */
@@ -388,6 +399,7 @@ export class LambdaActions {
 		LambdaActions.actionGetCodeSigningConfig,
 		LambdaActions.actionGetDurableExecution,
 		LambdaActions.actionGetDurableExecutionHistory,
+		LambdaActions.actionGetDurableExecutionJob,
 		LambdaActions.actionGetDurableExecutionState,
 		LambdaActions.actionGetEventSourceMapping,
 		LambdaActions.actionGetFunction,
@@ -423,6 +435,7 @@ export class LambdaActions {
 	static readonly AllWriteActions: string[] = [
 		LambdaActions.AssociateRuntimeAlias,
 		LambdaActions.AssociateRuntimeVersion,
+		LambdaActions.CancelDurableExecutionJob,
 		LambdaActions.CheckpointDurableExecution,
 		LambdaActions.ConnectMicrovm,
 		LambdaActions.CreateAlias,
@@ -488,6 +501,7 @@ export class LambdaActions {
 		LambdaActions.SendDurableExecutionCallbackHeartbeat,
 		LambdaActions.SendDurableExecutionCallbackSuccess,
 		LambdaActions.StopDurableExecution,
+		LambdaActions.StopDurableExecutionsByFunction,
 		LambdaActions.SuspendMicrovm,
 		LambdaActions.TerminateMicrovm,
 		LambdaActions.UpdateAlias,
@@ -513,6 +527,7 @@ export class LambdaActions {
 		LambdaActions.ListAliases,
 		LambdaActions.ListCapacityProviders,
 		LambdaActions.ListCodeSigningConfigs,
+		LambdaActions.ListDurableExecutionJobs,
 		LambdaActions.ListDurableExecutionsByFunction,
 		LambdaActions.ListEventSourceMappings,
 		LambdaActions.ListFunctionEventInvokeConfigs,
@@ -1680,6 +1695,10 @@ export class LambdaOperations {
 	];
 	/** IAM actions required for the AddPermission API call. */
 	static readonly AddPermission: string[] = ["lambda:AddPermission"];
+	/** IAM actions required for the CancelDurableExecutionJob API call. */
+	static readonly CancelDurableExecutionJob: string[] = [
+		"lambda:CancelDurableExecutionJob",
+	];
 	/** IAM actions required for the CheckpointDurableExecution API call. */
 	static readonly CheckpointDurableExecution: string[] = [
 		"lambda:CheckpointDurableExecution",
@@ -1869,6 +1888,10 @@ export class LambdaOperations {
 	static readonly opGetDurableExecutionHistory: string[] = [
 		"lambda:GetDurableExecutionHistory",
 	];
+	/** IAM actions required for the GetDurableExecutionJob API call. */
+	static readonly opGetDurableExecutionJob: string[] = [
+		"lambda:GetDurableExecutionJob",
+	];
 	/** IAM actions required for the GetDurableExecutionState API call. */
 	static readonly opGetDurableExecutionState: string[] = [
 		"lambda:GetDurableExecutionState",
@@ -1990,6 +2013,10 @@ export class LambdaOperations {
 	/** IAM actions required for the ListCodeSigningConfigs API call. */
 	static readonly ListCodeSigningConfigs: string[] = [
 		"lambda:ListCodeSigningConfigs",
+	];
+	/** IAM actions required for the ListDurableExecutionJobs API call. */
+	static readonly ListDurableExecutionJobs: string[] = [
+		"lambda:ListDurableExecutionJobs",
 	];
 	/** IAM actions required for the ListDurableExecutionsByFunction API call. */
 	static readonly ListDurableExecutionsByFunction: string[] = [
@@ -2161,6 +2188,10 @@ export class LambdaOperations {
 	/** IAM actions required for the StopDurableExecution API call. */
 	static readonly StopDurableExecution: string[] = [
 		"lambda:StopDurableExecution",
+	];
+	/** IAM actions required for the StopDurableExecutionsByFunction API call. */
+	static readonly StopDurableExecutionsByFunction: string[] = [
+		"lambda:StopDurableExecutionsByFunction",
 	];
 	/** IAM actions required for the SuspendMicrovm API call. */
 	static readonly SuspendMicrovm: string[] = ["lambda:SuspendMicrovm"];
@@ -2372,6 +2403,10 @@ export class LambdaConditions {
 		"lambda:FunctionUrlAuthType",
 		"lambda:Principal",
 	];
+	/** Condition keys applicable to the StopDurableExecutionsByFunction action. */
+	static readonly StopDurableExecutionsByFunctionConditionKeys: string[] = [
+		"lambda:ExecutionStatuses",
+	];
 	/** Condition keys applicable to the TagResource action. */
 	static readonly TagResourceConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -2411,6 +2446,8 @@ export class LambdaConditions {
 	static readonly CODE_SIGNING_CONFIG_ARN = "lambda:CodeSigningConfigArn";
 	/** Condition key: lambda:EventSourceToken (String) */
 	static readonly EVENT_SOURCE_TOKEN = "lambda:EventSourceToken";
+	/** Condition key: lambda:ExecutionStatuses (ArrayOfString) */
+	static readonly EXECUTION_STATUSES = "lambda:ExecutionStatuses";
 	/** Condition key: lambda:FunctionArn (ARN) */
 	static readonly FUNCTION_ARN = "lambda:FunctionArn";
 	/** Condition key: lambda:FunctionUrlAuthType (String) */
@@ -2473,6 +2510,17 @@ export class LambdaConditions {
 		value: string,
 	): Record<string, Record<string, string>> {
 		return { StringEquals: { "lambda:EventSourceToken": value } };
+	}
+
+	/**
+	 * Generates a condition block for `lambda:ExecutionStatuses`.
+	 */
+	static executionStatuses(
+		values: string[],
+	): Record<string, Record<string, string[]>> {
+		return {
+			"ForAllValues:StringEquals": { "lambda:ExecutionStatuses": values },
+		};
 	}
 
 	/**

@@ -6,7 +6,7 @@
       "Name": "GetRawMessageContent",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -27,7 +27,7 @@
       "Name": "PutRawMessageContent",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,

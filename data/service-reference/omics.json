@@ -873,7 +873,7 @@
       "Name": "GetReadSet",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -978,7 +978,7 @@
       "Name": "GetReference",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2298,7 +2298,7 @@
       "Name": "UploadReadSetPart",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
+          "IsDataPlane": true,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,

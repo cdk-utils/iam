@@ -2811,6 +2811,7 @@ new lambda.LambdaActions()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetCodeSigningConfig">actionGetCodeSigningConfig</a></code> | <code>string</code> | [Read] lambda:GetCodeSigningConfig. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetDurableExecution">actionGetDurableExecution</a></code> | <code>string</code> | [Read] lambda:GetDurableExecution. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetDurableExecutionHistory">actionGetDurableExecutionHistory</a></code> | <code>string</code> | [Read] lambda:GetDurableExecutionHistory. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetDurableExecutionJob">actionGetDurableExecutionJob</a></code> | <code>string</code> | [Read] lambda:GetDurableExecutionJob. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetDurableExecutionState">actionGetDurableExecutionState</a></code> | <code>string</code> | [Read] lambda:GetDurableExecutionState. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetEventSourceMapping">actionGetEventSourceMapping</a></code> | <code>string</code> | [Read] lambda:GetEventSourceMapping. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.actionGetFunction">actionGetFunction</a></code> | <code>string</code> | [Read] lambda:GetFunction. |
@@ -2849,6 +2850,7 @@ new lambda.LambdaActions()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.AssociateRuntimeAlias">AssociateRuntimeAlias</a></code> | <code>string</code> | [Write] lambda:AssociateRuntimeAlias. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.AssociateRuntimeVersion">AssociateRuntimeVersion</a></code> | <code>string</code> | [Write] lambda:AssociateRuntimeVersion. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CancelDurableExecutionJob">CancelDurableExecutionJob</a></code> | <code>string</code> | [Write] lambda:CancelDurableExecutionJob. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CheckpointDurableExecution">CheckpointDurableExecution</a></code> | <code>string</code> | [Write] lambda:CheckpointDurableExecution. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.ConnectMicrovm">ConnectMicrovm</a></code> | <code>string</code> | [Write] lambda:ConnectMicrovm. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.CreateAlias">CreateAlias</a></code> | <code>string</code> | [Write] lambda:CreateAlias. |
@@ -2900,6 +2902,7 @@ new lambda.LambdaActions()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.ListAliases">ListAliases</a></code> | <code>string</code> | [List] lambda:ListAliases. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.ListCapacityProviders">ListCapacityProviders</a></code> | <code>string</code> | [List] lambda:ListCapacityProviders. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.ListCodeSigningConfigs">ListCodeSigningConfigs</a></code> | <code>string</code> | [List] lambda:ListCodeSigningConfigs. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.ListDurableExecutionJobs">ListDurableExecutionJobs</a></code> | <code>string</code> | [List] lambda:ListDurableExecutionJobs. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.ListDurableExecutionsByFunction">ListDurableExecutionsByFunction</a></code> | <code>string</code> | [List] lambda:ListDurableExecutionsByFunction. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.ListEventSourceMappings">ListEventSourceMappings</a></code> | <code>string</code> | [List] lambda:ListEventSourceMappings. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.ListFunctionEventInvokeConfigs">ListFunctionEventInvokeConfigs</a></code> | <code>string</code> | [List] lambda:ListFunctionEventInvokeConfigs. |
@@ -2950,6 +2953,7 @@ new lambda.LambdaActions()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.SendDurableExecutionCallbackSuccess">SendDurableExecutionCallbackSuccess</a></code> | <code>string</code> | [Write] lambda:SendDurableExecutionCallbackSuccess. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.StopDurableExecution">StopDurableExecution</a></code> | <code>string</code> | [Write] lambda:StopDurableExecution. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.StopDurableExecutionsByFunction">StopDurableExecutionsByFunction</a></code> | <code>string</code> | [Write] lambda:StopDurableExecutionsByFunction. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.SuspendMicrovm">SuspendMicrovm</a></code> | <code>string</code> | [Write] lambda:SuspendMicrovm. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] lambda:TagResource. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaActions.property.TerminateMicrovm">TerminateMicrovm</a></code> | <code>string</code> | [Write] lambda:TerminateMicrovm. |
@@ -3043,6 +3047,18 @@ public readonly actionGetDurableExecutionHistory: string;
 - *Type:* string
 
 [Read] lambda:GetDurableExecutionHistory.
+
+---
+
+##### `actionGetDurableExecutionJob`<sup>Required</sup> <a name="actionGetDurableExecutionJob" id="@cdk_utils/iam.lambda.LambdaActions.property.actionGetDurableExecutionJob"></a>
+
+```typescript
+public readonly actionGetDurableExecutionJob: string;
+```
+
+- *Type:* string
+
+[Read] lambda:GetDurableExecutionJob.
 
 ---
 
@@ -3499,6 +3515,18 @@ public readonly AssociateRuntimeVersion: string;
 - *Type:* string
 
 [Write] lambda:AssociateRuntimeVersion.
+
+---
+
+##### `CancelDurableExecutionJob`<sup>Required</sup> <a name="CancelDurableExecutionJob" id="@cdk_utils/iam.lambda.LambdaActions.property.CancelDurableExecutionJob"></a>
+
+```typescript
+public readonly CancelDurableExecutionJob: string;
+```
+
+- *Type:* string
+
+[Write] lambda:CancelDurableExecutionJob.
 
 ---
 
@@ -4114,6 +4142,18 @@ public readonly ListCodeSigningConfigs: string;
 
 ---
 
+##### `ListDurableExecutionJobs`<sup>Required</sup> <a name="ListDurableExecutionJobs" id="@cdk_utils/iam.lambda.LambdaActions.property.ListDurableExecutionJobs"></a>
+
+```typescript
+public readonly ListDurableExecutionJobs: string;
+```
+
+- *Type:* string
+
+[List] lambda:ListDurableExecutionJobs.
+
+---
+
 ##### `ListDurableExecutionsByFunction`<sup>Required</sup> <a name="ListDurableExecutionsByFunction" id="@cdk_utils/iam.lambda.LambdaActions.property.ListDurableExecutionsByFunction"></a>
 
 ```typescript
@@ -4714,6 +4754,18 @@ public readonly StopDurableExecution: string;
 
 ---
 
+##### `StopDurableExecutionsByFunction`<sup>Required</sup> <a name="StopDurableExecutionsByFunction" id="@cdk_utils/iam.lambda.LambdaActions.property.StopDurableExecutionsByFunction"></a>
+
+```typescript
+public readonly StopDurableExecutionsByFunction: string;
+```
+
+- *Type:* string
+
+[Write] lambda:StopDurableExecutionsByFunction.
+
+---
+
 ##### `SuspendMicrovm`<sup>Required</sup> <a name="SuspendMicrovm" id="@cdk_utils/iam.lambda.LambdaActions.property.SuspendMicrovm"></a>
 
 ```typescript
@@ -4990,6 +5042,7 @@ new lambda.LambdaConditions()
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.codeSigningConfigARN">codeSigningConfigARN</a></code> | Generates a condition block for `lambda:CodeSigningConfigArn`. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.eventSourceToken">eventSourceToken</a></code> | Generates a condition block for `lambda:EventSourceToken`. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.executionStatuses">executionStatuses</a></code> | Generates a condition block for `lambda:ExecutionStatuses`. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.functionARN">functionARN</a></code> | Generates a condition block for `lambda:FunctionArn`. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.functionURLAuthType">functionURLAuthType</a></code> | Generates a condition block for `lambda:FunctionUrlAuthType`. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.invokedViaFunctionURL">invokedViaFunctionURL</a></code> | Generates a condition block for `lambda:InvokedViaFunctionUrl`. |
@@ -5036,6 +5089,22 @@ Generates a condition block for `lambda:EventSourceToken`.
 ###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.lambda.LambdaConditions.eventSourceToken.parameter.value"></a>
 
 - *Type:* string
+
+---
+
+##### `executionStatuses` <a name="executionStatuses" id="@cdk_utils/iam.lambda.LambdaConditions.executionStatuses"></a>
+
+```typescript
+import { lambda } from '@cdk_utils/iam'
+
+lambda.LambdaConditions.executionStatuses(values: string[])
+```
+
+Generates a condition block for `lambda:ExecutionStatuses`.
+
+###### `values`<sup>Required</sup> <a name="values" id="@cdk_utils/iam.lambda.LambdaConditions.executionStatuses.parameter.values"></a>
+
+- *Type:* string[]
 
 ---
 
@@ -5292,6 +5361,7 @@ Generates a condition block for `lambda:VpcIds`.
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.DeleteResourcePolicyConditionKeys">DeleteResourcePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteResourcePolicy action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.DeleteWebFunctionEndpointConditionKeys">DeleteWebFunctionEndpointConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWebFunctionEndpoint action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.EVENT_SOURCE_TOKEN">EVENT_SOURCE_TOKEN</a></code> | <code>string</code> | Condition key: lambda:EventSourceToken (String). |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.EXECUTION_STATUSES">EXECUTION_STATUSES</a></code> | <code>string</code> | Condition key: lambda:ExecutionStatuses (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.FUNCTION_ARN">FUNCTION_ARN</a></code> | <code>string</code> | Condition key: lambda:FunctionArn (ARN). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.FUNCTION_URL_AUTH_TYPE">FUNCTION_URL_AUTH_TYPE</a></code> | <code>string</code> | Condition key: lambda:FunctionUrlAuthType (String). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.INVOKED_VIA_FUNCTION_URL">INVOKED_VIA_FUNCTION_URL</a></code> | <code>string</code> | Condition key: lambda:InvokedViaFunctionUrl (Bool). |
@@ -5308,6 +5378,7 @@ Generates a condition block for `lambda:VpcIds`.
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.RESOURCE_WEB_FUNCTION_AUTH_TYPE">RESOURCE_WEB_FUNCTION_AUTH_TYPE</a></code> | <code>string</code> | Condition key: lambda:Resource/WebFunctionAuthType (String). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.SECURITY_GROUP_IDS">SECURITY_GROUP_IDS</a></code> | <code>string</code> | Condition key: lambda:SecurityGroupIds (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.SOURCE_FUNCTION_ARN">SOURCE_FUNCTION_ARN</a></code> | <code>string</code> | Condition key: lambda:SourceFunctionArn (ARN). |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.StopDurableExecutionsByFunctionConditionKeys">StopDurableExecutionsByFunctionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StopDurableExecutionsByFunction action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.SUBNET_IDS">SUBNET_IDS</a></code> | <code>string</code> | Condition key: lambda:SubnetIds (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
@@ -5607,6 +5678,18 @@ Condition key: lambda:EventSourceToken (String).
 
 ---
 
+##### `EXECUTION_STATUSES`<sup>Required</sup> <a name="EXECUTION_STATUSES" id="@cdk_utils/iam.lambda.LambdaConditions.property.EXECUTION_STATUSES"></a>
+
+```typescript
+public readonly EXECUTION_STATUSES: string;
+```
+
+- *Type:* string
+
+Condition key: lambda:ExecutionStatuses (ArrayOfString).
+
+---
+
 ##### `FUNCTION_ARN`<sup>Required</sup> <a name="FUNCTION_ARN" id="@cdk_utils/iam.lambda.LambdaConditions.property.FUNCTION_ARN"></a>
 
 ```typescript
@@ -5799,6 +5882,18 @@ Condition key: lambda:SourceFunctionArn (ARN).
 
 ---
 
+##### `StopDurableExecutionsByFunctionConditionKeys`<sup>Required</sup> <a name="StopDurableExecutionsByFunctionConditionKeys" id="@cdk_utils/iam.lambda.LambdaConditions.property.StopDurableExecutionsByFunctionConditionKeys"></a>
+
+```typescript
+public readonly StopDurableExecutionsByFunctionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the StopDurableExecutionsByFunction action.
+
+---
+
 ##### `SUBNET_IDS`<sup>Required</sup> <a name="SUBNET_IDS" id="@cdk_utils/iam.lambda.LambdaConditions.property.SUBNET_IDS"></a>
 
 ```typescript
@@ -5922,6 +6017,7 @@ new lambda.LambdaOperations()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.AddEventSource">AddEventSource</a></code> | <code>string[]</code> | IAM actions required for the AddEventSource API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.AddLayerVersionPermission">AddLayerVersionPermission</a></code> | <code>string[]</code> | IAM actions required for the AddLayerVersionPermission API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.AddPermission">AddPermission</a></code> | <code>string[]</code> | IAM actions required for the AddPermission API call. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CancelDurableExecutionJob">CancelDurableExecutionJob</a></code> | <code>string[]</code> | IAM actions required for the CancelDurableExecutionJob API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CheckpointDurableExecution">CheckpointDurableExecution</a></code> | <code>string[]</code> | IAM actions required for the CheckpointDurableExecution API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateAlias">CreateAlias</a></code> | <code>string[]</code> | IAM actions required for the CreateAlias API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.CreateCapacityProvider">CreateCapacityProvider</a></code> | <code>string[]</code> | IAM actions required for the CreateCapacityProvider API call. |
@@ -5969,6 +6065,7 @@ new lambda.LambdaOperations()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.ListAliases">ListAliases</a></code> | <code>string[]</code> | IAM actions required for the ListAliases API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.ListCapacityProviders">ListCapacityProviders</a></code> | <code>string[]</code> | IAM actions required for the ListCapacityProviders API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.ListCodeSigningConfigs">ListCodeSigningConfigs</a></code> | <code>string[]</code> | IAM actions required for the ListCodeSigningConfigs API call. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.ListDurableExecutionJobs">ListDurableExecutionJobs</a></code> | <code>string[]</code> | IAM actions required for the ListDurableExecutionJobs API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.ListDurableExecutionsByFunction">ListDurableExecutionsByFunction</a></code> | <code>string[]</code> | IAM actions required for the ListDurableExecutionsByFunction API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.ListEventSourceMappings">ListEventSourceMappings</a></code> | <code>string[]</code> | IAM actions required for the ListEventSourceMappings API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.ListEventSources">ListEventSources</a></code> | <code>string[]</code> | IAM actions required for the ListEventSources API call. |
@@ -6002,6 +6099,7 @@ new lambda.LambdaOperations()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetCodeSigningConfig">opGetCodeSigningConfig</a></code> | <code>string[]</code> | IAM actions required for the GetCodeSigningConfig API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetDurableExecution">opGetDurableExecution</a></code> | <code>string[]</code> | IAM actions required for the GetDurableExecution API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetDurableExecutionHistory">opGetDurableExecutionHistory</a></code> | <code>string[]</code> | IAM actions required for the GetDurableExecutionHistory API call. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetDurableExecutionJob">opGetDurableExecutionJob</a></code> | <code>string[]</code> | IAM actions required for the GetDurableExecutionJob API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetDurableExecutionState">opGetDurableExecutionState</a></code> | <code>string[]</code> | IAM actions required for the GetDurableExecutionState API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetEventSource">opGetEventSource</a></code> | <code>string[]</code> | IAM actions required for the GetEventSource API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.opGetEventSourceMapping">opGetEventSourceMapping</a></code> | <code>string[]</code> | IAM actions required for the GetEventSourceMapping API call. |
@@ -6055,6 +6153,7 @@ new lambda.LambdaOperations()
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.SendDurableExecutionCallbackHeartbeat">SendDurableExecutionCallbackHeartbeat</a></code> | <code>string[]</code> | IAM actions required for the SendDurableExecutionCallbackHeartbeat API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.SendDurableExecutionCallbackSuccess">SendDurableExecutionCallbackSuccess</a></code> | <code>string[]</code> | IAM actions required for the SendDurableExecutionCallbackSuccess API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.StopDurableExecution">StopDurableExecution</a></code> | <code>string[]</code> | IAM actions required for the StopDurableExecution API call. |
+| <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.StopDurableExecutionsByFunction">StopDurableExecutionsByFunction</a></code> | <code>string[]</code> | IAM actions required for the StopDurableExecutionsByFunction API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.SuspendMicrovm">SuspendMicrovm</a></code> | <code>string[]</code> | IAM actions required for the SuspendMicrovm API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaOperations.property.TerminateMicrovm">TerminateMicrovm</a></code> | <code>string[]</code> | IAM actions required for the TerminateMicrovm API call. |
@@ -6112,6 +6211,18 @@ public readonly AddPermission: string[];
 - *Type:* string[]
 
 IAM actions required for the AddPermission API call.
+
+---
+
+##### `CancelDurableExecutionJob`<sup>Required</sup> <a name="CancelDurableExecutionJob" id="@cdk_utils/iam.lambda.LambdaOperations.property.CancelDurableExecutionJob"></a>
+
+```typescript
+public readonly CancelDurableExecutionJob: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CancelDurableExecutionJob API call.
 
 ---
 
@@ -6679,6 +6790,18 @@ IAM actions required for the ListCodeSigningConfigs API call.
 
 ---
 
+##### `ListDurableExecutionJobs`<sup>Required</sup> <a name="ListDurableExecutionJobs" id="@cdk_utils/iam.lambda.LambdaOperations.property.ListDurableExecutionJobs"></a>
+
+```typescript
+public readonly ListDurableExecutionJobs: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListDurableExecutionJobs API call.
+
+---
+
 ##### `ListDurableExecutionsByFunction`<sup>Required</sup> <a name="ListDurableExecutionsByFunction" id="@cdk_utils/iam.lambda.LambdaOperations.property.ListDurableExecutionsByFunction"></a>
 
 ```typescript
@@ -7072,6 +7195,18 @@ public readonly opGetDurableExecutionHistory: string[];
 - *Type:* string[]
 
 IAM actions required for the GetDurableExecutionHistory API call.
+
+---
+
+##### `opGetDurableExecutionJob`<sup>Required</sup> <a name="opGetDurableExecutionJob" id="@cdk_utils/iam.lambda.LambdaOperations.property.opGetDurableExecutionJob"></a>
+
+```typescript
+public readonly opGetDurableExecutionJob: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetDurableExecutionJob API call.
 
 ---
 
@@ -7708,6 +7843,18 @@ public readonly StopDurableExecution: string[];
 - *Type:* string[]
 
 IAM actions required for the StopDurableExecution API call.
+
+---
+
+##### `StopDurableExecutionsByFunction`<sup>Required</sup> <a name="StopDurableExecutionsByFunction" id="@cdk_utils/iam.lambda.LambdaOperations.property.StopDurableExecutionsByFunction"></a>
+
+```typescript
+public readonly StopDurableExecutionsByFunction: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StopDurableExecutionsByFunction API call.
 
 ---
 

@@ -12919,6 +12919,8 @@ export class EC2Operations {
 	];
 	/** IAM actions required for the ModifyRouteServer API call. */
 	static readonly ModifyRouteServer: string[] = ["ec2:ModifyRouteServer"];
+	/** IAM actions required for the ModifySecurityGroupAttribute API call. */
+	static readonly ModifySecurityGroupAttribute: string[] = [];
 	/** IAM actions required for the ModifySecurityGroupRules API call. */
 	static readonly ModifySecurityGroupRules: string[] = [
 		"ec2:ModifySecurityGroupRules",
@@ -13239,6 +13241,8 @@ export class EC2Operations {
 	static readonly ResetNetworkInterfaceAttribute: string[] = [
 		"ec2:ResetNetworkInterfaceAttribute",
 	];
+	/** IAM actions required for the ResetSecurityGroupAttribute API call. */
+	static readonly ResetSecurityGroupAttribute: string[] = [];
 	/** IAM actions required for the ResetSnapshotAttribute API call. */
 	static readonly ResetSnapshotAttribute: string[] = [
 		"ec2:ResetSnapshotAttribute",

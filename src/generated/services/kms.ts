@@ -597,6 +597,7 @@ export class KMSConditions {
 		"kms:RecipientAttestation:PCR8",
 		"kms:RecipientAttestation:PCR8:ServiceName",
 		"kms:RecipientAttestation:PCR9",
+		"kms:RecipientAttestationDocumentAgeInSeconds",
 		"kms:RequestAlias",
 		"kms:ViaService",
 	];
@@ -676,6 +677,7 @@ export class KMSConditions {
 		"kms:RecipientAttestation:PCR8",
 		"kms:RecipientAttestation:PCR8:ServiceName",
 		"kms:RecipientAttestation:PCR9",
+		"kms:RecipientAttestationDocumentAgeInSeconds",
 		"kms:RequestAlias",
 		"kms:ViaService",
 	];
@@ -795,6 +797,7 @@ export class KMSConditions {
 		"kms:RecipientAttestation:PCR8",
 		"kms:RecipientAttestation:PCR8:ServiceName",
 		"kms:RecipientAttestation:PCR9",
+		"kms:RecipientAttestationDocumentAgeInSeconds",
 		"kms:RequestAlias",
 		"kms:ViaService",
 	];
@@ -863,6 +866,7 @@ export class KMSConditions {
 		"kms:RecipientAttestation:PCR8",
 		"kms:RecipientAttestation:PCR8:ServiceName",
 		"kms:RecipientAttestation:PCR9",
+		"kms:RecipientAttestationDocumentAgeInSeconds",
 		"kms:RequestAlias",
 		"kms:ViaService",
 	];
@@ -953,6 +957,7 @@ export class KMSConditions {
 		"kms:RecipientAttestation:PCR8",
 		"kms:RecipientAttestation:PCR8:ServiceName",
 		"kms:RecipientAttestation:PCR9",
+		"kms:RecipientAttestationDocumentAgeInSeconds",
 	];
 	/** Condition keys applicable to the GetKeyLastUsage action. */
 	static readonly actionGetKeyLastUsageConditionKeys: string[] = [
@@ -1363,6 +1368,9 @@ export class KMSConditions {
 		"kms:RecipientAttestation:PCR8:ServiceName";
 	/** Condition key: kms:RecipientAttestation:PCR9 (String) */
 	static readonly RECIPIENT_ATTESTATION_PCR9 = "kms:RecipientAttestation:PCR9";
+	/** Condition key: kms:RecipientAttestationDocumentAgeInSeconds (Numeric) */
+	static readonly RECIPIENT_ATTESTATION_DOCUMENT_AGE_IN_SECONDS =
+		"kms:RecipientAttestationDocumentAgeInSeconds";
 	/** Condition key: kms:ReplicaRegion (String) */
 	static readonly REPLICA_REGION = "kms:ReplicaRegion";
 	/** Condition key: kms:RequestAlias (String) */
@@ -2192,6 +2200,17 @@ export class KMSConditions {
 		value: string,
 	): Record<string, Record<string, string>> {
 		return { StringEquals: { "kms:RecipientAttestation:PCR9": value } };
+	}
+
+	/**
+	 * Generates a condition block for `kms:RecipientAttestationDocumentAgeInSeconds`.
+	 */
+	static recipientAttestationDocumentAgeInSeconds(
+		value: number,
+	): Record<string, Record<string, number>> {
+		return {
+			NumericEquals: { "kms:RecipientAttestationDocumentAgeInSeconds": value },
+		};
 	}
 
 	/**

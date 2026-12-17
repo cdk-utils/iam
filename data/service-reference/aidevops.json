@@ -143,6 +143,14 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "agentspace"
+        },
+        {
+          "Name": "associations"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -545,6 +553,14 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "agentspace"
+        },
+        {
+          "Name": "associations"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -1146,6 +1162,14 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "agentspace"
+        },
+        {
+          "Name": "associations"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -1196,6 +1220,14 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "agentspace"
+        },
+        {
+          "Name": "associations"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -1795,6 +1827,11 @@
           "IsWrite": false
         }
       },
+      "Resources": [
+        {
+          "Name": "agentspace"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -2402,6 +2439,14 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "agentspace"
+        },
+        {
+          "Name": "associations"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false

@@ -9187,6 +9187,7 @@ new ses.SesOperations()
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.CreateCustomVerificationEmailTemplate">CreateCustomVerificationEmailTemplate</a></code> | <code>string[]</code> | IAM actions required for the CreateCustomVerificationEmailTemplate API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.CreateDedicatedIpPool">CreateDedicatedIpPool</a></code> | <code>string[]</code> | IAM actions required for the CreateDedicatedIpPool API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.CreateDeliverabilityTestReport">CreateDeliverabilityTestReport</a></code> | <code>string[]</code> | IAM actions required for the CreateDeliverabilityTestReport API call. |
+| <code><a href="#@cdk_utils/iam.ses.SesOperations.property.CreateDnsSetupUrl">CreateDnsSetupUrl</a></code> | <code>string[]</code> | IAM actions required for the CreateDnsSetupUrl API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.CreateEmailIdentity">CreateEmailIdentity</a></code> | <code>string[]</code> | IAM actions required for the CreateEmailIdentity API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.CreateEmailIdentityPolicy">CreateEmailIdentityPolicy</a></code> | <code>string[]</code> | IAM actions required for the CreateEmailIdentityPolicy API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.CreateEmailTemplate">CreateEmailTemplate</a></code> | <code>string[]</code> | IAM actions required for the CreateEmailTemplate API call. |
@@ -9264,6 +9265,7 @@ new ses.SesOperations()
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.ListMultiRegionEndpoints">ListMultiRegionEndpoints</a></code> | <code>string[]</code> | IAM actions required for the ListMultiRegionEndpoints API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.ListReceiptFilters">ListReceiptFilters</a></code> | <code>string[]</code> | IAM actions required for the ListReceiptFilters API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.ListReceiptRuleSets">ListReceiptRuleSets</a></code> | <code>string[]</code> | IAM actions required for the ListReceiptRuleSets API call. |
+| <code><a href="#@cdk_utils/iam.ses.SesOperations.property.ListRecommendationEvents">ListRecommendationEvents</a></code> | <code>string[]</code> | IAM actions required for the ListRecommendationEvents API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.ListRecommendations">ListRecommendations</a></code> | <code>string[]</code> | IAM actions required for the ListRecommendations API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.ListRelays">ListRelays</a></code> | <code>string[]</code> | IAM actions required for the ListRelays API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.ListReputationEntities">ListReputationEntities</a></code> | <code>string[]</code> | IAM actions required for the ListReputationEntities API call. |
@@ -9306,6 +9308,7 @@ new ses.SesOperations()
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetEmailIdentityPolicies">opGetEmailIdentityPolicies</a></code> | <code>string[]</code> | IAM actions required for the GetEmailIdentityPolicies API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetEmailTemplate">opGetEmailTemplate</a></code> | <code>string[]</code> | IAM actions required for the GetEmailTemplate API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetExportJob">opGetExportJob</a></code> | <code>string[]</code> | IAM actions required for the GetExportJob API call. |
+| <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetHealth">opGetHealth</a></code> | <code>string[]</code> | IAM actions required for the GetHealth API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetIdentityDkimAttributes">opGetIdentityDkimAttributes</a></code> | <code>string[]</code> | IAM actions required for the GetIdentityDkimAttributes API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetIdentityMailFromDomainAttributes">opGetIdentityMailFromDomainAttributes</a></code> | <code>string[]</code> | IAM actions required for the GetIdentityMailFromDomainAttributes API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetIdentityNotificationAttributes">opGetIdentityNotificationAttributes</a></code> | <code>string[]</code> | IAM actions required for the GetIdentityNotificationAttributes API call. |
@@ -9316,6 +9319,7 @@ new ses.SesOperations()
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetMemberOfAddressList">opGetMemberOfAddressList</a></code> | <code>string[]</code> | IAM actions required for the GetMemberOfAddressList API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetMessageInsights">opGetMessageInsights</a></code> | <code>string[]</code> | IAM actions required for the GetMessageInsights API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetMultiRegionEndpoint">opGetMultiRegionEndpoint</a></code> | <code>string[]</code> | IAM actions required for the GetMultiRegionEndpoint API call. |
+| <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetRecommendation">opGetRecommendation</a></code> | <code>string[]</code> | IAM actions required for the GetRecommendation API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetRelay">opGetRelay</a></code> | <code>string[]</code> | IAM actions required for the GetRelay API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetReputationEntity">opGetReputationEntity</a></code> | <code>string[]</code> | IAM actions required for the GetReputationEntity API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.opGetRuleSet">opGetRuleSet</a></code> | <code>string[]</code> | IAM actions required for the GetRuleSet API call. |
@@ -9391,6 +9395,7 @@ new ses.SesOperations()
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.UpdateEmailTemplate">UpdateEmailTemplate</a></code> | <code>string[]</code> | IAM actions required for the UpdateEmailTemplate API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.UpdateIngressPoint">UpdateIngressPoint</a></code> | <code>string[]</code> | IAM actions required for the UpdateIngressPoint API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.UpdateReceiptRule">UpdateReceiptRule</a></code> | <code>string[]</code> | IAM actions required for the UpdateReceiptRule API call. |
+| <code><a href="#@cdk_utils/iam.ses.SesOperations.property.UpdateRecommendation">UpdateRecommendation</a></code> | <code>string[]</code> | IAM actions required for the UpdateRecommendation API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.UpdateRelay">UpdateRelay</a></code> | <code>string[]</code> | IAM actions required for the UpdateRelay API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.UpdateReputationEntityCustomerManagedStatus">UpdateReputationEntityCustomerManagedStatus</a></code> | <code>string[]</code> | IAM actions required for the UpdateReputationEntityCustomerManagedStatus API call. |
 | <code><a href="#@cdk_utils/iam.ses.SesOperations.property.UpdateReputationEntityPolicy">UpdateReputationEntityPolicy</a></code> | <code>string[]</code> | IAM actions required for the UpdateReputationEntityPolicy API call. |
@@ -9605,6 +9610,18 @@ public readonly CreateDeliverabilityTestReport: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateDeliverabilityTestReport API call.
+
+---
+
+##### `CreateDnsSetupUrl`<sup>Required</sup> <a name="CreateDnsSetupUrl" id="@cdk_utils/iam.ses.SesOperations.property.CreateDnsSetupUrl"></a>
+
+```typescript
+public readonly CreateDnsSetupUrl: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateDnsSetupUrl API call.
 
 ---
 
@@ -10532,6 +10549,18 @@ IAM actions required for the ListReceiptRuleSets API call.
 
 ---
 
+##### `ListRecommendationEvents`<sup>Required</sup> <a name="ListRecommendationEvents" id="@cdk_utils/iam.ses.SesOperations.property.ListRecommendationEvents"></a>
+
+```typescript
+public readonly ListRecommendationEvents: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListRecommendationEvents API call.
+
+---
+
 ##### `ListRecommendations`<sup>Required</sup> <a name="ListRecommendations" id="@cdk_utils/iam.ses.SesOperations.property.ListRecommendations"></a>
 
 ```typescript
@@ -11036,6 +11065,18 @@ IAM actions required for the GetExportJob API call.
 
 ---
 
+##### `opGetHealth`<sup>Required</sup> <a name="opGetHealth" id="@cdk_utils/iam.ses.SesOperations.property.opGetHealth"></a>
+
+```typescript
+public readonly opGetHealth: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetHealth API call.
+
+---
+
 ##### `opGetIdentityDkimAttributes`<sup>Required</sup> <a name="opGetIdentityDkimAttributes" id="@cdk_utils/iam.ses.SesOperations.property.opGetIdentityDkimAttributes"></a>
 
 ```typescript
@@ -11153,6 +11194,18 @@ public readonly opGetMultiRegionEndpoint: string[];
 - *Type:* string[]
 
 IAM actions required for the GetMultiRegionEndpoint API call.
+
+---
+
+##### `opGetRecommendation`<sup>Required</sup> <a name="opGetRecommendation" id="@cdk_utils/iam.ses.SesOperations.property.opGetRecommendation"></a>
+
+```typescript
+public readonly opGetRecommendation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetRecommendation API call.
 
 ---
 
@@ -12053,6 +12106,18 @@ public readonly UpdateReceiptRule: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateReceiptRule API call.
+
+---
+
+##### `UpdateRecommendation`<sup>Required</sup> <a name="UpdateRecommendation" id="@cdk_utils/iam.ses.SesOperations.property.UpdateRecommendation"></a>
+
+```typescript
+public readonly UpdateRecommendation: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateRecommendation API call.
 
 ---
 
