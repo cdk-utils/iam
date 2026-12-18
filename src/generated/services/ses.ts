@@ -57,6 +57,8 @@ export class SesActions {
 	/** [Write] ses:CreateDeliverabilityTestReport */
 	static readonly CreateDeliverabilityTestReport =
 		"ses:CreateDeliverabilityTestReport";
+	/** [Write] ses:CreateDnsSetupUrl */
+	static readonly CreateDnsSetupUrl = "ses:CreateDnsSetupUrl";
 	/** [Write] ses:CreateEmailIdentity */
 	static readonly CreateEmailIdentity = "ses:CreateEmailIdentity";
 	/** [PermissionManagement] ses:CreateEmailIdentityPolicy */
@@ -237,6 +239,8 @@ export class SesActions {
 	static readonly actionGetEmailTemplate = "ses:GetEmailTemplate";
 	/** [Read] ses:GetExportJob */
 	static readonly actionGetExportJob = "ses:GetExportJob";
+	/** [Read] ses:GetHealth */
+	static readonly actionGetHealth = "ses:GetHealth";
 	/** [Read] ses:GetIdentityDkimAttributes */
 	static readonly actionGetIdentityDkimAttributes =
 		"ses:GetIdentityDkimAttributes";
@@ -261,6 +265,8 @@ export class SesActions {
 	static readonly actionGetMessageInsights = "ses:GetMessageInsights";
 	/** [Read] ses:GetMultiRegionEndpoint */
 	static readonly actionGetMultiRegionEndpoint = "ses:GetMultiRegionEndpoint";
+	/** [Read] ses:GetRecommendation */
+	static readonly actionGetRecommendation = "ses:GetRecommendation";
 	/** [Read] ses:GetRelay */
 	static readonly actionGetRelay = "ses:GetRelay";
 	/** [Read] ses:GetReputationEntity */
@@ -336,6 +342,8 @@ export class SesActions {
 	static readonly ListReceiptFilters = "ses:ListReceiptFilters";
 	/** [Read] ses:ListReceiptRuleSets */
 	static readonly ListReceiptRuleSets = "ses:ListReceiptRuleSets";
+	/** [Read] ses:ListRecommendationEvents */
+	static readonly ListRecommendationEvents = "ses:ListRecommendationEvents";
 	/** [Read] ses:ListRecommendations */
 	static readonly ListRecommendations = "ses:ListRecommendations";
 	/** [List] ses:ListRelays */
@@ -528,6 +536,8 @@ export class SesActions {
 	static readonly UpdateIngressPoint = "ses:UpdateIngressPoint";
 	/** [Write] ses:UpdateReceiptRule */
 	static readonly UpdateReceiptRule = "ses:UpdateReceiptRule";
+	/** [Write] ses:UpdateRecommendation */
+	static readonly UpdateRecommendation = "ses:UpdateRecommendation";
 	/** [Write] ses:UpdateRelay */
 	static readonly UpdateRelay = "ses:UpdateRelay";
 	/** [Write] ses:UpdateReputationEntityCustomerManagedStatus */
@@ -588,6 +598,7 @@ export class SesActions {
 		SesActions.actionGetEmailIdentityPolicies,
 		SesActions.actionGetEmailTemplate,
 		SesActions.actionGetExportJob,
+		SesActions.actionGetHealth,
 		SesActions.actionGetIdentityDkimAttributes,
 		SesActions.actionGetIdentityMailFromDomainAttributes,
 		SesActions.actionGetIdentityNotificationAttributes,
@@ -598,6 +609,7 @@ export class SesActions {
 		SesActions.actionGetMemberOfAddressList,
 		SesActions.actionGetMessageInsights,
 		SesActions.actionGetMultiRegionEndpoint,
+		SesActions.actionGetRecommendation,
 		SesActions.actionGetRelay,
 		SesActions.actionGetReputationEntity,
 		SesActions.actionGetRuleSet,
@@ -610,6 +622,7 @@ export class SesActions {
 		SesActions.ListDomainDeliverabilityCampaigns,
 		SesActions.ListReceiptFilters,
 		SesActions.ListReceiptRuleSets,
+		SesActions.ListRecommendationEvents,
 		SesActions.ListRecommendations,
 		SesActions.ListSuppressedDestinations,
 		SesActions.ListTagsForResource,
@@ -633,6 +646,7 @@ export class SesActions {
 		SesActions.CreateCustomVerificationEmailTemplate,
 		SesActions.CreateDedicatedIpPool,
 		SesActions.CreateDeliverabilityTestReport,
+		SesActions.CreateDnsSetupUrl,
 		SesActions.CreateEmailIdentity,
 		SesActions.CreateEmailTemplate,
 		SesActions.CreateExportJob,
@@ -739,6 +753,7 @@ export class SesActions {
 		SesActions.UpdateEmailTemplate,
 		SesActions.UpdateIngressPoint,
 		SesActions.UpdateReceiptRule,
+		SesActions.UpdateRecommendation,
 		SesActions.UpdateRelay,
 		SesActions.UpdateReputationEntityCustomerManagedStatus,
 		SesActions.UpdateReputationEntityPolicy,
@@ -2142,7 +2157,7 @@ export class SesOperations {
 		"ses:TagResource",
 	];
 	/** IAM actions required for the CreateDnsSetupUrl API call. */
-	static readonly CreateDnsSetupUrl: string[] = [];
+	static readonly CreateDnsSetupUrl: string[] = ["ses:CreateDnsSetupUrl"];
 	/** IAM actions required for the CreateEmailIdentity API call. */
 	static readonly CreateEmailIdentity: string[] = [
 		"ses:CreateEmailIdentity",
@@ -2400,7 +2415,7 @@ export class SesOperations {
 	/** IAM actions required for the GetExportJob API call. */
 	static readonly opGetExportJob: string[] = ["ses:GetExportJob"];
 	/** IAM actions required for the GetHealth API call. */
-	static readonly opGetHealth: string[] = [];
+	static readonly opGetHealth: string[] = ["ses:GetHealth"];
 	/** IAM actions required for the GetIdentityDkimAttributes API call. */
 	static readonly opGetIdentityDkimAttributes: string[] = [
 		"ses:GetIdentityDkimAttributes",
@@ -2434,7 +2449,7 @@ export class SesOperations {
 		"ses:GetMultiRegionEndpoint",
 	];
 	/** IAM actions required for the GetRecommendation API call. */
-	static readonly opGetRecommendation: string[] = [];
+	static readonly opGetRecommendation: string[] = ["ses:GetRecommendation"];
 	/** IAM actions required for the GetRelay API call. */
 	static readonly opGetRelay: string[] = ["ses:GetRelay"];
 	/** IAM actions required for the GetReputationEntity API call. */
@@ -2529,7 +2544,9 @@ export class SesOperations {
 	/** IAM actions required for the ListReceiptRuleSets API call. */
 	static readonly ListReceiptRuleSets: string[] = ["ses:ListReceiptRuleSets"];
 	/** IAM actions required for the ListRecommendationEvents API call. */
-	static readonly ListRecommendationEvents: string[] = [];
+	static readonly ListRecommendationEvents: string[] = [
+		"ses:ListRecommendationEvents",
+	];
 	/** IAM actions required for the ListRecommendations API call. */
 	static readonly ListRecommendations: string[] = ["ses:ListRecommendations"];
 	/** IAM actions required for the ListRelays API call. */
@@ -2792,7 +2809,7 @@ export class SesOperations {
 		"ses:UpdateReceiptRule",
 	];
 	/** IAM actions required for the UpdateRecommendation API call. */
-	static readonly UpdateRecommendation: string[] = [];
+	static readonly UpdateRecommendation: string[] = ["ses:UpdateRecommendation"];
 	/** IAM actions required for the UpdateRelay API call. */
 	static readonly UpdateRelay: string[] = ["ses:UpdateRelay"];
 	/** IAM actions required for the UpdateReputationEntityCustomerManagedStatus API call. */
@@ -2908,6 +2925,11 @@ export class SesConditions {
 	static readonly CreateDeliverabilityTestReportConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
+		"ses:ApiVersion",
+	];
+	/** Condition keys applicable to the CreateDnsSetupUrl action. */
+	static readonly CreateDnsSetupUrlConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
 		"ses:ApiVersion",
 	];
 	/** Condition keys applicable to the CreateEmailIdentity action. */
@@ -3174,6 +3196,8 @@ export class SesConditions {
 		"ses:ApiVersion",
 		"ses:ExportSourceType",
 	];
+	/** Condition keys applicable to the GetHealth action. */
+	static readonly actionGetHealthConditionKeys: string[] = ["ses:ApiVersion"];
 	/** Condition keys applicable to the GetIdentityDkimAttributes action. */
 	static readonly actionGetIdentityDkimAttributesConditionKeys: string[] = [
 		"ses:ApiVersion",
@@ -3201,6 +3225,11 @@ export class SesConditions {
 	];
 	/** Condition keys applicable to the GetMultiRegionEndpoint action. */
 	static readonly actionGetMultiRegionEndpointConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"ses:ApiVersion",
+	];
+	/** Condition keys applicable to the GetRecommendation action. */
+	static readonly actionGetRecommendationConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 		"ses:ApiVersion",
 	];
@@ -3288,6 +3317,11 @@ export class SesConditions {
 	];
 	/** Condition keys applicable to the ListReceiptRuleSets action. */
 	static readonly ListReceiptRuleSetsConditionKeys: string[] = [
+		"ses:ApiVersion",
+	];
+	/** Condition keys applicable to the ListRecommendationEvents action. */
+	static readonly ListRecommendationEventsConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
 		"ses:ApiVersion",
 	];
 	/** Condition keys applicable to the ListRecommendations action. */
@@ -3591,6 +3625,11 @@ export class SesConditions {
 	];
 	/** Condition keys applicable to the UpdateReceiptRule action. */
 	static readonly UpdateReceiptRuleConditionKeys: string[] = ["ses:ApiVersion"];
+	/** Condition keys applicable to the UpdateRecommendation action. */
+	static readonly UpdateRecommendationConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"ses:ApiVersion",
+	];
 	/** Condition keys applicable to the UpdateReputationEntityCustomerManagedStatus action. */
 	static readonly UpdateReputationEntityCustomerManagedStatusConditionKeys: string[] =
 		["aws:ResourceTag/${TagKey}", "ses:ApiVersion"];

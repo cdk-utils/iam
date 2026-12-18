@@ -3688,6 +3688,15 @@
         {
           "Name": "CreateWorkspaces",
           "Service": "workspaces"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "workspaces.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
         }
       ],
       "SDK": [

@@ -5103,6 +5103,7 @@ export class BedrockOperations {
 	static readonly opGetSession: string[] = ["bedrock:GetSession"];
 	/** IAM actions required for the GetTrustedAccessProgram API call. */
 	static readonly opGetTrustedAccessProgram: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:GetTrustedAccessProgram",
 	];
 	/** IAM actions required for the GetTrustedAccessProgramAccountEnrollment API call. */

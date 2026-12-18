@@ -8083,6 +8083,16 @@
       ]
     },
     {
+      "Name": "TestRequestAuthorizationPolicies",
+      "SDK": [
+        {
+          "Name": "iam-toolbox",
+          "Method": "test_request_authorization_policies",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "UntagInstanceProfile",
       "AuthorizedActions": [
         {

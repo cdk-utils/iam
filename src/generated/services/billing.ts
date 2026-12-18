@@ -53,19 +53,30 @@ export class BillingActions {
 		"billing:GetCreditAllocationHistory";
 	/** [Read] billing:GetCredits */
 	static readonly actionGetCredits = "billing:GetCredits";
+	/** [Read] billing:GetCumulativeTracking */
+	static readonly actionGetCumulativeTracking = "billing:GetCumulativeTracking";
 	/** [Read] billing:GetEnterpriseSupportChargeSummary */
 	static readonly actionGetEnterpriseSupportChargeSummary =
 		"billing:GetEnterpriseSupportChargeSummary";
 	/** [Read] billing:GetEnterpriseSupportContractDetails */
 	static readonly actionGetEnterpriseSupportContractDetails =
 		"billing:GetEnterpriseSupportContractDetails";
+	/** [Read] billing:GetForecastTracking */
+	static readonly actionGetForecastTracking = "billing:GetForecastTracking";
 	/** [Read] billing:GetIAMAccessPreference */
 	static readonly actionGetIAMAccessPreference =
 		"billing:GetIAMAccessPreference";
+	/** [Read] billing:GetMonthlyTracking */
+	static readonly actionGetMonthlyTracking = "billing:GetMonthlyTracking";
+	/** [Read] billing:GetPayerTracking */
+	static readonly actionGetPayerTracking = "billing:GetPayerTracking";
 	/** [PermissionManagement] billing:GetResourcePolicy */
 	static readonly actionGetResourcePolicy = "billing:GetResourcePolicy";
 	/** [Read] billing:GetSellerOfRecord */
 	static readonly actionGetSellerOfRecord = "billing:GetSellerOfRecord";
+	/** [List] billing:ListAccountContractMappings */
+	static readonly ListAccountContractMappings =
+		"billing:ListAccountContractMappings";
 	/** [List] billing:ListBillingViewSegments */
 	static readonly ListBillingViewSegments = "billing:ListBillingViewSegments";
 	/** [Read] billing:ListBillingViews */
@@ -76,6 +87,8 @@ export class BillingActions {
 	/** [List] billing:ListBusinessSupportSubscriptionHistory */
 	static readonly ListBusinessSupportSubscriptionHistory =
 		"billing:ListBusinessSupportSubscriptionHistory";
+	/** [Read] billing:ListContractClins */
+	static readonly ListContractClins = "billing:ListContractClins";
 	/** [List] billing:ListContracts */
 	static readonly ListContracts = "billing:ListContracts";
 	/** [Read] billing:ListContractualInvestmentAttestations */
@@ -135,11 +148,16 @@ export class BillingActions {
 		BillingActions.actionGetContractInformation,
 		BillingActions.actionGetCreditAllocationHistory,
 		BillingActions.actionGetCredits,
+		BillingActions.actionGetCumulativeTracking,
 		BillingActions.actionGetEnterpriseSupportChargeSummary,
 		BillingActions.actionGetEnterpriseSupportContractDetails,
+		BillingActions.actionGetForecastTracking,
 		BillingActions.actionGetIAMAccessPreference,
+		BillingActions.actionGetMonthlyTracking,
+		BillingActions.actionGetPayerTracking,
 		BillingActions.actionGetSellerOfRecord,
 		BillingActions.ListBillingViews,
+		BillingActions.ListContractClins,
 		BillingActions.ListContractualInvestmentAttestations,
 		BillingActions.ListContractualInvestmentSummaries,
 		BillingActions.ListContractualInvestments,
@@ -168,6 +186,7 @@ export class BillingActions {
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
+		BillingActions.ListAccountContractMappings,
 		BillingActions.ListBillingViewSegments,
 		BillingActions.ListBusinessSupportAccountCharges,
 		BillingActions.ListBusinessSupportSubscriptionHistory,

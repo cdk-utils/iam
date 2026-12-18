@@ -3045,6 +3045,7 @@ new ses.SesActions()
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetEmailIdentityPolicies">actionGetEmailIdentityPolicies</a></code> | <code>string</code> | [Read] ses:GetEmailIdentityPolicies. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetEmailTemplate">actionGetEmailTemplate</a></code> | <code>string</code> | [Read] ses:GetEmailTemplate. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetExportJob">actionGetExportJob</a></code> | <code>string</code> | [Read] ses:GetExportJob. |
+| <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetHealth">actionGetHealth</a></code> | <code>string</code> | [Read] ses:GetHealth. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetIdentityDkimAttributes">actionGetIdentityDkimAttributes</a></code> | <code>string</code> | [Read] ses:GetIdentityDkimAttributes. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetIdentityMailFromDomainAttributes">actionGetIdentityMailFromDomainAttributes</a></code> | <code>string</code> | [Read] ses:GetIdentityMailFromDomainAttributes. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetIdentityNotificationAttributes">actionGetIdentityNotificationAttributes</a></code> | <code>string</code> | [Read] ses:GetIdentityNotificationAttributes. |
@@ -3055,6 +3056,7 @@ new ses.SesActions()
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetMemberOfAddressList">actionGetMemberOfAddressList</a></code> | <code>string</code> | [Read] ses:GetMemberOfAddressList. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetMessageInsights">actionGetMessageInsights</a></code> | <code>string</code> | [Read] ses:GetMessageInsights. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetMultiRegionEndpoint">actionGetMultiRegionEndpoint</a></code> | <code>string</code> | [Read] ses:GetMultiRegionEndpoint. |
+| <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetRecommendation">actionGetRecommendation</a></code> | <code>string</code> | [Read] ses:GetRecommendation. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetRelay">actionGetRelay</a></code> | <code>string</code> | [Read] ses:GetRelay. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetReputationEntity">actionGetReputationEntity</a></code> | <code>string</code> | [Read] ses:GetReputationEntity. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.actionGetRuleSet">actionGetRuleSet</a></code> | <code>string</code> | [Read] ses:GetRuleSet. |
@@ -3095,6 +3097,7 @@ new ses.SesActions()
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.CreateCustomVerificationEmailTemplate">CreateCustomVerificationEmailTemplate</a></code> | <code>string</code> | [Write] ses:CreateCustomVerificationEmailTemplate. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.CreateDedicatedIpPool">CreateDedicatedIpPool</a></code> | <code>string</code> | [Write] ses:CreateDedicatedIpPool. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.CreateDeliverabilityTestReport">CreateDeliverabilityTestReport</a></code> | <code>string</code> | [Write] ses:CreateDeliverabilityTestReport. |
+| <code><a href="#@cdk_utils/iam.ses.SesActions.property.CreateDnsSetupUrl">CreateDnsSetupUrl</a></code> | <code>string</code> | [Write] ses:CreateDnsSetupUrl. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.CreateEmailIdentity">CreateEmailIdentity</a></code> | <code>string</code> | [Write] ses:CreateEmailIdentity. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.CreateEmailIdentityPolicy">CreateEmailIdentityPolicy</a></code> | <code>string</code> | [PermissionManagement] ses:CreateEmailIdentityPolicy. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.CreateEmailTemplate">CreateEmailTemplate</a></code> | <code>string</code> | [Write] ses:CreateEmailTemplate. |
@@ -3172,6 +3175,7 @@ new ses.SesActions()
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.ListMultiRegionEndpoints">ListMultiRegionEndpoints</a></code> | <code>string</code> | [List] ses:ListMultiRegionEndpoints. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.ListReceiptFilters">ListReceiptFilters</a></code> | <code>string</code> | [Read] ses:ListReceiptFilters. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.ListReceiptRuleSets">ListReceiptRuleSets</a></code> | <code>string</code> | [Read] ses:ListReceiptRuleSets. |
+| <code><a href="#@cdk_utils/iam.ses.SesActions.property.ListRecommendationEvents">ListRecommendationEvents</a></code> | <code>string</code> | [Read] ses:ListRecommendationEvents. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.ListRecommendations">ListRecommendations</a></code> | <code>string</code> | [Read] ses:ListRecommendations. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.ListRelays">ListRelays</a></code> | <code>string</code> | [List] ses:ListRelays. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.ListReputationEntities">ListReputationEntities</a></code> | <code>string</code> | [List] ses:ListReputationEntities. |
@@ -3245,6 +3249,7 @@ new ses.SesActions()
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.UpdateEmailTemplate">UpdateEmailTemplate</a></code> | <code>string</code> | [Write] ses:UpdateEmailTemplate. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.UpdateIngressPoint">UpdateIngressPoint</a></code> | <code>string</code> | [Write] ses:UpdateIngressPoint. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.UpdateReceiptRule">UpdateReceiptRule</a></code> | <code>string</code> | [Write] ses:UpdateReceiptRule. |
+| <code><a href="#@cdk_utils/iam.ses.SesActions.property.UpdateRecommendation">UpdateRecommendation</a></code> | <code>string</code> | [Write] ses:UpdateRecommendation. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.UpdateRelay">UpdateRelay</a></code> | <code>string</code> | [Write] ses:UpdateRelay. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.UpdateReputationEntityCustomerManagedStatus">UpdateReputationEntityCustomerManagedStatus</a></code> | <code>string</code> | [Write] ses:UpdateReputationEntityCustomerManagedStatus. |
 | <code><a href="#@cdk_utils/iam.ses.SesActions.property.UpdateReputationEntityPolicy">UpdateReputationEntityPolicy</a></code> | <code>string</code> | [Write] ses:UpdateReputationEntityPolicy. |
@@ -3618,6 +3623,18 @@ public readonly actionGetExportJob: string;
 
 ---
 
+##### `actionGetHealth`<sup>Required</sup> <a name="actionGetHealth" id="@cdk_utils/iam.ses.SesActions.property.actionGetHealth"></a>
+
+```typescript
+public readonly actionGetHealth: string;
+```
+
+- *Type:* string
+
+[Read] ses:GetHealth.
+
+---
+
 ##### `actionGetIdentityDkimAttributes`<sup>Required</sup> <a name="actionGetIdentityDkimAttributes" id="@cdk_utils/iam.ses.SesActions.property.actionGetIdentityDkimAttributes"></a>
 
 ```typescript
@@ -3735,6 +3752,18 @@ public readonly actionGetMultiRegionEndpoint: string;
 - *Type:* string
 
 [Read] ses:GetMultiRegionEndpoint.
+
+---
+
+##### `actionGetRecommendation`<sup>Required</sup> <a name="actionGetRecommendation" id="@cdk_utils/iam.ses.SesActions.property.actionGetRecommendation"></a>
+
+```typescript
+public readonly actionGetRecommendation: string;
+```
+
+- *Type:* string
+
+[Read] ses:GetRecommendation.
 
 ---
 
@@ -4215,6 +4244,18 @@ public readonly CreateDeliverabilityTestReport: string;
 - *Type:* string
 
 [Write] ses:CreateDeliverabilityTestReport.
+
+---
+
+##### `CreateDnsSetupUrl`<sup>Required</sup> <a name="CreateDnsSetupUrl" id="@cdk_utils/iam.ses.SesActions.property.CreateDnsSetupUrl"></a>
+
+```typescript
+public readonly CreateDnsSetupUrl: string;
+```
+
+- *Type:* string
+
+[Write] ses:CreateDnsSetupUrl.
 
 ---
 
@@ -5142,6 +5183,18 @@ public readonly ListReceiptRuleSets: string;
 
 ---
 
+##### `ListRecommendationEvents`<sup>Required</sup> <a name="ListRecommendationEvents" id="@cdk_utils/iam.ses.SesActions.property.ListRecommendationEvents"></a>
+
+```typescript
+public readonly ListRecommendationEvents: string;
+```
+
+- *Type:* string
+
+[Read] ses:ListRecommendationEvents.
+
+---
+
 ##### `ListRecommendations`<sup>Required</sup> <a name="ListRecommendations" id="@cdk_utils/iam.ses.SesActions.property.ListRecommendations"></a>
 
 ```typescript
@@ -6018,6 +6071,18 @@ public readonly UpdateReceiptRule: string;
 
 ---
 
+##### `UpdateRecommendation`<sup>Required</sup> <a name="UpdateRecommendation" id="@cdk_utils/iam.ses.SesActions.property.UpdateRecommendation"></a>
+
+```typescript
+public readonly UpdateRecommendation: string;
+```
+
+- *Type:* string
+
+[Write] ses:UpdateRecommendation.
+
+---
+
 ##### `UpdateRelay`<sup>Required</sup> <a name="UpdateRelay" id="@cdk_utils/iam.ses.SesActions.property.UpdateRelay"></a>
 
 ```typescript
@@ -6511,6 +6576,7 @@ Generates a condition block for `ses:TenantName`.
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetEmailIdentityPoliciesConditionKeys">actionGetEmailIdentityPoliciesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetEmailIdentityPolicies action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetEmailTemplateConditionKeys">actionGetEmailTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetEmailTemplate action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetExportJobConditionKeys">actionGetExportJobConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetExportJob action. |
+| <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetHealthConditionKeys">actionGetHealthConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetHealth action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetIdentityDkimAttributesConditionKeys">actionGetIdentityDkimAttributesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetIdentityDkimAttributes action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetIdentityMailFromDomainAttributesConditionKeys">actionGetIdentityMailFromDomainAttributesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetIdentityMailFromDomainAttributes action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetIdentityNotificationAttributesConditionKeys">actionGetIdentityNotificationAttributesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetIdentityNotificationAttributes action. |
@@ -6519,6 +6585,7 @@ Generates a condition block for `ses:TenantName`.
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetImportJobConditionKeys">actionGetImportJobConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetImportJob action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetMessageInsightsConditionKeys">actionGetMessageInsightsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetMessageInsights action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetMultiRegionEndpointConditionKeys">actionGetMultiRegionEndpointConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetMultiRegionEndpoint action. |
+| <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetRecommendationConditionKeys">actionGetRecommendationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetRecommendation action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetReputationEntityConditionKeys">actionGetReputationEntityConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetReputationEntity action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetSendQuotaConditionKeys">actionGetSendQuotaConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetSendQuota action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.actionGetSendStatisticsConditionKeys">actionGetSendStatisticsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetSendStatistics action. |
@@ -6556,6 +6623,7 @@ Generates a condition block for `ses:TenantName`.
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.CreateCustomVerificationEmailTemplateConditionKeys">CreateCustomVerificationEmailTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateCustomVerificationEmailTemplate action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.CreateDedicatedIpPoolConditionKeys">CreateDedicatedIpPoolConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDedicatedIpPool action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.CreateDeliverabilityTestReportConditionKeys">CreateDeliverabilityTestReportConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDeliverabilityTestReport action. |
+| <code><a href="#@cdk_utils/iam.ses.SesConditions.property.CreateDnsSetupUrlConditionKeys">CreateDnsSetupUrlConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateDnsSetupUrl action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.CreateEmailIdentityConditionKeys">CreateEmailIdentityConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateEmailIdentity action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.CreateEmailIdentityPolicyConditionKeys">CreateEmailIdentityPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateEmailIdentityPolicy action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.CreateEmailTemplateConditionKeys">CreateEmailTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateEmailTemplate action. |
@@ -6619,6 +6687,7 @@ Generates a condition block for `ses:TenantName`.
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.ListMultiRegionEndpointsConditionKeys">ListMultiRegionEndpointsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListMultiRegionEndpoints action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.ListReceiptFiltersConditionKeys">ListReceiptFiltersConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListReceiptFilters action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.ListReceiptRuleSetsConditionKeys">ListReceiptRuleSetsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListReceiptRuleSets action. |
+| <code><a href="#@cdk_utils/iam.ses.SesConditions.property.ListRecommendationEventsConditionKeys">ListRecommendationEventsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListRecommendationEvents action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.ListRecommendationsConditionKeys">ListRecommendationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListRecommendations action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.ListReputationEntitiesConditionKeys">ListReputationEntitiesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListReputationEntities action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.ListResourceTenantsConditionKeys">ListResourceTenantsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListResourceTenants action. |
@@ -6688,6 +6757,7 @@ Generates a condition block for `ses:TenantName`.
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.UpdateEmailTemplateConditionKeys">UpdateEmailTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateEmailTemplate action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.UpdateIngressPointConditionKeys">UpdateIngressPointConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateIngressPoint action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.UpdateReceiptRuleConditionKeys">UpdateReceiptRuleConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateReceiptRule action. |
+| <code><a href="#@cdk_utils/iam.ses.SesConditions.property.UpdateRecommendationConditionKeys">UpdateRecommendationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateRecommendation action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.UpdateReputationEntityCustomerManagedStatusConditionKeys">UpdateReputationEntityCustomerManagedStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateReputationEntityCustomerManagedStatus action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.UpdateReputationEntityPolicyConditionKeys">UpdateReputationEntityPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateReputationEntityPolicy action. |
 | <code><a href="#@cdk_utils/iam.ses.SesConditions.property.UpdateTemplateConditionKeys">UpdateTemplateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateTemplate action. |
@@ -6938,6 +7008,18 @@ Condition keys applicable to the GetExportJob action.
 
 ---
 
+##### `actionGetHealthConditionKeys`<sup>Required</sup> <a name="actionGetHealthConditionKeys" id="@cdk_utils/iam.ses.SesConditions.property.actionGetHealthConditionKeys"></a>
+
+```typescript
+public readonly actionGetHealthConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetHealth action.
+
+---
+
 ##### `actionGetIdentityDkimAttributesConditionKeys`<sup>Required</sup> <a name="actionGetIdentityDkimAttributesConditionKeys" id="@cdk_utils/iam.ses.SesConditions.property.actionGetIdentityDkimAttributesConditionKeys"></a>
 
 ```typescript
@@ -7031,6 +7113,18 @@ public readonly actionGetMultiRegionEndpointConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the GetMultiRegionEndpoint action.
+
+---
+
+##### `actionGetRecommendationConditionKeys`<sup>Required</sup> <a name="actionGetRecommendationConditionKeys" id="@cdk_utils/iam.ses.SesConditions.property.actionGetRecommendationConditionKeys"></a>
+
+```typescript
+public readonly actionGetRecommendationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetRecommendation action.
 
 ---
 
@@ -7475,6 +7569,18 @@ public readonly CreateDeliverabilityTestReportConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateDeliverabilityTestReport action.
+
+---
+
+##### `CreateDnsSetupUrlConditionKeys`<sup>Required</sup> <a name="CreateDnsSetupUrlConditionKeys" id="@cdk_utils/iam.ses.SesConditions.property.CreateDnsSetupUrlConditionKeys"></a>
+
+```typescript
+public readonly CreateDnsSetupUrlConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateDnsSetupUrl action.
 
 ---
 
@@ -8231,6 +8337,18 @@ public readonly ListReceiptRuleSetsConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the ListReceiptRuleSets action.
+
+---
+
+##### `ListRecommendationEventsConditionKeys`<sup>Required</sup> <a name="ListRecommendationEventsConditionKeys" id="@cdk_utils/iam.ses.SesConditions.property.ListRecommendationEventsConditionKeys"></a>
+
+```typescript
+public readonly ListRecommendationEventsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListRecommendationEvents action.
 
 ---
 
@@ -9059,6 +9177,18 @@ public readonly UpdateReceiptRuleConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the UpdateReceiptRule action.
+
+---
+
+##### `UpdateRecommendationConditionKeys`<sup>Required</sup> <a name="UpdateRecommendationConditionKeys" id="@cdk_utils/iam.ses.SesConditions.property.UpdateRecommendationConditionKeys"></a>
+
+```typescript
+public readonly UpdateRecommendationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateRecommendation action.
 
 ---
 

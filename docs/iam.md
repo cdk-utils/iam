@@ -5580,6 +5580,7 @@ new iam.IAMOperations()
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TagUser">TagUser</a></code> | <code>string[]</code> | IAM actions required for the TagUser API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TagWorkloadIdentityProvider">TagWorkloadIdentityProvider</a></code> | <code>string[]</code> | IAM actions required for the TagWorkloadIdentityProvider API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TagWorkloadIdentityTemplate">TagWorkloadIdentityTemplate</a></code> | <code>string[]</code> | IAM actions required for the TagWorkloadIdentityTemplate API call. |
+| <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.TestRequestAuthorizationPolicies">TestRequestAuthorizationPolicies</a></code> | <code>string[]</code> | IAM actions required for the TestRequestAuthorizationPolicies API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagInstanceProfile">UntagInstanceProfile</a></code> | <code>string[]</code> | IAM actions required for the UntagInstanceProfile API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagMFADevice">UntagMFADevice</a></code> | <code>string[]</code> | IAM actions required for the UntagMFADevice API call. |
 | <code><a href="#@cdk_utils/iam.iam.IAMOperations.property.UntagOpenIDConnectProvider">UntagOpenIDConnectProvider</a></code> | <code>string[]</code> | IAM actions required for the UntagOpenIDConnectProvider API call. |
@@ -7794,6 +7795,18 @@ public readonly TagWorkloadIdentityTemplate: string[];
 - *Type:* string[]
 
 IAM actions required for the TagWorkloadIdentityTemplate API call.
+
+---
+
+##### `TestRequestAuthorizationPolicies`<sup>Required</sup> <a name="TestRequestAuthorizationPolicies" id="@cdk_utils/iam.iam.IAMOperations.property.TestRequestAuthorizationPolicies"></a>
+
+```typescript
+public readonly TestRequestAuthorizationPolicies: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the TestRequestAuthorizationPolicies API call.
 
 ---
 

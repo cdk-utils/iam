@@ -34,6 +34,8 @@ export class MediaTailorActions {
 	static readonly DeleteChannel = "mediatailor:DeleteChannel";
 	/** [PermissionManagement] mediatailor:DeleteChannelPolicy */
 	static readonly DeleteChannelPolicy = "mediatailor:DeleteChannelPolicy";
+	/** [Write] mediatailor:DeleteFunction */
+	static readonly DeleteFunction = "mediatailor:DeleteFunction";
 	/** [Write] mediatailor:DeleteLiveSource */
 	static readonly DeleteLiveSource = "mediatailor:DeleteLiveSource";
 	/** [Write] mediatailor:DeletePlaybackConfiguration */
@@ -61,6 +63,8 @@ export class MediaTailorActions {
 	static readonly actionGetChannelPolicy = "mediatailor:GetChannelPolicy";
 	/** [Read] mediatailor:GetChannelSchedule */
 	static readonly actionGetChannelSchedule = "mediatailor:GetChannelSchedule";
+	/** [Read] mediatailor:GetFunction */
+	static readonly actionGetFunction = "mediatailor:GetFunction";
 	/** [Read] mediatailor:GetPlaybackConfiguration */
 	static readonly actionGetPlaybackConfiguration =
 		"mediatailor:GetPlaybackConfiguration";
@@ -70,6 +74,8 @@ export class MediaTailorActions {
 	static readonly ListAlerts = "mediatailor:ListAlerts";
 	/** [Read] mediatailor:ListChannels */
 	static readonly ListChannels = "mediatailor:ListChannels";
+	/** [List] mediatailor:ListFunctions */
+	static readonly ListFunctions = "mediatailor:ListFunctions";
 	/** [Read] mediatailor:ListLiveSources */
 	static readonly ListLiveSources = "mediatailor:ListLiveSources";
 	/** [List] mediatailor:ListPlaybackConfigurations */
@@ -85,6 +91,8 @@ export class MediaTailorActions {
 	static readonly ListVodSources = "mediatailor:ListVodSources";
 	/** [PermissionManagement] mediatailor:PutChannelPolicy */
 	static readonly PutChannelPolicy = "mediatailor:PutChannelPolicy";
+	/** [Write] mediatailor:PutFunction */
+	static readonly PutFunction = "mediatailor:PutFunction";
 	/** [Write] mediatailor:PutPlaybackConfiguration */
 	static readonly PutPlaybackConfiguration =
 		"mediatailor:PutPlaybackConfiguration";
@@ -116,6 +124,7 @@ export class MediaTailorActions {
 		MediaTailorActions.DescribeVodSource,
 		MediaTailorActions.actionGetChannelPolicy,
 		MediaTailorActions.actionGetChannelSchedule,
+		MediaTailorActions.actionGetFunction,
 		MediaTailorActions.actionGetPlaybackConfiguration,
 		MediaTailorActions.actionGetPrefetchSchedule,
 		MediaTailorActions.ListAlerts,
@@ -136,12 +145,14 @@ export class MediaTailorActions {
 		MediaTailorActions.CreateSourceLocation,
 		MediaTailorActions.CreateVodSource,
 		MediaTailorActions.DeleteChannel,
+		MediaTailorActions.DeleteFunction,
 		MediaTailorActions.DeleteLiveSource,
 		MediaTailorActions.DeletePlaybackConfiguration,
 		MediaTailorActions.DeletePrefetchSchedule,
 		MediaTailorActions.DeleteProgram,
 		MediaTailorActions.DeleteSourceLocation,
 		MediaTailorActions.DeleteVodSource,
+		MediaTailorActions.PutFunction,
 		MediaTailorActions.PutPlaybackConfiguration,
 		MediaTailorActions.StartChannel,
 		MediaTailorActions.StopChannel,
@@ -153,6 +164,7 @@ export class MediaTailorActions {
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [
+		MediaTailorActions.ListFunctions,
 		MediaTailorActions.ListPlaybackConfigurations,
 		MediaTailorActions.ListPrefetchSchedules,
 	];
@@ -194,6 +206,34 @@ export interface MediaTailorChannelArnComponents {
 	readonly account: string;
 	/** The ChannelName component. */
 	readonly channelName: string;
+}
+
+/**
+ * Properties for building a function ARN.
+ */
+export interface MediaTailorFunctionArnProps {
+	/** The FunctionId component of the ARN. */
+	readonly functionId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a function ARN.
+ */
+export interface MediaTailorFunctionArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The FunctionId component. */
+	readonly functionId: string;
 }
 
 /**
@@ -378,6 +418,8 @@ export interface MediaTailorVodSourceArnComponents {
 
 const ChannelArnRegex =
 	/^arn:(?<partition>[^:]+):mediatailor:(?<region>[^:]*):(?<account>[^:]*):channel\/(?<channelName>[^:/?]+)$/;
+const FunctionArnRegex =
+	/^arn:(?<partition>[^:]+):mediatailor:(?<region>[^:]*):(?<account>[^:]*):function\/(?<functionId>[^:/?]+)$/;
 const LiveSourceArnRegex =
 	/^arn:(?<partition>[^:]+):mediatailor:(?<region>[^:]*):(?<account>[^:]*):liveSource\/(?<sourceLocationName>[^:/?]+)\/(?<liveSourceName>[^:/?]+)$/;
 const PlaybackConfigurationArnRegex =
@@ -423,6 +465,37 @@ export class MediaTailorResources {
 			region: match.groups.region,
 			account: match.groups.account,
 			channelName: match.groups!.channelName,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the function resource.
+	 */
+	static function(props: MediaTailorFunctionArnProps): string {
+		return `arn:${props.partition ?? "aws"}:mediatailor:${props.region ?? "*"}:${props.account ?? "*"}:function/${props.functionId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the function resource.
+	 */
+	static isValidFunctionArn(arn: string): boolean {
+		return FunctionArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a function ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseFunctionArn(arn: string): MediaTailorFunctionArnComponents {
+		const match = FunctionArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid function ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			functionId: match.groups!.functionId,
 		};
 	}
 
@@ -673,7 +746,7 @@ export class MediaTailorOperations {
 		"mediatailor:DeleteChannelPolicy",
 	];
 	/** IAM actions required for the DeleteFunction API call. */
-	static readonly DeleteFunction: string[] = [];
+	static readonly DeleteFunction: string[] = ["mediatailor:DeleteFunction"];
 	/** IAM actions required for the DeleteLiveSource API call. */
 	static readonly DeleteLiveSource: string[] = ["mediatailor:DeleteLiveSource"];
 	/** IAM actions required for the DeletePlaybackConfiguration API call. */
@@ -717,7 +790,7 @@ export class MediaTailorOperations {
 		"mediatailor:GetChannelSchedule",
 	];
 	/** IAM actions required for the GetFunction API call. */
-	static readonly opGetFunction: string[] = [];
+	static readonly opGetFunction: string[] = ["mediatailor:GetFunction"];
 	/** IAM actions required for the GetPlaybackConfiguration API call. */
 	static readonly opGetPlaybackConfiguration: string[] = [
 		"mediatailor:GetPlaybackConfiguration",
@@ -731,7 +804,7 @@ export class MediaTailorOperations {
 	/** IAM actions required for the ListChannels API call. */
 	static readonly ListChannels: string[] = ["mediatailor:ListChannels"];
 	/** IAM actions required for the ListFunctions API call. */
-	static readonly ListFunctions: string[] = [];
+	static readonly ListFunctions: string[] = ["mediatailor:ListFunctions"];
 	/** IAM actions required for the ListLiveSources API call. */
 	static readonly ListLiveSources: string[] = ["mediatailor:ListLiveSources"];
 	/** IAM actions required for the ListPlaybackConfigurations API call. */
@@ -755,7 +828,10 @@ export class MediaTailorOperations {
 	/** IAM actions required for the PutChannelPolicy API call. */
 	static readonly PutChannelPolicy: string[] = ["mediatailor:PutChannelPolicy"];
 	/** IAM actions required for the PutFunction API call. */
-	static readonly PutFunction: string[] = ["mediatailor:TagResource"];
+	static readonly PutFunction: string[] = [
+		"mediatailor:PutFunction",
+		"mediatailor:TagResource",
+	];
 	/** IAM actions required for the PutPlaybackConfiguration API call. */
 	static readonly PutPlaybackConfiguration: string[] = [
 		"mediatailor:PutPlaybackConfiguration",
@@ -804,6 +880,11 @@ export class MediaTailorConditions {
 	];
 	/** Condition keys applicable to the CreateVodSource action. */
 	static readonly CreateVodSourceConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the PutFunction action. */
+	static readonly PutFunctionConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
