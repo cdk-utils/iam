@@ -306,6 +306,9 @@
           "Name": "configuration-set"
         },
         {
+          "Name": "contact-list"
+        },
+        {
           "Name": "dedicated-ip-pool"
         },
         {
@@ -488,6 +491,31 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "CreateDnsSetupUrl",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "ses:ApiVersion"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "identity"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2380,6 +2408,25 @@
       }
     },
     {
+      "Name": "GetHealth",
+      "ActionConditionKeys": [
+        "ses:ApiVersion"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "GetIdentityDkimAttributes",
       "ActionConditionKeys": [
         "ses:ApiVersion"
@@ -2588,6 +2635,34 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "GetRecommendation",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "ses:ApiVersion"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "identity"
+        },
+        {
+          "Name": "tenant"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -3287,6 +3362,34 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "ListRecommendationEvents",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "ses:ApiVersion"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "identity"
+        },
+        {
+          "Name": "tenant"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -5010,6 +5113,9 @@
       "Resources": [
         {
           "Name": "configuration-set"
+        },
+        {
+          "Name": "contact-list"
         }
       ],
       "SupportedBy": {
@@ -5269,6 +5375,34 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "UpdateRecommendation",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "ses:ApiVersion"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "identity"
+        },
+        {
+          "Name": "tenant"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -5963,6 +6097,12 @@
     },
     {
       "Name": "CreateDnsSetupUrl",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateDnsSetupUrl",
+          "Service": "ses"
+        }
+      ],
       "SDK": [
         {
           "Name": "sesv2",
@@ -7427,6 +7567,12 @@
     },
     {
       "Name": "GetHealth",
+      "AuthorizedActions": [
+        {
+          "Name": "GetHealth",
+          "Service": "ses"
+        }
+      ],
       "SDK": [
         {
           "Name": "sesv2",
@@ -7597,6 +7743,12 @@
     },
     {
       "Name": "GetRecommendation",
+      "AuthorizedActions": [
+        {
+          "Name": "GetRecommendation",
+          "Service": "ses"
+        }
+      ],
       "SDK": [
         {
           "Name": "sesv2",
@@ -8206,6 +8358,12 @@
     },
     {
       "Name": "ListRecommendationEvents",
+      "AuthorizedActions": [
+        {
+          "Name": "ListRecommendationEvents",
+          "Service": "ses"
+        }
+      ],
       "SDK": [
         {
           "Name": "sesv2",
@@ -9601,6 +9759,12 @@
     },
     {
       "Name": "UpdateRecommendation",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateRecommendation",
+          "Service": "ses"
+        }
+      ],
       "SDK": [
         {
           "Name": "sesv2",

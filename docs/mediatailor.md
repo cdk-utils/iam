@@ -151,6 +151,154 @@ Defaults to "*".
 
 ---
 
+### MediaTailorFunctionArnComponents <a name="MediaTailorFunctionArnComponents" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents"></a>
+
+Parsed components of a function ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.Initializer"></a>
+
+```typescript
+import { mediatailor } from '@cdk_utils/iam'
+
+const mediaTailorFunctionArnComponents: mediatailor.MediaTailorFunctionArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.property.functionId">functionId</a></code> | <code>string</code> | The FunctionId component. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `functionId`<sup>Required</sup> <a name="functionId" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.property.functionId"></a>
+
+```typescript
+public readonly functionId: string;
+```
+
+- *Type:* string
+
+The FunctionId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### MediaTailorFunctionArnProps <a name="MediaTailorFunctionArnProps" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps"></a>
+
+Properties for building a function ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.Initializer"></a>
+
+```typescript
+import { mediatailor } from '@cdk_utils/iam'
+
+const mediaTailorFunctionArnProps: mediatailor.MediaTailorFunctionArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.property.functionId">functionId</a></code> | <code>string</code> | The FunctionId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `functionId`<sup>Required</sup> <a name="functionId" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.property.functionId"></a>
+
+```typescript
+public readonly functionId: string;
+```
+
+- *Type:* string
+
+The FunctionId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### MediaTailorLiveSourceArnComponents <a name="MediaTailorLiveSourceArnComponents" id="@cdk_utils/iam.mediatailor.MediaTailorLiveSourceArnComponents"></a>
 
 Parsed components of a liveSource ARN.
@@ -1145,6 +1293,7 @@ new mediatailor.MediaTailorActions()
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.actionGetChannelPolicy">actionGetChannelPolicy</a></code> | <code>string</code> | [Read] mediatailor:GetChannelPolicy. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.actionGetChannelSchedule">actionGetChannelSchedule</a></code> | <code>string</code> | [Read] mediatailor:GetChannelSchedule. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.actionGetFunction">actionGetFunction</a></code> | <code>string</code> | [Read] mediatailor:GetFunction. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.actionGetPlaybackConfiguration">actionGetPlaybackConfiguration</a></code> | <code>string</code> | [Read] mediatailor:GetPlaybackConfiguration. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.actionGetPrefetchSchedule">actionGetPrefetchSchedule</a></code> | <code>string</code> | [Read] mediatailor:GetPrefetchSchedule. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
@@ -1162,6 +1311,7 @@ new mediatailor.MediaTailorActions()
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.CreateVodSource">CreateVodSource</a></code> | <code>string</code> | [Write] mediatailor:CreateVodSource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.DeleteChannel">DeleteChannel</a></code> | <code>string</code> | [Write] mediatailor:DeleteChannel. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.DeleteChannelPolicy">DeleteChannelPolicy</a></code> | <code>string</code> | [PermissionManagement] mediatailor:DeleteChannelPolicy. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.DeleteFunction">DeleteFunction</a></code> | <code>string</code> | [Write] mediatailor:DeleteFunction. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.DeleteLiveSource">DeleteLiveSource</a></code> | <code>string</code> | [Write] mediatailor:DeleteLiveSource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.DeletePlaybackConfiguration">DeletePlaybackConfiguration</a></code> | <code>string</code> | [Write] mediatailor:DeletePlaybackConfiguration. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.DeletePrefetchSchedule">DeletePrefetchSchedule</a></code> | <code>string</code> | [Write] mediatailor:DeletePrefetchSchedule. |
@@ -1175,6 +1325,7 @@ new mediatailor.MediaTailorActions()
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.DescribeVodSource">DescribeVodSource</a></code> | <code>string</code> | [Read] mediatailor:DescribeVodSource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListAlerts">ListAlerts</a></code> | <code>string</code> | [Read] mediatailor:ListAlerts. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListChannels">ListChannels</a></code> | <code>string</code> | [Read] mediatailor:ListChannels. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListFunctions">ListFunctions</a></code> | <code>string</code> | [List] mediatailor:ListFunctions. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListLiveSources">ListLiveSources</a></code> | <code>string</code> | [Read] mediatailor:ListLiveSources. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListPlaybackConfigurations">ListPlaybackConfigurations</a></code> | <code>string</code> | [List] mediatailor:ListPlaybackConfigurations. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListPrefetchSchedules">ListPrefetchSchedules</a></code> | <code>string</code> | [List] mediatailor:ListPrefetchSchedules. |
@@ -1182,6 +1333,7 @@ new mediatailor.MediaTailorActions()
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] mediatailor:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListVodSources">ListVodSources</a></code> | <code>string</code> | [Read] mediatailor:ListVodSources. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.PutChannelPolicy">PutChannelPolicy</a></code> | <code>string</code> | [PermissionManagement] mediatailor:PutChannelPolicy. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.PutFunction">PutFunction</a></code> | <code>string</code> | [Write] mediatailor:PutFunction. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.PutPlaybackConfiguration">PutPlaybackConfiguration</a></code> | <code>string</code> | [Write] mediatailor:PutPlaybackConfiguration. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorActions.property.StartChannel">StartChannel</a></code> | <code>string</code> | [Write] mediatailor:StartChannel. |
@@ -1217,6 +1369,18 @@ public readonly actionGetChannelSchedule: string;
 - *Type:* string
 
 [Read] mediatailor:GetChannelSchedule.
+
+---
+
+##### `actionGetFunction`<sup>Required</sup> <a name="actionGetFunction" id="@cdk_utils/iam.mediatailor.MediaTailorActions.property.actionGetFunction"></a>
+
+```typescript
+public readonly actionGetFunction: string;
+```
+
+- *Type:* string
+
+[Read] mediatailor:GetFunction.
 
 ---
 
@@ -1424,6 +1588,18 @@ public readonly DeleteChannelPolicy: string;
 
 ---
 
+##### `DeleteFunction`<sup>Required</sup> <a name="DeleteFunction" id="@cdk_utils/iam.mediatailor.MediaTailorActions.property.DeleteFunction"></a>
+
+```typescript
+public readonly DeleteFunction: string;
+```
+
+- *Type:* string
+
+[Write] mediatailor:DeleteFunction.
+
+---
+
 ##### `DeleteLiveSource`<sup>Required</sup> <a name="DeleteLiveSource" id="@cdk_utils/iam.mediatailor.MediaTailorActions.property.DeleteLiveSource"></a>
 
 ```typescript
@@ -1580,6 +1756,18 @@ public readonly ListChannels: string;
 
 ---
 
+##### `ListFunctions`<sup>Required</sup> <a name="ListFunctions" id="@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListFunctions"></a>
+
+```typescript
+public readonly ListFunctions: string;
+```
+
+- *Type:* string
+
+[List] mediatailor:ListFunctions.
+
+---
+
 ##### `ListLiveSources`<sup>Required</sup> <a name="ListLiveSources" id="@cdk_utils/iam.mediatailor.MediaTailorActions.property.ListLiveSources"></a>
 
 ```typescript
@@ -1661,6 +1849,18 @@ public readonly PutChannelPolicy: string;
 - *Type:* string
 
 [PermissionManagement] mediatailor:PutChannelPolicy.
+
+---
+
+##### `PutFunction`<sup>Required</sup> <a name="PutFunction" id="@cdk_utils/iam.mediatailor.MediaTailorActions.property.PutFunction"></a>
+
+```typescript
+public readonly PutFunction: string;
+```
+
+- *Type:* string
+
+[Write] mediatailor:PutFunction.
 
 ---
 
@@ -1884,6 +2084,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorConditions.property.CreateLiveSourceConditionKeys">CreateLiveSourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateLiveSource action. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorConditions.property.CreateSourceLocationConditionKeys">CreateSourceLocationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSourceLocation action. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorConditions.property.CreateVodSourceConditionKeys">CreateVodSourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateVodSource action. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorConditions.property.PutFunctionConditionKeys">PutFunctionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutFunction action. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorConditions.property.PutPlaybackConfigurationConditionKeys">PutPlaybackConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutPlaybackConfiguration action. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
@@ -1971,6 +2172,18 @@ public readonly CreateVodSourceConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateVodSource action.
+
+---
+
+##### `PutFunctionConditionKeys`<sup>Required</sup> <a name="PutFunctionConditionKeys" id="@cdk_utils/iam.mediatailor.MediaTailorConditions.property.PutFunctionConditionKeys"></a>
+
+```typescript
+public readonly PutFunctionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the PutFunction action.
 
 ---
 
@@ -2684,7 +2897,9 @@ new mediatailor.MediaTailorResources()
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.channel">channel</a></code> | Builds an ARN for the channel resource. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.function">function</a></code> | Builds an ARN for the function resource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.isValidChannelArn">isValidChannelArn</a></code> | Validates whether a string is a valid ARN for the channel resource. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.isValidFunctionArn">isValidFunctionArn</a></code> | Validates whether a string is a valid ARN for the function resource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.isValidLiveSourceArn">isValidLiveSourceArn</a></code> | Validates whether a string is a valid ARN for the liveSource resource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.isValidPlaybackConfigurationArn">isValidPlaybackConfigurationArn</a></code> | Validates whether a string is a valid ARN for the playbackConfiguration resource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.isValidPrefetchScheduleArn">isValidPrefetchScheduleArn</a></code> | Validates whether a string is a valid ARN for the prefetchSchedule resource. |
@@ -2693,6 +2908,7 @@ new mediatailor.MediaTailorResources()
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.isValidVodSourceArn">isValidVodSourceArn</a></code> | Validates whether a string is a valid ARN for the vodSource resource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.liveSource">liveSource</a></code> | Builds an ARN for the liveSource resource. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.parseChannelArn">parseChannelArn</a></code> | Parses a channel ARN into its components. |
+| <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.parseFunctionArn">parseFunctionArn</a></code> | Parses a function ARN into its components. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.parseLiveSourceArn">parseLiveSourceArn</a></code> | Parses a liveSource ARN into its components. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.parsePlaybackConfigurationArn">parsePlaybackConfigurationArn</a></code> | Parses a playbackConfiguration ARN into its components. |
 | <code><a href="#@cdk_utils/iam.mediatailor.MediaTailorResources.parsePrefetchScheduleArn">parsePrefetchScheduleArn</a></code> | Parses a prefetchSchedule ARN into its components. |
@@ -2723,6 +2939,22 @@ Builds an ARN for the channel resource.
 
 ---
 
+##### `function` <a name="function" id="@cdk_utils/iam.mediatailor.MediaTailorResources.function"></a>
+
+```typescript
+import { mediatailor } from '@cdk_utils/iam'
+
+mediatailor.MediaTailorResources.function(props: MediaTailorFunctionArnProps)
+```
+
+Builds an ARN for the function resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.mediatailor.MediaTailorResources.function.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.mediatailor.MediaTailorFunctionArnProps">MediaTailorFunctionArnProps</a>
+
+---
+
 ##### `isValidChannelArn` <a name="isValidChannelArn" id="@cdk_utils/iam.mediatailor.MediaTailorResources.isValidChannelArn"></a>
 
 ```typescript
@@ -2734,6 +2966,22 @@ mediatailor.MediaTailorResources.isValidChannelArn(arn: string)
 Validates whether a string is a valid ARN for the channel resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.mediatailor.MediaTailorResources.isValidChannelArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidFunctionArn` <a name="isValidFunctionArn" id="@cdk_utils/iam.mediatailor.MediaTailorResources.isValidFunctionArn"></a>
+
+```typescript
+import { mediatailor } from '@cdk_utils/iam'
+
+mediatailor.MediaTailorResources.isValidFunctionArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the function resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.mediatailor.MediaTailorResources.isValidFunctionArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -2862,6 +3110,22 @@ mediatailor.MediaTailorResources.parseChannelArn(arn: string)
 Parses a channel ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.mediatailor.MediaTailorResources.parseChannelArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseFunctionArn` <a name="parseFunctionArn" id="@cdk_utils/iam.mediatailor.MediaTailorResources.parseFunctionArn"></a>
+
+```typescript
+import { mediatailor } from '@cdk_utils/iam'
+
+mediatailor.MediaTailorResources.parseFunctionArn(arn: string)
+```
+
+Parses a function ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.mediatailor.MediaTailorResources.parseFunctionArn.parameter.arn"></a>
 
 - *Type:* string
 

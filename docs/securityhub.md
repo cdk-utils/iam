@@ -1483,6 +1483,302 @@ Defaults to "*".
 
 ---
 
+### SecurityHubProviderDeploymentArnComponents <a name="SecurityHubProviderDeploymentArnComponents" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents"></a>
+
+Parsed components of a provider-deployment ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.Initializer"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+const securityHubProviderDeploymentArnComponents: securityhub.SecurityHubProviderDeploymentArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.property.deploymentId">deploymentId</a></code> | <code>string</code> | The DeploymentId component. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `deploymentId`<sup>Required</sup> <a name="deploymentId" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.property.deploymentId"></a>
+
+```typescript
+public readonly deploymentId: string;
+```
+
+- *Type:* string
+
+The DeploymentId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### SecurityHubProviderDeploymentArnProps <a name="SecurityHubProviderDeploymentArnProps" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps"></a>
+
+Properties for building a provider-deployment ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.Initializer"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+const securityHubProviderDeploymentArnProps: securityhub.SecurityHubProviderDeploymentArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.property.deploymentId">deploymentId</a></code> | <code>string</code> | The DeploymentId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `deploymentId`<sup>Required</sup> <a name="deploymentId" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.property.deploymentId"></a>
+
+```typescript
+public readonly deploymentId: string;
+```
+
+- *Type:* string
+
+The DeploymentId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### SecurityHubProviderTenantArnComponents <a name="SecurityHubProviderTenantArnComponents" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents"></a>
+
+Parsed components of a provider-tenant ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.Initializer"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+const securityHubProviderTenantArnComponents: securityhub.SecurityHubProviderTenantArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.property.tenantId">tenantId</a></code> | <code>string</code> | The TenantId component. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+##### `tenantId`<sup>Required</sup> <a name="tenantId" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnComponents.property.tenantId"></a>
+
+```typescript
+public readonly tenantId: string;
+```
+
+- *Type:* string
+
+The TenantId component.
+
+---
+
+### SecurityHubProviderTenantArnProps <a name="SecurityHubProviderTenantArnProps" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps"></a>
+
+Properties for building a provider-tenant ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.Initializer"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+const securityHubProviderTenantArnProps: securityhub.SecurityHubProviderTenantArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.property.tenantId">tenantId</a></code> | <code>string</code> | The TenantId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `tenantId`<sup>Required</sup> <a name="tenantId" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.property.tenantId"></a>
+
+```typescript
+public readonly tenantId: string;
+```
+
+- *Type:* string
+
+The TenantId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### SecurityHubActions <a name="SecurityHubActions" id="@cdk_utils/iam.securityhub.SecurityHubActions"></a>
@@ -1536,6 +1832,8 @@ new securityhub.SecurityHubActions()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetInvitationsCount">actionGetInvitationsCount</a></code> | <code>string</code> | [Read] securityhub:GetInvitationsCount. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetMasterAccount">actionGetMasterAccount</a></code> | <code>string</code> | [Read] securityhub:GetMasterAccount. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetMembers">actionGetMembers</a></code> | <code>string</code> | [Read] securityhub:GetMembers. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetProviderDeployment">actionGetProviderDeployment</a></code> | <code>string</code> | [Read] securityhub:GetProviderDeployment. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetProviderTenant">actionGetProviderTenant</a></code> | <code>string</code> | [Read] securityhub:GetProviderTenant. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetRecommendedPolicyV2">actionGetRecommendedPolicyV2</a></code> | <code>string</code> | [Read] securityhub:GetRecommendedPolicyV2. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetRemediationsV2">actionGetRemediationsV2</a></code> | <code>string</code> | [Read] securityhub:GetRemediationsV2. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetResourcesStatisticsV2">actionGetResourcesStatisticsV2</a></code> | <code>string</code> | [Read] securityhub:GetResourcesStatisticsV2. |
@@ -1578,6 +1876,8 @@ new securityhub.SecurityHubActions()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateFindingAggregator">CreateFindingAggregator</a></code> | <code>string</code> | [Write] securityhub:CreateFindingAggregator. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateInsight">CreateInsight</a></code> | <code>string</code> | [Write] securityhub:CreateInsight. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateMembers">CreateMembers</a></code> | <code>string</code> | [Write] securityhub:CreateMembers. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateProviderDeployment">CreateProviderDeployment</a></code> | <code>string</code> | [Write] securityhub:CreateProviderDeployment. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateProviderTenant">CreateProviderTenant</a></code> | <code>string</code> | [Write] securityhub:CreateProviderTenant. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateTicketV2">CreateTicketV2</a></code> | <code>string</code> | [Write] securityhub:CreateTicketV2. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DeclineInvitations">DeclineInvitations</a></code> | <code>string</code> | [Write] securityhub:DeclineInvitations. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DeleteActionTarget">DeleteActionTarget</a></code> | <code>string</code> | [Write] securityhub:DeleteActionTarget. |
@@ -1590,6 +1890,8 @@ new securityhub.SecurityHubActions()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DeleteInsight">DeleteInsight</a></code> | <code>string</code> | [Write] securityhub:DeleteInsight. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DeleteInvitations">DeleteInvitations</a></code> | <code>string</code> | [Write] securityhub:DeleteInvitations. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DeleteMembers">DeleteMembers</a></code> | <code>string</code> | [Write] securityhub:DeleteMembers. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DeleteProviderDeployment">DeleteProviderDeployment</a></code> | <code>string</code> | [Write] securityhub:DeleteProviderDeployment. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DeleteProviderTenant">DeleteProviderTenant</a></code> | <code>string</code> | [Write] securityhub:DeleteProviderTenant. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DescribeActionTargets">DescribeActionTargets</a></code> | <code>string</code> | [Read] securityhub:DescribeActionTargets. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DescribeHub">DescribeHub</a></code> | <code>string</code> | [Read] securityhub:DescribeHub. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.DescribeOrganizationConfiguration">DescribeOrganizationConfiguration</a></code> | <code>string</code> | [Read] securityhub:DescribeOrganizationConfiguration. |
@@ -1630,16 +1932,20 @@ new securityhub.SecurityHubActions()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.ListInvitations">ListInvitations</a></code> | <code>string</code> | [List] securityhub:ListInvitations. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.ListMembers">ListMembers</a></code> | <code>string</code> | [List] securityhub:ListMembers. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.ListOrganizationAdminAccounts">ListOrganizationAdminAccounts</a></code> | <code>string</code> | [List] securityhub:ListOrganizationAdminAccounts. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.ListProviderDeployments">ListProviderDeployments</a></code> | <code>string</code> | [List] securityhub:ListProviderDeployments. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.ListProviderTenants">ListProviderTenants</a></code> | <code>string</code> | [List] securityhub:ListProviderTenants. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.ListSecurityControlDefinitions">ListSecurityControlDefinitions</a></code> | <code>string</code> | [List] securityhub:ListSecurityControlDefinitions. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.ListStandardsControlAssociations">ListStandardsControlAssociations</a></code> | <code>string</code> | [List] securityhub:ListStandardsControlAssociations. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] securityhub:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.PutCSPMOrganizationsImportStatus">PutCSPMOrganizationsImportStatus</a></code> | <code>string</code> | [Write] securityhub:PutCSPMOrganizationsImportStatus. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.PutProviderParameters">PutProviderParameters</a></code> | <code>string</code> | [Write] securityhub:PutProviderParameters. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.SendFindingEvents">SendFindingEvents</a></code> | <code>string</code> | [Read] securityhub:SendFindingEvents. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.SendInsightEvents">SendInsightEvents</a></code> | <code>string</code> | [Read] securityhub:SendInsightEvents. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.StartConfigurationPolicyAssociation">StartConfigurationPolicyAssociation</a></code> | <code>string</code> | [Write] securityhub:StartConfigurationPolicyAssociation. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.StartConfigurationPolicyDisassociation">StartConfigurationPolicyDisassociation</a></code> | <code>string</code> | [Write] securityhub:StartConfigurationPolicyDisassociation. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.StartExportJobV2">StartExportJobV2</a></code> | <code>string</code> | [Write] securityhub:StartExportJobV2. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.StartProviderDeployment">StartProviderDeployment</a></code> | <code>string</code> | [Write] securityhub:StartProviderDeployment. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] securityhub:TagResource. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] securityhub:UntagResource. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateActionTarget">UpdateActionTarget</a></code> | <code>string</code> | [Write] securityhub:UpdateActionTarget. |
@@ -1652,6 +1958,8 @@ new securityhub.SecurityHubActions()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateFindings">UpdateFindings</a></code> | <code>string</code> | [Write] securityhub:UpdateFindings. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateInsight">UpdateInsight</a></code> | <code>string</code> | [Write] securityhub:UpdateInsight. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateOrganizationConfiguration">UpdateOrganizationConfiguration</a></code> | <code>string</code> | [Write] securityhub:UpdateOrganizationConfiguration. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateProviderDeployment">UpdateProviderDeployment</a></code> | <code>string</code> | [Write] securityhub:UpdateProviderDeployment. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateProviderTenant">UpdateProviderTenant</a></code> | <code>string</code> | [Write] securityhub:UpdateProviderTenant. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateSecurityControl">UpdateSecurityControl</a></code> | <code>string</code> | [Write] securityhub:UpdateSecurityControl. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateSecurityHubConfiguration">UpdateSecurityHubConfiguration</a></code> | <code>string</code> | [Write] securityhub:UpdateSecurityHubConfiguration. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateSecurityHubV2">UpdateSecurityHubV2</a></code> | <code>string</code> | [Write] securityhub:UpdateSecurityHubV2. |
@@ -1980,6 +2288,30 @@ public readonly actionGetMembers: string;
 - *Type:* string
 
 [Read] securityhub:GetMembers.
+
+---
+
+##### `actionGetProviderDeployment`<sup>Required</sup> <a name="actionGetProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetProviderDeployment"></a>
+
+```typescript
+public readonly actionGetProviderDeployment: string;
+```
+
+- *Type:* string
+
+[Read] securityhub:GetProviderDeployment.
+
+---
+
+##### `actionGetProviderTenant`<sup>Required</sup> <a name="actionGetProviderTenant" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.actionGetProviderTenant"></a>
+
+```typescript
+public readonly actionGetProviderTenant: string;
+```
+
+- *Type:* string
+
+[Read] securityhub:GetProviderTenant.
 
 ---
 
@@ -2487,6 +2819,30 @@ public readonly CreateMembers: string;
 
 ---
 
+##### `CreateProviderDeployment`<sup>Required</sup> <a name="CreateProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateProviderDeployment"></a>
+
+```typescript
+public readonly CreateProviderDeployment: string;
+```
+
+- *Type:* string
+
+[Write] securityhub:CreateProviderDeployment.
+
+---
+
+##### `CreateProviderTenant`<sup>Required</sup> <a name="CreateProviderTenant" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateProviderTenant"></a>
+
+```typescript
+public readonly CreateProviderTenant: string;
+```
+
+- *Type:* string
+
+[Write] securityhub:CreateProviderTenant.
+
+---
+
 ##### `CreateTicketV2`<sup>Required</sup> <a name="CreateTicketV2" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.CreateTicketV2"></a>
 
 ```typescript
@@ -2628,6 +2984,30 @@ public readonly DeleteMembers: string;
 - *Type:* string
 
 [Write] securityhub:DeleteMembers.
+
+---
+
+##### `DeleteProviderDeployment`<sup>Required</sup> <a name="DeleteProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.DeleteProviderDeployment"></a>
+
+```typescript
+public readonly DeleteProviderDeployment: string;
+```
+
+- *Type:* string
+
+[Write] securityhub:DeleteProviderDeployment.
+
+---
+
+##### `DeleteProviderTenant`<sup>Required</sup> <a name="DeleteProviderTenant" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.DeleteProviderTenant"></a>
+
+```typescript
+public readonly DeleteProviderTenant: string;
+```
+
+- *Type:* string
+
+[Write] securityhub:DeleteProviderTenant.
 
 ---
 
@@ -3111,6 +3491,30 @@ public readonly ListOrganizationAdminAccounts: string;
 
 ---
 
+##### `ListProviderDeployments`<sup>Required</sup> <a name="ListProviderDeployments" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.ListProviderDeployments"></a>
+
+```typescript
+public readonly ListProviderDeployments: string;
+```
+
+- *Type:* string
+
+[List] securityhub:ListProviderDeployments.
+
+---
+
+##### `ListProviderTenants`<sup>Required</sup> <a name="ListProviderTenants" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.ListProviderTenants"></a>
+
+```typescript
+public readonly ListProviderTenants: string;
+```
+
+- *Type:* string
+
+[List] securityhub:ListProviderTenants.
+
+---
+
 ##### `ListSecurityControlDefinitions`<sup>Required</sup> <a name="ListSecurityControlDefinitions" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.ListSecurityControlDefinitions"></a>
 
 ```typescript
@@ -3156,6 +3560,18 @@ public readonly PutCSPMOrganizationsImportStatus: string;
 - *Type:* string
 
 [Write] securityhub:PutCSPMOrganizationsImportStatus.
+
+---
+
+##### `PutProviderParameters`<sup>Required</sup> <a name="PutProviderParameters" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.PutProviderParameters"></a>
+
+```typescript
+public readonly PutProviderParameters: string;
+```
+
+- *Type:* string
+
+[Write] securityhub:PutProviderParameters.
 
 ---
 
@@ -3228,6 +3644,18 @@ public readonly StartExportJobV2: string;
 - *Type:* string
 
 [Write] securityhub:StartExportJobV2.
+
+---
+
+##### `StartProviderDeployment`<sup>Required</sup> <a name="StartProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.StartProviderDeployment"></a>
+
+```typescript
+public readonly StartProviderDeployment: string;
+```
+
+- *Type:* string
+
+[Write] securityhub:StartProviderDeployment.
 
 ---
 
@@ -3372,6 +3800,30 @@ public readonly UpdateOrganizationConfiguration: string;
 - *Type:* string
 
 [Write] securityhub:UpdateOrganizationConfiguration.
+
+---
+
+##### `UpdateProviderDeployment`<sup>Required</sup> <a name="UpdateProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateProviderDeployment"></a>
+
+```typescript
+public readonly UpdateProviderDeployment: string;
+```
+
+- *Type:* string
+
+[Write] securityhub:UpdateProviderDeployment.
+
+---
+
+##### `UpdateProviderTenant`<sup>Required</sup> <a name="UpdateProviderTenant" id="@cdk_utils/iam.securityhub.SecurityHubActions.property.UpdateProviderTenant"></a>
+
+```typescript
+public readonly UpdateProviderTenant: string;
+```
+
+- *Type:* string
+
+[Write] securityhub:UpdateProviderTenant.
 
 ---
 
@@ -3566,6 +4018,8 @@ Generates a condition block for `securityhub:TargetAccount`.
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubConditions.property.CreateConfigurationPolicyConditionKeys">CreateConfigurationPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateConfigurationPolicy action. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubConditions.property.CreateConnectorConditionKeys">CreateConnectorConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateConnector action. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubConditions.property.CreateConnectorV2ConditionKeys">CreateConnectorV2ConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateConnectorV2 action. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubConditions.property.CreateProviderDeploymentConditionKeys">CreateProviderDeploymentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateProviderDeployment action. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubConditions.property.CreateProviderTenantConditionKeys">CreateProviderTenantConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateProviderTenant action. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubConditions.property.EnableSecurityHubConditionKeys">EnableSecurityHubConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the EnableSecurityHub action. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubConditions.property.EnableSecurityHubV2ConditionKeys">EnableSecurityHubV2ConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the EnableSecurityHubV2 action. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubConditions.property.OCSF_SYNTAX_PATH">OCSF_SYNTAX_PATH</a></code> | <code>string</code> | Condition key: securityhub:OCSFSyntaxPath/${OCSFSyntaxPath} (String). |
@@ -3702,6 +4156,30 @@ public readonly CreateConnectorV2ConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateConnectorV2 action.
+
+---
+
+##### `CreateProviderDeploymentConditionKeys`<sup>Required</sup> <a name="CreateProviderDeploymentConditionKeys" id="@cdk_utils/iam.securityhub.SecurityHubConditions.property.CreateProviderDeploymentConditionKeys"></a>
+
+```typescript
+public readonly CreateProviderDeploymentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateProviderDeployment action.
+
+---
+
+##### `CreateProviderTenantConditionKeys`<sup>Required</sup> <a name="CreateProviderTenantConditionKeys" id="@cdk_utils/iam.securityhub.SecurityHubConditions.property.CreateProviderTenantConditionKeys"></a>
+
+```typescript
+public readonly CreateProviderTenantConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateProviderTenant action.
 
 ---
 
@@ -5472,6 +5950,8 @@ new securityhub.SecurityHubResources()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.isValidHubArn">isValidHubArn</a></code> | Validates whether a string is a valid ARN for the hub resource. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.isValidHubv2Arn">isValidHubv2Arn</a></code> | Validates whether a string is a valid ARN for the hubv2 resource. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.isValidProductArn">isValidProductArn</a></code> | Validates whether a string is a valid ARN for the product resource. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.isValidProviderDeploymentArn">isValidProviderDeploymentArn</a></code> | Validates whether a string is a valid ARN for the provider-deployment resource. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.isValidProviderTenantArn">isValidProviderTenantArn</a></code> | Validates whether a string is a valid ARN for the provider-tenant resource. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.parseAggregatorv2Arn">parseAggregatorv2Arn</a></code> | Parses a aggregatorv2 ARN into its components. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.parseAutomationRuleArn">parseAutomationRuleArn</a></code> | Parses a automation-rule ARN into its components. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.parseAutomationRulev2Arn">parseAutomationRulev2Arn</a></code> | Parses a automation-rulev2 ARN into its components. |
@@ -5482,7 +5962,11 @@ new securityhub.SecurityHubResources()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.parseHubArn">parseHubArn</a></code> | Parses a hub ARN into its components. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.parseHubv2Arn">parseHubv2Arn</a></code> | Parses a hubv2 ARN into its components. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.parseProductArn">parseProductArn</a></code> | Parses a product ARN into its components. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.parseProviderDeploymentArn">parseProviderDeploymentArn</a></code> | Parses a provider-deployment ARN into its components. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.parseProviderTenantArn">parseProviderTenantArn</a></code> | Parses a provider-tenant ARN into its components. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.product">product</a></code> | Builds an ARN for the product resource. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.providerDeployment">providerDeployment</a></code> | Builds an ARN for the provider-deployment resource. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubResources.providerTenant">providerTenant</a></code> | Builds an ARN for the provider-tenant resource. |
 
 ---
 
@@ -5790,6 +6274,38 @@ Validates whether a string is a valid ARN for the product resource.
 
 ---
 
+##### `isValidProviderDeploymentArn` <a name="isValidProviderDeploymentArn" id="@cdk_utils/iam.securityhub.SecurityHubResources.isValidProviderDeploymentArn"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+securityhub.SecurityHubResources.isValidProviderDeploymentArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the provider-deployment resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.securityhub.SecurityHubResources.isValidProviderDeploymentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidProviderTenantArn` <a name="isValidProviderTenantArn" id="@cdk_utils/iam.securityhub.SecurityHubResources.isValidProviderTenantArn"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+securityhub.SecurityHubResources.isValidProviderTenantArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the provider-tenant resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.securityhub.SecurityHubResources.isValidProviderTenantArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseAggregatorv2Arn` <a name="parseAggregatorv2Arn" id="@cdk_utils/iam.securityhub.SecurityHubResources.parseAggregatorv2Arn"></a>
 
 ```typescript
@@ -5950,6 +6466,38 @@ Parses a product ARN into its components.
 
 ---
 
+##### `parseProviderDeploymentArn` <a name="parseProviderDeploymentArn" id="@cdk_utils/iam.securityhub.SecurityHubResources.parseProviderDeploymentArn"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+securityhub.SecurityHubResources.parseProviderDeploymentArn(arn: string)
+```
+
+Parses a provider-deployment ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.securityhub.SecurityHubResources.parseProviderDeploymentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseProviderTenantArn` <a name="parseProviderTenantArn" id="@cdk_utils/iam.securityhub.SecurityHubResources.parseProviderTenantArn"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+securityhub.SecurityHubResources.parseProviderTenantArn(arn: string)
+```
+
+Parses a provider-tenant ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.securityhub.SecurityHubResources.parseProviderTenantArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `product` <a name="product" id="@cdk_utils/iam.securityhub.SecurityHubResources.product"></a>
 
 ```typescript
@@ -5963,6 +6511,38 @@ Builds an ARN for the product resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.securityhub.SecurityHubResources.product.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.securityhub.SecurityHubProductArnProps">SecurityHubProductArnProps</a>
+
+---
+
+##### `providerDeployment` <a name="providerDeployment" id="@cdk_utils/iam.securityhub.SecurityHubResources.providerDeployment"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+securityhub.SecurityHubResources.providerDeployment(props: SecurityHubProviderDeploymentArnProps)
+```
+
+Builds an ARN for the provider-deployment resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.securityhub.SecurityHubResources.providerDeployment.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.securityhub.SecurityHubProviderDeploymentArnProps">SecurityHubProviderDeploymentArnProps</a>
+
+---
+
+##### `providerTenant` <a name="providerTenant" id="@cdk_utils/iam.securityhub.SecurityHubResources.providerTenant"></a>
+
+```typescript
+import { securityhub } from '@cdk_utils/iam'
+
+securityhub.SecurityHubResources.providerTenant(props: SecurityHubProviderTenantArnProps)
+```
+
+Builds an ARN for the provider-tenant resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.securityhub.SecurityHubResources.providerTenant.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.securityhub.SecurityHubProviderTenantArnProps">SecurityHubProviderTenantArnProps</a>
 
 ---
 

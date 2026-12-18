@@ -1584,6 +1584,7 @@ export class WorkSpacesOperations {
 	static readonly CreateWorkspaces: string[] = [
 		"workspaces:CreateTags",
 		"workspaces:CreateWorkspaces",
+		"iam:PassRole",
 	];
 	/** IAM actions required for the CreateWorkspacesPool API call. */
 	static readonly CreateWorkspacesPool: string[] = [

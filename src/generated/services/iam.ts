@@ -2375,6 +2375,8 @@ export class IAMOperations {
 	static readonly TagWorkloadIdentityTemplate: string[] = [
 		"iam:TagWorkloadIdentityTemplate",
 	];
+	/** IAM actions required for the TestRequestAuthorizationPolicies API call. */
+	static readonly TestRequestAuthorizationPolicies: string[] = [];
 	/** IAM actions required for the UntagInstanceProfile API call. */
 	static readonly UntagInstanceProfile: string[] = ["iam:UntagInstanceProfile"];
 	/** IAM actions required for the UntagMFADevice API call. */

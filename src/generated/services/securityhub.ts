@@ -82,6 +82,11 @@ export class SecurityHubActions {
 	static readonly CreateInsight = "securityhub:CreateInsight";
 	/** [Write] securityhub:CreateMembers */
 	static readonly CreateMembers = "securityhub:CreateMembers";
+	/** [Write] securityhub:CreateProviderDeployment */
+	static readonly CreateProviderDeployment =
+		"securityhub:CreateProviderDeployment";
+	/** [Write] securityhub:CreateProviderTenant */
+	static readonly CreateProviderTenant = "securityhub:CreateProviderTenant";
 	/** [Write] securityhub:CreateTicketV2 */
 	static readonly CreateTicketV2 = "securityhub:CreateTicketV2";
 	/** [Write] securityhub:DeclineInvitations */
@@ -108,6 +113,11 @@ export class SecurityHubActions {
 	static readonly DeleteInvitations = "securityhub:DeleteInvitations";
 	/** [Write] securityhub:DeleteMembers */
 	static readonly DeleteMembers = "securityhub:DeleteMembers";
+	/** [Write] securityhub:DeleteProviderDeployment */
+	static readonly DeleteProviderDeployment =
+		"securityhub:DeleteProviderDeployment";
+	/** [Write] securityhub:DeleteProviderTenant */
+	static readonly DeleteProviderTenant = "securityhub:DeleteProviderTenant";
 	/** [Read] securityhub:DescribeActionTargets */
 	static readonly DescribeActionTargets = "securityhub:DescribeActionTargets";
 	/** [Read] securityhub:DescribeHub */
@@ -222,6 +232,11 @@ export class SecurityHubActions {
 	static readonly actionGetMasterAccount = "securityhub:GetMasterAccount";
 	/** [Read] securityhub:GetMembers */
 	static readonly actionGetMembers = "securityhub:GetMembers";
+	/** [Read] securityhub:GetProviderDeployment */
+	static readonly actionGetProviderDeployment =
+		"securityhub:GetProviderDeployment";
+	/** [Read] securityhub:GetProviderTenant */
+	static readonly actionGetProviderTenant = "securityhub:GetProviderTenant";
 	/** [Read] securityhub:GetRecommendedPolicyV2 */
 	static readonly actionGetRecommendedPolicyV2 =
 		"securityhub:GetRecommendedPolicyV2";
@@ -293,6 +308,11 @@ export class SecurityHubActions {
 	/** [List] securityhub:ListOrganizationAdminAccounts */
 	static readonly ListOrganizationAdminAccounts =
 		"securityhub:ListOrganizationAdminAccounts";
+	/** [List] securityhub:ListProviderDeployments */
+	static readonly ListProviderDeployments =
+		"securityhub:ListProviderDeployments";
+	/** [List] securityhub:ListProviderTenants */
+	static readonly ListProviderTenants = "securityhub:ListProviderTenants";
 	/** [List] securityhub:ListSecurityControlDefinitions */
 	static readonly ListSecurityControlDefinitions =
 		"securityhub:ListSecurityControlDefinitions";
@@ -304,6 +324,8 @@ export class SecurityHubActions {
 	/** [Write] securityhub:PutCSPMOrganizationsImportStatus */
 	static readonly PutCSPMOrganizationsImportStatus =
 		"securityhub:PutCSPMOrganizationsImportStatus";
+	/** [Write] securityhub:PutProviderParameters */
+	static readonly PutProviderParameters = "securityhub:PutProviderParameters";
 	/** [Read] securityhub:SendFindingEvents */
 	static readonly SendFindingEvents = "securityhub:SendFindingEvents";
 	/** [Read] securityhub:SendInsightEvents */
@@ -316,6 +338,9 @@ export class SecurityHubActions {
 		"securityhub:StartConfigurationPolicyDisassociation";
 	/** [Write] securityhub:StartExportJobV2 */
 	static readonly StartExportJobV2 = "securityhub:StartExportJobV2";
+	/** [Write] securityhub:StartProviderDeployment */
+	static readonly StartProviderDeployment =
+		"securityhub:StartProviderDeployment";
 	/** [Tagging] securityhub:TagResource */
 	static readonly TagResource = "securityhub:TagResource";
 	/** [Tagging] securityhub:UntagResource */
@@ -343,6 +368,11 @@ export class SecurityHubActions {
 	/** [Write] securityhub:UpdateOrganizationConfiguration */
 	static readonly UpdateOrganizationConfiguration =
 		"securityhub:UpdateOrganizationConfiguration";
+	/** [Write] securityhub:UpdateProviderDeployment */
+	static readonly UpdateProviderDeployment =
+		"securityhub:UpdateProviderDeployment";
+	/** [Write] securityhub:UpdateProviderTenant */
+	static readonly UpdateProviderTenant = "securityhub:UpdateProviderTenant";
 	/** [Write] securityhub:UpdateSecurityControl */
 	static readonly UpdateSecurityControl = "securityhub:UpdateSecurityControl";
 	/** [Write] securityhub:UpdateSecurityHubConfiguration */
@@ -392,6 +422,8 @@ export class SecurityHubActions {
 		SecurityHubActions.actionGetInvitationsCount,
 		SecurityHubActions.actionGetMasterAccount,
 		SecurityHubActions.actionGetMembers,
+		SecurityHubActions.actionGetProviderDeployment,
+		SecurityHubActions.actionGetProviderTenant,
 		SecurityHubActions.actionGetRecommendedPolicyV2,
 		SecurityHubActions.actionGetRemediationsV2,
 		SecurityHubActions.actionGetResourcesStatisticsV2,
@@ -431,6 +463,8 @@ export class SecurityHubActions {
 		SecurityHubActions.CreateFindingAggregator,
 		SecurityHubActions.CreateInsight,
 		SecurityHubActions.CreateMembers,
+		SecurityHubActions.CreateProviderDeployment,
+		SecurityHubActions.CreateProviderTenant,
 		SecurityHubActions.CreateTicketV2,
 		SecurityHubActions.DeclineInvitations,
 		SecurityHubActions.DeleteActionTarget,
@@ -443,6 +477,8 @@ export class SecurityHubActions {
 		SecurityHubActions.DeleteInsight,
 		SecurityHubActions.DeleteInvitations,
 		SecurityHubActions.DeleteMembers,
+		SecurityHubActions.DeleteProviderDeployment,
+		SecurityHubActions.DeleteProviderTenant,
 		SecurityHubActions.DisableImportFindingsForProduct,
 		SecurityHubActions.DisableOrganizationAdminAccount,
 		SecurityHubActions.DisableSecurityHub,
@@ -459,9 +495,11 @@ export class SecurityHubActions {
 		SecurityHubActions.GenerateRecommendedPolicyV2,
 		SecurityHubActions.InviteMembers,
 		SecurityHubActions.PutCSPMOrganizationsImportStatus,
+		SecurityHubActions.PutProviderParameters,
 		SecurityHubActions.StartConfigurationPolicyAssociation,
 		SecurityHubActions.StartConfigurationPolicyDisassociation,
 		SecurityHubActions.StartExportJobV2,
+		SecurityHubActions.StartProviderDeployment,
 		SecurityHubActions.UpdateActionTarget,
 		SecurityHubActions.UpdateAggregatorV2,
 		SecurityHubActions.UpdateAutomationRuleV2,
@@ -472,6 +510,8 @@ export class SecurityHubActions {
 		SecurityHubActions.UpdateFindings,
 		SecurityHubActions.UpdateInsight,
 		SecurityHubActions.UpdateOrganizationConfiguration,
+		SecurityHubActions.UpdateProviderDeployment,
+		SecurityHubActions.UpdateProviderTenant,
 		SecurityHubActions.UpdateSecurityControl,
 		SecurityHubActions.UpdateSecurityHubConfiguration,
 		SecurityHubActions.UpdateSecurityHubV2,
@@ -497,6 +537,8 @@ export class SecurityHubActions {
 		SecurityHubActions.ListInvitations,
 		SecurityHubActions.ListMembers,
 		SecurityHubActions.ListOrganizationAdminAccounts,
+		SecurityHubActions.ListProviderDeployments,
+		SecurityHubActions.ListProviderTenants,
 		SecurityHubActions.ListSecurityControlDefinitions,
 		SecurityHubActions.ListStandardsControlAssociations,
 	];
@@ -791,6 +833,62 @@ export interface SecurityHubProductArnComponents {
 	readonly productId: string;
 }
 
+/**
+ * Properties for building a provider-deployment ARN.
+ */
+export interface SecurityHubProviderDeploymentArnProps {
+	/** The DeploymentId component of the ARN. */
+	readonly deploymentId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a provider-deployment ARN.
+ */
+export interface SecurityHubProviderDeploymentArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The DeploymentId component. */
+	readonly deploymentId: string;
+}
+
+/**
+ * Properties for building a provider-tenant ARN.
+ */
+export interface SecurityHubProviderTenantArnProps {
+	/** The TenantId component of the ARN. */
+	readonly tenantId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a provider-tenant ARN.
+ */
+export interface SecurityHubProviderTenantArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The TenantId component. */
+	readonly tenantId: string;
+}
+
 const Aggregatorv2ArnRegex =
 	/^arn:(?<partition>[^:]+):securityhub:(?<region>[^:]*):(?<account>[^:]*):aggregatorv2\/(?<aggregatorV2Id>[^:/?]+)$/;
 const AutomationRuleArnRegex =
@@ -811,6 +909,10 @@ const Hubv2ArnRegex =
 	/^arn:(?<partition>[^:]+):securityhub:(?<region>[^:]*):(?<account>[^:]*):hubv2\/(?<hubV2Id>[^:/?]+)$/;
 const ProductArnRegex =
 	/^arn:(?<partition>[^:]+):securityhub:(?<region>[^:]*):(?<account>[^:]*):product\/(?<company>[^:/?]+)\/(?<productId>[^:/?]+)$/;
+const ProviderDeploymentArnRegex =
+	/^arn:(?<partition>[^:]+):securityhub:(?<region>[^:]*):(?<account>[^:]*):provider-deployment\/(?<deploymentId>[^:/?]+)$/;
+const ProviderTenantArnRegex =
+	/^arn:(?<partition>[^:]+):securityhub:(?<region>[^:]*):(?<account>[^:]*):provider-tenant\/(?<tenantId>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for securityhub resources.
@@ -1137,6 +1239,74 @@ export class SecurityHubResources {
 			account: match.groups.account,
 			company: match.groups!.company,
 			productId: match.groups!.productId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the provider-deployment resource.
+	 */
+	static providerDeployment(
+		props: SecurityHubProviderDeploymentArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:securityhub:${props.region ?? "*"}:${props.account ?? "*"}:provider-deployment/${props.deploymentId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the provider-deployment resource.
+	 */
+	static isValidProviderDeploymentArn(arn: string): boolean {
+		return ProviderDeploymentArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a provider-deployment ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseProviderDeploymentArn(
+		arn: string,
+	): SecurityHubProviderDeploymentArnComponents {
+		const match = ProviderDeploymentArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid provider-deployment ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			deploymentId: match.groups!.deploymentId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the provider-tenant resource.
+	 */
+	static providerTenant(props: SecurityHubProviderTenantArnProps): string {
+		return `arn:${props.partition ?? "aws"}:securityhub:${props.region ?? "*"}:${props.account ?? "*"}:provider-tenant/${props.tenantId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the provider-tenant resource.
+	 */
+	static isValidProviderTenantArn(arn: string): boolean {
+		return ProviderTenantArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a provider-tenant ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseProviderTenantArn(
+		arn: string,
+	): SecurityHubProviderTenantArnComponents {
+		const match = ProviderTenantArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid provider-tenant ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			tenantId: match.groups!.tenantId,
 		};
 	}
 }
@@ -1642,6 +1812,16 @@ export class SecurityHubConditions {
 	];
 	/** Condition keys applicable to the CreateConnectorV2 action. */
 	static readonly CreateConnectorV2ConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateProviderDeployment action. */
+	static readonly CreateProviderDeploymentConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateProviderTenant action. */
+	static readonly CreateProviderTenantConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];

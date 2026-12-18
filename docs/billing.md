@@ -278,9 +278,13 @@ new billing.BillingActions()
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetContractInformation">actionGetContractInformation</a></code> | <code>string</code> | [Read] billing:GetContractInformation. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetCreditAllocationHistory">actionGetCreditAllocationHistory</a></code> | <code>string</code> | [Read] billing:GetCreditAllocationHistory. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetCredits">actionGetCredits</a></code> | <code>string</code> | [Read] billing:GetCredits. |
+| <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetCumulativeTracking">actionGetCumulativeTracking</a></code> | <code>string</code> | [Read] billing:GetCumulativeTracking. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetEnterpriseSupportChargeSummary">actionGetEnterpriseSupportChargeSummary</a></code> | <code>string</code> | [Read] billing:GetEnterpriseSupportChargeSummary. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetEnterpriseSupportContractDetails">actionGetEnterpriseSupportContractDetails</a></code> | <code>string</code> | [Read] billing:GetEnterpriseSupportContractDetails. |
+| <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetForecastTracking">actionGetForecastTracking</a></code> | <code>string</code> | [Read] billing:GetForecastTracking. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetIAMAccessPreference">actionGetIAMAccessPreference</a></code> | <code>string</code> | [Read] billing:GetIAMAccessPreference. |
+| <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetMonthlyTracking">actionGetMonthlyTracking</a></code> | <code>string</code> | [Read] billing:GetMonthlyTracking. |
+| <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetPayerTracking">actionGetPayerTracking</a></code> | <code>string</code> | [Read] billing:GetPayerTracking. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetResourcePolicy">actionGetResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] billing:GetResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.actionGetSellerOfRecord">actionGetSellerOfRecord</a></code> | <code>string</code> | [Read] billing:GetSellerOfRecord. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
@@ -297,10 +301,12 @@ new billing.BillingActions()
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.DeleteResourcePolicy">DeleteResourcePolicy</a></code> | <code>string</code> | [PermissionManagement] billing:DeleteResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.DisassociateContract">DisassociateContract</a></code> | <code>string</code> | [Write] billing:DisassociateContract. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.DisassociateSourceViews">DisassociateSourceViews</a></code> | <code>string</code> | [Write] billing:DisassociateSourceViews. |
+| <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListAccountContractMappings">ListAccountContractMappings</a></code> | <code>string</code> | [List] billing:ListAccountContractMappings. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListBillingViews">ListBillingViews</a></code> | <code>string</code> | [Read] billing:ListBillingViews. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListBillingViewSegments">ListBillingViewSegments</a></code> | <code>string</code> | [List] billing:ListBillingViewSegments. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListBusinessSupportAccountCharges">ListBusinessSupportAccountCharges</a></code> | <code>string</code> | [List] billing:ListBusinessSupportAccountCharges. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListBusinessSupportSubscriptionHistory">ListBusinessSupportSubscriptionHistory</a></code> | <code>string</code> | [List] billing:ListBusinessSupportSubscriptionHistory. |
+| <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListContractClins">ListContractClins</a></code> | <code>string</code> | [Read] billing:ListContractClins. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListContracts">ListContracts</a></code> | <code>string</code> | [List] billing:ListContracts. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListContractualInvestmentAttestations">ListContractualInvestmentAttestations</a></code> | <code>string</code> | [Read] billing:ListContractualInvestmentAttestations. |
 | <code><a href="#@cdk_utils/iam.billing.BillingActions.property.ListContractualInvestments">ListContractualInvestments</a></code> | <code>string</code> | [Read] billing:ListContractualInvestments. |
@@ -433,6 +439,18 @@ public readonly actionGetCredits: string;
 
 ---
 
+##### `actionGetCumulativeTracking`<sup>Required</sup> <a name="actionGetCumulativeTracking" id="@cdk_utils/iam.billing.BillingActions.property.actionGetCumulativeTracking"></a>
+
+```typescript
+public readonly actionGetCumulativeTracking: string;
+```
+
+- *Type:* string
+
+[Read] billing:GetCumulativeTracking.
+
+---
+
 ##### `actionGetEnterpriseSupportChargeSummary`<sup>Required</sup> <a name="actionGetEnterpriseSupportChargeSummary" id="@cdk_utils/iam.billing.BillingActions.property.actionGetEnterpriseSupportChargeSummary"></a>
 
 ```typescript
@@ -457,6 +475,18 @@ public readonly actionGetEnterpriseSupportContractDetails: string;
 
 ---
 
+##### `actionGetForecastTracking`<sup>Required</sup> <a name="actionGetForecastTracking" id="@cdk_utils/iam.billing.BillingActions.property.actionGetForecastTracking"></a>
+
+```typescript
+public readonly actionGetForecastTracking: string;
+```
+
+- *Type:* string
+
+[Read] billing:GetForecastTracking.
+
+---
+
 ##### `actionGetIAMAccessPreference`<sup>Required</sup> <a name="actionGetIAMAccessPreference" id="@cdk_utils/iam.billing.BillingActions.property.actionGetIAMAccessPreference"></a>
 
 ```typescript
@@ -466,6 +496,30 @@ public readonly actionGetIAMAccessPreference: string;
 - *Type:* string
 
 [Read] billing:GetIAMAccessPreference.
+
+---
+
+##### `actionGetMonthlyTracking`<sup>Required</sup> <a name="actionGetMonthlyTracking" id="@cdk_utils/iam.billing.BillingActions.property.actionGetMonthlyTracking"></a>
+
+```typescript
+public readonly actionGetMonthlyTracking: string;
+```
+
+- *Type:* string
+
+[Read] billing:GetMonthlyTracking.
+
+---
+
+##### `actionGetPayerTracking`<sup>Required</sup> <a name="actionGetPayerTracking" id="@cdk_utils/iam.billing.BillingActions.property.actionGetPayerTracking"></a>
+
+```typescript
+public readonly actionGetPayerTracking: string;
+```
+
+- *Type:* string
+
+[Read] billing:GetPayerTracking.
 
 ---
 
@@ -661,6 +715,18 @@ public readonly DisassociateSourceViews: string;
 
 ---
 
+##### `ListAccountContractMappings`<sup>Required</sup> <a name="ListAccountContractMappings" id="@cdk_utils/iam.billing.BillingActions.property.ListAccountContractMappings"></a>
+
+```typescript
+public readonly ListAccountContractMappings: string;
+```
+
+- *Type:* string
+
+[List] billing:ListAccountContractMappings.
+
+---
+
 ##### `ListBillingViews`<sup>Required</sup> <a name="ListBillingViews" id="@cdk_utils/iam.billing.BillingActions.property.ListBillingViews"></a>
 
 ```typescript
@@ -706,6 +772,18 @@ public readonly ListBusinessSupportSubscriptionHistory: string;
 - *Type:* string
 
 [List] billing:ListBusinessSupportSubscriptionHistory.
+
+---
+
+##### `ListContractClins`<sup>Required</sup> <a name="ListContractClins" id="@cdk_utils/iam.billing.BillingActions.property.ListContractClins"></a>
+
+```typescript
+public readonly ListContractClins: string;
+```
+
+- *Type:* string
+
+[Read] billing:ListContractClins.
 
 ---
 
