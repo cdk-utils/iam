@@ -226,6 +226,7 @@ new iam.IAMActions()
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TagUser">TagUser</a></code> | <code>string</code> | [Tagging] iam:TagUser. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TagWorkloadIdentityProvider">TagWorkloadIdentityProvider</a></code> | <code>string</code> | [Tagging] iam:TagWorkloadIdentityProvider. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TagWorkloadIdentityTemplate">TagWorkloadIdentityTemplate</a></code> | <code>string</code> | [Tagging] iam:TagWorkloadIdentityTemplate. |
+| <code><a href="#@cdk_utils/iam.iam.IAMActions.property.TestRequestAuthorizationPolicies">TestRequestAuthorizationPolicies</a></code> | <code>string</code> | [Read] iam:TestRequestAuthorizationPolicies. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagInstanceProfile">UntagInstanceProfile</a></code> | <code>string</code> | [Tagging] iam:UntagInstanceProfile. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagMFADevice">UntagMFADevice</a></code> | <code>string</code> | [Tagging] iam:UntagMFADevice. |
 | <code><a href="#@cdk_utils/iam.iam.IAMActions.property.UntagOpenIDConnectProvider">UntagOpenIDConnectProvider</a></code> | <code>string</code> | [Tagging] iam:UntagOpenIDConnectProvider. |
@@ -2636,6 +2637,18 @@ public readonly TagWorkloadIdentityTemplate: string;
 - *Type:* string
 
 [Tagging] iam:TagWorkloadIdentityTemplate.
+
+---
+
+##### `TestRequestAuthorizationPolicies`<sup>Required</sup> <a name="TestRequestAuthorizationPolicies" id="@cdk_utils/iam.iam.IAMActions.property.TestRequestAuthorizationPolicies"></a>
+
+```typescript
+public readonly TestRequestAuthorizationPolicies: string;
+```
+
+- *Type:* string
+
+[Read] iam:TestRequestAuthorizationPolicies.
 
 ---
 

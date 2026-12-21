@@ -1014,6 +1014,7 @@ export class ContinuumOperations {
 	static readonly CreateEnvironment: string[] = [
 		"continuum:CreateEnvironment",
 		"iam:PassRole",
+		"continuum:TagResource",
 	];
 	/** IAM actions required for the CreateIntegration API call. */
 	static readonly CreateIntegration: string[] = [

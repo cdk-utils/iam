@@ -19137,6 +19137,7 @@ new sagemaker.SageMakerConditions()
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.modelARN">modelARN</a></code> | Generates a condition block for `sagemaker:ModelArn`. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.modelLifeCycleStage">modelLifeCycleStage</a></code> | Generates a condition block for `sagemaker:ModelLifeCycle:Stage`. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.modelLifeCycleStageStatus">modelLifeCycleStageStatus</a></code> | Generates a condition block for `sagemaker:ModelLifeCycle:StageStatus`. |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.modelMonitorJobDefinitionName">modelMonitorJobDefinitionName</a></code> | Generates a condition block for `sagemaker:ModelMonitorJobDefinitionName`. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.networkIsolation">networkIsolation</a></code> | Generates a condition block for `sagemaker:NetworkIsolation`. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.notebookInstanceLifecycleConfigArns">notebookInstanceLifecycleConfigArns</a></code> | Generates a condition block for `sagemaker:NotebookInstanceLifecycleConfigArns`. |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.outputKMSKey">outputKMSKey</a></code> | Generates a condition block for `sagemaker:OutputKmsKey`. |
@@ -19824,6 +19825,22 @@ Generates a condition block for `sagemaker:ModelLifeCycle:StageStatus`.
 
 ---
 
+##### `modelMonitorJobDefinitionName` <a name="modelMonitorJobDefinitionName" id="@cdk_utils/iam.sagemaker.SageMakerConditions.modelMonitorJobDefinitionName"></a>
+
+```typescript
+import { sagemaker } from '@cdk_utils/iam'
+
+sagemaker.SageMakerConditions.modelMonitorJobDefinitionName(value: string)
+```
+
+Generates a condition block for `sagemaker:ModelMonitorJobDefinitionName`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.sagemaker.SageMakerConditions.modelMonitorJobDefinitionName.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 ##### `networkIsolation` <a name="networkIsolation" id="@cdk_utils/iam.sagemaker.SageMakerConditions.networkIsolation"></a>
 
 ```typescript
@@ -20408,6 +20425,7 @@ Generates a condition block for `sagemaker:WorkteamType`.
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.MODEL_ARN">MODEL_ARN</a></code> | <code>string</code> | Condition key: sagemaker:ModelArn (ARN). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.MODEL_LIFE_CYCLE_STAGE">MODEL_LIFE_CYCLE_STAGE</a></code> | <code>string</code> | Condition key: sagemaker:ModelLifeCycle:Stage (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.MODEL_LIFE_CYCLE_STAGE_STATUS">MODEL_LIFE_CYCLE_STAGE_STATUS</a></code> | <code>string</code> | Condition key: sagemaker:ModelLifeCycle:StageStatus (String). |
+| <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.MODEL_MONITOR_JOB_DEFINITION_NAME">MODEL_MONITOR_JOB_DEFINITION_NAME</a></code> | <code>string</code> | Condition key: sagemaker:ModelMonitorJobDefinitionName (String). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.NETWORK_ISOLATION">NETWORK_ISOLATION</a></code> | <code>string</code> | Condition key: sagemaker:NetworkIsolation (Bool). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.NOTEBOOK_INSTANCE_LIFECYCLE_CONFIG_ARNS">NOTEBOOK_INSTANCE_LIFECYCLE_CONFIG_ARNS</a></code> | <code>string</code> | Condition key: sagemaker:NotebookInstanceLifecycleConfigArns (ArrayOfARN). |
 | <code><a href="#@cdk_utils/iam.sagemaker.SageMakerConditions.property.OUTPUT_KMS_KEY">OUTPUT_KMS_KEY</a></code> | <code>string</code> | Condition key: sagemaker:OutputKmsKey (ARN). |
@@ -22025,6 +22043,18 @@ public readonly MODEL_LIFE_CYCLE_STAGE_STATUS: string;
 - *Type:* string
 
 Condition key: sagemaker:ModelLifeCycle:StageStatus (String).
+
+---
+
+##### `MODEL_MONITOR_JOB_DEFINITION_NAME`<sup>Required</sup> <a name="MODEL_MONITOR_JOB_DEFINITION_NAME" id="@cdk_utils/iam.sagemaker.SageMakerConditions.property.MODEL_MONITOR_JOB_DEFINITION_NAME"></a>
+
+```typescript
+public readonly MODEL_MONITOR_JOB_DEFINITION_NAME: string;
+```
+
+- *Type:* string
+
+Condition key: sagemaker:ModelMonitorJobDefinitionName (String).
 
 ---
 

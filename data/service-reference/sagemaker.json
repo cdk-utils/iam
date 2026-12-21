@@ -2195,6 +2195,7 @@
         "sagemaker:InstanceTypes",
         "sagemaker:InterContainerTrafficEncryption",
         "sagemaker:MaxRuntimeInSeconds",
+        "sagemaker:ModelMonitorJobDefinitionName",
         "sagemaker:NetworkIsolation",
         "sagemaker:OutputKmsKeyArn",
         "sagemaker:VolumeKmsKeyArn",
@@ -11298,6 +11299,7 @@
         "sagemaker:InstanceTypes",
         "sagemaker:InterContainerTrafficEncryption",
         "sagemaker:MaxRuntimeInSeconds",
+        "sagemaker:ModelMonitorJobDefinitionName",
         "sagemaker:NetworkIsolation",
         "sagemaker:OutputKmsKeyArn",
         "sagemaker:VolumeKmsKeyArn",
@@ -11974,6 +11976,12 @@
     },
     {
       "Name": "sagemaker:ModelLifeCycle:StageStatus",
+      "Types": [
+        "String"
+      ]
+    },
+    {
+      "Name": "sagemaker:ModelMonitorJobDefinitionName",
       "Types": [
         "String"
       ]
@@ -21002,6 +21010,10 @@
       "Name": "mlflow-tracking-server",
       "ARNFormats": [
         "arn:${Partition}:sagemaker:${Region}:${Account}:mlflow-tracking-server/${MlflowTrackingServerName}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "sagemaker:ResourceTag/${TagKey}"
       ]
     },
     {

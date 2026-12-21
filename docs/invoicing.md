@@ -286,6 +286,7 @@ new invoicing.InvoicingActions()
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.DeleteInvoiceUnit">DeleteInvoiceUnit</a></code> | <code>string</code> | [Write] invoicing:DeleteInvoiceUnit. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.DeleteProcurementPortalPreference">DeleteProcurementPortalPreference</a></code> | <code>string</code> | [Write] invoicing:DeleteProcurementPortalPreference. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.ListInvoiceCorrections">ListInvoiceCorrections</a></code> | <code>string</code> | [List] invoicing:ListInvoiceCorrections. |
+| <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.ListInvoiceLineItems">ListInvoiceLineItems</a></code> | <code>string</code> | [Read] invoicing:ListInvoiceLineItems. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.ListInvoiceSummaries">ListInvoiceSummaries</a></code> | <code>string</code> | [Read] invoicing:ListInvoiceSummaries. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.ListInvoiceUnits">ListInvoiceUnits</a></code> | <code>string</code> | [List] invoicing:ListInvoiceUnits. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingActions.property.ListProcurementPortalPreferences">ListProcurementPortalPreferences</a></code> | <code>string</code> | [List] invoicing:ListProcurementPortalPreferences. |
@@ -509,6 +510,18 @@ public readonly ListInvoiceCorrections: string;
 
 ---
 
+##### `ListInvoiceLineItems`<sup>Required</sup> <a name="ListInvoiceLineItems" id="@cdk_utils/iam.invoicing.InvoicingActions.property.ListInvoiceLineItems"></a>
+
+```typescript
+public readonly ListInvoiceLineItems: string;
+```
+
+- *Type:* string
+
+[Read] invoicing:ListInvoiceLineItems.
+
+---
+
 ##### `ListInvoiceSummaries`<sup>Required</sup> <a name="ListInvoiceSummaries" id="@cdk_utils/iam.invoicing.InvoicingActions.property.ListInvoiceSummaries"></a>
 
 ```typescript
@@ -723,9 +736,26 @@ new invoicing.InvoicingConditions()
 
 | **Name** | **Description** |
 | --- | --- |
+| <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.contractId">contractId</a></code> | Generates a condition block for `invoicing:ContractId`. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.requestTag">requestTag</a></code> | Generates a condition block for `aws:RequestTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.resourceTag">resourceTag</a></code> | Generates a condition block for `aws:ResourceTag/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.tagKeys">tagKeys</a></code> | Generates a condition block for `aws:TagKeys`. |
+
+---
+
+##### `contractId` <a name="contractId" id="@cdk_utils/iam.invoicing.InvoicingConditions.contractId"></a>
+
+```typescript
+import { invoicing } from '@cdk_utils/iam'
+
+invoicing.InvoicingConditions.contractId(value: string)
+```
+
+Generates a condition block for `invoicing:ContractId`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.invoicing.InvoicingConditions.contractId.parameter.value"></a>
+
+- *Type:* string
 
 ---
 
@@ -782,13 +812,17 @@ Generates a condition block for `aws:TagKeys`.
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.actionGetInvoicePDFConditionKeys">actionGetInvoicePDFConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetInvoicePDF action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.CONTRACT_ID">CONTRACT_ID</a></code> | <code>string</code> | Condition key: invoicing:ContractId (String). |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.CreateInvoiceUnitConditionKeys">CreateInvoiceUnitConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateInvoiceUnit action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.CreateProcurementPortalPreferenceConditionKeys">CreateProcurementPortalPreferenceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateProcurementPortalPreference action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.DeleteInvoiceUnitConditionKeys">DeleteInvoiceUnitConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteInvoiceUnit action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.DeleteProcurementPortalPreferenceConditionKeys">DeleteProcurementPortalPreferenceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteProcurementPortalPreference action. |
+| <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.ListInvoiceLineItemsConditionKeys">ListInvoiceLineItemsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListInvoiceLineItems action. |
+| <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.ListInvoiceSummariesConditionKeys">ListInvoiceSummariesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListInvoiceSummaries action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.PutProcurementPortalPreferenceConditionKeys">PutProcurementPortalPreferenceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutProcurementPortalPreference action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.SendProcurementPortalValidationConditionKeys">SendProcurementPortalValidationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SendProcurementPortalValidation action. |
@@ -797,6 +831,18 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.UpdateInvoiceUnitConditionKeys">UpdateInvoiceUnitConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateInvoiceUnit action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.UpdateProcurementPortalPreferenceStatusConditionKeys">UpdateProcurementPortalPreferenceStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateProcurementPortalPreferenceStatus action. |
 | <code><a href="#@cdk_utils/iam.invoicing.InvoicingConditions.property.VerifyProcurementPortalValidationConditionKeys">VerifyProcurementPortalValidationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the VerifyProcurementPortalValidation action. |
+
+---
+
+##### `actionGetInvoicePDFConditionKeys`<sup>Required</sup> <a name="actionGetInvoicePDFConditionKeys" id="@cdk_utils/iam.invoicing.InvoicingConditions.property.actionGetInvoicePDFConditionKeys"></a>
+
+```typescript
+public readonly actionGetInvoicePDFConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetInvoicePDF action.
 
 ---
 
@@ -833,6 +879,18 @@ public readonly AWS_TAG_KEYS: string;
 - *Type:* string
 
 Condition key: aws:TagKeys (ArrayOfString).
+
+---
+
+##### `CONTRACT_ID`<sup>Required</sup> <a name="CONTRACT_ID" id="@cdk_utils/iam.invoicing.InvoicingConditions.property.CONTRACT_ID"></a>
+
+```typescript
+public readonly CONTRACT_ID: string;
+```
+
+- *Type:* string
+
+Condition key: invoicing:ContractId (String).
 
 ---
 
@@ -881,6 +939,30 @@ public readonly DeleteProcurementPortalPreferenceConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the DeleteProcurementPortalPreference action.
+
+---
+
+##### `ListInvoiceLineItemsConditionKeys`<sup>Required</sup> <a name="ListInvoiceLineItemsConditionKeys" id="@cdk_utils/iam.invoicing.InvoicingConditions.property.ListInvoiceLineItemsConditionKeys"></a>
+
+```typescript
+public readonly ListInvoiceLineItemsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListInvoiceLineItems action.
+
+---
+
+##### `ListInvoiceSummariesConditionKeys`<sup>Required</sup> <a name="ListInvoiceSummariesConditionKeys" id="@cdk_utils/iam.invoicing.InvoicingConditions.property.ListInvoiceSummariesConditionKeys"></a>
+
+```typescript
+public readonly ListInvoiceSummariesConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListInvoiceSummaries action.
 
 ---
 

@@ -8965,6 +8965,7 @@ export class SageMakerConditions {
 		"sagemaker:InstanceTypes",
 		"sagemaker:InterContainerTrafficEncryption",
 		"sagemaker:MaxRuntimeInSeconds",
+		"sagemaker:ModelMonitorJobDefinitionName",
 		"sagemaker:NetworkIsolation",
 		"sagemaker:OutputKmsKeyArn",
 		"sagemaker:VolumeKmsKeyArn",
@@ -9241,6 +9242,7 @@ export class SageMakerConditions {
 		"sagemaker:InstanceTypes",
 		"sagemaker:InterContainerTrafficEncryption",
 		"sagemaker:MaxRuntimeInSeconds",
+		"sagemaker:ModelMonitorJobDefinitionName",
 		"sagemaker:NetworkIsolation",
 		"sagemaker:OutputKmsKeyArn",
 		"sagemaker:VolumeKmsKeyArn",
@@ -9401,6 +9403,9 @@ export class SageMakerConditions {
 	/** Condition key: sagemaker:ModelLifeCycle:StageStatus (String) */
 	static readonly MODEL_LIFE_CYCLE_STAGE_STATUS =
 		"sagemaker:ModelLifeCycle:StageStatus";
+	/** Condition key: sagemaker:ModelMonitorJobDefinitionName (String) */
+	static readonly MODEL_MONITOR_JOB_DEFINITION_NAME =
+		"sagemaker:ModelMonitorJobDefinitionName";
 	/** Condition key: sagemaker:NetworkIsolation (Bool) */
 	static readonly NETWORK_ISOLATION = "sagemaker:NetworkIsolation";
 	/** Condition key: sagemaker:NotebookInstanceLifecycleConfigArns (ArrayOfARN) */
@@ -9865,6 +9870,17 @@ export class SageMakerConditions {
 		value: string,
 	): Record<string, Record<string, string>> {
 		return { StringEquals: { "sagemaker:ModelLifeCycle:StageStatus": value } };
+	}
+
+	/**
+	 * Generates a condition block for `sagemaker:ModelMonitorJobDefinitionName`.
+	 */
+	static modelMonitorJobDefinitionName(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return {
+			StringEquals: { "sagemaker:ModelMonitorJobDefinitionName": value },
+		};
 	}
 
 	/**
