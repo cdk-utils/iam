@@ -463,6 +463,9 @@ export class IAMActions {
 	/** [Tagging] iam:TagWorkloadIdentityTemplate */
 	static readonly TagWorkloadIdentityTemplate =
 		"iam:TagWorkloadIdentityTemplate";
+	/** [Read] iam:TestRequestAuthorizationPolicies */
+	static readonly TestRequestAuthorizationPolicies =
+		"iam:TestRequestAuthorizationPolicies";
 	/** [Tagging] iam:UntagInstanceProfile */
 	static readonly UntagInstanceProfile = "iam:UntagInstanceProfile";
 	/** [Tagging] iam:UntagMFADevice */
@@ -585,6 +588,7 @@ export class IAMActions {
 		IAMActions.actionGetWorkloadIdentityTemplateAttestationPolicy,
 		IAMActions.SimulateCustomPolicy,
 		IAMActions.SimulatePrincipalPolicy,
+		IAMActions.TestRequestAuthorizationPolicies,
 	];
 	/** All write-level actions. */
 	static readonly AllWriteActions: string[] = [
@@ -2376,7 +2380,9 @@ export class IAMOperations {
 		"iam:TagWorkloadIdentityTemplate",
 	];
 	/** IAM actions required for the TestRequestAuthorizationPolicies API call. */
-	static readonly TestRequestAuthorizationPolicies: string[] = [];
+	static readonly TestRequestAuthorizationPolicies: string[] = [
+		"iam:TestRequestAuthorizationPolicies",
+	];
 	/** IAM actions required for the UntagInstanceProfile API call. */
 	static readonly UntagInstanceProfile: string[] = ["iam:UntagInstanceProfile"];
 	/** IAM actions required for the UntagMFADevice API call. */

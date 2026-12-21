@@ -4136,6 +4136,22 @@
       }
     },
     {
+      "Name": "TestRequestAuthorizationPolicies",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "UntagInstanceProfile",
       "ActionConditionKeys": [
         "aws:TagKeys"
@@ -8084,6 +8100,12 @@
     },
     {
       "Name": "TestRequestAuthorizationPolicies",
+      "AuthorizedActions": [
+        {
+          "Name": "TestRequestAuthorizationPolicies",
+          "Service": "iam"
+        }
+      ],
       "SDK": [
         {
           "Name": "iam-toolbox",

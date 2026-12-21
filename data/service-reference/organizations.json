@@ -1576,6 +1576,10 @@
           "Service": "organizations"
         },
         {
+          "Name": "MoveAccount",
+          "Service": "organizations"
+        },
+        {
           "Name": "TagResource",
           "Service": "organizations"
         }

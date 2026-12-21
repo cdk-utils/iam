@@ -40,6 +40,8 @@ export class InvoicingActions {
 		"invoicing:GetProcurementPortalPreference";
 	/** [List] invoicing:ListInvoiceCorrections */
 	static readonly ListInvoiceCorrections = "invoicing:ListInvoiceCorrections";
+	/** [Read] invoicing:ListInvoiceLineItems */
+	static readonly ListInvoiceLineItems = "invoicing:ListInvoiceLineItems";
 	/** [Read] invoicing:ListInvoiceSummaries */
 	static readonly ListInvoiceSummaries = "invoicing:ListInvoiceSummaries";
 	/** [List] invoicing:ListInvoiceUnits */
@@ -87,6 +89,7 @@ export class InvoicingActions {
 		InvoicingActions.actionGetInvoicePDF,
 		InvoicingActions.actionGetInvoiceUnit,
 		InvoicingActions.actionGetProcurementPortalPreference,
+		InvoicingActions.ListInvoiceLineItems,
 		InvoicingActions.ListInvoiceSummaries,
 		InvoicingActions.ListTagsForResource,
 	];
@@ -350,6 +353,18 @@ export class InvoicingConditions {
 	static readonly DeleteProcurementPortalPreferenceConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 	];
+	/** Condition keys applicable to the GetInvoicePDF action. */
+	static readonly actionGetInvoicePDFConditionKeys: string[] = [
+		"invoicing:ContractId",
+	];
+	/** Condition keys applicable to the ListInvoiceLineItems action. */
+	static readonly ListInvoiceLineItemsConditionKeys: string[] = [
+		"invoicing:ContractId",
+	];
+	/** Condition keys applicable to the ListInvoiceSummaries action. */
+	static readonly ListInvoiceSummariesConditionKeys: string[] = [
+		"invoicing:ContractId",
+	];
 	/** Condition keys applicable to the ListTagsForResource action. */
 	static readonly ListTagsForResourceConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
@@ -391,6 +406,8 @@ export class InvoicingConditions {
 	static readonly AWS_RESOURCE_TAG = "aws:ResourceTag/${TagKey}";
 	/** Condition key: aws:TagKeys (ArrayOfString) */
 	static readonly AWS_TAG_KEYS = "aws:TagKeys";
+	/** Condition key: invoicing:ContractId (String) */
+	static readonly CONTRACT_ID = "invoicing:ContractId";
 
 	/**
 	 * Generates a condition block for `aws:RequestTag/${TagKey}`.
@@ -411,5 +428,12 @@ export class InvoicingConditions {
 	 */
 	static tagKeys(values: string[]): Record<string, Record<string, string[]>> {
 		return { "ForAllValues:StringEquals": { "aws:TagKeys": values } };
+	}
+
+	/**
+	 * Generates a condition block for `invoicing:ContractId`.
+	 */
+	static contractId(value: string): Record<string, Record<string, string>> {
+		return { StringEquals: { "invoicing:ContractId": value } };
 	}
 }

@@ -855,6 +855,7 @@ export class OrganizationsOperations {
 	/** IAM actions required for the CreateAccount API call. */
 	static readonly CreateAccount: string[] = [
 		"organizations:CreateAccount",
+		"organizations:MoveAccount",
 		"organizations:TagResource",
 	];
 	/** IAM actions required for the CreateGovCloudAccount API call. */
