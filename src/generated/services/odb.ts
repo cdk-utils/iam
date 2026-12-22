@@ -1012,7 +1012,10 @@ export class OdbOperations {
 		"iam:PassRole",
 	];
 	/** IAM actions required for the AssociateVirtualMachinesToCloudVmCluster API call. */
-	static readonly AssociateVirtualMachinesToCloudVmCluster: string[] = [];
+	static readonly AssociateVirtualMachinesToCloudVmCluster: string[] = [
+		"odb:AssociateVirtualMachinesToCloudVmCluster",
+		"odb:CreateDbNode",
+	];
 	/** IAM actions required for the AssociateVirtualMachinesToExadbVmCluster API call. */
 	static readonly AssociateVirtualMachinesToExadbVmCluster: string[] = [];
 	/** IAM actions required for the CreateAutonomousDatabase API call. */

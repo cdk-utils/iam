@@ -350,6 +350,7 @@ new healthlake.HealthLakeActions()
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.DescribeFHIRExportJob">DescribeFHIRExportJob</a></code> | <code>string</code> | [Read] healthlake:DescribeFHIRExportJob. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.DescribeFHIRExportJobWithGet">DescribeFHIRExportJobWithGet</a></code> | <code>string</code> | [Read] healthlake:DescribeFHIRExportJobWithGet. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.DescribeFHIRImportJob">DescribeFHIRImportJob</a></code> | <code>string</code> | [Read] healthlake:DescribeFHIRImportJob. |
+| <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.DescribeFHIRProviderMemberMatchJob">DescribeFHIRProviderMemberMatchJob</a></code> | <code>string</code> | [Read] healthlake:DescribeFHIRProviderMemberMatchJob. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.ExpandValueSetWithGet">ExpandValueSetWithGet</a></code> | <code>string</code> | [Read] healthlake:ExpandValueSetWithGet. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.ExpandValueSetWithPost">ExpandValueSetWithPost</a></code> | <code>string</code> | [Read] healthlake:ExpandValueSetWithPost. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.GenerateDocumentWithGet">GenerateDocumentWithGet</a></code> | <code>string</code> | [Write] healthlake:GenerateDocumentWithGet. |
@@ -386,6 +387,7 @@ new healthlake.HealthLakeActions()
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.StartFHIRExportJobWithGet">StartFHIRExportJobWithGet</a></code> | <code>string</code> | [Write] healthlake:StartFHIRExportJobWithGet. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.StartFHIRExportJobWithPost">StartFHIRExportJobWithPost</a></code> | <code>string</code> | [Write] healthlake:StartFHIRExportJobWithPost. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.StartFHIRImportJob">StartFHIRImportJob</a></code> | <code>string</code> | [Write] healthlake:StartFHIRImportJob. |
+| <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.StartFHIRProviderMemberMatchJob">StartFHIRProviderMemberMatchJob</a></code> | <code>string</code> | [Write] healthlake:StartFHIRProviderMemberMatchJob. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.SubmitPreAuthClaim">SubmitPreAuthClaim</a></code> | <code>string</code> | [Write] healthlake:SubmitPreAuthClaim. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] healthlake:TagResource. |
 | <code><a href="#@cdk_utils/iam.healthlake.HealthLakeActions.property.TransformData">TransformData</a></code> | <code>string</code> | [Write] healthlake:TransformData. |
@@ -699,6 +701,18 @@ public readonly DescribeFHIRImportJob: string;
 - *Type:* string
 
 [Read] healthlake:DescribeFHIRImportJob.
+
+---
+
+##### `DescribeFHIRProviderMemberMatchJob`<sup>Required</sup> <a name="DescribeFHIRProviderMemberMatchJob" id="@cdk_utils/iam.healthlake.HealthLakeActions.property.DescribeFHIRProviderMemberMatchJob"></a>
+
+```typescript
+public readonly DescribeFHIRProviderMemberMatchJob: string;
+```
+
+- *Type:* string
+
+[Read] healthlake:DescribeFHIRProviderMemberMatchJob.
 
 ---
 
@@ -1131,6 +1145,18 @@ public readonly StartFHIRImportJob: string;
 - *Type:* string
 
 [Write] healthlake:StartFHIRImportJob.
+
+---
+
+##### `StartFHIRProviderMemberMatchJob`<sup>Required</sup> <a name="StartFHIRProviderMemberMatchJob" id="@cdk_utils/iam.healthlake.HealthLakeActions.property.StartFHIRProviderMemberMatchJob"></a>
+
+```typescript
+public readonly StartFHIRProviderMemberMatchJob: string;
+```
+
+- *Type:* string
+
+[Write] healthlake:StartFHIRProviderMemberMatchJob.
 
 ---
 

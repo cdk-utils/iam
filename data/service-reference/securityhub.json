@@ -848,6 +848,7 @@
       "Name": "DeleteProviderDeployment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -868,6 +869,7 @@
       "Name": "DeleteProviderTenant",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1858,6 +1860,7 @@
       "Name": "GetProviderDeployment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1878,6 +1881,7 @@
       "Name": "GetProviderTenant",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2453,6 +2457,7 @@
       "Name": "ListProviderDeployments",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2468,6 +2473,7 @@
       "Name": "ListProviderTenants",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2568,6 +2574,7 @@
       "Name": "PutProviderParameters",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2686,6 +2693,7 @@
       "Name": "StartProviderDeployment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3012,6 +3020,7 @@
       "Name": "UpdateProviderDeployment",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3032,6 +3041,7 @@
       "Name": "UpdateProviderTenant",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3604,6 +3614,26 @@
       ]
     },
     {
+      "Name": "CreateProviderDeployment",
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "create_provider_deployment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateProviderTenant",
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "create_provider_tenant",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateTicketV2",
       "AuthorizedActions": [
         {
@@ -3791,6 +3821,38 @@
         {
           "Name": "securityhub",
           "Method": "delete_members",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteProviderDeployment",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteProviderDeployment",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "delete_provider_deployment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteProviderTenant",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteProviderTenant",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "delete_provider_tenant",
           "Package": "Boto3"
         }
       ]
@@ -4476,6 +4538,38 @@
       ]
     },
     {
+      "Name": "GetProviderDeployment",
+      "AuthorizedActions": [
+        {
+          "Name": "GetProviderDeployment",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "get_provider_deployment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetProviderTenant",
+      "AuthorizedActions": [
+        {
+          "Name": "GetProviderTenant",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "get_provider_tenant",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "GetRecommendedPolicyV2",
       "AuthorizedActions": [
         {
@@ -4876,6 +4970,38 @@
       ]
     },
     {
+      "Name": "ListProviderDeployments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListProviderDeployments",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "list_provider_deployments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListProviderTenants",
+      "AuthorizedActions": [
+        {
+          "Name": "ListProviderTenants",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "list_provider_tenants",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListSecurityControlDefinitions",
       "AuthorizedActions": [
         {
@@ -4923,6 +5049,22 @@
         {
           "Name": "securityhub",
           "Method": "list_tags_for_resource",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "PutProviderParameters",
+      "AuthorizedActions": [
+        {
+          "Name": "PutProviderParameters",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "put_provider_parameters",
           "Package": "Boto3"
         }
       ]
@@ -4985,6 +5127,22 @@
         {
           "Name": "securityhub",
           "Method": "start_export_job_v2",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "StartProviderDeployment",
+      "AuthorizedActions": [
+        {
+          "Name": "StartProviderDeployment",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "start_provider_deployment",
           "Package": "Boto3"
         }
       ]
@@ -5177,6 +5335,38 @@
         {
           "Name": "securityhub",
           "Method": "update_organization_configuration",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateProviderDeployment",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateProviderDeployment",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "update_provider_deployment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateProviderTenant",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateProviderTenant",
+          "Service": "securityhub"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "securityhub",
+          "Method": "update_provider_tenant",
           "Package": "Boto3"
         }
       ]

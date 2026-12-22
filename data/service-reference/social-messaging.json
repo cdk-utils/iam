@@ -1066,7 +1066,7 @@
       "SDK": [
         {
           "Name": "socialmessaging",
-          "Method": "delete_whats_app_username",
+          "Method": "delete_whatsapp_username",
           "Package": "Boto3"
         }
       ]
@@ -1338,7 +1338,7 @@
       "SDK": [
         {
           "Name": "socialmessaging",
-          "Method": "list_whats_app_username_suggestions",
+          "Method": "list_whatsapp_username_suggestions",
           "Package": "Boto3"
         }
       ]
@@ -1571,7 +1571,7 @@
       "SDK": [
         {
           "Name": "socialmessaging",
-          "Method": "update_whats_app_username",
+          "Method": "update_whatsapp_username",
           "Package": "Boto3"
         }
       ]

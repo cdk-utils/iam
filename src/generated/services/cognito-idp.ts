@@ -557,46 +557,8 @@ export interface CognitoIdpUserpoolArnComponents {
 	readonly userPoolId: string;
 }
 
-/**
- * Properties for building a webacl ARN.
- */
-export interface CognitoIdpWebaclArnProps {
-	/** The Scope component of the ARN. */
-	readonly scope: string;
-	/** The Name component of the ARN. */
-	readonly name: string;
-	/** The Id component of the ARN. */
-	readonly id: string;
-	/** AWS region. Defaults to "*". */
-	readonly region?: string;
-	/** AWS account ID. Defaults to "*". */
-	readonly account?: string;
-	/** AWS partition. Defaults to "aws". */
-	readonly partition?: string;
-}
-
-/**
- * Parsed components of a webacl ARN.
- */
-export interface CognitoIdpWebaclArnComponents {
-	/** AWS partition. */
-	readonly partition: string;
-	/** AWS region. */
-	readonly region: string;
-	/** AWS account ID. */
-	readonly account: string;
-	/** The Scope component. */
-	readonly scope: string;
-	/** The Name component. */
-	readonly name: string;
-	/** The Id component. */
-	readonly id: string;
-}
-
 const UserpoolArnRegex =
 	/^arn:(?<partition>[^:]+):cognito-idp:(?<region>[^:]*):(?<account>[^:]*):userpool\/(?<userPoolId>[^:/?]+)$/;
-const WebaclArnRegex =
-	/^arn:(?<partition>[^:]+):wafv2:(?<region>[^:]*):(?<account>[^:]*):(?<scope>[^:/?]+)\/webacl\/(?<name>[^:/?]+)\/(?<id>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for cognito-idp resources.
@@ -630,39 +592,6 @@ export class CognitoIdpResources {
 			region: match.groups.region,
 			account: match.groups.account,
 			userPoolId: match.groups!.userPoolId,
-		};
-	}
-
-	/**
-	 * Builds an ARN for the webacl resource.
-	 */
-	static webacl(props: CognitoIdpWebaclArnProps): string {
-		return `arn:${props.partition ?? "aws"}:wafv2:${props.region ?? "*"}:${props.account ?? "*"}:${props.scope}/webacl/${props.name}/${props.id}`;
-	}
-
-	/**
-	 * Validates whether a string is a valid ARN for the webacl resource.
-	 */
-	static isValidWebaclArn(arn: string): boolean {
-		return WebaclArnRegex.test(arn);
-	}
-
-	/**
-	 * Parses a webacl ARN into its components.
-	 * @throws Error if the ARN does not match the expected format.
-	 */
-	static parseWebaclArn(arn: string): CognitoIdpWebaclArnComponents {
-		const match = WebaclArnRegex.exec(arn);
-		if (!match?.groups) {
-			throw new Error(`Invalid webacl ARN: ${arn}`);
-		}
-		return {
-			partition: match.groups.partition,
-			region: match.groups.region,
-			account: match.groups.account,
-			scope: match.groups!.scope,
-			name: match.groups!.name,
-			id: match.groups!.id,
 		};
 	}
 }

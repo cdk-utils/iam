@@ -4280,6 +4280,8 @@ new securityhub.SecurityHubOperations()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateFindingAggregator">CreateFindingAggregator</a></code> | <code>string[]</code> | IAM actions required for the CreateFindingAggregator API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateInsight">CreateInsight</a></code> | <code>string[]</code> | IAM actions required for the CreateInsight API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateMembers">CreateMembers</a></code> | <code>string[]</code> | IAM actions required for the CreateMembers API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateProviderDeployment">CreateProviderDeployment</a></code> | <code>string[]</code> | IAM actions required for the CreateProviderDeployment API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateProviderTenant">CreateProviderTenant</a></code> | <code>string[]</code> | IAM actions required for the CreateProviderTenant API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateTicketV2">CreateTicketV2</a></code> | <code>string[]</code> | IAM actions required for the CreateTicketV2 API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeclineInvitations">DeclineInvitations</a></code> | <code>string[]</code> | IAM actions required for the DeclineInvitations API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeleteActionTarget">DeleteActionTarget</a></code> | <code>string[]</code> | IAM actions required for the DeleteActionTarget API call. |
@@ -4292,6 +4294,8 @@ new securityhub.SecurityHubOperations()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeleteInsight">DeleteInsight</a></code> | <code>string[]</code> | IAM actions required for the DeleteInsight API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeleteInvitations">DeleteInvitations</a></code> | <code>string[]</code> | IAM actions required for the DeleteInvitations API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeleteMembers">DeleteMembers</a></code> | <code>string[]</code> | IAM actions required for the DeleteMembers API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeleteProviderDeployment">DeleteProviderDeployment</a></code> | <code>string[]</code> | IAM actions required for the DeleteProviderDeployment API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeleteProviderTenant">DeleteProviderTenant</a></code> | <code>string[]</code> | IAM actions required for the DeleteProviderTenant API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DescribeActionTargets">DescribeActionTargets</a></code> | <code>string[]</code> | IAM actions required for the DescribeActionTargets API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DescribeHub">DescribeHub</a></code> | <code>string[]</code> | IAM actions required for the DescribeHub API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.DescribeOrganizationConfiguration">DescribeOrganizationConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DescribeOrganizationConfiguration API call. |
@@ -4330,6 +4334,8 @@ new securityhub.SecurityHubOperations()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListInvitations">ListInvitations</a></code> | <code>string[]</code> | IAM actions required for the ListInvitations API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListMembers">ListMembers</a></code> | <code>string[]</code> | IAM actions required for the ListMembers API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListOrganizationAdminAccounts">ListOrganizationAdminAccounts</a></code> | <code>string[]</code> | IAM actions required for the ListOrganizationAdminAccounts API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListProviderDeployments">ListProviderDeployments</a></code> | <code>string[]</code> | IAM actions required for the ListProviderDeployments API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListProviderTenants">ListProviderTenants</a></code> | <code>string[]</code> | IAM actions required for the ListProviderTenants API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListSecurityControlDefinitions">ListSecurityControlDefinitions</a></code> | <code>string[]</code> | IAM actions required for the ListSecurityControlDefinitions API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListStandardsControlAssociations">ListStandardsControlAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListStandardsControlAssociations API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
@@ -4353,6 +4359,8 @@ new securityhub.SecurityHubOperations()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetInvitationsCount">opGetInvitationsCount</a></code> | <code>string[]</code> | IAM actions required for the GetInvitationsCount API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetMasterAccount">opGetMasterAccount</a></code> | <code>string[]</code> | IAM actions required for the GetMasterAccount API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetMembers">opGetMembers</a></code> | <code>string[]</code> | IAM actions required for the GetMembers API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetProviderDeployment">opGetProviderDeployment</a></code> | <code>string[]</code> | IAM actions required for the GetProviderDeployment API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetProviderTenant">opGetProviderTenant</a></code> | <code>string[]</code> | IAM actions required for the GetProviderTenant API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetRecommendedPolicyV2">opGetRecommendedPolicyV2</a></code> | <code>string[]</code> | IAM actions required for the GetRecommendedPolicyV2 API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetRemediationsV2">opGetRemediationsV2</a></code> | <code>string[]</code> | IAM actions required for the GetRemediationsV2 API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetResourcesStatisticsV2">opGetResourcesStatisticsV2</a></code> | <code>string[]</code> | IAM actions required for the GetResourcesStatisticsV2 API call. |
@@ -4362,10 +4370,12 @@ new securityhub.SecurityHubOperations()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetSoftwareResourcesV2">opGetSoftwareResourcesV2</a></code> | <code>string[]</code> | IAM actions required for the GetSoftwareResourcesV2 API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetSoftwareStatisticsV2">opGetSoftwareStatisticsV2</a></code> | <code>string[]</code> | IAM actions required for the GetSoftwareStatisticsV2 API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetSoftwareV2">opGetSoftwareV2</a></code> | <code>string[]</code> | IAM actions required for the GetSoftwareV2 API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.PutProviderParameters">PutProviderParameters</a></code> | <code>string[]</code> | IAM actions required for the PutProviderParameters API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.RegisterConnectorV2">RegisterConnectorV2</a></code> | <code>string[]</code> | IAM actions required for the RegisterConnectorV2 API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.StartConfigurationPolicyAssociation">StartConfigurationPolicyAssociation</a></code> | <code>string[]</code> | IAM actions required for the StartConfigurationPolicyAssociation API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.StartConfigurationPolicyDisassociation">StartConfigurationPolicyDisassociation</a></code> | <code>string[]</code> | IAM actions required for the StartConfigurationPolicyDisassociation API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.StartExportJobV2">StartExportJobV2</a></code> | <code>string[]</code> | IAM actions required for the StartExportJobV2 API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.StartProviderDeployment">StartProviderDeployment</a></code> | <code>string[]</code> | IAM actions required for the StartProviderDeployment API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.TagResource">TagResource</a></code> | <code>string[]</code> | IAM actions required for the TagResource API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateActionTarget">UpdateActionTarget</a></code> | <code>string[]</code> | IAM actions required for the UpdateActionTarget API call. |
@@ -4378,6 +4388,8 @@ new securityhub.SecurityHubOperations()
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateFindings">UpdateFindings</a></code> | <code>string[]</code> | IAM actions required for the UpdateFindings API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateInsight">UpdateInsight</a></code> | <code>string[]</code> | IAM actions required for the UpdateInsight API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateOrganizationConfiguration">UpdateOrganizationConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateOrganizationConfiguration API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateProviderDeployment">UpdateProviderDeployment</a></code> | <code>string[]</code> | IAM actions required for the UpdateProviderDeployment API call. |
+| <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateProviderTenant">UpdateProviderTenant</a></code> | <code>string[]</code> | IAM actions required for the UpdateProviderTenant API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateSecurityControl">UpdateSecurityControl</a></code> | <code>string[]</code> | IAM actions required for the UpdateSecurityControl API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateSecurityHubConfiguration">UpdateSecurityHubConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateSecurityHubConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateSecurityHubV2">UpdateSecurityHubV2</a></code> | <code>string[]</code> | IAM actions required for the UpdateSecurityHubV2 API call. |
@@ -4685,6 +4697,30 @@ IAM actions required for the CreateMembers API call.
 
 ---
 
+##### `CreateProviderDeployment`<sup>Required</sup> <a name="CreateProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateProviderDeployment"></a>
+
+```typescript
+public readonly CreateProviderDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateProviderDeployment API call.
+
+---
+
+##### `CreateProviderTenant`<sup>Required</sup> <a name="CreateProviderTenant" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateProviderTenant"></a>
+
+```typescript
+public readonly CreateProviderTenant: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateProviderTenant API call.
+
+---
+
 ##### `CreateTicketV2`<sup>Required</sup> <a name="CreateTicketV2" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.CreateTicketV2"></a>
 
 ```typescript
@@ -4826,6 +4862,30 @@ public readonly DeleteMembers: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteMembers API call.
+
+---
+
+##### `DeleteProviderDeployment`<sup>Required</sup> <a name="DeleteProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeleteProviderDeployment"></a>
+
+```typescript
+public readonly DeleteProviderDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteProviderDeployment API call.
+
+---
+
+##### `DeleteProviderTenant`<sup>Required</sup> <a name="DeleteProviderTenant" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.DeleteProviderTenant"></a>
+
+```typescript
+public readonly DeleteProviderTenant: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteProviderTenant API call.
 
 ---
 
@@ -5285,6 +5345,30 @@ IAM actions required for the ListOrganizationAdminAccounts API call.
 
 ---
 
+##### `ListProviderDeployments`<sup>Required</sup> <a name="ListProviderDeployments" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListProviderDeployments"></a>
+
+```typescript
+public readonly ListProviderDeployments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListProviderDeployments API call.
+
+---
+
+##### `ListProviderTenants`<sup>Required</sup> <a name="ListProviderTenants" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListProviderTenants"></a>
+
+```typescript
+public readonly ListProviderTenants: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListProviderTenants API call.
+
+---
+
 ##### `ListSecurityControlDefinitions`<sup>Required</sup> <a name="ListSecurityControlDefinitions" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.ListSecurityControlDefinitions"></a>
 
 ```typescript
@@ -5561,6 +5645,30 @@ IAM actions required for the GetMembers API call.
 
 ---
 
+##### `opGetProviderDeployment`<sup>Required</sup> <a name="opGetProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetProviderDeployment"></a>
+
+```typescript
+public readonly opGetProviderDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetProviderDeployment API call.
+
+---
+
+##### `opGetProviderTenant`<sup>Required</sup> <a name="opGetProviderTenant" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetProviderTenant"></a>
+
+```typescript
+public readonly opGetProviderTenant: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetProviderTenant API call.
+
+---
+
 ##### `opGetRecommendedPolicyV2`<sup>Required</sup> <a name="opGetRecommendedPolicyV2" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.opGetRecommendedPolicyV2"></a>
 
 ```typescript
@@ -5669,6 +5777,18 @@ IAM actions required for the GetSoftwareV2 API call.
 
 ---
 
+##### `PutProviderParameters`<sup>Required</sup> <a name="PutProviderParameters" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.PutProviderParameters"></a>
+
+```typescript
+public readonly PutProviderParameters: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutProviderParameters API call.
+
+---
+
 ##### `RegisterConnectorV2`<sup>Required</sup> <a name="RegisterConnectorV2" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.RegisterConnectorV2"></a>
 
 ```typescript
@@ -5714,6 +5834,18 @@ public readonly StartExportJobV2: string[];
 - *Type:* string[]
 
 IAM actions required for the StartExportJobV2 API call.
+
+---
+
+##### `StartProviderDeployment`<sup>Required</sup> <a name="StartProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.StartProviderDeployment"></a>
+
+```typescript
+public readonly StartProviderDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the StartProviderDeployment API call.
 
 ---
 
@@ -5858,6 +5990,30 @@ public readonly UpdateOrganizationConfiguration: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateOrganizationConfiguration API call.
+
+---
+
+##### `UpdateProviderDeployment`<sup>Required</sup> <a name="UpdateProviderDeployment" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateProviderDeployment"></a>
+
+```typescript
+public readonly UpdateProviderDeployment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateProviderDeployment API call.
+
+---
+
+##### `UpdateProviderTenant`<sup>Required</sup> <a name="UpdateProviderTenant" id="@cdk_utils/iam.securityhub.SecurityHubOperations.property.UpdateProviderTenant"></a>
+
+```typescript
+public readonly UpdateProviderTenant: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateProviderTenant API call.
 
 ---
 

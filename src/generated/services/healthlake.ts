@@ -52,6 +52,9 @@ export class HealthLakeActions {
 		"healthlake:DescribeFHIRExportJobWithGet";
 	/** [Read] healthlake:DescribeFHIRImportJob */
 	static readonly DescribeFHIRImportJob = "healthlake:DescribeFHIRImportJob";
+	/** [Read] healthlake:DescribeFHIRProviderMemberMatchJob */
+	static readonly DescribeFHIRProviderMemberMatchJob =
+		"healthlake:DescribeFHIRProviderMemberMatchJob";
 	/** [Read] healthlake:ExpandValueSetWithGet */
 	static readonly ExpandValueSetWithGet = "healthlake:ExpandValueSetWithGet";
 	/** [Read] healthlake:ExpandValueSetWithPost */
@@ -145,6 +148,9 @@ export class HealthLakeActions {
 		"healthlake:StartFHIRExportJobWithPost";
 	/** [Write] healthlake:StartFHIRImportJob */
 	static readonly StartFHIRImportJob = "healthlake:StartFHIRImportJob";
+	/** [Write] healthlake:StartFHIRProviderMemberMatchJob */
+	static readonly StartFHIRProviderMemberMatchJob =
+		"healthlake:StartFHIRProviderMemberMatchJob";
 	/** [Write] healthlake:SubmitPreAuthClaim */
 	static readonly SubmitPreAuthClaim = "healthlake:SubmitPreAuthClaim";
 	/** [Tagging] healthlake:TagResource */
@@ -185,6 +191,7 @@ export class HealthLakeActions {
 		HealthLakeActions.DescribeFHIRExportJob,
 		HealthLakeActions.DescribeFHIRExportJobWithGet,
 		HealthLakeActions.DescribeFHIRImportJob,
+		HealthLakeActions.DescribeFHIRProviderMemberMatchJob,
 		HealthLakeActions.ExpandValueSetWithGet,
 		HealthLakeActions.ExpandValueSetWithPost,
 		HealthLakeActions.actionGetCapabilities,
@@ -233,6 +240,7 @@ export class HealthLakeActions {
 		HealthLakeActions.StartFHIRExportJobWithGet,
 		HealthLakeActions.StartFHIRExportJobWithPost,
 		HealthLakeActions.StartFHIRImportJob,
+		HealthLakeActions.StartFHIRProviderMemberMatchJob,
 		HealthLakeActions.SubmitPreAuthClaim,
 		HealthLakeActions.TransformData,
 		HealthLakeActions.UpdateDataTransformationProfile,

@@ -1412,6 +1412,7 @@ export class EventsOperations {
 	static readonly CreateEndpoint: string[] = [
 		"events:CreateEndpoint",
 		"iam:PassRole",
+		"events:TagResource",
 	];
 	/** IAM actions required for the CreateEventBus API call. */
 	static readonly CreateEventBus: string[] = [
