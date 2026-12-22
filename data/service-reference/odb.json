@@ -46,6 +46,7 @@
       "Name": "AssociateVirtualMachinesToCloudVmCluster",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2206,6 +2207,16 @@
     },
     {
       "Name": "AssociateVirtualMachinesToCloudVmCluster",
+      "AuthorizedActions": [
+        {
+          "Name": "AssociateVirtualMachinesToCloudVmCluster",
+          "Service": "odb"
+        },
+        {
+          "Name": "CreateDbNode",
+          "Service": "odb"
+        }
+      ],
       "SDK": [
         {
           "Name": "odb",

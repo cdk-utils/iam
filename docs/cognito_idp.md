@@ -151,206 +151,6 @@ Defaults to "*".
 
 ---
 
-### CognitoIdpWebaclArnComponents <a name="CognitoIdpWebaclArnComponents" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents"></a>
-
-Parsed components of a webacl ARN.
-
-#### Initializer <a name="Initializer" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.Initializer"></a>
-
-```typescript
-import { cognito_idp } from '@cdk_utils/iam'
-
-const cognitoIdpWebaclArnComponents: cognito_idp.CognitoIdpWebaclArnComponents = { ... }
-```
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.id">id</a></code> | <code>string</code> | The Id component. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.name">name</a></code> | <code>string</code> | The Name component. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.scope">scope</a></code> | <code>string</code> | The Scope component. |
-
----
-
-##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.account"></a>
-
-```typescript
-public readonly account: string;
-```
-
-- *Type:* string
-
-AWS account ID.
-
----
-
-##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.id"></a>
-
-```typescript
-public readonly id: string;
-```
-
-- *Type:* string
-
-The Id component.
-
----
-
-##### `name`<sup>Required</sup> <a name="name" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.name"></a>
-
-```typescript
-public readonly name: string;
-```
-
-- *Type:* string
-
-The Name component.
-
----
-
-##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.partition"></a>
-
-```typescript
-public readonly partition: string;
-```
-
-- *Type:* string
-
-AWS partition.
-
----
-
-##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.region"></a>
-
-```typescript
-public readonly region: string;
-```
-
-- *Type:* string
-
-AWS region.
-
----
-
-##### `scope`<sup>Required</sup> <a name="scope" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnComponents.property.scope"></a>
-
-```typescript
-public readonly scope: string;
-```
-
-- *Type:* string
-
-The Scope component.
-
----
-
-### CognitoIdpWebaclArnProps <a name="CognitoIdpWebaclArnProps" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps"></a>
-
-Properties for building a webacl ARN.
-
-#### Initializer <a name="Initializer" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.Initializer"></a>
-
-```typescript
-import { cognito_idp } from '@cdk_utils/iam'
-
-const cognitoIdpWebaclArnProps: cognito_idp.CognitoIdpWebaclArnProps = { ... }
-```
-
-#### Properties <a name="Properties" id="Properties"></a>
-
-| **Name** | **Type** | **Description** |
-| --- | --- | --- |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.id">id</a></code> | <code>string</code> | The Id component of the ARN. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.name">name</a></code> | <code>string</code> | The Name component of the ARN. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.scope">scope</a></code> | <code>string</code> | The Scope component of the ARN. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
-
----
-
-##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.id"></a>
-
-```typescript
-public readonly id: string;
-```
-
-- *Type:* string
-
-The Id component of the ARN.
-
----
-
-##### `name`<sup>Required</sup> <a name="name" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.name"></a>
-
-```typescript
-public readonly name: string;
-```
-
-- *Type:* string
-
-The Name component of the ARN.
-
----
-
-##### `scope`<sup>Required</sup> <a name="scope" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.scope"></a>
-
-```typescript
-public readonly scope: string;
-```
-
-- *Type:* string
-
-The Scope component of the ARN.
-
----
-
-##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.account"></a>
-
-```typescript
-public readonly account: string;
-```
-
-- *Type:* string
-
-AWS account ID.
-
-Defaults to "*".
-
----
-
-##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.partition"></a>
-
-```typescript
-public readonly partition: string;
-```
-
-- *Type:* string
-
-AWS partition.
-
-Defaults to "aws".
-
----
-
-##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps.property.region"></a>
-
-```typescript
-public readonly region: string;
-```
-
-- *Type:* string
-
-AWS region.
-
-Defaults to "*".
-
----
-
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### CognitoIdpActions <a name="CognitoIdpActions" id="@cdk_utils/iam.cognito_idp.CognitoIdpActions"></a>
@@ -4648,11 +4448,8 @@ new cognito_idp.CognitoIdpResources()
 | **Name** | **Description** |
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpResources.isValidUserpoolArn">isValidUserpoolArn</a></code> | Validates whether a string is a valid ARN for the userpool resource. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpResources.isValidWebaclArn">isValidWebaclArn</a></code> | Validates whether a string is a valid ARN for the webacl resource. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpResources.parseUserpoolArn">parseUserpoolArn</a></code> | Parses a userpool ARN into its components. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpResources.parseWebaclArn">parseWebaclArn</a></code> | Parses a webacl ARN into its components. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpResources.userpool">userpool</a></code> | Builds an ARN for the userpool resource. |
-| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpResources.webacl">webacl</a></code> | Builds an ARN for the webacl resource. |
 
 ---
 
@@ -4667,22 +4464,6 @@ cognito_idp.CognitoIdpResources.isValidUserpoolArn(arn: string)
 Validates whether a string is a valid ARN for the userpool resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.isValidUserpoolArn.parameter.arn"></a>
-
-- *Type:* string
-
----
-
-##### `isValidWebaclArn` <a name="isValidWebaclArn" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.isValidWebaclArn"></a>
-
-```typescript
-import { cognito_idp } from '@cdk_utils/iam'
-
-cognito_idp.CognitoIdpResources.isValidWebaclArn(arn: string)
-```
-
-Validates whether a string is a valid ARN for the webacl resource.
-
-###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.isValidWebaclArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -4704,22 +4485,6 @@ Parses a userpool ARN into its components.
 
 ---
 
-##### `parseWebaclArn` <a name="parseWebaclArn" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.parseWebaclArn"></a>
-
-```typescript
-import { cognito_idp } from '@cdk_utils/iam'
-
-cognito_idp.CognitoIdpResources.parseWebaclArn(arn: string)
-```
-
-Parses a webacl ARN into its components.
-
-###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.parseWebaclArn.parameter.arn"></a>
-
-- *Type:* string
-
----
-
 ##### `userpool` <a name="userpool" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.userpool"></a>
 
 ```typescript
@@ -4733,22 +4498,6 @@ Builds an ARN for the userpool resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.userpool.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.cognito_idp.CognitoIdpUserpoolArnProps">CognitoIdpUserpoolArnProps</a>
-
----
-
-##### `webacl` <a name="webacl" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.webacl"></a>
-
-```typescript
-import { cognito_idp } from '@cdk_utils/iam'
-
-cognito_idp.CognitoIdpResources.webacl(props: CognitoIdpWebaclArnProps)
-```
-
-Builds an ARN for the webacl resource.
-
-###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.cognito_idp.CognitoIdpResources.webacl.parameter.props"></a>
-
-- *Type:* <a href="#@cdk_utils/iam.cognito_idp.CognitoIdpWebaclArnProps">CognitoIdpWebaclArnProps</a>
 
 ---
 

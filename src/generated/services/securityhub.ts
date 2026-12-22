@@ -1418,6 +1418,10 @@ export class SecurityHubOperations {
 	static readonly CreateInsight: string[] = ["securityhub:CreateInsight"];
 	/** IAM actions required for the CreateMembers API call. */
 	static readonly CreateMembers: string[] = ["securityhub:CreateMembers"];
+	/** IAM actions required for the CreateProviderDeployment API call. */
+	static readonly CreateProviderDeployment: string[] = [];
+	/** IAM actions required for the CreateProviderTenant API call. */
+	static readonly CreateProviderTenant: string[] = [];
 	/** IAM actions required for the CreateTicketV2 API call. */
 	static readonly CreateTicketV2: string[] = ["securityhub:CreateTicketV2"];
 	/** IAM actions required for the DeclineInvitations API call. */
@@ -1458,6 +1462,14 @@ export class SecurityHubOperations {
 	];
 	/** IAM actions required for the DeleteMembers API call. */
 	static readonly DeleteMembers: string[] = ["securityhub:DeleteMembers"];
+	/** IAM actions required for the DeleteProviderDeployment API call. */
+	static readonly DeleteProviderDeployment: string[] = [
+		"securityhub:DeleteProviderDeployment",
+	];
+	/** IAM actions required for the DeleteProviderTenant API call. */
+	static readonly DeleteProviderTenant: string[] = [
+		"securityhub:DeleteProviderTenant",
+	];
 	/** IAM actions required for the DescribeActionTargets API call. */
 	static readonly DescribeActionTargets: string[] = [
 		"securityhub:DescribeActionTargets",
@@ -1608,6 +1620,14 @@ export class SecurityHubOperations {
 	];
 	/** IAM actions required for the GetMembers API call. */
 	static readonly opGetMembers: string[] = ["securityhub:GetMembers"];
+	/** IAM actions required for the GetProviderDeployment API call. */
+	static readonly opGetProviderDeployment: string[] = [
+		"securityhub:GetProviderDeployment",
+	];
+	/** IAM actions required for the GetProviderTenant API call. */
+	static readonly opGetProviderTenant: string[] = [
+		"securityhub:GetProviderTenant",
+	];
 	/** IAM actions required for the GetRecommendedPolicyV2 API call. */
 	static readonly opGetRecommendedPolicyV2: string[] = [
 		"securityhub:GetRecommendedPolicyV2",
@@ -1692,6 +1712,14 @@ export class SecurityHubOperations {
 	static readonly ListOrganizationAdminAccounts: string[] = [
 		"securityhub:ListOrganizationAdminAccounts",
 	];
+	/** IAM actions required for the ListProviderDeployments API call. */
+	static readonly ListProviderDeployments: string[] = [
+		"securityhub:ListProviderDeployments",
+	];
+	/** IAM actions required for the ListProviderTenants API call. */
+	static readonly ListProviderTenants: string[] = [
+		"securityhub:ListProviderTenants",
+	];
 	/** IAM actions required for the ListSecurityControlDefinitions API call. */
 	static readonly ListSecurityControlDefinitions: string[] = [
 		"securityhub:ListSecurityControlDefinitions",
@@ -1704,6 +1732,10 @@ export class SecurityHubOperations {
 	/** IAM actions required for the ListTagsForResource API call. */
 	static readonly ListTagsForResource: string[] = [
 		"securityhub:ListTagsForResource",
+	];
+	/** IAM actions required for the PutProviderParameters API call. */
+	static readonly PutProviderParameters: string[] = [
+		"securityhub:PutProviderParameters",
 	];
 	/** IAM actions required for the RegisterConnectorV2 API call. */
 	static readonly RegisterConnectorV2: string[] = [];
@@ -1719,6 +1751,10 @@ export class SecurityHubOperations {
 	static readonly StartExportJobV2: string[] = [
 		"securityhub:GetFindings",
 		"securityhub:StartExportJobV2",
+	];
+	/** IAM actions required for the StartProviderDeployment API call. */
+	static readonly StartProviderDeployment: string[] = [
+		"securityhub:StartProviderDeployment",
 	];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["securityhub:TagResource"];
@@ -1757,6 +1793,14 @@ export class SecurityHubOperations {
 	/** IAM actions required for the UpdateOrganizationConfiguration API call. */
 	static readonly UpdateOrganizationConfiguration: string[] = [
 		"securityhub:UpdateOrganizationConfiguration",
+	];
+	/** IAM actions required for the UpdateProviderDeployment API call. */
+	static readonly UpdateProviderDeployment: string[] = [
+		"securityhub:UpdateProviderDeployment",
+	];
+	/** IAM actions required for the UpdateProviderTenant API call. */
+	static readonly UpdateProviderTenant: string[] = [
+		"securityhub:UpdateProviderTenant",
 	];
 	/** IAM actions required for the UpdateSecurityControl API call. */
 	static readonly UpdateSecurityControl: string[] = [

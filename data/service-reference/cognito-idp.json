@@ -703,9 +703,6 @@
       "Resources": [
         {
           "Name": "userpool"
-        },
-        {
-          "Name": "webacl"
         }
       ],
       "SupportedBy": {
@@ -2138,11 +2135,6 @@
           "IsWrite": false
         }
       },
-      "Resources": [
-        {
-          "Name": "webacl"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -5531,12 +5523,6 @@
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}"
-      ]
-    },
-    {
-      "Name": "webacl",
-      "ARNFormats": [
-        "arn:${Partition}:wafv2:${Region}:${Account}:${Scope}/webacl/${Name}/${Id}"
       ]
     }
   ],

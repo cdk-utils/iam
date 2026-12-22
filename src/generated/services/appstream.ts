@@ -1044,6 +1044,7 @@ export class AppstreamOperations {
 	static readonly UntagResource: string[] = ["appstream:UntagResource"];
 	/** IAM actions required for the UpdateAppBlockBuilder API call. */
 	static readonly UpdateAppBlockBuilder: string[] = [
+		"iam:PassRole",
 		"appstream:UpdateAppBlockBuilder",
 	];
 	/** IAM actions required for the UpdateApplication API call. */

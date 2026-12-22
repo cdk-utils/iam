@@ -5467,6 +5467,7 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the StartTrustedAccessProgramOrganizationApplication API call. */
 	static readonly StartTrustedAccessProgramOrganizationApplication: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:StartTrustedAccessProgramOrganizationApplication",
 	];
 	/** IAM actions required for the StartTrustedAccessProgramProjectApplication API call. */
