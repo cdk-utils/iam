@@ -2350,10 +2350,6 @@ export class LambdaConditions {
 		"lambda:FunctionArn",
 		"lambda:FunctionUrlAuthType",
 	];
-	/** Condition keys applicable to the DeleteResourcePolicy action. */
-	static readonly DeleteResourcePolicyConditionKeys: string[] = [
-		"lambda:Principal",
-	];
 	/** Condition keys applicable to the DeleteWebFunctionEndpoint action. */
 	static readonly DeleteWebFunctionEndpointConditionKeys: string[] = [
 		"lambda:Resource/WebFunctionAuthType",
@@ -2393,10 +2389,6 @@ export class LambdaConditions {
 	/** Condition keys applicable to the PutFunctionCodeSigningConfig action. */
 	static readonly PutFunctionCodeSigningConfigConditionKeys: string[] = [
 		"lambda:CodeSigningConfigArn",
-	];
-	/** Condition keys applicable to the PutResourcePolicy action. */
-	static readonly PutResourcePolicyConditionKeys: string[] = [
-		"lambda:Principal",
 	];
 	/** Condition keys applicable to the RemovePermission action. */
 	static readonly RemovePermissionConditionKeys: string[] = [

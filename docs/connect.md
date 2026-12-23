@@ -377,6 +377,354 @@ Defaults to "*".
 
 ---
 
+### ConnectAnalyticsDashboardArnComponents <a name="ConnectAnalyticsDashboardArnComponents" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents"></a>
+
+Parsed components of a analytics-dashboard ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.Initializer"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+const connectAnalyticsDashboardArnComponents: connect.ConnectAnalyticsDashboardArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.analyticsDashboardId">analyticsDashboardId</a></code> | <code>string</code> | The AnalyticsDashboardId component. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.instanceId">instanceId</a></code> | <code>string</code> | The InstanceId component. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `analyticsDashboardId`<sup>Required</sup> <a name="analyticsDashboardId" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.analyticsDashboardId"></a>
+
+```typescript
+public readonly analyticsDashboardId: string;
+```
+
+- *Type:* string
+
+The AnalyticsDashboardId component.
+
+---
+
+##### `instanceId`<sup>Required</sup> <a name="instanceId" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.instanceId"></a>
+
+```typescript
+public readonly instanceId: string;
+```
+
+- *Type:* string
+
+The InstanceId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ConnectAnalyticsDashboardArnProps <a name="ConnectAnalyticsDashboardArnProps" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps"></a>
+
+Properties for building a analytics-dashboard ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.Initializer"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+const connectAnalyticsDashboardArnProps: connect.ConnectAnalyticsDashboardArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.analyticsDashboardId">analyticsDashboardId</a></code> | <code>string</code> | The AnalyticsDashboardId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.instanceId">instanceId</a></code> | <code>string</code> | The InstanceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `analyticsDashboardId`<sup>Required</sup> <a name="analyticsDashboardId" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.analyticsDashboardId"></a>
+
+```typescript
+public readonly analyticsDashboardId: string;
+```
+
+- *Type:* string
+
+The AnalyticsDashboardId component of the ARN.
+
+---
+
+##### `instanceId`<sup>Required</sup> <a name="instanceId" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.instanceId"></a>
+
+```typescript
+public readonly instanceId: string;
+```
+
+- *Type:* string
+
+The InstanceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
+### ConnectAnalyticsWidgetArnComponents <a name="ConnectAnalyticsWidgetArnComponents" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents"></a>
+
+Parsed components of a analytics-widget ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.Initializer"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+const connectAnalyticsWidgetArnComponents: connect.ConnectAnalyticsWidgetArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.analyticsWidgetId">analyticsWidgetId</a></code> | <code>string</code> | The AnalyticsWidgetId component. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.instanceId">instanceId</a></code> | <code>string</code> | The InstanceId component. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `analyticsWidgetId`<sup>Required</sup> <a name="analyticsWidgetId" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.analyticsWidgetId"></a>
+
+```typescript
+public readonly analyticsWidgetId: string;
+```
+
+- *Type:* string
+
+The AnalyticsWidgetId component.
+
+---
+
+##### `instanceId`<sup>Required</sup> <a name="instanceId" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.instanceId"></a>
+
+```typescript
+public readonly instanceId: string;
+```
+
+- *Type:* string
+
+The InstanceId component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ConnectAnalyticsWidgetArnProps <a name="ConnectAnalyticsWidgetArnProps" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps"></a>
+
+Properties for building a analytics-widget ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.Initializer"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+const connectAnalyticsWidgetArnProps: connect.ConnectAnalyticsWidgetArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.analyticsWidgetId">analyticsWidgetId</a></code> | <code>string</code> | The AnalyticsWidgetId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.instanceId">instanceId</a></code> | <code>string</code> | The InstanceId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `analyticsWidgetId`<sup>Required</sup> <a name="analyticsWidgetId" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.analyticsWidgetId"></a>
+
+```typescript
+public readonly analyticsWidgetId: string;
+```
+
+- *Type:* string
+
+The AnalyticsWidgetId component of the ARN.
+
+---
+
+##### `instanceId`<sup>Required</sup> <a name="instanceId" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.instanceId"></a>
+
+```typescript
+public readonly instanceId: string;
+```
+
+- *Type:* string
+
+The InstanceId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### ConnectApplicationArnComponents <a name="ConnectApplicationArnComponents" id="@cdk_utils/iam.connect.ConnectApplicationArnComponents"></a>
 
 Parsed components of a application ARN.
@@ -7709,6 +8057,8 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ClaimPhoneNumber">ClaimPhoneNumber</a></code> | <code>string</code> | [Write] connect:ClaimPhoneNumber. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CompleteAttachedFileUpload">CompleteAttachedFileUpload</a></code> | <code>string</code> | [Write] connect:CompleteAttachedFileUpload. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CreateAgentStatus">CreateAgentStatus</a></code> | <code>string</code> | [Write] connect:CreateAgentStatus. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CreateAnalyticsDashboard">CreateAnalyticsDashboard</a></code> | <code>string</code> | [Write] connect:CreateAnalyticsDashboard. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CreateAnalyticsWidget">CreateAnalyticsWidget</a></code> | <code>string</code> | [Write] connect:CreateAnalyticsWidget. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CreateAttachedFile">CreateAttachedFile</a></code> | <code>string</code> | [Write] connect:CreateAttachedFile. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CreateAuthenticationProfile">CreateAuthenticationProfile</a></code> | <code>string</code> | [Write] connect:CreateAuthenticationProfile. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CreateContact">CreateContact</a></code> | <code>string</code> | [Write] connect:CreateContact. |
@@ -7750,6 +8100,8 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CreateWorkspace">CreateWorkspace</a></code> | <code>string</code> | [Write] connect:CreateWorkspace. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.CreateWorkspacePage">CreateWorkspacePage</a></code> | <code>string</code> | [Write] connect:CreateWorkspacePage. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DeactivateEvaluationForm">DeactivateEvaluationForm</a></code> | <code>string</code> | [Write] connect:DeactivateEvaluationForm. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DeleteAnalyticsDashboard">DeleteAnalyticsDashboard</a></code> | <code>string</code> | [Write] connect:DeleteAnalyticsDashboard. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DeleteAnalyticsWidget">DeleteAnalyticsWidget</a></code> | <code>string</code> | [Write] connect:DeleteAnalyticsWidget. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DeleteAttachedFile">DeleteAttachedFile</a></code> | <code>string</code> | [Write] connect:DeleteAttachedFile. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DeleteContactEvaluation">DeleteContactEvaluation</a></code> | <code>string</code> | [Write] connect:DeleteContactEvaluation. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DeleteContactFlow">DeleteContactFlow</a></code> | <code>string</code> | [Write] connect:DeleteContactFlow. |
@@ -7788,6 +8140,8 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DeleteWorkspaceMedia">DeleteWorkspaceMedia</a></code> | <code>string</code> | [Write] connect:DeleteWorkspaceMedia. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DeleteWorkspacePage">DeleteWorkspacePage</a></code> | <code>string</code> | [Write] connect:DeleteWorkspacePage. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DescribeAgentStatus">DescribeAgentStatus</a></code> | <code>string</code> | [Read] connect:DescribeAgentStatus. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DescribeAnalyticsDashboard">DescribeAnalyticsDashboard</a></code> | <code>string</code> | [Read] connect:DescribeAnalyticsDashboard. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DescribeAnalyticsWidget">DescribeAnalyticsWidget</a></code> | <code>string</code> | [Read] connect:DescribeAnalyticsWidget. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DescribeAttachedFilesConfiguration">DescribeAttachedFilesConfiguration</a></code> | <code>string</code> | [Read] connect:DescribeAttachedFilesConfiguration. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DescribeAuthenticationProfile">DescribeAuthenticationProfile</a></code> | <code>string</code> | [Read] connect:DescribeAuthenticationProfile. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.DescribeContact">DescribeContact</a></code> | <code>string</code> | [Read] connect:DescribeContact. |
@@ -7847,8 +8201,10 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ImportPhoneNumber">ImportPhoneNumber</a></code> | <code>string</code> | [Write] connect:ImportPhoneNumber. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ImportWorkspaceMedia">ImportWorkspaceMedia</a></code> | <code>string</code> | [Write] connect:ImportWorkspaceMedia. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAgentStatuses">ListAgentStatuses</a></code> | <code>string</code> | [List] connect:ListAgentStatuses. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAnalyticsDashboards">ListAnalyticsDashboards</a></code> | <code>string</code> | [List] connect:ListAnalyticsDashboards. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAnalyticsDataAssociations">ListAnalyticsDataAssociations</a></code> | <code>string</code> | [List] connect:ListAnalyticsDataAssociations. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAnalyticsDataLakeDataSets">ListAnalyticsDataLakeDataSets</a></code> | <code>string</code> | [List] connect:ListAnalyticsDataLakeDataSets. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAnalyticsWidgets">ListAnalyticsWidgets</a></code> | <code>string</code> | [List] connect:ListAnalyticsWidgets. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListApprovedOrigins">ListApprovedOrigins</a></code> | <code>string</code> | [List] connect:ListApprovedOrigins. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAssociatedContacts">ListAssociatedContacts</a></code> | <code>string</code> | [List] connect:ListAssociatedContacts. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ListAttachedFilesConfigurations">ListAttachedFilesConfigurations</a></code> | <code>string</code> | [List] connect:ListAttachedFilesConfigurations. |
@@ -7927,6 +8283,8 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ResumeContact">ResumeContact</a></code> | <code>string</code> | [Write] connect:ResumeContact. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.ResumeContactRecording">ResumeContactRecording</a></code> | <code>string</code> | [Write] connect:ResumeContactRecording. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.SearchAgentStatuses">SearchAgentStatuses</a></code> | <code>string</code> | [Read] connect:SearchAgentStatuses. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.SearchAnalyticsDashboards">SearchAnalyticsDashboards</a></code> | <code>string</code> | [Read] connect:SearchAnalyticsDashboards. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.SearchAnalyticsWidgets">SearchAnalyticsWidgets</a></code> | <code>string</code> | [Read] connect:SearchAnalyticsWidgets. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.SearchAvailablePhoneNumbers">SearchAvailablePhoneNumbers</a></code> | <code>string</code> | [List] connect:SearchAvailablePhoneNumbers. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.SearchContactEvaluations">SearchContactEvaluations</a></code> | <code>string</code> | [Read] connect:SearchContactEvaluations. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.SearchContactFlowModules">SearchContactFlowModules</a></code> | <code>string</code> | [Read] connect:SearchContactFlowModules. |
@@ -7988,6 +8346,10 @@ new connect.ConnectActions()
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UntagContact">UntagContact</a></code> | <code>string</code> | [Write] connect:UntagContact. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] connect:UntagResource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UpdateAgentStatus">UpdateAgentStatus</a></code> | <code>string</code> | [Write] connect:UpdateAgentStatus. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UpdateAnalyticsDashboardContent">UpdateAnalyticsDashboardContent</a></code> | <code>string</code> | [Write] connect:UpdateAnalyticsDashboardContent. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UpdateAnalyticsDashboardMetadata">UpdateAnalyticsDashboardMetadata</a></code> | <code>string</code> | [Write] connect:UpdateAnalyticsDashboardMetadata. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UpdateAnalyticsWidgetContent">UpdateAnalyticsWidgetContent</a></code> | <code>string</code> | [Write] connect:UpdateAnalyticsWidgetContent. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UpdateAnalyticsWidgetMetadata">UpdateAnalyticsWidgetMetadata</a></code> | <code>string</code> | [Write] connect:UpdateAnalyticsWidgetMetadata. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UpdateAttachedFilesConfiguration">UpdateAttachedFilesConfiguration</a></code> | <code>string</code> | [Write] connect:UpdateAttachedFilesConfiguration. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UpdateAuthenticationProfile">UpdateAuthenticationProfile</a></code> | <code>string</code> | [Write] connect:UpdateAuthenticationProfile. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectActions.property.UpdateContact">UpdateContact</a></code> | <code>string</code> | [Write] connect:UpdateContact. |
@@ -8753,6 +9115,30 @@ public readonly CreateAgentStatus: string;
 
 ---
 
+##### `CreateAnalyticsDashboard`<sup>Required</sup> <a name="CreateAnalyticsDashboard" id="@cdk_utils/iam.connect.ConnectActions.property.CreateAnalyticsDashboard"></a>
+
+```typescript
+public readonly CreateAnalyticsDashboard: string;
+```
+
+- *Type:* string
+
+[Write] connect:CreateAnalyticsDashboard.
+
+---
+
+##### `CreateAnalyticsWidget`<sup>Required</sup> <a name="CreateAnalyticsWidget" id="@cdk_utils/iam.connect.ConnectActions.property.CreateAnalyticsWidget"></a>
+
+```typescript
+public readonly CreateAnalyticsWidget: string;
+```
+
+- *Type:* string
+
+[Write] connect:CreateAnalyticsWidget.
+
+---
+
 ##### `CreateAttachedFile`<sup>Required</sup> <a name="CreateAttachedFile" id="@cdk_utils/iam.connect.ConnectActions.property.CreateAttachedFile"></a>
 
 ```typescript
@@ -9245,6 +9631,30 @@ public readonly DeactivateEvaluationForm: string;
 
 ---
 
+##### `DeleteAnalyticsDashboard`<sup>Required</sup> <a name="DeleteAnalyticsDashboard" id="@cdk_utils/iam.connect.ConnectActions.property.DeleteAnalyticsDashboard"></a>
+
+```typescript
+public readonly DeleteAnalyticsDashboard: string;
+```
+
+- *Type:* string
+
+[Write] connect:DeleteAnalyticsDashboard.
+
+---
+
+##### `DeleteAnalyticsWidget`<sup>Required</sup> <a name="DeleteAnalyticsWidget" id="@cdk_utils/iam.connect.ConnectActions.property.DeleteAnalyticsWidget"></a>
+
+```typescript
+public readonly DeleteAnalyticsWidget: string;
+```
+
+- *Type:* string
+
+[Write] connect:DeleteAnalyticsWidget.
+
+---
+
 ##### `DeleteAttachedFile`<sup>Required</sup> <a name="DeleteAttachedFile" id="@cdk_utils/iam.connect.ConnectActions.property.DeleteAttachedFile"></a>
 
 ```typescript
@@ -9698,6 +10108,30 @@ public readonly DescribeAgentStatus: string;
 - *Type:* string
 
 [Read] connect:DescribeAgentStatus.
+
+---
+
+##### `DescribeAnalyticsDashboard`<sup>Required</sup> <a name="DescribeAnalyticsDashboard" id="@cdk_utils/iam.connect.ConnectActions.property.DescribeAnalyticsDashboard"></a>
+
+```typescript
+public readonly DescribeAnalyticsDashboard: string;
+```
+
+- *Type:* string
+
+[Read] connect:DescribeAnalyticsDashboard.
+
+---
+
+##### `DescribeAnalyticsWidget`<sup>Required</sup> <a name="DescribeAnalyticsWidget" id="@cdk_utils/iam.connect.ConnectActions.property.DescribeAnalyticsWidget"></a>
+
+```typescript
+public readonly DescribeAnalyticsWidget: string;
+```
+
+- *Type:* string
+
+[Read] connect:DescribeAnalyticsWidget.
 
 ---
 
@@ -10409,6 +10843,18 @@ public readonly ListAgentStatuses: string;
 
 ---
 
+##### `ListAnalyticsDashboards`<sup>Required</sup> <a name="ListAnalyticsDashboards" id="@cdk_utils/iam.connect.ConnectActions.property.ListAnalyticsDashboards"></a>
+
+```typescript
+public readonly ListAnalyticsDashboards: string;
+```
+
+- *Type:* string
+
+[List] connect:ListAnalyticsDashboards.
+
+---
+
 ##### `ListAnalyticsDataAssociations`<sup>Required</sup> <a name="ListAnalyticsDataAssociations" id="@cdk_utils/iam.connect.ConnectActions.property.ListAnalyticsDataAssociations"></a>
 
 ```typescript
@@ -10430,6 +10876,18 @@ public readonly ListAnalyticsDataLakeDataSets: string;
 - *Type:* string
 
 [List] connect:ListAnalyticsDataLakeDataSets.
+
+---
+
+##### `ListAnalyticsWidgets`<sup>Required</sup> <a name="ListAnalyticsWidgets" id="@cdk_utils/iam.connect.ConnectActions.property.ListAnalyticsWidgets"></a>
+
+```typescript
+public readonly ListAnalyticsWidgets: string;
+```
+
+- *Type:* string
+
+[List] connect:ListAnalyticsWidgets.
 
 ---
 
@@ -11369,6 +11827,30 @@ public readonly SearchAgentStatuses: string;
 
 ---
 
+##### `SearchAnalyticsDashboards`<sup>Required</sup> <a name="SearchAnalyticsDashboards" id="@cdk_utils/iam.connect.ConnectActions.property.SearchAnalyticsDashboards"></a>
+
+```typescript
+public readonly SearchAnalyticsDashboards: string;
+```
+
+- *Type:* string
+
+[Read] connect:SearchAnalyticsDashboards.
+
+---
+
+##### `SearchAnalyticsWidgets`<sup>Required</sup> <a name="SearchAnalyticsWidgets" id="@cdk_utils/iam.connect.ConnectActions.property.SearchAnalyticsWidgets"></a>
+
+```typescript
+public readonly SearchAnalyticsWidgets: string;
+```
+
+- *Type:* string
+
+[Read] connect:SearchAnalyticsWidgets.
+
+---
+
 ##### `SearchAvailablePhoneNumbers`<sup>Required</sup> <a name="SearchAvailablePhoneNumbers" id="@cdk_utils/iam.connect.ConnectActions.property.SearchAvailablePhoneNumbers"></a>
 
 ```typescript
@@ -12098,6 +12580,54 @@ public readonly UpdateAgentStatus: string;
 - *Type:* string
 
 [Write] connect:UpdateAgentStatus.
+
+---
+
+##### `UpdateAnalyticsDashboardContent`<sup>Required</sup> <a name="UpdateAnalyticsDashboardContent" id="@cdk_utils/iam.connect.ConnectActions.property.UpdateAnalyticsDashboardContent"></a>
+
+```typescript
+public readonly UpdateAnalyticsDashboardContent: string;
+```
+
+- *Type:* string
+
+[Write] connect:UpdateAnalyticsDashboardContent.
+
+---
+
+##### `UpdateAnalyticsDashboardMetadata`<sup>Required</sup> <a name="UpdateAnalyticsDashboardMetadata" id="@cdk_utils/iam.connect.ConnectActions.property.UpdateAnalyticsDashboardMetadata"></a>
+
+```typescript
+public readonly UpdateAnalyticsDashboardMetadata: string;
+```
+
+- *Type:* string
+
+[Write] connect:UpdateAnalyticsDashboardMetadata.
+
+---
+
+##### `UpdateAnalyticsWidgetContent`<sup>Required</sup> <a name="UpdateAnalyticsWidgetContent" id="@cdk_utils/iam.connect.ConnectActions.property.UpdateAnalyticsWidgetContent"></a>
+
+```typescript
+public readonly UpdateAnalyticsWidgetContent: string;
+```
+
+- *Type:* string
+
+[Write] connect:UpdateAnalyticsWidgetContent.
+
+---
+
+##### `UpdateAnalyticsWidgetMetadata`<sup>Required</sup> <a name="UpdateAnalyticsWidgetMetadata" id="@cdk_utils/iam.connect.ConnectActions.property.UpdateAnalyticsWidgetMetadata"></a>
+
+```typescript
+public readonly UpdateAnalyticsWidgetMetadata: string;
+```
+
+- *Type:* string
+
+[Write] connect:UpdateAnalyticsWidgetMetadata.
 
 ---
 
@@ -13373,6 +13903,8 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CONTACT_ASSOCIATION_ID">CONTACT_ASSOCIATION_ID</a></code> | <code>string</code> | Condition key: connect:ContactAssociationId (String). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CONTACT_INITIATION_METHOD">CONTACT_INITIATION_METHOD</a></code> | <code>string</code> | Condition key: connect:ContactInitiationMethod (String). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CreateAgentStatusConditionKeys">CreateAgentStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAgentStatus action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CreateAnalyticsDashboardConditionKeys">CreateAnalyticsDashboardConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAnalyticsDashboard action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CreateAnalyticsWidgetConditionKeys">CreateAnalyticsWidgetConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAnalyticsWidget action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CreateAttachedFileConditionKeys">CreateAttachedFileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAttachedFile action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CreateAuthenticationProfileConditionKeys">CreateAuthenticationProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateAuthenticationProfile action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CreateContactConditionKeys">CreateContactConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateContact action. |
@@ -13413,6 +13945,8 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CreateWorkspaceConditionKeys">CreateWorkspaceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWorkspace action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.CreateWorkspacePageConditionKeys">CreateWorkspacePageConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWorkspacePage action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DeactivateEvaluationFormConditionKeys">DeactivateEvaluationFormConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeactivateEvaluationForm action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DeleteAnalyticsDashboardConditionKeys">DeleteAnalyticsDashboardConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteAnalyticsDashboard action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DeleteAnalyticsWidgetConditionKeys">DeleteAnalyticsWidgetConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteAnalyticsWidget action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DeleteAttachedFileConditionKeys">DeleteAttachedFileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteAttachedFile action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DeleteContactEvaluationConditionKeys">DeleteContactEvaluationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteContactEvaluation action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DeleteContactFlowConditionKeys">DeleteContactFlowConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteContactFlow action. |
@@ -13451,6 +13985,8 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DeleteWorkspaceMediaConditionKeys">DeleteWorkspaceMediaConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWorkspaceMedia action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DeleteWorkspacePageConditionKeys">DeleteWorkspacePageConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWorkspacePage action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DescribeAgentStatusConditionKeys">DescribeAgentStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeAgentStatus action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DescribeAnalyticsDashboardConditionKeys">DescribeAnalyticsDashboardConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeAnalyticsDashboard action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DescribeAnalyticsWidgetConditionKeys">DescribeAnalyticsWidgetConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeAnalyticsWidget action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DescribeAttachedFilesConfigurationConditionKeys">DescribeAttachedFilesConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeAttachedFilesConfiguration action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DescribeAuthenticationProfileConditionKeys">DescribeAuthenticationProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeAuthenticationProfile action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.DescribeContactConditionKeys">DescribeContactConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DescribeContact action. |
@@ -13514,8 +14050,10 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.INSTANCE_ID">INSTANCE_ID</a></code> | <code>string</code> | Condition key: connect:InstanceId (String). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.LIST_REALTIME_CONTACT_ANALYSIS_SEGMENTS_BY_OUTPUT_TYPE">LIST_REALTIME_CONTACT_ANALYSIS_SEGMENTS_BY_OUTPUT_TYPE</a></code> | <code>string</code> | Condition key: connect:ListRealtimeContactAnalysisSegmentsByOutputType (String). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.LIST_REALTIME_CONTACT_ANALYSIS_SEGMENTS_BY_SEGMENT_TYPE">LIST_REALTIME_CONTACT_ANALYSIS_SEGMENTS_BY_SEGMENT_TYPE</a></code> | <code>string</code> | Condition key: connect:ListRealtimeContactAnalysisSegmentsBySegmentType (ArrayOfString). |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListAnalyticsDashboardsConditionKeys">ListAnalyticsDashboardsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAnalyticsDashboards action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListAnalyticsDataAssociationsConditionKeys">ListAnalyticsDataAssociationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAnalyticsDataAssociations action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListAnalyticsDataLakeDataSetsConditionKeys">ListAnalyticsDataLakeDataSetsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAnalyticsDataLakeDataSets action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListAnalyticsWidgetsConditionKeys">ListAnalyticsWidgetsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAnalyticsWidgets action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListApprovedOriginsConditionKeys">ListApprovedOriginsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListApprovedOrigins action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListAssociatedContactsConditionKeys">ListAssociatedContactsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAssociatedContacts action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.ListAttachedFilesConfigurationsConditionKeys">ListAttachedFilesConfigurationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListAttachedFilesConfigurations action. |
@@ -13592,6 +14130,8 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.SEARCH_CONTACTS_BY_CONTACT_ANALYSIS">SEARCH_CONTACTS_BY_CONTACT_ANALYSIS</a></code> | <code>string</code> | Condition key: connect:SearchContactsByContactAnalysis (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.SEARCH_TAG">SEARCH_TAG</a></code> | <code>string</code> | Condition key: connect:SearchTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.SearchAgentStatusesConditionKeys">SearchAgentStatusesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SearchAgentStatuses action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.SearchAnalyticsDashboardsConditionKeys">SearchAnalyticsDashboardsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SearchAnalyticsDashboards action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.SearchAnalyticsWidgetsConditionKeys">SearchAnalyticsWidgetsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SearchAnalyticsWidgets action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.SearchContactEvaluationsConditionKeys">SearchContactEvaluationsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SearchContactEvaluations action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.SearchContactFlowModulesConditionKeys">SearchContactFlowModulesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SearchContactFlowModules action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.SearchContactFlowsConditionKeys">SearchContactFlowsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SearchContactFlows action. |
@@ -13650,6 +14190,10 @@ Generates a condition block for `connect:UserArn`.
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UntagContactConditionKeys">UntagContactConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagContact action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UpdateAgentStatusConditionKeys">UpdateAgentStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAgentStatus action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UpdateAnalyticsDashboardContentConditionKeys">UpdateAnalyticsDashboardContentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAnalyticsDashboardContent action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UpdateAnalyticsDashboardMetadataConditionKeys">UpdateAnalyticsDashboardMetadataConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAnalyticsDashboardMetadata action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UpdateAnalyticsWidgetContentConditionKeys">UpdateAnalyticsWidgetContentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAnalyticsWidgetContent action. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UpdateAnalyticsWidgetMetadataConditionKeys">UpdateAnalyticsWidgetMetadataConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAnalyticsWidgetMetadata action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UpdateAttachedFilesConfigurationConditionKeys">UpdateAttachedFilesConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAttachedFilesConfiguration action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UpdateAuthenticationProfileConditionKeys">UpdateAuthenticationProfileConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateAuthenticationProfile action. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectConditions.property.UpdateContactAttributesConditionKeys">UpdateContactAttributesConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateContactAttributes action. |
@@ -14428,6 +14972,30 @@ Condition keys applicable to the CreateAgentStatus action.
 
 ---
 
+##### `CreateAnalyticsDashboardConditionKeys`<sup>Required</sup> <a name="CreateAnalyticsDashboardConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.CreateAnalyticsDashboardConditionKeys"></a>
+
+```typescript
+public readonly CreateAnalyticsDashboardConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAnalyticsDashboard action.
+
+---
+
+##### `CreateAnalyticsWidgetConditionKeys`<sup>Required</sup> <a name="CreateAnalyticsWidgetConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.CreateAnalyticsWidgetConditionKeys"></a>
+
+```typescript
+public readonly CreateAnalyticsWidgetConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateAnalyticsWidget action.
+
+---
+
 ##### `CreateAttachedFileConditionKeys`<sup>Required</sup> <a name="CreateAttachedFileConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.CreateAttachedFileConditionKeys"></a>
 
 ```typescript
@@ -14908,6 +15476,30 @@ Condition keys applicable to the DeactivateEvaluationForm action.
 
 ---
 
+##### `DeleteAnalyticsDashboardConditionKeys`<sup>Required</sup> <a name="DeleteAnalyticsDashboardConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.DeleteAnalyticsDashboardConditionKeys"></a>
+
+```typescript
+public readonly DeleteAnalyticsDashboardConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteAnalyticsDashboard action.
+
+---
+
+##### `DeleteAnalyticsWidgetConditionKeys`<sup>Required</sup> <a name="DeleteAnalyticsWidgetConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.DeleteAnalyticsWidgetConditionKeys"></a>
+
+```typescript
+public readonly DeleteAnalyticsWidgetConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteAnalyticsWidget action.
+
+---
+
 ##### `DeleteAttachedFileConditionKeys`<sup>Required</sup> <a name="DeleteAttachedFileConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.DeleteAttachedFileConditionKeys"></a>
 
 ```typescript
@@ -15361,6 +15953,30 @@ public readonly DescribeAgentStatusConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the DescribeAgentStatus action.
+
+---
+
+##### `DescribeAnalyticsDashboardConditionKeys`<sup>Required</sup> <a name="DescribeAnalyticsDashboardConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.DescribeAnalyticsDashboardConditionKeys"></a>
+
+```typescript
+public readonly DescribeAnalyticsDashboardConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DescribeAnalyticsDashboard action.
+
+---
+
+##### `DescribeAnalyticsWidgetConditionKeys`<sup>Required</sup> <a name="DescribeAnalyticsWidgetConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.DescribeAnalyticsWidgetConditionKeys"></a>
+
+```typescript
+public readonly DescribeAnalyticsWidgetConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DescribeAnalyticsWidget action.
 
 ---
 
@@ -16120,6 +16736,18 @@ Condition key: connect:ListRealtimeContactAnalysisSegmentsBySegmentType (ArrayOf
 
 ---
 
+##### `ListAnalyticsDashboardsConditionKeys`<sup>Required</sup> <a name="ListAnalyticsDashboardsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.ListAnalyticsDashboardsConditionKeys"></a>
+
+```typescript
+public readonly ListAnalyticsDashboardsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListAnalyticsDashboards action.
+
+---
+
 ##### `ListAnalyticsDataAssociationsConditionKeys`<sup>Required</sup> <a name="ListAnalyticsDataAssociationsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.ListAnalyticsDataAssociationsConditionKeys"></a>
 
 ```typescript
@@ -16141,6 +16769,18 @@ public readonly ListAnalyticsDataLakeDataSetsConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the ListAnalyticsDataLakeDataSets action.
+
+---
+
+##### `ListAnalyticsWidgetsConditionKeys`<sup>Required</sup> <a name="ListAnalyticsWidgetsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.ListAnalyticsWidgetsConditionKeys"></a>
+
+```typescript
+public readonly ListAnalyticsWidgetsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListAnalyticsWidgets action.
 
 ---
 
@@ -17056,6 +17696,30 @@ Condition keys applicable to the SearchAgentStatuses action.
 
 ---
 
+##### `SearchAnalyticsDashboardsConditionKeys`<sup>Required</sup> <a name="SearchAnalyticsDashboardsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.SearchAnalyticsDashboardsConditionKeys"></a>
+
+```typescript
+public readonly SearchAnalyticsDashboardsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the SearchAnalyticsDashboards action.
+
+---
+
+##### `SearchAnalyticsWidgetsConditionKeys`<sup>Required</sup> <a name="SearchAnalyticsWidgetsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.SearchAnalyticsWidgetsConditionKeys"></a>
+
+```typescript
+public readonly SearchAnalyticsWidgetsConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the SearchAnalyticsWidgets action.
+
+---
+
 ##### `SearchContactEvaluationsConditionKeys`<sup>Required</sup> <a name="SearchContactEvaluationsConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.SearchContactEvaluationsConditionKeys"></a>
 
 ```typescript
@@ -17749,6 +18413,54 @@ public readonly UpdateAgentStatusConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the UpdateAgentStatus action.
+
+---
+
+##### `UpdateAnalyticsDashboardContentConditionKeys`<sup>Required</sup> <a name="UpdateAnalyticsDashboardContentConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.UpdateAnalyticsDashboardContentConditionKeys"></a>
+
+```typescript
+public readonly UpdateAnalyticsDashboardContentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateAnalyticsDashboardContent action.
+
+---
+
+##### `UpdateAnalyticsDashboardMetadataConditionKeys`<sup>Required</sup> <a name="UpdateAnalyticsDashboardMetadataConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.UpdateAnalyticsDashboardMetadataConditionKeys"></a>
+
+```typescript
+public readonly UpdateAnalyticsDashboardMetadataConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateAnalyticsDashboardMetadata action.
+
+---
+
+##### `UpdateAnalyticsWidgetContentConditionKeys`<sup>Required</sup> <a name="UpdateAnalyticsWidgetContentConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.UpdateAnalyticsWidgetContentConditionKeys"></a>
+
+```typescript
+public readonly UpdateAnalyticsWidgetContentConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateAnalyticsWidgetContent action.
+
+---
+
+##### `UpdateAnalyticsWidgetMetadataConditionKeys`<sup>Required</sup> <a name="UpdateAnalyticsWidgetMetadataConditionKeys" id="@cdk_utils/iam.connect.ConnectConditions.property.UpdateAnalyticsWidgetMetadataConditionKeys"></a>
+
+```typescript
+public readonly UpdateAnalyticsWidgetMetadataConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateAnalyticsWidgetMetadata action.
 
 ---
 
@@ -18617,6 +19329,8 @@ new connect.ConnectOperations()
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CompleteAttachedFileUpload">CompleteAttachedFileUpload</a></code> | <code>string[]</code> | IAM actions required for the CompleteAttachedFileUpload API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CompleteAttachmentUpload">CompleteAttachmentUpload</a></code> | <code>string[]</code> | IAM actions required for the CompleteAttachmentUpload API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CreateAgentStatus">CreateAgentStatus</a></code> | <code>string[]</code> | IAM actions required for the CreateAgentStatus API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CreateAnalyticsDashboard">CreateAnalyticsDashboard</a></code> | <code>string[]</code> | IAM actions required for the CreateAnalyticsDashboard API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CreateAnalyticsWidget">CreateAnalyticsWidget</a></code> | <code>string[]</code> | IAM actions required for the CreateAnalyticsWidget API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CreateAttachedFile">CreateAttachedFile</a></code> | <code>string[]</code> | IAM actions required for the CreateAttachedFile API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CreateAuthCode">CreateAuthCode</a></code> | <code>string[]</code> | IAM actions required for the CreateAuthCode API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CreateContact">CreateContact</a></code> | <code>string[]</code> | IAM actions required for the CreateContact API call. |
@@ -18662,6 +19376,8 @@ new connect.ConnectOperations()
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.CreateWorkspacePage">CreateWorkspacePage</a></code> | <code>string[]</code> | IAM actions required for the CreateWorkspacePage API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeactivateEvaluationForm">DeactivateEvaluationForm</a></code> | <code>string[]</code> | IAM actions required for the DeactivateEvaluationForm API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeleteAllEntitySessions">DeleteAllEntitySessions</a></code> | <code>string[]</code> | IAM actions required for the DeleteAllEntitySessions API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeleteAnalyticsDashboard">DeleteAnalyticsDashboard</a></code> | <code>string[]</code> | IAM actions required for the DeleteAnalyticsDashboard API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeleteAnalyticsWidget">DeleteAnalyticsWidget</a></code> | <code>string[]</code> | IAM actions required for the DeleteAnalyticsWidget API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeleteAttachedFile">DeleteAttachedFile</a></code> | <code>string[]</code> | IAM actions required for the DeleteAttachedFile API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeleteContactData">DeleteContactData</a></code> | <code>string[]</code> | IAM actions required for the DeleteContactData API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeleteContactEvaluation">DeleteContactEvaluation</a></code> | <code>string[]</code> | IAM actions required for the DeleteContactEvaluation API call. |
@@ -18704,6 +19420,8 @@ new connect.ConnectOperations()
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeleteWorkspaceMedia">DeleteWorkspaceMedia</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkspaceMedia API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DeleteWorkspacePage">DeleteWorkspacePage</a></code> | <code>string[]</code> | IAM actions required for the DeleteWorkspacePage API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DescribeAgentStatus">DescribeAgentStatus</a></code> | <code>string[]</code> | IAM actions required for the DescribeAgentStatus API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DescribeAnalyticsDashboard">DescribeAnalyticsDashboard</a></code> | <code>string[]</code> | IAM actions required for the DescribeAnalyticsDashboard API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DescribeAnalyticsWidget">DescribeAnalyticsWidget</a></code> | <code>string[]</code> | IAM actions required for the DescribeAnalyticsWidget API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DescribeAttachedFilesConfiguration">DescribeAttachedFilesConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DescribeAttachedFilesConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DescribeAuthenticationProfile">DescribeAuthenticationProfile</a></code> | <code>string[]</code> | IAM actions required for the DescribeAuthenticationProfile API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.DescribeContact">DescribeContact</a></code> | <code>string[]</code> | IAM actions required for the DescribeContact API call. |
@@ -18764,8 +19482,10 @@ new connect.ConnectOperations()
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ImportPhoneNumber">ImportPhoneNumber</a></code> | <code>string[]</code> | IAM actions required for the ImportPhoneNumber API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ImportWorkspaceMedia">ImportWorkspaceMedia</a></code> | <code>string[]</code> | IAM actions required for the ImportWorkspaceMedia API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ListAgentStatuses">ListAgentStatuses</a></code> | <code>string[]</code> | IAM actions required for the ListAgentStatuses API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ListAnalyticsDashboards">ListAnalyticsDashboards</a></code> | <code>string[]</code> | IAM actions required for the ListAnalyticsDashboards API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ListAnalyticsDataAssociations">ListAnalyticsDataAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListAnalyticsDataAssociations API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ListAnalyticsDataLakeDataSets">ListAnalyticsDataLakeDataSets</a></code> | <code>string[]</code> | IAM actions required for the ListAnalyticsDataLakeDataSets API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ListAnalyticsWidgets">ListAnalyticsWidgets</a></code> | <code>string[]</code> | IAM actions required for the ListAnalyticsWidgets API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ListApprovedOrigins">ListApprovedOrigins</a></code> | <code>string[]</code> | IAM actions required for the ListApprovedOrigins API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ListAssociatedContacts">ListAssociatedContacts</a></code> | <code>string[]</code> | IAM actions required for the ListAssociatedContacts API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ListAttachedFilesConfigurations">ListAttachedFilesConfigurations</a></code> | <code>string[]</code> | IAM actions required for the ListAttachedFilesConfigurations API call. |
@@ -18869,6 +19589,8 @@ new connect.ConnectOperations()
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ResumeContact">ResumeContact</a></code> | <code>string[]</code> | IAM actions required for the ResumeContact API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.ResumeContactRecording">ResumeContactRecording</a></code> | <code>string[]</code> | IAM actions required for the ResumeContactRecording API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchAgentStatuses">SearchAgentStatuses</a></code> | <code>string[]</code> | IAM actions required for the SearchAgentStatuses API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchAnalyticsDashboards">SearchAnalyticsDashboards</a></code> | <code>string[]</code> | IAM actions required for the SearchAnalyticsDashboards API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchAnalyticsWidgets">SearchAnalyticsWidgets</a></code> | <code>string[]</code> | IAM actions required for the SearchAnalyticsWidgets API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchAvailablePhoneNumbers">SearchAvailablePhoneNumbers</a></code> | <code>string[]</code> | IAM actions required for the SearchAvailablePhoneNumbers API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchContactEvaluations">SearchContactEvaluations</a></code> | <code>string[]</code> | IAM actions required for the SearchContactEvaluations API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchContactFlowModules">SearchContactFlowModules</a></code> | <code>string[]</code> | IAM actions required for the SearchContactFlowModules API call. |
@@ -18932,6 +19654,10 @@ new connect.ConnectOperations()
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UntagContact">UntagContact</a></code> | <code>string[]</code> | IAM actions required for the UntagContact API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UntagResource">UntagResource</a></code> | <code>string[]</code> | IAM actions required for the UntagResource API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UpdateAgentStatus">UpdateAgentStatus</a></code> | <code>string[]</code> | IAM actions required for the UpdateAgentStatus API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UpdateAnalyticsDashboardContent">UpdateAnalyticsDashboardContent</a></code> | <code>string[]</code> | IAM actions required for the UpdateAnalyticsDashboardContent API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UpdateAnalyticsDashboardMetadata">UpdateAnalyticsDashboardMetadata</a></code> | <code>string[]</code> | IAM actions required for the UpdateAnalyticsDashboardMetadata API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UpdateAnalyticsWidgetContent">UpdateAnalyticsWidgetContent</a></code> | <code>string[]</code> | IAM actions required for the UpdateAnalyticsWidgetContent API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UpdateAnalyticsWidgetMetadata">UpdateAnalyticsWidgetMetadata</a></code> | <code>string[]</code> | IAM actions required for the UpdateAnalyticsWidgetMetadata API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UpdateAttachedFilesConfiguration">UpdateAttachedFilesConfiguration</a></code> | <code>string[]</code> | IAM actions required for the UpdateAttachedFilesConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UpdateAuthenticationProfile">UpdateAuthenticationProfile</a></code> | <code>string[]</code> | IAM actions required for the UpdateAuthenticationProfile API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.UpdateContact">UpdateContact</a></code> | <code>string[]</code> | IAM actions required for the UpdateContact API call. |
@@ -19446,6 +20172,30 @@ public readonly CreateAgentStatus: string[];
 - *Type:* string[]
 
 IAM actions required for the CreateAgentStatus API call.
+
+---
+
+##### `CreateAnalyticsDashboard`<sup>Required</sup> <a name="CreateAnalyticsDashboard" id="@cdk_utils/iam.connect.ConnectOperations.property.CreateAnalyticsDashboard"></a>
+
+```typescript
+public readonly CreateAnalyticsDashboard: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateAnalyticsDashboard API call.
+
+---
+
+##### `CreateAnalyticsWidget`<sup>Required</sup> <a name="CreateAnalyticsWidget" id="@cdk_utils/iam.connect.ConnectOperations.property.CreateAnalyticsWidget"></a>
+
+```typescript
+public readonly CreateAnalyticsWidget: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateAnalyticsWidget API call.
 
 ---
 
@@ -19989,6 +20739,30 @@ IAM actions required for the DeleteAllEntitySessions API call.
 
 ---
 
+##### `DeleteAnalyticsDashboard`<sup>Required</sup> <a name="DeleteAnalyticsDashboard" id="@cdk_utils/iam.connect.ConnectOperations.property.DeleteAnalyticsDashboard"></a>
+
+```typescript
+public readonly DeleteAnalyticsDashboard: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAnalyticsDashboard API call.
+
+---
+
+##### `DeleteAnalyticsWidget`<sup>Required</sup> <a name="DeleteAnalyticsWidget" id="@cdk_utils/iam.connect.ConnectOperations.property.DeleteAnalyticsWidget"></a>
+
+```typescript
+public readonly DeleteAnalyticsWidget: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAnalyticsWidget API call.
+
+---
+
 ##### `DeleteAttachedFile`<sup>Required</sup> <a name="DeleteAttachedFile" id="@cdk_utils/iam.connect.ConnectOperations.property.DeleteAttachedFile"></a>
 
 ```typescript
@@ -20490,6 +21264,30 @@ public readonly DescribeAgentStatus: string[];
 - *Type:* string[]
 
 IAM actions required for the DescribeAgentStatus API call.
+
+---
+
+##### `DescribeAnalyticsDashboard`<sup>Required</sup> <a name="DescribeAnalyticsDashboard" id="@cdk_utils/iam.connect.ConnectOperations.property.DescribeAnalyticsDashboard"></a>
+
+```typescript
+public readonly DescribeAnalyticsDashboard: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeAnalyticsDashboard API call.
+
+---
+
+##### `DescribeAnalyticsWidget`<sup>Required</sup> <a name="DescribeAnalyticsWidget" id="@cdk_utils/iam.connect.ConnectOperations.property.DescribeAnalyticsWidget"></a>
+
+```typescript
+public readonly DescribeAnalyticsWidget: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DescribeAnalyticsWidget API call.
 
 ---
 
@@ -21213,6 +22011,18 @@ IAM actions required for the ListAgentStatuses API call.
 
 ---
 
+##### `ListAnalyticsDashboards`<sup>Required</sup> <a name="ListAnalyticsDashboards" id="@cdk_utils/iam.connect.ConnectOperations.property.ListAnalyticsDashboards"></a>
+
+```typescript
+public readonly ListAnalyticsDashboards: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAnalyticsDashboards API call.
+
+---
+
 ##### `ListAnalyticsDataAssociations`<sup>Required</sup> <a name="ListAnalyticsDataAssociations" id="@cdk_utils/iam.connect.ConnectOperations.property.ListAnalyticsDataAssociations"></a>
 
 ```typescript
@@ -21234,6 +22044,18 @@ public readonly ListAnalyticsDataLakeDataSets: string[];
 - *Type:* string[]
 
 IAM actions required for the ListAnalyticsDataLakeDataSets API call.
+
+---
+
+##### `ListAnalyticsWidgets`<sup>Required</sup> <a name="ListAnalyticsWidgets" id="@cdk_utils/iam.connect.ConnectOperations.property.ListAnalyticsWidgets"></a>
+
+```typescript
+public readonly ListAnalyticsWidgets: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAnalyticsWidgets API call.
 
 ---
 
@@ -22473,6 +23295,30 @@ IAM actions required for the SearchAgentStatuses API call.
 
 ---
 
+##### `SearchAnalyticsDashboards`<sup>Required</sup> <a name="SearchAnalyticsDashboards" id="@cdk_utils/iam.connect.ConnectOperations.property.SearchAnalyticsDashboards"></a>
+
+```typescript
+public readonly SearchAnalyticsDashboards: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the SearchAnalyticsDashboards API call.
+
+---
+
+##### `SearchAnalyticsWidgets`<sup>Required</sup> <a name="SearchAnalyticsWidgets" id="@cdk_utils/iam.connect.ConnectOperations.property.SearchAnalyticsWidgets"></a>
+
+```typescript
+public readonly SearchAnalyticsWidgets: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the SearchAnalyticsWidgets API call.
+
+---
+
 ##### `SearchAvailablePhoneNumbers`<sup>Required</sup> <a name="SearchAvailablePhoneNumbers" id="@cdk_utils/iam.connect.ConnectOperations.property.SearchAvailablePhoneNumbers"></a>
 
 ```typescript
@@ -23226,6 +24072,54 @@ public readonly UpdateAgentStatus: string[];
 - *Type:* string[]
 
 IAM actions required for the UpdateAgentStatus API call.
+
+---
+
+##### `UpdateAnalyticsDashboardContent`<sup>Required</sup> <a name="UpdateAnalyticsDashboardContent" id="@cdk_utils/iam.connect.ConnectOperations.property.UpdateAnalyticsDashboardContent"></a>
+
+```typescript
+public readonly UpdateAnalyticsDashboardContent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAnalyticsDashboardContent API call.
+
+---
+
+##### `UpdateAnalyticsDashboardMetadata`<sup>Required</sup> <a name="UpdateAnalyticsDashboardMetadata" id="@cdk_utils/iam.connect.ConnectOperations.property.UpdateAnalyticsDashboardMetadata"></a>
+
+```typescript
+public readonly UpdateAnalyticsDashboardMetadata: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAnalyticsDashboardMetadata API call.
+
+---
+
+##### `UpdateAnalyticsWidgetContent`<sup>Required</sup> <a name="UpdateAnalyticsWidgetContent" id="@cdk_utils/iam.connect.ConnectOperations.property.UpdateAnalyticsWidgetContent"></a>
+
+```typescript
+public readonly UpdateAnalyticsWidgetContent: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAnalyticsWidgetContent API call.
+
+---
+
+##### `UpdateAnalyticsWidgetMetadata`<sup>Required</sup> <a name="UpdateAnalyticsWidgetMetadata" id="@cdk_utils/iam.connect.ConnectOperations.property.UpdateAnalyticsWidgetMetadata"></a>
+
+```typescript
+public readonly UpdateAnalyticsWidgetMetadata: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAnalyticsWidgetMetadata API call.
 
 ---
 
@@ -24093,6 +24987,8 @@ new connect.ConnectResources()
 | --- | --- |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.agentStatus">agentStatus</a></code> | Builds an ARN for the agent-status resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.aiAgent">aiAgent</a></code> | Builds an ARN for the ai-agent resource. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectResources.analyticsDashboard">analyticsDashboard</a></code> | Builds an ARN for the analytics-dashboard resource. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectResources.analyticsWidget">analyticsWidget</a></code> | Builds an ARN for the analytics-widget resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.application">application</a></code> | Builds an ARN for the application resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.attachedFile">attachedFile</a></code> | Builds an ARN for the attached-file resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.authenticationProfile">authenticationProfile</a></code> | Builds an ARN for the authentication-profile resource. |
@@ -24113,6 +25009,8 @@ new connect.ConnectResources()
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.integrationAssociation">integrationAssociation</a></code> | Builds an ARN for the integration-association resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.isValidAgentStatusArn">isValidAgentStatusArn</a></code> | Validates whether a string is a valid ARN for the agent-status resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.isValidAiAgentArn">isValidAiAgentArn</a></code> | Validates whether a string is a valid ARN for the ai-agent resource. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectResources.isValidAnalyticsDashboardArn">isValidAnalyticsDashboardArn</a></code> | Validates whether a string is a valid ARN for the analytics-dashboard resource. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectResources.isValidAnalyticsWidgetArn">isValidAnalyticsWidgetArn</a></code> | Validates whether a string is a valid ARN for the analytics-widget resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.isValidApplicationArn">isValidApplicationArn</a></code> | Validates whether a string is a valid ARN for the application resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.isValidAttachedFileArn">isValidAttachedFileArn</a></code> | Validates whether a string is a valid ARN for the attached-file resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.isValidAuthenticationProfileArn">isValidAuthenticationProfileArn</a></code> | Validates whether a string is a valid ARN for the authentication-profile resource. |
@@ -24161,6 +25059,8 @@ new connect.ConnectResources()
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.notification">notification</a></code> | Builds an ARN for the notification resource. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.parseAgentStatusArn">parseAgentStatusArn</a></code> | Parses a agent-status ARN into its components. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.parseAiAgentArn">parseAiAgentArn</a></code> | Parses a ai-agent ARN into its components. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectResources.parseAnalyticsDashboardArn">parseAnalyticsDashboardArn</a></code> | Parses a analytics-dashboard ARN into its components. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectResources.parseAnalyticsWidgetArn">parseAnalyticsWidgetArn</a></code> | Parses a analytics-widget ARN into its components. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.parseApplicationArn">parseApplicationArn</a></code> | Parses a application ARN into its components. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.parseAttachedFileArn">parseAttachedFileArn</a></code> | Parses a attached-file ARN into its components. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectResources.parseAuthenticationProfileArn">parseAuthenticationProfileArn</a></code> | Parses a authentication-profile ARN into its components. |
@@ -24258,6 +25158,38 @@ Builds an ARN for the ai-agent resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.connect.ConnectResources.aiAgent.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.connect.ConnectAiAgentArnProps">ConnectAiAgentArnProps</a>
+
+---
+
+##### `analyticsDashboard` <a name="analyticsDashboard" id="@cdk_utils/iam.connect.ConnectResources.analyticsDashboard"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+connect.ConnectResources.analyticsDashboard(props: ConnectAnalyticsDashboardArnProps)
+```
+
+Builds an ARN for the analytics-dashboard resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.connect.ConnectResources.analyticsDashboard.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.connect.ConnectAnalyticsDashboardArnProps">ConnectAnalyticsDashboardArnProps</a>
+
+---
+
+##### `analyticsWidget` <a name="analyticsWidget" id="@cdk_utils/iam.connect.ConnectResources.analyticsWidget"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+connect.ConnectResources.analyticsWidget(props: ConnectAnalyticsWidgetArnProps)
+```
+
+Builds an ARN for the analytics-widget resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.connect.ConnectResources.analyticsWidget.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.connect.ConnectAnalyticsWidgetArnProps">ConnectAnalyticsWidgetArnProps</a>
 
 ---
 
@@ -24576,6 +25508,38 @@ connect.ConnectResources.isValidAiAgentArn(arn: string)
 Validates whether a string is a valid ARN for the ai-agent resource.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.connect.ConnectResources.isValidAiAgentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAnalyticsDashboardArn` <a name="isValidAnalyticsDashboardArn" id="@cdk_utils/iam.connect.ConnectResources.isValidAnalyticsDashboardArn"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+connect.ConnectResources.isValidAnalyticsDashboardArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the analytics-dashboard resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.connect.ConnectResources.isValidAnalyticsDashboardArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `isValidAnalyticsWidgetArn` <a name="isValidAnalyticsWidgetArn" id="@cdk_utils/iam.connect.ConnectResources.isValidAnalyticsWidgetArn"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+connect.ConnectResources.isValidAnalyticsWidgetArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the analytics-widget resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.connect.ConnectResources.isValidAnalyticsWidgetArn.parameter.arn"></a>
 
 - *Type:* string
 
@@ -25344,6 +26308,38 @@ connect.ConnectResources.parseAiAgentArn(arn: string)
 Parses a ai-agent ARN into its components.
 
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.connect.ConnectResources.parseAiAgentArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAnalyticsDashboardArn` <a name="parseAnalyticsDashboardArn" id="@cdk_utils/iam.connect.ConnectResources.parseAnalyticsDashboardArn"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+connect.ConnectResources.parseAnalyticsDashboardArn(arn: string)
+```
+
+Parses a analytics-dashboard ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.connect.ConnectResources.parseAnalyticsDashboardArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
+##### `parseAnalyticsWidgetArn` <a name="parseAnalyticsWidgetArn" id="@cdk_utils/iam.connect.ConnectResources.parseAnalyticsWidgetArn"></a>
+
+```typescript
+import { connect } from '@cdk_utils/iam'
+
+connect.ConnectResources.parseAnalyticsWidgetArn(arn: string)
+```
+
+Parses a analytics-widget ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.connect.ConnectResources.parseAnalyticsWidgetArn.parameter.arn"></a>
 
 - *Type:* string
 

@@ -5358,7 +5358,6 @@ Generates a condition block for `lambda:VpcIds`.
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.CreateWebFunctionEndpointConditionKeys">CreateWebFunctionEndpointConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateWebFunctionEndpoint action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.DeleteEventSourceMappingConditionKeys">DeleteEventSourceMappingConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteEventSourceMapping action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.DeleteFunctionUrlConfigConditionKeys">DeleteFunctionUrlConfigConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteFunctionUrlConfig action. |
-| <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.DeleteResourcePolicyConditionKeys">DeleteResourcePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteResourcePolicy action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.DeleteWebFunctionEndpointConditionKeys">DeleteWebFunctionEndpointConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteWebFunctionEndpoint action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.EVENT_SOURCE_TOKEN">EVENT_SOURCE_TOKEN</a></code> | <code>string</code> | Condition key: lambda:EventSourceToken (String). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.EXECUTION_STATUSES">EXECUTION_STATUSES</a></code> | <code>string</code> | Condition key: lambda:ExecutionStatuses (ArrayOfString). |
@@ -5372,7 +5371,6 @@ Generates a condition block for `lambda:VpcIds`.
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.ListFunctionUrlConfigsConditionKeys">ListFunctionUrlConfigsConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListFunctionUrlConfigs action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.PRINCIPAL">PRINCIPAL</a></code> | <code>string</code> | Condition key: lambda:Principal (String). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.PutFunctionCodeSigningConfigConditionKeys">PutFunctionCodeSigningConfigConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutFunctionCodeSigningConfig action. |
-| <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.PutResourcePolicyConditionKeys">PutResourcePolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutResourcePolicy action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.RemovePermissionConditionKeys">RemovePermissionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the RemovePermission action. |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.REQUEST_WEB_FUNCTION_AUTH_TYPE">REQUEST_WEB_FUNCTION_AUTH_TYPE</a></code> | <code>string</code> | Condition key: lambda:Request/WebFunctionAuthType (String). |
 | <code><a href="#@cdk_utils/iam.lambda.LambdaConditions.property.RESOURCE_WEB_FUNCTION_AUTH_TYPE">RESOURCE_WEB_FUNCTION_AUTH_TYPE</a></code> | <code>string</code> | Condition key: lambda:Resource/WebFunctionAuthType (String). |
@@ -5642,18 +5640,6 @@ Condition keys applicable to the DeleteFunctionUrlConfig action.
 
 ---
 
-##### `DeleteResourcePolicyConditionKeys`<sup>Required</sup> <a name="DeleteResourcePolicyConditionKeys" id="@cdk_utils/iam.lambda.LambdaConditions.property.DeleteResourcePolicyConditionKeys"></a>
-
-```typescript
-public readonly DeleteResourcePolicyConditionKeys: string[];
-```
-
-- *Type:* string[]
-
-Condition keys applicable to the DeleteResourcePolicy action.
-
----
-
 ##### `DeleteWebFunctionEndpointConditionKeys`<sup>Required</sup> <a name="DeleteWebFunctionEndpointConditionKeys" id="@cdk_utils/iam.lambda.LambdaConditions.property.DeleteWebFunctionEndpointConditionKeys"></a>
 
 ```typescript
@@ -5807,18 +5793,6 @@ public readonly PutFunctionCodeSigningConfigConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the PutFunctionCodeSigningConfig action.
-
----
-
-##### `PutResourcePolicyConditionKeys`<sup>Required</sup> <a name="PutResourcePolicyConditionKeys" id="@cdk_utils/iam.lambda.LambdaConditions.property.PutResourcePolicyConditionKeys"></a>
-
-```typescript
-public readonly PutResourcePolicyConditionKeys: string[];
-```
-
-- *Type:* string[]
-
-Condition keys applicable to the PutResourcePolicy action.
 
 ---
 

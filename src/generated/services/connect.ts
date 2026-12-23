@@ -108,6 +108,10 @@ export class ConnectActions {
 		"connect:CompleteAttachedFileUpload";
 	/** [Write] connect:CreateAgentStatus */
 	static readonly CreateAgentStatus = "connect:CreateAgentStatus";
+	/** [Write] connect:CreateAnalyticsDashboard */
+	static readonly CreateAnalyticsDashboard = "connect:CreateAnalyticsDashboard";
+	/** [Write] connect:CreateAnalyticsWidget */
+	static readonly CreateAnalyticsWidget = "connect:CreateAnalyticsWidget";
 	/** [Write] connect:CreateAttachedFile */
 	static readonly CreateAttachedFile = "connect:CreateAttachedFile";
 	/** [Write] connect:CreateAuthenticationProfile */
@@ -200,6 +204,10 @@ export class ConnectActions {
 	static readonly CreateWorkspacePage = "connect:CreateWorkspacePage";
 	/** [Write] connect:DeactivateEvaluationForm */
 	static readonly DeactivateEvaluationForm = "connect:DeactivateEvaluationForm";
+	/** [Write] connect:DeleteAnalyticsDashboard */
+	static readonly DeleteAnalyticsDashboard = "connect:DeleteAnalyticsDashboard";
+	/** [Write] connect:DeleteAnalyticsWidget */
+	static readonly DeleteAnalyticsWidget = "connect:DeleteAnalyticsWidget";
 	/** [Write] connect:DeleteAttachedFile */
 	static readonly DeleteAttachedFile = "connect:DeleteAttachedFile";
 	/** [Write] connect:DeleteContactEvaluation */
@@ -284,6 +292,11 @@ export class ConnectActions {
 	static readonly DeleteWorkspacePage = "connect:DeleteWorkspacePage";
 	/** [Read] connect:DescribeAgentStatus */
 	static readonly DescribeAgentStatus = "connect:DescribeAgentStatus";
+	/** [Read] connect:DescribeAnalyticsDashboard */
+	static readonly DescribeAnalyticsDashboard =
+		"connect:DescribeAnalyticsDashboard";
+	/** [Read] connect:DescribeAnalyticsWidget */
+	static readonly DescribeAnalyticsWidget = "connect:DescribeAnalyticsWidget";
 	/** [Read] connect:DescribeAttachedFilesConfiguration */
 	static readonly DescribeAttachedFilesConfiguration =
 		"connect:DescribeAttachedFilesConfiguration";
@@ -466,12 +479,16 @@ export class ConnectActions {
 	static readonly ImportWorkspaceMedia = "connect:ImportWorkspaceMedia";
 	/** [List] connect:ListAgentStatuses */
 	static readonly ListAgentStatuses = "connect:ListAgentStatuses";
+	/** [List] connect:ListAnalyticsDashboards */
+	static readonly ListAnalyticsDashboards = "connect:ListAnalyticsDashboards";
 	/** [List] connect:ListAnalyticsDataAssociations */
 	static readonly ListAnalyticsDataAssociations =
 		"connect:ListAnalyticsDataAssociations";
 	/** [List] connect:ListAnalyticsDataLakeDataSets */
 	static readonly ListAnalyticsDataLakeDataSets =
 		"connect:ListAnalyticsDataLakeDataSets";
+	/** [List] connect:ListAnalyticsWidgets */
+	static readonly ListAnalyticsWidgets = "connect:ListAnalyticsWidgets";
 	/** [List] connect:ListApprovedOrigins */
 	static readonly ListApprovedOrigins = "connect:ListApprovedOrigins";
 	/** [List] connect:ListAssociatedContacts */
@@ -650,6 +667,11 @@ export class ConnectActions {
 	static readonly ResumeContactRecording = "connect:ResumeContactRecording";
 	/** [Read] connect:SearchAgentStatuses */
 	static readonly SearchAgentStatuses = "connect:SearchAgentStatuses";
+	/** [Read] connect:SearchAnalyticsDashboards */
+	static readonly SearchAnalyticsDashboards =
+		"connect:SearchAnalyticsDashboards";
+	/** [Read] connect:SearchAnalyticsWidgets */
+	static readonly SearchAnalyticsWidgets = "connect:SearchAnalyticsWidgets";
 	/** [List] connect:SearchAvailablePhoneNumbers */
 	static readonly SearchAvailablePhoneNumbers =
 		"connect:SearchAvailablePhoneNumbers";
@@ -784,6 +806,18 @@ export class ConnectActions {
 	static readonly UntagResource = "connect:UntagResource";
 	/** [Write] connect:UpdateAgentStatus */
 	static readonly UpdateAgentStatus = "connect:UpdateAgentStatus";
+	/** [Write] connect:UpdateAnalyticsDashboardContent */
+	static readonly UpdateAnalyticsDashboardContent =
+		"connect:UpdateAnalyticsDashboardContent";
+	/** [Write] connect:UpdateAnalyticsDashboardMetadata */
+	static readonly UpdateAnalyticsDashboardMetadata =
+		"connect:UpdateAnalyticsDashboardMetadata";
+	/** [Write] connect:UpdateAnalyticsWidgetContent */
+	static readonly UpdateAnalyticsWidgetContent =
+		"connect:UpdateAnalyticsWidgetContent";
+	/** [Write] connect:UpdateAnalyticsWidgetMetadata */
+	static readonly UpdateAnalyticsWidgetMetadata =
+		"connect:UpdateAnalyticsWidgetMetadata";
 	/** [Write] connect:UpdateAttachedFilesConfiguration */
 	static readonly UpdateAttachedFilesConfiguration =
 		"connect:UpdateAttachedFilesConfiguration";
@@ -952,6 +986,8 @@ export class ConnectActions {
 		ConnectActions.BatchDescribeDataTableValue,
 		ConnectActions.BatchGetAttachedFileMetadata,
 		ConnectActions.DescribeAgentStatus,
+		ConnectActions.DescribeAnalyticsDashboard,
+		ConnectActions.DescribeAnalyticsWidget,
 		ConnectActions.DescribeAttachedFilesConfiguration,
 		ConnectActions.DescribeAuthenticationProfile,
 		ConnectActions.DescribeContact,
@@ -1008,6 +1044,8 @@ export class ConnectActions {
 		ConnectActions.ListTagsForResource,
 		ConnectActions.ListUserNotifications,
 		ConnectActions.SearchAgentStatuses,
+		ConnectActions.SearchAnalyticsDashboards,
+		ConnectActions.SearchAnalyticsWidgets,
 		ConnectActions.SearchContactEvaluations,
 		ConnectActions.SearchContactFlowModules,
 		ConnectActions.SearchContactFlows,
@@ -1068,6 +1106,8 @@ export class ConnectActions {
 		ConnectActions.ClaimPhoneNumber,
 		ConnectActions.CompleteAttachedFileUpload,
 		ConnectActions.CreateAgentStatus,
+		ConnectActions.CreateAnalyticsDashboard,
+		ConnectActions.CreateAnalyticsWidget,
 		ConnectActions.CreateAttachedFile,
 		ConnectActions.CreateAuthenticationProfile,
 		ConnectActions.CreateContact,
@@ -1109,6 +1149,8 @@ export class ConnectActions {
 		ConnectActions.CreateWorkspace,
 		ConnectActions.CreateWorkspacePage,
 		ConnectActions.DeactivateEvaluationForm,
+		ConnectActions.DeleteAnalyticsDashboard,
+		ConnectActions.DeleteAnalyticsWidget,
 		ConnectActions.DeleteAttachedFile,
 		ConnectActions.DeleteContactEvaluation,
 		ConnectActions.DeleteContactFlow,
@@ -1209,6 +1251,10 @@ export class ConnectActions {
 		ConnectActions.TransferContact,
 		ConnectActions.UntagContact,
 		ConnectActions.UpdateAgentStatus,
+		ConnectActions.UpdateAnalyticsDashboardContent,
+		ConnectActions.UpdateAnalyticsDashboardMetadata,
+		ConnectActions.UpdateAnalyticsWidgetContent,
+		ConnectActions.UpdateAnalyticsWidgetMetadata,
 		ConnectActions.UpdateAttachedFilesConfiguration,
 		ConnectActions.UpdateAuthenticationProfile,
 		ConnectActions.UpdateContact,
@@ -1281,8 +1327,10 @@ export class ConnectActions {
 		ConnectActions.BatchGetFlowAssociation,
 		ConnectActions.actionGetTrafficDistribution,
 		ConnectActions.ListAgentStatuses,
+		ConnectActions.ListAnalyticsDashboards,
 		ConnectActions.ListAnalyticsDataAssociations,
 		ConnectActions.ListAnalyticsDataLakeDataSets,
+		ConnectActions.ListAnalyticsWidgets,
 		ConnectActions.ListApprovedOrigins,
 		ConnectActions.ListAssociatedContacts,
 		ConnectActions.ListAttachedFilesConfigurations,
@@ -1426,6 +1474,70 @@ export interface ConnectAiAgentArnComponents {
 	readonly aiAgentId: string;
 	/** The Version component. */
 	readonly version: string;
+}
+
+/**
+ * Properties for building a analytics-dashboard ARN.
+ */
+export interface ConnectAnalyticsDashboardArnProps {
+	/** The InstanceId component of the ARN. */
+	readonly instanceId: string;
+	/** The AnalyticsDashboardId component of the ARN. */
+	readonly analyticsDashboardId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a analytics-dashboard ARN.
+ */
+export interface ConnectAnalyticsDashboardArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The InstanceId component. */
+	readonly instanceId: string;
+	/** The AnalyticsDashboardId component. */
+	readonly analyticsDashboardId: string;
+}
+
+/**
+ * Properties for building a analytics-widget ARN.
+ */
+export interface ConnectAnalyticsWidgetArnProps {
+	/** The InstanceId component of the ARN. */
+	readonly instanceId: string;
+	/** The AnalyticsWidgetId component of the ARN. */
+	readonly analyticsWidgetId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a analytics-widget ARN.
+ */
+export interface ConnectAnalyticsWidgetArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The InstanceId component. */
+	readonly instanceId: string;
+	/** The AnalyticsWidgetId component. */
+	readonly analyticsWidgetId: string;
 }
 
 /**
@@ -2772,6 +2884,10 @@ const AgentStatusArnRegex =
 	/^arn:(?<partition>[^:]+):connect:(?<region>[^:]*):(?<account>[^:]*):instance\/(?<instanceId>[^:/?]+)\/agent-state\/(?<agentStatusId>[^:/?]+)$/;
 const AiAgentArnRegex =
 	/^arn:(?<partition>[^:]+):wisdom:(?<region>[^:]*):(?<account>[^:]*):ai-agent\/(?<assistantId>[^:/?]+)\/(?<aiAgentId>[^:/?]+):(?<version>[^:/?]+)$/;
+const AnalyticsDashboardArnRegex =
+	/^arn:(?<partition>[^:]+):connect:(?<region>[^:]*):(?<account>[^:]*):instance\/(?<instanceId>[^:/?]+)\/analytics-dashboard\/(?<analyticsDashboardId>[^:/?]+)$/;
+const AnalyticsWidgetArnRegex =
+	/^arn:(?<partition>[^:]+):connect:(?<region>[^:]*):(?<account>[^:]*):instance\/(?<instanceId>[^:/?]+)\/analytics-widget\/(?<analyticsWidgetId>[^:/?]+)$/;
 const ApplicationArnRegex =
 	/^arn:(?<partition>[^:]+):app-integrations:(?<region>[^:]*):(?<account>[^:]*):application\/(?<applicationId>[^:/?]+)$/;
 const AttachedFileArnRegex =
@@ -2925,6 +3041,74 @@ export class ConnectResources {
 			assistantId: match.groups!.assistantId,
 			aiAgentId: match.groups!.aiAgentId,
 			version: match.groups!.version,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the analytics-dashboard resource.
+	 */
+	static analyticsDashboard(props: ConnectAnalyticsDashboardArnProps): string {
+		return `arn:${props.partition ?? "aws"}:connect:${props.region ?? "*"}:${props.account ?? "*"}:instance/${props.instanceId}/analytics-dashboard/${props.analyticsDashboardId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the analytics-dashboard resource.
+	 */
+	static isValidAnalyticsDashboardArn(arn: string): boolean {
+		return AnalyticsDashboardArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a analytics-dashboard ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAnalyticsDashboardArn(
+		arn: string,
+	): ConnectAnalyticsDashboardArnComponents {
+		const match = AnalyticsDashboardArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid analytics-dashboard ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			instanceId: match.groups!.instanceId,
+			analyticsDashboardId: match.groups!.analyticsDashboardId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the analytics-widget resource.
+	 */
+	static analyticsWidget(props: ConnectAnalyticsWidgetArnProps): string {
+		return `arn:${props.partition ?? "aws"}:connect:${props.region ?? "*"}:${props.account ?? "*"}:instance/${props.instanceId}/analytics-widget/${props.analyticsWidgetId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the analytics-widget resource.
+	 */
+	static isValidAnalyticsWidgetArn(arn: string): boolean {
+		return AnalyticsWidgetArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a analytics-widget ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseAnalyticsWidgetArn(
+		arn: string,
+	): ConnectAnalyticsWidgetArnComponents {
+		const match = AnalyticsWidgetArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid analytics-widget ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			instanceId: match.groups!.instanceId,
+			analyticsWidgetId: match.groups!.analyticsWidgetId,
 		};
 	}
 
@@ -4504,6 +4688,16 @@ export class ConnectOperations {
 		"connect:CreateAgentStatus",
 		"connect:TagResource",
 	];
+	/** IAM actions required for the CreateAnalyticsDashboard API call. */
+	static readonly CreateAnalyticsDashboard: string[] = [
+		"connect:CreateAnalyticsDashboard",
+		"connect:TagResource",
+	];
+	/** IAM actions required for the CreateAnalyticsWidget API call. */
+	static readonly CreateAnalyticsWidget: string[] = [
+		"connect:CreateAnalyticsWidget",
+		"connect:TagResource",
+	];
 	/** IAM actions required for the CreateAttachedFile API call. */
 	static readonly CreateAttachedFile: string[] = ["connect:CreateAttachedFile"];
 	/** IAM actions required for the CreateAuthCode API call. */
@@ -4689,6 +4883,14 @@ export class ConnectOperations {
 	];
 	/** IAM actions required for the DeleteAllEntitySessions API call. */
 	static readonly DeleteAllEntitySessions: string[] = [];
+	/** IAM actions required for the DeleteAnalyticsDashboard API call. */
+	static readonly DeleteAnalyticsDashboard: string[] = [
+		"connect:DeleteAnalyticsDashboard",
+	];
+	/** IAM actions required for the DeleteAnalyticsWidget API call. */
+	static readonly DeleteAnalyticsWidget: string[] = [
+		"connect:DeleteAnalyticsWidget",
+	];
 	/** IAM actions required for the DeleteAttachedFile API call. */
 	static readonly DeleteAttachedFile: string[] = ["connect:DeleteAttachedFile"];
 	/** IAM actions required for the DeleteContactData API call. */
@@ -4812,6 +5014,14 @@ export class ConnectOperations {
 	/** IAM actions required for the DescribeAgentStatus API call. */
 	static readonly DescribeAgentStatus: string[] = [
 		"connect:DescribeAgentStatus",
+	];
+	/** IAM actions required for the DescribeAnalyticsDashboard API call. */
+	static readonly DescribeAnalyticsDashboard: string[] = [
+		"connect:DescribeAnalyticsDashboard",
+	];
+	/** IAM actions required for the DescribeAnalyticsWidget API call. */
+	static readonly DescribeAnalyticsWidget: string[] = [
+		"connect:DescribeAnalyticsWidget",
 	];
 	/** IAM actions required for the DescribeAttachedFilesConfiguration API call. */
 	static readonly DescribeAttachedFilesConfiguration: string[] = [
@@ -5074,6 +5284,10 @@ export class ConnectOperations {
 	];
 	/** IAM actions required for the ListAgentStatuses API call. */
 	static readonly ListAgentStatuses: string[] = ["connect:ListAgentStatuses"];
+	/** IAM actions required for the ListAnalyticsDashboards API call. */
+	static readonly ListAnalyticsDashboards: string[] = [
+		"connect:ListAnalyticsDashboards",
+	];
 	/** IAM actions required for the ListAnalyticsDataAssociations API call. */
 	static readonly ListAnalyticsDataAssociations: string[] = [
 		"connect:ListAnalyticsDataAssociations",
@@ -5081,6 +5295,10 @@ export class ConnectOperations {
 	/** IAM actions required for the ListAnalyticsDataLakeDataSets API call. */
 	static readonly ListAnalyticsDataLakeDataSets: string[] = [
 		"connect:ListAnalyticsDataLakeDataSets",
+	];
+	/** IAM actions required for the ListAnalyticsWidgets API call. */
+	static readonly ListAnalyticsWidgets: string[] = [
+		"connect:ListAnalyticsWidgets",
 	];
 	/** IAM actions required for the ListApprovedOrigins API call. */
 	static readonly ListApprovedOrigins: string[] = [
@@ -5345,6 +5563,16 @@ export class ConnectOperations {
 		"connect:DescribeAgentStatus",
 		"connect:SearchAgentStatuses",
 	];
+	/** IAM actions required for the SearchAnalyticsDashboards API call. */
+	static readonly SearchAnalyticsDashboards: string[] = [
+		"connect:DescribeAnalyticsDashboard",
+		"connect:SearchAnalyticsDashboards",
+	];
+	/** IAM actions required for the SearchAnalyticsWidgets API call. */
+	static readonly SearchAnalyticsWidgets: string[] = [
+		"connect:DescribeAnalyticsWidget",
+		"connect:SearchAnalyticsWidgets",
+	];
 	/** IAM actions required for the SearchAvailablePhoneNumbers API call. */
 	static readonly SearchAvailablePhoneNumbers: string[] = [
 		"connect:SearchAvailablePhoneNumbers",
@@ -5534,6 +5762,7 @@ export class ConnectOperations {
 	/** IAM actions required for the StartOutboundVoiceContact API call. */
 	static readonly StartOutboundVoiceContact: string[] = [
 		"connect:StartOutboundVoiceContact",
+		"connect:TagResource",
 	];
 	/** IAM actions required for the StartScreenSharing API call. */
 	static readonly StartScreenSharing: string[] = ["connect:StartScreenSharing"];
@@ -5579,6 +5808,22 @@ export class ConnectOperations {
 	static readonly UntagResource: string[] = ["connect:UntagResource"];
 	/** IAM actions required for the UpdateAgentStatus API call. */
 	static readonly UpdateAgentStatus: string[] = ["connect:UpdateAgentStatus"];
+	/** IAM actions required for the UpdateAnalyticsDashboardContent API call. */
+	static readonly UpdateAnalyticsDashboardContent: string[] = [
+		"connect:UpdateAnalyticsDashboardContent",
+	];
+	/** IAM actions required for the UpdateAnalyticsDashboardMetadata API call. */
+	static readonly UpdateAnalyticsDashboardMetadata: string[] = [
+		"connect:UpdateAnalyticsDashboardMetadata",
+	];
+	/** IAM actions required for the UpdateAnalyticsWidgetContent API call. */
+	static readonly UpdateAnalyticsWidgetContent: string[] = [
+		"connect:UpdateAnalyticsWidgetContent",
+	];
+	/** IAM actions required for the UpdateAnalyticsWidgetMetadata API call. */
+	static readonly UpdateAnalyticsWidgetMetadata: string[] = [
+		"connect:UpdateAnalyticsWidgetMetadata",
+	];
 	/** IAM actions required for the UpdateAttachedFilesConfiguration API call. */
 	static readonly UpdateAttachedFilesConfiguration: string[] = [
 		"connect:UpdateAttachedFilesConfiguration",
@@ -6017,6 +6262,18 @@ export class ConnectConditions {
 		"aws:TagKeys",
 		"connect:InstanceId",
 	];
+	/** Condition keys applicable to the CreateAnalyticsDashboard action. */
+	static readonly CreateAnalyticsDashboardConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the CreateAnalyticsWidget action. */
+	static readonly CreateAnalyticsWidgetConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+		"connect:InstanceId",
+	];
 	/** Condition keys applicable to the CreateAttachedFile action. */
 	static readonly CreateAttachedFileConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -6233,6 +6490,16 @@ export class ConnectConditions {
 	static readonly DeactivateEvaluationFormConditionKeys: string[] = [
 		"connect:InstanceId",
 	];
+	/** Condition keys applicable to the DeleteAnalyticsDashboard action. */
+	static readonly DeleteAnalyticsDashboardConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the DeleteAnalyticsWidget action. */
+	static readonly DeleteAnalyticsWidgetConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
 	/** Condition keys applicable to the DeleteAttachedFile action. */
 	static readonly DeleteAttachedFileConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
@@ -6415,6 +6682,16 @@ export class ConnectConditions {
 	];
 	/** Condition keys applicable to the DescribeAgentStatus action. */
 	static readonly DescribeAgentStatusConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the DescribeAnalyticsDashboard action. */
+	static readonly DescribeAnalyticsDashboardConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the DescribeAnalyticsWidget action. */
+	static readonly DescribeAnalyticsWidgetConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 		"connect:InstanceId",
 	];
@@ -6770,12 +7047,20 @@ export class ConnectConditions {
 		"aws:ResourceTag/${TagKey}",
 		"connect:InstanceId",
 	];
+	/** Condition keys applicable to the ListAnalyticsDashboards action. */
+	static readonly ListAnalyticsDashboardsConditionKeys: string[] = [
+		"connect:InstanceId",
+	];
 	/** Condition keys applicable to the ListAnalyticsDataAssociations action. */
 	static readonly ListAnalyticsDataAssociationsConditionKeys: string[] = [
 		"connect:InstanceId",
 	];
 	/** Condition keys applicable to the ListAnalyticsDataLakeDataSets action. */
 	static readonly ListAnalyticsDataLakeDataSetsConditionKeys: string[] = [
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the ListAnalyticsWidgets action. */
+	static readonly ListAnalyticsWidgetsConditionKeys: string[] = [
 		"connect:InstanceId",
 	];
 	/** Condition keys applicable to the ListApprovedOrigins action. */
@@ -7086,6 +7371,16 @@ export class ConnectConditions {
 		"connect:InstanceId",
 		"connect:SearchTag/${TagKey}",
 	];
+	/** Condition keys applicable to the SearchAnalyticsDashboards action. */
+	static readonly SearchAnalyticsDashboardsConditionKeys: string[] = [
+		"connect:InstanceId",
+		"connect:SearchTag/${TagKey}",
+	];
+	/** Condition keys applicable to the SearchAnalyticsWidgets action. */
+	static readonly SearchAnalyticsWidgetsConditionKeys: string[] = [
+		"connect:InstanceId",
+		"connect:SearchTag/${TagKey}",
+	];
 	/** Condition keys applicable to the SearchContactEvaluations action. */
 	static readonly SearchContactEvaluationsConditionKeys: string[] = [
 		"connect:InstanceId",
@@ -7376,6 +7671,26 @@ export class ConnectConditions {
 	static readonly UntagResourceConditionKeys: string[] = ["aws:TagKeys"];
 	/** Condition keys applicable to the UpdateAgentStatus action. */
 	static readonly UpdateAgentStatusConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the UpdateAnalyticsDashboardContent action. */
+	static readonly UpdateAnalyticsDashboardContentConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the UpdateAnalyticsDashboardMetadata action. */
+	static readonly UpdateAnalyticsDashboardMetadataConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the UpdateAnalyticsWidgetContent action. */
+	static readonly UpdateAnalyticsWidgetContentConditionKeys: string[] = [
+		"aws:ResourceTag/${TagKey}",
+		"connect:InstanceId",
+	];
+	/** Condition keys applicable to the UpdateAnalyticsWidgetMetadata action. */
+	static readonly UpdateAnalyticsWidgetMetadataConditionKeys: string[] = [
 		"aws:ResourceTag/${TagKey}",
 		"connect:InstanceId",
 	];

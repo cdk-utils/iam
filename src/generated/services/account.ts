@@ -18,6 +18,8 @@ export class AccountActions {
 	static readonly CloseAccount = "account:CloseAccount";
 	/** [Write] account:DeleteAlternateContact */
 	static readonly DeleteAlternateContact = "account:DeleteAlternateContact";
+	/** [Write] account:DeleteMpaConfiguration */
+	static readonly DeleteMpaConfiguration = "account:DeleteMpaConfiguration";
 	/** [Write] account:DisableRegion */
 	static readonly DisableRegion = "account:DisableRegion";
 	/** [Write] account:EnableRegion */
@@ -31,6 +33,8 @@ export class AccountActions {
 	/** [Read] account:GetGovCloudAccountInformation */
 	static readonly actionGetGovCloudAccountInformation =
 		"account:GetGovCloudAccountInformation";
+	/** [Read] account:GetMpaConfiguration */
+	static readonly actionGetMpaConfiguration = "account:GetMpaConfiguration";
 	/** [Read] account:GetPrimaryEmail */
 	static readonly actionGetPrimaryEmail = "account:GetPrimaryEmail";
 	/** [Read] account:GetPrimaryEmailUpdateStatus */
@@ -46,6 +50,8 @@ export class AccountActions {
 	static readonly PutAlternateContact = "account:PutAlternateContact";
 	/** [Write] account:PutContactInformation */
 	static readonly PutContactInformation = "account:PutContactInformation";
+	/** [Write] account:PutMpaConfiguration */
+	static readonly PutMpaConfiguration = "account:PutMpaConfiguration";
 	/** [Write] account:ReopenAccount */
 	static readonly ReopenAccount = "account:ReopenAccount";
 	/** [Write] account:SendPhoneNumberVerification */
@@ -62,6 +68,7 @@ export class AccountActions {
 		AccountActions.actionGetAlternateContact,
 		AccountActions.actionGetContactInformation,
 		AccountActions.actionGetGovCloudAccountInformation,
+		AccountActions.actionGetMpaConfiguration,
 		AccountActions.actionGetPrimaryEmail,
 		AccountActions.actionGetPrimaryEmailUpdateStatus,
 		AccountActions.actionGetRegionOptStatus,
@@ -71,11 +78,13 @@ export class AccountActions {
 		AccountActions.AcceptPrimaryEmailUpdate,
 		AccountActions.CloseAccount,
 		AccountActions.DeleteAlternateContact,
+		AccountActions.DeleteMpaConfiguration,
 		AccountActions.DisableRegion,
 		AccountActions.EnableRegion,
 		AccountActions.PutAccountName,
 		AccountActions.PutAlternateContact,
 		AccountActions.PutContactInformation,
+		AccountActions.PutMpaConfiguration,
 		AccountActions.ReopenAccount,
 		AccountActions.SendPhoneNumberVerification,
 		AccountActions.StartPrimaryEmailUpdate,
@@ -234,6 +243,10 @@ export class AccountOperations {
 	static readonly DeleteAlternateContact: string[] = [
 		"account:DeleteAlternateContact",
 	];
+	/** IAM actions required for the DeleteMpaConfiguration API call. */
+	static readonly DeleteMpaConfiguration: string[] = [
+		"account:DeleteMpaConfiguration",
+	];
 	/** IAM actions required for the DisableRegion API call. */
 	static readonly DisableRegion: string[] = ["account:DisableRegion"];
 	/** IAM actions required for the EnableRegion API call. */
@@ -253,6 +266,10 @@ export class AccountOperations {
 	/** IAM actions required for the GetGovCloudAccountInformation API call. */
 	static readonly opGetGovCloudAccountInformation: string[] = [
 		"account:GetGovCloudAccountInformation",
+	];
+	/** IAM actions required for the GetMpaConfiguration API call. */
+	static readonly opGetMpaConfiguration: string[] = [
+		"account:GetMpaConfiguration",
 	];
 	/** IAM actions required for the GetPrimaryEmail API call. */
 	static readonly opGetPrimaryEmail: string[] = ["account:GetPrimaryEmail"];
@@ -278,6 +295,10 @@ export class AccountOperations {
 	/** IAM actions required for the PutContactInformation API call. */
 	static readonly PutContactInformation: string[] = [
 		"account:PutContactInformation",
+	];
+	/** IAM actions required for the PutMpaConfiguration API call. */
+	static readonly PutMpaConfiguration: string[] = [
+		"account:PutMpaConfiguration",
 	];
 	/** IAM actions required for the SendPhoneNumberVerification API call. */
 	static readonly SendPhoneNumberVerification: string[] = [
@@ -324,6 +345,10 @@ export class AccountConditions {
 	static readonly PutAlternateContactConditionKeys: string[] = [
 		"account:AlternateContactTypes",
 	];
+	/** Condition keys applicable to the PutMpaConfiguration action. */
+	static readonly PutMpaConfigurationConditionKeys: string[] = [
+		"account:MpaApprovalTeamArn",
+	];
 	/** Condition keys applicable to the StartPrimaryEmailUpdate action. */
 	static readonly StartPrimaryEmailUpdateConditionKeys: string[] = [
 		"account:EmailTargetDomain",
@@ -339,6 +364,8 @@ export class AccountConditions {
 	static readonly ALTERNATE_CONTACT_TYPES = "account:AlternateContactTypes";
 	/** Condition key: account:EmailTargetDomain (String) */
 	static readonly EMAIL_TARGET_DOMAIN = "account:EmailTargetDomain";
+	/** Condition key: account:MpaApprovalTeamArn (ARN) */
+	static readonly MPA_APPROVAL_TEAM_ARN = "account:MpaApprovalTeamArn";
 	/** Condition key: account:TargetRegion (String) */
 	static readonly TARGET_REGION = "account:TargetRegion";
 
@@ -384,6 +411,15 @@ export class AccountConditions {
 		value: string,
 	): Record<string, Record<string, string>> {
 		return { StringEquals: { "account:EmailTargetDomain": value } };
+	}
+
+	/**
+	 * Generates a condition block for `account:MpaApprovalTeamArn`.
+	 */
+	static mpaApprovalTeamARN(
+		value: string,
+	): Record<string, Record<string, string>> {
+		return { ArnEquals: { "account:MpaApprovalTeamArn": value } };
 	}
 
 	/**
