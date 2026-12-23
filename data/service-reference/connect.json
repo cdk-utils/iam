@@ -971,6 +971,58 @@
       }
     },
     {
+      "Name": "CreateAnalyticsDashboard",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-dashboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreateAnalyticsWidget",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-widget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CreateAttachedFile",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -2082,6 +2134,56 @@
       }
     },
     {
+      "Name": "DeleteAnalyticsDashboard",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-dashboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeleteAnalyticsWidget",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-widget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteAttachedFile",
       "ActionConditionKeys": [
         "aws:RequestTag/${TagKey}",
@@ -3034,6 +3136,56 @@
       ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeAnalyticsDashboard",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-dashboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DescribeAnalyticsWidget",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-widget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
       }
     },
@@ -4959,6 +5111,30 @@
       }
     },
     {
+      "Name": "ListAnalyticsDashboards",
+      "ActionConditionKeys": [
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "instance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListAnalyticsDataAssociations",
       "ActionConditionKeys": [
         "connect:InstanceId"
@@ -5004,6 +5180,30 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "ListAnalyticsWidgets",
+      "ActionConditionKeys": [
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "instance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -6338,6 +6538,12 @@
           "Name": "agent-status"
         },
         {
+          "Name": "analytics-dashboard"
+        },
+        {
+          "Name": "analytics-widget"
+        },
+        {
           "Name": "contact-evaluation"
         },
         {
@@ -6994,6 +7200,56 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "SearchAnalyticsDashboards",
+      "ActionConditionKeys": [
+        "connect:InstanceId",
+        "connect:SearchTag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "instance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "SearchAnalyticsWidgets",
+      "ActionConditionKeys": [
+        "connect:InstanceId",
+        "connect:SearchTag/${TagKey}"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "instance"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -8407,6 +8663,12 @@
           "Name": "agent-status"
         },
         {
+          "Name": "analytics-dashboard"
+        },
+        {
+          "Name": "analytics-widget"
+        },
+        {
           "Name": "contact-evaluation"
         },
         {
@@ -8568,6 +8830,12 @@
           "Name": "agent-status"
         },
         {
+          "Name": "analytics-dashboard"
+        },
+        {
+          "Name": "analytics-widget"
+        },
+        {
           "Name": "contact-evaluation"
         },
         {
@@ -8671,6 +8939,106 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "UpdateAnalyticsDashboardContent",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-dashboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateAnalyticsDashboardMetadata",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-dashboard"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateAnalyticsWidgetContent",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-widget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdateAnalyticsWidgetMetadata",
+      "ActionConditionKeys": [
+        "aws:ResourceTag/${TagKey}",
+        "connect:InstanceId"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "analytics-widget"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -11125,6 +11493,46 @@
       ]
     },
     {
+      "Name": "CreateAnalyticsDashboard",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAnalyticsDashboard",
+          "Service": "connect"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "create_analytics_dashboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateAnalyticsWidget",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAnalyticsWidget",
+          "Service": "connect"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "create_analytics_widget",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "CreateAttachedFile",
       "AuthorizedActions": [
         {
@@ -11921,6 +12329,38 @@
       ]
     },
     {
+      "Name": "DeleteAnalyticsDashboard",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAnalyticsDashboard",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "delete_analytics_dashboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteAnalyticsWidget",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAnalyticsWidget",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "delete_analytics_widget",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "DeleteAttachedFile",
       "AuthorizedActions": [
         {
@@ -12564,6 +13004,38 @@
         {
           "Name": "connect",
           "Method": "describe_agent_status",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeAnalyticsDashboard",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeAnalyticsDashboard",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "describe_analytics_dashboard",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DescribeAnalyticsWidget",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeAnalyticsWidget",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "describe_analytics_widget",
           "Package": "Boto3"
         }
       ]
@@ -13816,6 +14288,22 @@
       ]
     },
     {
+      "Name": "ListAnalyticsDashboards",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAnalyticsDashboards",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "list_analytics_dashboards",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "ListAnalyticsDataAssociations",
       "AuthorizedActions": [
         {
@@ -13843,6 +14331,22 @@
         {
           "Name": "connect",
           "Method": "list_analytics_data_lake_data_sets",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAnalyticsWidgets",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAnalyticsWidgets",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "list_analytics_widgets",
           "Package": "Boto3"
         }
       ]
@@ -15150,6 +15654,46 @@
       ]
     },
     {
+      "Name": "SearchAnalyticsDashboards",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeAnalyticsDashboard",
+          "Service": "connect"
+        },
+        {
+          "Name": "SearchAnalyticsDashboards",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "search_analytics_dashboards",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "SearchAnalyticsWidgets",
+      "AuthorizedActions": [
+        {
+          "Name": "DescribeAnalyticsWidget",
+          "Service": "connect"
+        },
+        {
+          "Name": "SearchAnalyticsWidgets",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "search_analytics_widgets",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
       "Name": "SearchAvailablePhoneNumbers",
       "AuthorizedActions": [
         {
@@ -15949,6 +16493,10 @@
         {
           "Name": "StartOutboundVoiceContact",
           "Service": "connect"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "connect"
         }
       ],
       "SDK": [
@@ -16215,6 +16763,70 @@
         {
           "Name": "connect",
           "Method": "update_agent_status",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateAnalyticsDashboardContent",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAnalyticsDashboardContent",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "update_analytics_dashboard_content",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateAnalyticsDashboardMetadata",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAnalyticsDashboardMetadata",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "update_analytics_dashboard_metadata",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateAnalyticsWidgetContent",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAnalyticsWidgetContent",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "update_analytics_widget_content",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateAnalyticsWidgetMetadata",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAnalyticsWidgetMetadata",
+          "Service": "connect"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "connect",
+          "Method": "update_analytics_widget_metadata",
           "Package": "Boto3"
         }
       ]
@@ -17336,6 +17948,24 @@
       "Name": "ai-agent",
       "ARNFormats": [
         "arn:${Partition}:wisdom:${Region}:${Account}:ai-agent/${AssistantId}/${AIAgentId}:${Version}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "analytics-dashboard",
+      "ARNFormats": [
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/analytics-dashboard/${AnalyticsDashboardId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "analytics-widget",
+      "ARNFormats": [
+        "arn:${Partition}:connect:${Region}:${Account}:instance/${InstanceId}/analytics-widget/${AnalyticsWidgetId}"
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}"

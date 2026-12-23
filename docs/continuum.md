@@ -969,6 +969,154 @@ Defaults to "*".
 
 ---
 
+### ContinuumPrivateConnectionsArnComponents <a name="ContinuumPrivateConnectionsArnComponents" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents"></a>
+
+Parsed components of a private-connections ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumPrivateConnectionsArnComponents: continuum.ContinuumPrivateConnectionsArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.property.privateConnectionId">privateConnectionId</a></code> | <code>string</code> | The PrivateConnectionId component. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `privateConnectionId`<sup>Required</sup> <a name="privateConnectionId" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.property.privateConnectionId"></a>
+
+```typescript
+public readonly privateConnectionId: string;
+```
+
+- *Type:* string
+
+The PrivateConnectionId component.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### ContinuumPrivateConnectionsArnProps <a name="ContinuumPrivateConnectionsArnProps" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps"></a>
+
+Properties for building a private-connections ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.Initializer"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+const continuumPrivateConnectionsArnProps: continuum.ContinuumPrivateConnectionsArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.property.privateConnectionId">privateConnectionId</a></code> | <code>string</code> | The PrivateConnectionId component of the ARN. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `privateConnectionId`<sup>Required</sup> <a name="privateConnectionId" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.property.privateConnectionId"></a>
+
+```typescript
+public readonly privateConnectionId: string;
+```
+
+- *Type:* string
+
+The PrivateConnectionId component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ### ContinuumSupplyChainManagedPolicyArnComponents <a name="ContinuumSupplyChainManagedPolicyArnComponents" id="@cdk_utils/iam.continuum.ContinuumSupplyChainManagedPolicyArnComponents"></a>
 
 Parsed components of a supply-chain-managed-policy ARN.
@@ -1596,6 +1744,9 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetEnvironment">actionGetEnvironment</a></code> | <code>string</code> | [Read] continuum:GetEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetIntegration">actionGetIntegration</a></code> | <code>string</code> | [Read] continuum:GetIntegration. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetPackageDecision">actionGetPackageDecision</a></code> | <code>string</code> | [Read] continuum:GetPackageDecision. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetPentestEstimate">actionGetPentestEstimate</a></code> | <code>string</code> | [Read] continuum:GetPentestEstimate. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetPrivateConnection">actionGetPrivateConnection</a></code> | <code>string</code> | [Read] continuum:GetPrivateConnection. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetProviderRegistrationManifest">actionGetProviderRegistrationManifest</a></code> | <code>string</code> | [Read] continuum:GetProviderRegistrationManifest. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetResourcePolicy">actionGetResourcePolicy</a></code> | <code>string</code> | [Read] continuum:GetResourcePolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetSupplyChainManagedPolicy">actionGetSupplyChainManagedPolicy</a></code> | <code>string</code> | [Read] continuum:GetSupplyChainManagedPolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.actionGetSupplyChainPolicy">actionGetSupplyChainPolicy</a></code> | <code>string</code> | [Read] continuum:GetSupplyChainPolicy. |
@@ -1624,12 +1775,14 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateIntegration">CreateIntegration</a></code> | <code>string</code> | [Write] continuum:CreateIntegration. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreatePackageDecision">CreatePackageDecision</a></code> | <code>string</code> | [Write] continuum:CreatePackageDecision. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreatePentest">CreatePentest</a></code> | <code>string</code> | [Write] continuum:CreatePentest. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreatePrivateConnection">CreatePrivateConnection</a></code> | <code>string</code> | [Write] continuum:CreatePrivateConnection. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicy">CreateSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:CreateSupplyChainPolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicyException">CreateSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:CreateSupplyChainPolicyException. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.CreateTargetDomain">CreateTargetDomain</a></code> | <code>string</code> | [Write] continuum:CreateTargetDomain. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteCollector">DeleteCollector</a></code> | <code>string</code> | [Write] continuum:DeleteCollector. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteEnvironment">DeleteEnvironment</a></code> | <code>string</code> | [Write] continuum:DeleteEnvironment. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteIntegration">DeleteIntegration</a></code> | <code>string</code> | [Write] continuum:DeleteIntegration. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeletePrivateConnection">DeletePrivateConnection</a></code> | <code>string</code> | [Write] continuum:DeletePrivateConnection. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteSupplyChainPolicy">DeleteSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:DeleteSupplyChainPolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteSupplyChainPolicyException">DeleteSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:DeleteSupplyChainPolicyException. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.DeleteTargetDomain">DeleteTargetDomain</a></code> | <code>string</code> | [Write] continuum:DeleteTargetDomain. |
@@ -1656,17 +1809,21 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentests">ListPentests</a></code> | <code>string</code> | [List] continuum:ListPentests. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestThreatModelRuns">ListPentestThreatModelRuns</a></code> | <code>string</code> | [List] continuum:ListPentestThreatModelRuns. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPentestThreats">ListPentestThreats</a></code> | <code>string</code> | [List] continuum:ListPentestThreats. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListPrivateConnections">ListPrivateConnections</a></code> | <code>string</code> | [List] continuum:ListPrivateConnections. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicies">ListSupplyChainPolicies</a></code> | <code>string</code> | [List] continuum:ListSupplyChainPolicies. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicyExceptions">ListSupplyChainPolicyExceptions</a></code> | <code>string</code> | [List] continuum:ListSupplyChainPolicyExceptions. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [Read] continuum:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ListTargetDomains">ListTargetDomains</a></code> | <code>string</code> | [List] continuum:ListTargetDomains. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.PutResourcePolicy">PutResourcePolicy</a></code> | <code>string</code> | [Write] continuum:PutResourcePolicy. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.ResumePentestJob">ResumePentestJob</a></code> | <code>string</code> | [Write] continuum:ResumePentestJob. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartIntegrationAuthorization">StartIntegrationAuthorization</a></code> | <code>string</code> | [Write] continuum:StartIntegrationAuthorization. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestCodeRemediation">StartPentestCodeRemediation</a></code> | <code>string</code> | [Write] continuum:StartPentestCodeRemediation. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestEstimationRun">StartPentestEstimationRun</a></code> | <code>string</code> | [Write] continuum:StartPentestEstimationRun. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestJob">StartPentestJob</a></code> | <code>string</code> | [Write] continuum:StartPentestJob. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestLoginValidationRun">StartPentestLoginValidationRun</a></code> | <code>string</code> | [Write] continuum:StartPentestLoginValidationRun. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestThreatModelRun">StartPentestThreatModelRun</a></code> | <code>string</code> | [Write] continuum:StartPentestThreatModelRun. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StopPentestEstimationRun">StopPentestEstimationRun</a></code> | <code>string</code> | [Write] continuum:StopPentestEstimationRun. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StopPentestJob">StopPentestJob</a></code> | <code>string</code> | [Write] continuum:StopPentestJob. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.StopPentestThreatModelRun">StopPentestThreatModelRun</a></code> | <code>string</code> | [Write] continuum:StopPentestThreatModelRun. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] continuum:TagResource. |
@@ -1678,6 +1835,7 @@ new continuum.ContinuumActions()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestDiscoveredDomains">UpdatePentestDiscoveredDomains</a></code> | <code>string</code> | [Write] continuum:UpdatePentestDiscoveredDomains. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestFinding">UpdatePentestFinding</a></code> | <code>string</code> | [Write] continuum:UpdatePentestFinding. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePentestIntegratedResources">UpdatePentestIntegratedResources</a></code> | <code>string</code> | [Write] continuum:UpdatePentestIntegratedResources. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePrivateConnectionCertificate">UpdatePrivateConnectionCertificate</a></code> | <code>string</code> | [Write] continuum:UpdatePrivateConnectionCertificate. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicy">UpdateSupplyChainPolicy</a></code> | <code>string</code> | [Write] continuum:UpdateSupplyChainPolicy. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateSupplyChainPolicyException">UpdateSupplyChainPolicyException</a></code> | <code>string</code> | [Write] continuum:UpdateSupplyChainPolicyException. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumActions.property.UpdateTargetDomain">UpdateTargetDomain</a></code> | <code>string</code> | [Write] continuum:UpdateTargetDomain. |
@@ -1790,6 +1948,42 @@ public readonly actionGetPackageDecision: string;
 - *Type:* string
 
 [Read] continuum:GetPackageDecision.
+
+---
+
+##### `actionGetPentestEstimate`<sup>Required</sup> <a name="actionGetPentestEstimate" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetPentestEstimate"></a>
+
+```typescript
+public readonly actionGetPentestEstimate: string;
+```
+
+- *Type:* string
+
+[Read] continuum:GetPentestEstimate.
+
+---
+
+##### `actionGetPrivateConnection`<sup>Required</sup> <a name="actionGetPrivateConnection" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetPrivateConnection"></a>
+
+```typescript
+public readonly actionGetPrivateConnection: string;
+```
+
+- *Type:* string
+
+[Read] continuum:GetPrivateConnection.
+
+---
+
+##### `actionGetProviderRegistrationManifest`<sup>Required</sup> <a name="actionGetProviderRegistrationManifest" id="@cdk_utils/iam.continuum.ContinuumActions.property.actionGetProviderRegistrationManifest"></a>
+
+```typescript
+public readonly actionGetProviderRegistrationManifest: string;
+```
+
+- *Type:* string
+
+[Read] continuum:GetProviderRegistrationManifest.
 
 ---
 
@@ -2129,6 +2323,18 @@ public readonly CreatePentest: string;
 
 ---
 
+##### `CreatePrivateConnection`<sup>Required</sup> <a name="CreatePrivateConnection" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreatePrivateConnection"></a>
+
+```typescript
+public readonly CreatePrivateConnection: string;
+```
+
+- *Type:* string
+
+[Write] continuum:CreatePrivateConnection.
+
+---
+
 ##### `CreateSupplyChainPolicy`<sup>Required</sup> <a name="CreateSupplyChainPolicy" id="@cdk_utils/iam.continuum.ContinuumActions.property.CreateSupplyChainPolicy"></a>
 
 ```typescript
@@ -2198,6 +2404,18 @@ public readonly DeleteIntegration: string;
 - *Type:* string
 
 [Write] continuum:DeleteIntegration.
+
+---
+
+##### `DeletePrivateConnection`<sup>Required</sup> <a name="DeletePrivateConnection" id="@cdk_utils/iam.continuum.ContinuumActions.property.DeletePrivateConnection"></a>
+
+```typescript
+public readonly DeletePrivateConnection: string;
+```
+
+- *Type:* string
+
+[Write] continuum:DeletePrivateConnection.
 
 ---
 
@@ -2513,6 +2731,18 @@ public readonly ListPentestThreats: string;
 
 ---
 
+##### `ListPrivateConnections`<sup>Required</sup> <a name="ListPrivateConnections" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListPrivateConnections"></a>
+
+```typescript
+public readonly ListPrivateConnections: string;
+```
+
+- *Type:* string
+
+[List] continuum:ListPrivateConnections.
+
+---
+
 ##### `ListSupplyChainPolicies`<sup>Required</sup> <a name="ListSupplyChainPolicies" id="@cdk_utils/iam.continuum.ContinuumActions.property.ListSupplyChainPolicies"></a>
 
 ```typescript
@@ -2573,6 +2803,18 @@ public readonly PutResourcePolicy: string;
 
 ---
 
+##### `ResumePentestJob`<sup>Required</sup> <a name="ResumePentestJob" id="@cdk_utils/iam.continuum.ContinuumActions.property.ResumePentestJob"></a>
+
+```typescript
+public readonly ResumePentestJob: string;
+```
+
+- *Type:* string
+
+[Write] continuum:ResumePentestJob.
+
+---
+
 ##### `SERVICE_PREFIX`<sup>Required</sup> <a name="SERVICE_PREFIX" id="@cdk_utils/iam.continuum.ContinuumActions.property.SERVICE_PREFIX"></a>
 
 ```typescript
@@ -2609,6 +2851,18 @@ public readonly StartPentestCodeRemediation: string;
 
 ---
 
+##### `StartPentestEstimationRun`<sup>Required</sup> <a name="StartPentestEstimationRun" id="@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestEstimationRun"></a>
+
+```typescript
+public readonly StartPentestEstimationRun: string;
+```
+
+- *Type:* string
+
+[Write] continuum:StartPentestEstimationRun.
+
+---
+
 ##### `StartPentestJob`<sup>Required</sup> <a name="StartPentestJob" id="@cdk_utils/iam.continuum.ContinuumActions.property.StartPentestJob"></a>
 
 ```typescript
@@ -2642,6 +2896,18 @@ public readonly StartPentestThreatModelRun: string;
 - *Type:* string
 
 [Write] continuum:StartPentestThreatModelRun.
+
+---
+
+##### `StopPentestEstimationRun`<sup>Required</sup> <a name="StopPentestEstimationRun" id="@cdk_utils/iam.continuum.ContinuumActions.property.StopPentestEstimationRun"></a>
+
+```typescript
+public readonly StopPentestEstimationRun: string;
+```
+
+- *Type:* string
+
+[Write] continuum:StopPentestEstimationRun.
 
 ---
 
@@ -2774,6 +3040,18 @@ public readonly UpdatePentestIntegratedResources: string;
 - *Type:* string
 
 [Write] continuum:UpdatePentestIntegratedResources.
+
+---
+
+##### `UpdatePrivateConnectionCertificate`<sup>Required</sup> <a name="UpdatePrivateConnectionCertificate" id="@cdk_utils/iam.continuum.ContinuumActions.property.UpdatePrivateConnectionCertificate"></a>
+
+```typescript
+public readonly UpdatePrivateConnectionCertificate: string;
+```
+
+- *Type:* string
+
+[Write] continuum:UpdatePrivateConnectionCertificate.
 
 ---
 
@@ -2980,8 +3258,10 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.COLLECTOR_ARN">COLLECTOR_ARN</a></code> | <code>string</code> | Condition key: continuum:CollectorArn (ArrayOfARN). |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateCollectorConditionKeys">CreateCollectorConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateCollector action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateEnvironmentConditionKeys">CreateEnvironmentConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateEnvironment action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateIntegrationConditionKeys">CreateIntegrationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateIntegration action. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreatePrivateConnectionConditionKeys">CreatePrivateConnectionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreatePrivateConnection action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateSupplyChainPolicyConditionKeys">CreateSupplyChainPolicyConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSupplyChainPolicy action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateSupplyChainPolicyExceptionConditionKeys">CreateSupplyChainPolicyExceptionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSupplyChainPolicyException action. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumConditions.property.CreateTargetDomainConditionKeys">CreateTargetDomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateTargetDomain action. |
@@ -3067,6 +3347,18 @@ Condition key: continuum:CollectorArn (ArrayOfARN).
 
 ---
 
+##### `CreateCollectorConditionKeys`<sup>Required</sup> <a name="CreateCollectorConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.CreateCollectorConditionKeys"></a>
+
+```typescript
+public readonly CreateCollectorConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateCollector action.
+
+---
+
 ##### `CreateEnvironmentConditionKeys`<sup>Required</sup> <a name="CreateEnvironmentConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.CreateEnvironmentConditionKeys"></a>
 
 ```typescript
@@ -3088,6 +3380,18 @@ public readonly CreateIntegrationConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateIntegration action.
+
+---
+
+##### `CreatePrivateConnectionConditionKeys`<sup>Required</sup> <a name="CreatePrivateConnectionConditionKeys" id="@cdk_utils/iam.continuum.ContinuumConditions.property.CreatePrivateConnectionConditionKeys"></a>
+
+```typescript
+public readonly CreatePrivateConnectionConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreatePrivateConnection action.
 
 ---
 
@@ -4351,6 +4655,7 @@ new continuum.ContinuumResources()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidCollectorsArn">isValidCollectorsArn</a></code> | Validates whether a string is a valid ARN for the collectors resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidEnvironmentsArn">isValidEnvironmentsArn</a></code> | Validates whether a string is a valid ARN for the environments resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidIntegrationsArn">isValidIntegrationsArn</a></code> | Validates whether a string is a valid ARN for the integrations resource. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidPrivateConnectionsArn">isValidPrivateConnectionsArn</a></code> | Validates whether a string is a valid ARN for the private-connections resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainManagedPolicyArn">isValidSupplyChainManagedPolicyArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-managed-policy resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyArn">isValidSupplyChainPolicyArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-policy resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainPolicyExceptionArn">isValidSupplyChainPolicyExceptionArn</a></code> | Validates whether a string is a valid ARN for the supply-chain-policy-exception resource. |
@@ -4361,10 +4666,12 @@ new continuum.ContinuumResources()
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseCollectorsArn">parseCollectorsArn</a></code> | Parses a collectors ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseEnvironmentsArn">parseEnvironmentsArn</a></code> | Parses a environments ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseIntegrationsArn">parseIntegrationsArn</a></code> | Parses a integrations ARN into its components. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parsePrivateConnectionsArn">parsePrivateConnectionsArn</a></code> | Parses a private-connections ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainManagedPolicyArn">parseSupplyChainManagedPolicyArn</a></code> | Parses a supply-chain-managed-policy ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyArn">parseSupplyChainPolicyArn</a></code> | Parses a supply-chain-policy ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainPolicyExceptionArn">parseSupplyChainPolicyExceptionArn</a></code> | Parses a supply-chain-policy-exception ARN into its components. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.parseTargetDomainArn">parseTargetDomainArn</a></code> | Parses a target-domain ARN into its components. |
+| <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.privateConnections">privateConnections</a></code> | Builds an ARN for the private-connections resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainManagedPolicy">supplyChainManagedPolicy</a></code> | Builds an ARN for the supply-chain-managed-policy resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicy">supplyChainPolicy</a></code> | Builds an ARN for the supply-chain-policy resource. |
 | <code><a href="#@cdk_utils/iam.continuum.ContinuumResources.supplyChainPolicyException">supplyChainPolicyException</a></code> | Builds an ARN for the supply-chain-policy-exception resource. |
@@ -4564,6 +4871,22 @@ Validates whether a string is a valid ARN for the integrations resource.
 
 ---
 
+##### `isValidPrivateConnectionsArn` <a name="isValidPrivateConnectionsArn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidPrivateConnectionsArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.isValidPrivateConnectionsArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the private-connections resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidPrivateConnectionsArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `isValidSupplyChainManagedPolicyArn` <a name="isValidSupplyChainManagedPolicyArn" id="@cdk_utils/iam.continuum.ContinuumResources.isValidSupplyChainManagedPolicyArn"></a>
 
 ```typescript
@@ -4724,6 +5047,22 @@ Parses a integrations ARN into its components.
 
 ---
 
+##### `parsePrivateConnectionsArn` <a name="parsePrivateConnectionsArn" id="@cdk_utils/iam.continuum.ContinuumResources.parsePrivateConnectionsArn"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.parsePrivateConnectionsArn(arn: string)
+```
+
+Parses a private-connections ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.parsePrivateConnectionsArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `parseSupplyChainManagedPolicyArn` <a name="parseSupplyChainManagedPolicyArn" id="@cdk_utils/iam.continuum.ContinuumResources.parseSupplyChainManagedPolicyArn"></a>
 
 ```typescript
@@ -4785,6 +5124,22 @@ Parses a target-domain ARN into its components.
 ###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.continuum.ContinuumResources.parseTargetDomainArn.parameter.arn"></a>
 
 - *Type:* string
+
+---
+
+##### `privateConnections` <a name="privateConnections" id="@cdk_utils/iam.continuum.ContinuumResources.privateConnections"></a>
+
+```typescript
+import { continuum } from '@cdk_utils/iam'
+
+continuum.ContinuumResources.privateConnections(props: ContinuumPrivateConnectionsArnProps)
+```
+
+Builds an ARN for the private-connections resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.continuum.ContinuumResources.privateConnections.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.continuum.ContinuumPrivateConnectionsArnProps">ContinuumPrivateConnectionsArnProps</a>
 
 ---
 

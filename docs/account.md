@@ -328,6 +328,7 @@ new account.AccountActions()
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.actionGetAlternateContact">actionGetAlternateContact</a></code> | <code>string</code> | [Read] account:GetAlternateContact. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.actionGetContactInformation">actionGetContactInformation</a></code> | <code>string</code> | [Read] account:GetContactInformation. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.actionGetGovCloudAccountInformation">actionGetGovCloudAccountInformation</a></code> | <code>string</code> | [Read] account:GetGovCloudAccountInformation. |
+| <code><a href="#@cdk_utils/iam.account.AccountActions.property.actionGetMpaConfiguration">actionGetMpaConfiguration</a></code> | <code>string</code> | [Read] account:GetMpaConfiguration. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.actionGetPrimaryEmail">actionGetPrimaryEmail</a></code> | <code>string</code> | [Read] account:GetPrimaryEmail. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.actionGetPrimaryEmailUpdateStatus">actionGetPrimaryEmailUpdateStatus</a></code> | <code>string</code> | [Read] account:GetPrimaryEmailUpdateStatus. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.actionGetRegionOptStatus">actionGetRegionOptStatus</a></code> | <code>string</code> | [Read] account:GetRegionOptStatus. |
@@ -338,12 +339,14 @@ new account.AccountActions()
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.AllWriteActions">AllWriteActions</a></code> | <code>string[]</code> | All write-level actions. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.CloseAccount">CloseAccount</a></code> | <code>string</code> | [Write] account:CloseAccount. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.DeleteAlternateContact">DeleteAlternateContact</a></code> | <code>string</code> | [Write] account:DeleteAlternateContact. |
+| <code><a href="#@cdk_utils/iam.account.AccountActions.property.DeleteMpaConfiguration">DeleteMpaConfiguration</a></code> | <code>string</code> | [Write] account:DeleteMpaConfiguration. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.DisableRegion">DisableRegion</a></code> | <code>string</code> | [Write] account:DisableRegion. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.EnableRegion">EnableRegion</a></code> | <code>string</code> | [Write] account:EnableRegion. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.ListRegions">ListRegions</a></code> | <code>string</code> | [List] account:ListRegions. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.PutAccountName">PutAccountName</a></code> | <code>string</code> | [Write] account:PutAccountName. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.PutAlternateContact">PutAlternateContact</a></code> | <code>string</code> | [Write] account:PutAlternateContact. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.PutContactInformation">PutContactInformation</a></code> | <code>string</code> | [Write] account:PutContactInformation. |
+| <code><a href="#@cdk_utils/iam.account.AccountActions.property.PutMpaConfiguration">PutMpaConfiguration</a></code> | <code>string</code> | [Write] account:PutMpaConfiguration. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.ReopenAccount">ReopenAccount</a></code> | <code>string</code> | [Write] account:ReopenAccount. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.SendPhoneNumberVerification">SendPhoneNumberVerification</a></code> | <code>string</code> | [Write] account:SendPhoneNumberVerification. |
 | <code><a href="#@cdk_utils/iam.account.AccountActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
@@ -409,6 +412,18 @@ public readonly actionGetGovCloudAccountInformation: string;
 - *Type:* string
 
 [Read] account:GetGovCloudAccountInformation.
+
+---
+
+##### `actionGetMpaConfiguration`<sup>Required</sup> <a name="actionGetMpaConfiguration" id="@cdk_utils/iam.account.AccountActions.property.actionGetMpaConfiguration"></a>
+
+```typescript
+public readonly actionGetMpaConfiguration: string;
+```
+
+- *Type:* string
+
+[Read] account:GetMpaConfiguration.
 
 ---
 
@@ -532,6 +547,18 @@ public readonly DeleteAlternateContact: string;
 
 ---
 
+##### `DeleteMpaConfiguration`<sup>Required</sup> <a name="DeleteMpaConfiguration" id="@cdk_utils/iam.account.AccountActions.property.DeleteMpaConfiguration"></a>
+
+```typescript
+public readonly DeleteMpaConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] account:DeleteMpaConfiguration.
+
+---
+
 ##### `DisableRegion`<sup>Required</sup> <a name="DisableRegion" id="@cdk_utils/iam.account.AccountActions.property.DisableRegion"></a>
 
 ```typescript
@@ -601,6 +628,18 @@ public readonly PutContactInformation: string;
 - *Type:* string
 
 [Write] account:PutContactInformation.
+
+---
+
+##### `PutMpaConfiguration`<sup>Required</sup> <a name="PutMpaConfiguration" id="@cdk_utils/iam.account.AccountActions.property.PutMpaConfiguration"></a>
+
+```typescript
+public readonly PutMpaConfiguration: string;
+```
+
+- *Type:* string
+
+[Write] account:PutMpaConfiguration.
 
 ---
 
@@ -690,6 +729,7 @@ new account.AccountConditions()
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.accountResourceOrgTags">accountResourceOrgTags</a></code> | Generates a condition block for `account:AccountResourceOrgTags/${TagKey}`. |
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.alternateContactTypes">alternateContactTypes</a></code> | Generates a condition block for `account:AlternateContactTypes`. |
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.emailTargetDomain">emailTargetDomain</a></code> | Generates a condition block for `account:EmailTargetDomain`. |
+| <code><a href="#@cdk_utils/iam.account.AccountConditions.mpaApprovalTeamARN">mpaApprovalTeamARN</a></code> | Generates a condition block for `account:MpaApprovalTeamArn`. |
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.targetRegion">targetRegion</a></code> | Generates a condition block for `account:TargetRegion`. |
 
 ---
@@ -758,6 +798,22 @@ Generates a condition block for `account:EmailTargetDomain`.
 
 ---
 
+##### `mpaApprovalTeamARN` <a name="mpaApprovalTeamARN" id="@cdk_utils/iam.account.AccountConditions.mpaApprovalTeamARN"></a>
+
+```typescript
+import { account } from '@cdk_utils/iam'
+
+account.AccountConditions.mpaApprovalTeamARN(value: string)
+```
+
+Generates a condition block for `account:MpaApprovalTeamArn`.
+
+###### `value`<sup>Required</sup> <a name="value" id="@cdk_utils/iam.account.AccountConditions.mpaApprovalTeamARN.parameter.value"></a>
+
+- *Type:* string
+
+---
+
 ##### `targetRegion` <a name="targetRegion" id="@cdk_utils/iam.account.AccountConditions.targetRegion"></a>
 
 ```typescript
@@ -789,7 +845,9 @@ Generates a condition block for `account:TargetRegion`.
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.property.DisableRegionConditionKeys">DisableRegionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DisableRegion action. |
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.property.EMAIL_TARGET_DOMAIN">EMAIL_TARGET_DOMAIN</a></code> | <code>string</code> | Condition key: account:EmailTargetDomain (String). |
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.property.EnableRegionConditionKeys">EnableRegionConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the EnableRegion action. |
+| <code><a href="#@cdk_utils/iam.account.AccountConditions.property.MPA_APPROVAL_TEAM_ARN">MPA_APPROVAL_TEAM_ARN</a></code> | <code>string</code> | Condition key: account:MpaApprovalTeamArn (ARN). |
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.property.PutAlternateContactConditionKeys">PutAlternateContactConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutAlternateContact action. |
+| <code><a href="#@cdk_utils/iam.account.AccountConditions.property.PutMpaConfigurationConditionKeys">PutMpaConfigurationConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutMpaConfiguration action. |
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.property.StartPrimaryEmailUpdateConditionKeys">StartPrimaryEmailUpdateConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the StartPrimaryEmailUpdate action. |
 | <code><a href="#@cdk_utils/iam.account.AccountConditions.property.TARGET_REGION">TARGET_REGION</a></code> | <code>string</code> | Condition key: account:TargetRegion (String). |
 
@@ -915,6 +973,18 @@ Condition keys applicable to the EnableRegion action.
 
 ---
 
+##### `MPA_APPROVAL_TEAM_ARN`<sup>Required</sup> <a name="MPA_APPROVAL_TEAM_ARN" id="@cdk_utils/iam.account.AccountConditions.property.MPA_APPROVAL_TEAM_ARN"></a>
+
+```typescript
+public readonly MPA_APPROVAL_TEAM_ARN: string;
+```
+
+- *Type:* string
+
+Condition key: account:MpaApprovalTeamArn (ARN).
+
+---
+
 ##### `PutAlternateContactConditionKeys`<sup>Required</sup> <a name="PutAlternateContactConditionKeys" id="@cdk_utils/iam.account.AccountConditions.property.PutAlternateContactConditionKeys"></a>
 
 ```typescript
@@ -924,6 +994,18 @@ public readonly PutAlternateContactConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the PutAlternateContact action.
+
+---
+
+##### `PutMpaConfigurationConditionKeys`<sup>Required</sup> <a name="PutMpaConfigurationConditionKeys" id="@cdk_utils/iam.account.AccountConditions.property.PutMpaConfigurationConditionKeys"></a>
+
+```typescript
+public readonly PutMpaConfigurationConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the PutMpaConfiguration action.
 
 ---
 
@@ -977,6 +1059,7 @@ new account.AccountOperations()
 | --- | --- | --- |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.AcceptPrimaryEmailUpdate">AcceptPrimaryEmailUpdate</a></code> | <code>string[]</code> | IAM actions required for the AcceptPrimaryEmailUpdate API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.DeleteAlternateContact">DeleteAlternateContact</a></code> | <code>string[]</code> | IAM actions required for the DeleteAlternateContact API call. |
+| <code><a href="#@cdk_utils/iam.account.AccountOperations.property.DeleteMpaConfiguration">DeleteMpaConfiguration</a></code> | <code>string[]</code> | IAM actions required for the DeleteMpaConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.DisableRegion">DisableRegion</a></code> | <code>string[]</code> | IAM actions required for the DisableRegion API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.EnableRegion">EnableRegion</a></code> | <code>string[]</code> | IAM actions required for the EnableRegion API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.ListRegions">ListRegions</a></code> | <code>string[]</code> | IAM actions required for the ListRegions API call. |
@@ -984,12 +1067,14 @@ new account.AccountOperations()
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.opGetAlternateContact">opGetAlternateContact</a></code> | <code>string[]</code> | IAM actions required for the GetAlternateContact API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.opGetContactInformation">opGetContactInformation</a></code> | <code>string[]</code> | IAM actions required for the GetContactInformation API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.opGetGovCloudAccountInformation">opGetGovCloudAccountInformation</a></code> | <code>string[]</code> | IAM actions required for the GetGovCloudAccountInformation API call. |
+| <code><a href="#@cdk_utils/iam.account.AccountOperations.property.opGetMpaConfiguration">opGetMpaConfiguration</a></code> | <code>string[]</code> | IAM actions required for the GetMpaConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.opGetPrimaryEmail">opGetPrimaryEmail</a></code> | <code>string[]</code> | IAM actions required for the GetPrimaryEmail API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.opGetPrimaryEmailUpdateStatus">opGetPrimaryEmailUpdateStatus</a></code> | <code>string[]</code> | IAM actions required for the GetPrimaryEmailUpdateStatus API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.opGetRegionOptStatus">opGetRegionOptStatus</a></code> | <code>string[]</code> | IAM actions required for the GetRegionOptStatus API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.PutAccountName">PutAccountName</a></code> | <code>string[]</code> | IAM actions required for the PutAccountName API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.PutAlternateContact">PutAlternateContact</a></code> | <code>string[]</code> | IAM actions required for the PutAlternateContact API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.PutContactInformation">PutContactInformation</a></code> | <code>string[]</code> | IAM actions required for the PutContactInformation API call. |
+| <code><a href="#@cdk_utils/iam.account.AccountOperations.property.PutMpaConfiguration">PutMpaConfiguration</a></code> | <code>string[]</code> | IAM actions required for the PutMpaConfiguration API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.SendPhoneNumberVerification">SendPhoneNumberVerification</a></code> | <code>string[]</code> | IAM actions required for the SendPhoneNumberVerification API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.StartPrimaryEmailUpdate">StartPrimaryEmailUpdate</a></code> | <code>string[]</code> | IAM actions required for the StartPrimaryEmailUpdate API call. |
 | <code><a href="#@cdk_utils/iam.account.AccountOperations.property.VerifyPhoneNumber">VerifyPhoneNumber</a></code> | <code>string[]</code> | IAM actions required for the VerifyPhoneNumber API call. |
@@ -1017,6 +1102,18 @@ public readonly DeleteAlternateContact: string[];
 - *Type:* string[]
 
 IAM actions required for the DeleteAlternateContact API call.
+
+---
+
+##### `DeleteMpaConfiguration`<sup>Required</sup> <a name="DeleteMpaConfiguration" id="@cdk_utils/iam.account.AccountOperations.property.DeleteMpaConfiguration"></a>
+
+```typescript
+public readonly DeleteMpaConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteMpaConfiguration API call.
 
 ---
 
@@ -1104,6 +1201,18 @@ IAM actions required for the GetGovCloudAccountInformation API call.
 
 ---
 
+##### `opGetMpaConfiguration`<sup>Required</sup> <a name="opGetMpaConfiguration" id="@cdk_utils/iam.account.AccountOperations.property.opGetMpaConfiguration"></a>
+
+```typescript
+public readonly opGetMpaConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetMpaConfiguration API call.
+
+---
+
 ##### `opGetPrimaryEmail`<sup>Required</sup> <a name="opGetPrimaryEmail" id="@cdk_utils/iam.account.AccountOperations.property.opGetPrimaryEmail"></a>
 
 ```typescript
@@ -1173,6 +1282,18 @@ public readonly PutContactInformation: string[];
 - *Type:* string[]
 
 IAM actions required for the PutContactInformation API call.
+
+---
+
+##### `PutMpaConfiguration`<sup>Required</sup> <a name="PutMpaConfiguration" id="@cdk_utils/iam.account.AccountOperations.property.PutMpaConfiguration"></a>
+
+```typescript
+public readonly PutMpaConfiguration: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the PutMpaConfiguration API call.
 
 ---
 

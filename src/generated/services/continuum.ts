@@ -51,6 +51,8 @@ export class ContinuumActions {
 	static readonly CreatePackageDecision = "continuum:CreatePackageDecision";
 	/** [Write] continuum:CreatePentest */
 	static readonly CreatePentest = "continuum:CreatePentest";
+	/** [Write] continuum:CreatePrivateConnection */
+	static readonly CreatePrivateConnection = "continuum:CreatePrivateConnection";
 	/** [Write] continuum:CreateSupplyChainPolicy */
 	static readonly CreateSupplyChainPolicy = "continuum:CreateSupplyChainPolicy";
 	/** [Write] continuum:CreateSupplyChainPolicyException */
@@ -64,6 +66,8 @@ export class ContinuumActions {
 	static readonly DeleteEnvironment = "continuum:DeleteEnvironment";
 	/** [Write] continuum:DeleteIntegration */
 	static readonly DeleteIntegration = "continuum:DeleteIntegration";
+	/** [Write] continuum:DeletePrivateConnection */
+	static readonly DeletePrivateConnection = "continuum:DeletePrivateConnection";
 	/** [Write] continuum:DeleteSupplyChainPolicy */
 	static readonly DeleteSupplyChainPolicy = "continuum:DeleteSupplyChainPolicy";
 	/** [Write] continuum:DeleteSupplyChainPolicyException */
@@ -92,6 +96,13 @@ export class ContinuumActions {
 	static readonly actionGetIntegration = "continuum:GetIntegration";
 	/** [Read] continuum:GetPackageDecision */
 	static readonly actionGetPackageDecision = "continuum:GetPackageDecision";
+	/** [Read] continuum:GetPentestEstimate */
+	static readonly actionGetPentestEstimate = "continuum:GetPentestEstimate";
+	/** [Read] continuum:GetPrivateConnection */
+	static readonly actionGetPrivateConnection = "continuum:GetPrivateConnection";
+	/** [Read] continuum:GetProviderRegistrationManifest */
+	static readonly actionGetProviderRegistrationManifest =
+		"continuum:GetProviderRegistrationManifest";
 	/** [Read] continuum:GetResourcePolicy */
 	static readonly actionGetResourcePolicy = "continuum:GetResourcePolicy";
 	/** [Read] continuum:GetSupplyChainManagedPolicy */
@@ -156,6 +167,8 @@ export class ContinuumActions {
 	static readonly ListPentestThreats = "continuum:ListPentestThreats";
 	/** [List] continuum:ListPentests */
 	static readonly ListPentests = "continuum:ListPentests";
+	/** [List] continuum:ListPrivateConnections */
+	static readonly ListPrivateConnections = "continuum:ListPrivateConnections";
 	/** [List] continuum:ListSupplyChainPolicies */
 	static readonly ListSupplyChainPolicies = "continuum:ListSupplyChainPolicies";
 	/** [List] continuum:ListSupplyChainPolicyExceptions */
@@ -167,12 +180,17 @@ export class ContinuumActions {
 	static readonly ListTargetDomains = "continuum:ListTargetDomains";
 	/** [Write] continuum:PutResourcePolicy */
 	static readonly PutResourcePolicy = "continuum:PutResourcePolicy";
+	/** [Write] continuum:ResumePentestJob */
+	static readonly ResumePentestJob = "continuum:ResumePentestJob";
 	/** [Write] continuum:StartIntegrationAuthorization */
 	static readonly StartIntegrationAuthorization =
 		"continuum:StartIntegrationAuthorization";
 	/** [Write] continuum:StartPentestCodeRemediation */
 	static readonly StartPentestCodeRemediation =
 		"continuum:StartPentestCodeRemediation";
+	/** [Write] continuum:StartPentestEstimationRun */
+	static readonly StartPentestEstimationRun =
+		"continuum:StartPentestEstimationRun";
 	/** [Write] continuum:StartPentestJob */
 	static readonly StartPentestJob = "continuum:StartPentestJob";
 	/** [Write] continuum:StartPentestLoginValidationRun */
@@ -181,6 +199,9 @@ export class ContinuumActions {
 	/** [Write] continuum:StartPentestThreatModelRun */
 	static readonly StartPentestThreatModelRun =
 		"continuum:StartPentestThreatModelRun";
+	/** [Write] continuum:StopPentestEstimationRun */
+	static readonly StopPentestEstimationRun =
+		"continuum:StopPentestEstimationRun";
 	/** [Write] continuum:StopPentestJob */
 	static readonly StopPentestJob = "continuum:StopPentestJob";
 	/** [Write] continuum:StopPentestThreatModelRun */
@@ -206,6 +227,9 @@ export class ContinuumActions {
 	/** [Write] continuum:UpdatePentestIntegratedResources */
 	static readonly UpdatePentestIntegratedResources =
 		"continuum:UpdatePentestIntegratedResources";
+	/** [Write] continuum:UpdatePrivateConnectionCertificate */
+	static readonly UpdatePrivateConnectionCertificate =
+		"continuum:UpdatePrivateConnectionCertificate";
 	/** [Write] continuum:UpdateSupplyChainPolicy */
 	static readonly UpdateSupplyChainPolicy = "continuum:UpdateSupplyChainPolicy";
 	/** [Write] continuum:UpdateSupplyChainPolicyException */
@@ -236,6 +260,9 @@ export class ContinuumActions {
 		ContinuumActions.actionGetEnvironment,
 		ContinuumActions.actionGetIntegration,
 		ContinuumActions.actionGetPackageDecision,
+		ContinuumActions.actionGetPentestEstimate,
+		ContinuumActions.actionGetPrivateConnection,
+		ContinuumActions.actionGetProviderRegistrationManifest,
 		ContinuumActions.actionGetResourcePolicy,
 		ContinuumActions.actionGetSupplyChainManagedPolicy,
 		ContinuumActions.actionGetSupplyChainPolicy,
@@ -256,22 +283,27 @@ export class ContinuumActions {
 		ContinuumActions.CreateIntegration,
 		ContinuumActions.CreatePackageDecision,
 		ContinuumActions.CreatePentest,
+		ContinuumActions.CreatePrivateConnection,
 		ContinuumActions.CreateSupplyChainPolicy,
 		ContinuumActions.CreateSupplyChainPolicyException,
 		ContinuumActions.CreateTargetDomain,
 		ContinuumActions.DeleteCollector,
 		ContinuumActions.DeleteEnvironment,
 		ContinuumActions.DeleteIntegration,
+		ContinuumActions.DeletePrivateConnection,
 		ContinuumActions.DeleteSupplyChainPolicy,
 		ContinuumActions.DeleteSupplyChainPolicyException,
 		ContinuumActions.DeleteTargetDomain,
 		ContinuumActions.DisassociateCollector,
 		ContinuumActions.PutResourcePolicy,
+		ContinuumActions.ResumePentestJob,
 		ContinuumActions.StartIntegrationAuthorization,
 		ContinuumActions.StartPentestCodeRemediation,
+		ContinuumActions.StartPentestEstimationRun,
 		ContinuumActions.StartPentestJob,
 		ContinuumActions.StartPentestLoginValidationRun,
 		ContinuumActions.StartPentestThreatModelRun,
+		ContinuumActions.StopPentestEstimationRun,
 		ContinuumActions.StopPentestJob,
 		ContinuumActions.StopPentestThreatModelRun,
 		ContinuumActions.UpdateCollector,
@@ -281,6 +313,7 @@ export class ContinuumActions {
 		ContinuumActions.UpdatePentestDiscoveredDomains,
 		ContinuumActions.UpdatePentestFinding,
 		ContinuumActions.UpdatePentestIntegratedResources,
+		ContinuumActions.UpdatePrivateConnectionCertificate,
 		ContinuumActions.UpdateSupplyChainPolicy,
 		ContinuumActions.UpdateSupplyChainPolicyException,
 		ContinuumActions.UpdateTargetDomain,
@@ -308,6 +341,7 @@ export class ContinuumActions {
 		ContinuumActions.ListPentestThreatModelRuns,
 		ContinuumActions.ListPentestThreats,
 		ContinuumActions.ListPentests,
+		ContinuumActions.ListPrivateConnections,
 		ContinuumActions.ListSupplyChainPolicies,
 		ContinuumActions.ListSupplyChainPolicyExceptions,
 		ContinuumActions.ListTargetDomains,
@@ -502,6 +536,34 @@ export interface ContinuumIntegrationsArnComponents {
 }
 
 /**
+ * Properties for building a private-connections ARN.
+ */
+export interface ContinuumPrivateConnectionsArnProps {
+	/** The PrivateConnectionId component of the ARN. */
+	readonly privateConnectionId: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a private-connections ARN.
+ */
+export interface ContinuumPrivateConnectionsArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The PrivateConnectionId component. */
+	readonly privateConnectionId: string;
+}
+
+/**
  * Properties for building a supply-chain-managed-policy ARN.
  */
 export interface ContinuumSupplyChainManagedPolicyArnProps {
@@ -625,6 +687,8 @@ const EnvironmentsArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):environments\/(?<environmentId>[^:/?]+)$/;
 const IntegrationsArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):integrations\/(?<integrationId>[^:/?]+)$/;
+const PrivateConnectionsArnRegex =
+	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):private-connections\/(?<privateConnectionId>[^:/?]+)$/;
 const SupplyChainManagedPolicyArnRegex =
 	/^arn:(?<partition>[^:]+):continuum:(?<region>[^:]*):(?<account>[^:]*):supply-chain-managed-policy\/(?<managedPolicyId>[^:/?]+)$/;
 const SupplyChainPolicyArnRegex =
@@ -824,6 +888,41 @@ export class ContinuumResources {
 			region: match.groups.region,
 			account: match.groups.account,
 			integrationId: match.groups!.integrationId,
+		};
+	}
+
+	/**
+	 * Builds an ARN for the private-connections resource.
+	 */
+	static privateConnections(
+		props: ContinuumPrivateConnectionsArnProps,
+	): string {
+		return `arn:${props.partition ?? "aws"}:continuum:${props.region ?? "*"}:${props.account ?? "*"}:private-connections/${props.privateConnectionId}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the private-connections resource.
+	 */
+	static isValidPrivateConnectionsArn(arn: string): boolean {
+		return PrivateConnectionsArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a private-connections ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parsePrivateConnectionsArn(
+		arn: string,
+	): ContinuumPrivateConnectionsArnComponents {
+		const match = PrivateConnectionsArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid private-connections ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			privateConnectionId: match.groups!.privateConnectionId,
 		};
 	}
 
@@ -1254,8 +1353,15 @@ export class ContinuumConditions {
 	static readonly AssociateCollectorConditionKeys: string[] = [
 		"continuum:CollectorArn",
 	];
+	/** Condition keys applicable to the CreateCollector action. */
+	static readonly CreateCollectorConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
 	/** Condition keys applicable to the CreateEnvironment action. */
 	static readonly CreateEnvironmentConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
 		"continuum:RepositoryName",
 	];
 	/** Condition keys applicable to the CreateIntegration action. */
@@ -1263,6 +1369,11 @@ export class ContinuumConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 		"continuum:S3BucketName",
+	];
+	/** Condition keys applicable to the CreatePrivateConnection action. */
+	static readonly CreatePrivateConnectionConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
 	];
 	/** Condition keys applicable to the CreateSupplyChainPolicy action. */
 	static readonly CreateSupplyChainPolicyConditionKeys: string[] = [

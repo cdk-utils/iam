@@ -284,6 +284,10 @@
     },
     {
       "Name": "CreateCollector",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
@@ -306,6 +310,8 @@
     {
       "Name": "CreateEnvironment",
       "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys",
         "continuum:RepositoryName"
       ],
       "Annotations": {
@@ -349,6 +355,9 @@
       "Resources": [
         {
           "Name": "integrations"
+        },
+        {
+          "Name": "private-connections"
         }
       ],
       "SupportedBy": {
@@ -385,6 +394,30 @@
       "Resources": [
         {
           "Name": "environments"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "CreatePrivateConnection",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "private-connections"
         }
       ],
       "SupportedBy": {
@@ -523,6 +556,26 @@
       "Resources": [
         {
           "Name": "integrations"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "DeletePrivateConnection",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "private-connections"
         }
       ],
       "SupportedBy": {
@@ -798,6 +851,66 @@
           "IsWrite": false
         }
       },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetPentestEstimate",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "environments"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetPrivateConnection",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "private-connections"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "GetProviderRegistrationManifest",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "integrations"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -1351,6 +1464,26 @@
       }
     },
     {
+      "Name": "ListPrivateConnections",
+      "Annotations": {
+        "Properties": {
+          "IsList": true,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "Resources": [
+        {
+          "Name": "private-connections"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ListSupplyChainPolicies",
       "Annotations": {
         "Properties": {
@@ -1405,7 +1538,16 @@
       },
       "Resources": [
         {
+          "Name": "collectors"
+        },
+        {
+          "Name": "environments"
+        },
+        {
           "Name": "integrations"
+        },
+        {
+          "Name": "private-connections"
         },
         {
           "Name": "supply-chain-policy"
@@ -1465,6 +1607,26 @@
       }
     },
     {
+      "Name": "ResumePentestJob",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "environments"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "StartIntegrationAuthorization",
       "Annotations": {
         "Properties": {
@@ -1475,6 +1637,11 @@
           "IsWrite": true
         }
       },
+      "Resources": [
+        {
+          "Name": "private-connections"
+        }
+      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -1485,6 +1652,26 @@
       "Annotations": {
         "Properties": {
           "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "environments"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "StartPentestEstimationRun",
+      "Annotations": {
+        "Properties": {
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1564,6 +1751,26 @@
       }
     },
     {
+      "Name": "StopPentestEstimationRun",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "environments"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "StopPentestJob",
       "Annotations": {
         "Properties": {
@@ -1622,7 +1829,16 @@
       },
       "Resources": [
         {
+          "Name": "collectors"
+        },
+        {
+          "Name": "environments"
+        },
+        {
           "Name": "integrations"
+        },
+        {
+          "Name": "private-connections"
         },
         {
           "Name": "supply-chain-policy"
@@ -1655,7 +1871,16 @@
       },
       "Resources": [
         {
+          "Name": "collectors"
+        },
+        {
+          "Name": "environments"
+        },
+        {
           "Name": "integrations"
+        },
+        {
+          "Name": "private-connections"
         },
         {
           "Name": "supply-chain-policy"
@@ -1820,6 +2045,26 @@
         },
         {
           "Name": "integrations"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
+      "Name": "UpdatePrivateConnectionCertificate",
+      "Annotations": {
+        "Properties": {
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "private-connections"
         }
       ],
       "SupportedBy": {
@@ -3362,18 +3607,33 @@
       "Name": "collectors",
       "ARNFormats": [
         "arn:${Partition}:continuum:${Region}:${Account}:collectors/${CollectorId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
       ]
     },
     {
       "Name": "environments",
       "ARNFormats": [
         "arn:${Partition}:continuum:${Region}:${Account}:environments/${EnvironmentId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
       ]
     },
     {
       "Name": "integrations",
       "ARNFormats": [
         "arn:${Partition}:continuum:${Region}:${Account}:integrations/${IntegrationId}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "private-connections",
+      "ARNFormats": [
+        "arn:${Partition}:continuum:${Region}:${Account}:private-connections/${PrivateConnectionId}"
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}"
