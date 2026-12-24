@@ -2005,9 +2005,13 @@ export class IAMOperations {
 		"iam:DisableOrganizationLevelResources",
 	];
 	/** IAM actions required for the DisableOrganizationsRootCredentialsManagement API call. */
-	static readonly DisableOrganizationsRootCredentialsManagement: string[] = [];
+	static readonly DisableOrganizationsRootCredentialsManagement: string[] = [
+		"iam:DisableOrganizationsRootCredentialsManagement",
+	];
 	/** IAM actions required for the DisableOrganizationsRootSessions API call. */
-	static readonly DisableOrganizationsRootSessions: string[] = [];
+	static readonly DisableOrganizationsRootSessions: string[] = [
+		"iam:DisableOrganizationsRootSessions",
+	];
 	/** IAM actions required for the DisableOutboundWebIdentityFederation API call. */
 	static readonly DisableOutboundWebIdentityFederation: string[] = [
 		"iam:DisableOutboundWebIdentityFederation",
@@ -2023,9 +2027,13 @@ export class IAMOperations {
 		"iam:EnableOrganizationLevelResources",
 	];
 	/** IAM actions required for the EnableOrganizationsRootCredentialsManagement API call. */
-	static readonly EnableOrganizationsRootCredentialsManagement: string[] = [];
+	static readonly EnableOrganizationsRootCredentialsManagement: string[] = [
+		"iam:EnableOrganizationsRootCredentialsManagement",
+	];
 	/** IAM actions required for the EnableOrganizationsRootSessions API call. */
-	static readonly EnableOrganizationsRootSessions: string[] = [];
+	static readonly EnableOrganizationsRootSessions: string[] = [
+		"iam:EnableOrganizationsRootSessions",
+	];
 	/** IAM actions required for the EnableOutboundWebIdentityFederation API call. */
 	static readonly EnableOutboundWebIdentityFederation: string[] = [
 		"iam:EnableOutboundWebIdentityFederation",
@@ -2221,7 +2229,9 @@ export class IAMOperations {
 		"iam:ListOpenIDConnectProviders",
 	];
 	/** IAM actions required for the ListOrganizationsFeatures API call. */
-	static readonly ListOrganizationsFeatures: string[] = [];
+	static readonly ListOrganizationsFeatures: string[] = [
+		"iam:ListOrganizationsFeatures",
+	];
 	/** IAM actions required for the ListPolicies API call. */
 	static readonly ListPolicies: string[] = ["iam:ListPolicies"];
 	/** IAM actions required for the ListPoliciesGrantingServiceAccess API call. */
