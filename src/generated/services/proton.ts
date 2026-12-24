@@ -1514,9 +1514,7 @@ export class ProtonOperations {
 		"proton:TagResource",
 	];
 	/** IAM actions required for the CreateTemplateSyncConfig API call. */
-	static readonly CreateTemplateSyncConfig: string[] = [
-		"proton:CreateTemplateSyncConfig",
-	];
+	static readonly CreateTemplateSyncConfig: string[] = [];
 	/** IAM actions required for the DeleteComponent API call. */
 	static readonly DeleteComponent: string[] = ["proton:DeleteComponent"];
 	/** IAM actions required for the DeleteDeployment API call. */

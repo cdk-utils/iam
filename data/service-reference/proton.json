@@ -479,7 +479,6 @@
       "Name": "CreateTemplateSyncConfig",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2741,12 +2740,6 @@
     },
     {
       "Name": "CreateTemplateSyncConfig",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateTemplateSyncConfig",
-          "Service": "proton"
-        }
-      ],
       "SDK": [
         {
           "Name": "proton",

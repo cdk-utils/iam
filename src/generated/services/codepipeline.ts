@@ -534,6 +534,7 @@ export class CodePipelineOperations {
 	/** IAM actions required for the CreatePipeline API call. */
 	static readonly CreatePipeline: string[] = [
 		"codepipeline:CreatePipeline",
+		"codeconnections:PassConnection",
 		"codestar-connections:PassConnection",
 		"iam:PassRole",
 		"codepipeline:TagResource",
@@ -672,6 +673,7 @@ export class CodePipelineOperations {
 	];
 	/** IAM actions required for the UpdatePipeline API call. */
 	static readonly UpdatePipeline: string[] = [
+		"codeconnections:PassConnection",
 		"codestar-connections:PassConnection",
 		"iam:PassRole",
 		"codepipeline:UpdatePipeline",

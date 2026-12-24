@@ -714,10 +714,14 @@ export class CognitoIdpOperations {
 	static readonly AdminUserGlobalSignOut: string[] = [
 		"cognito-idp:AdminUserGlobalSignOut",
 	];
+	/** IAM actions required for the AssociateManagedLoginBranding API call. */
+	static readonly AssociateManagedLoginBranding: string[] = [];
 	/** IAM actions required for the AssociateSoftwareToken API call. */
 	static readonly AssociateSoftwareToken: string[] = [
 		"cognito-idp:AssociateSoftwareToken",
 	];
+	/** IAM actions required for the AssociateTerms API call. */
+	static readonly AssociateTerms: string[] = [];
 	/** IAM actions required for the CancelPointInTimeRecovery API call. */
 	static readonly CancelPointInTimeRecovery: string[] = [
 		"cognito-idp:CancelPointInTimeRecovery",
@@ -872,6 +876,10 @@ export class CognitoIdpOperations {
 	static readonly DescribeUserPoolDomain: string[] = [
 		"cognito-idp:DescribeUserPoolDomain",
 	];
+	/** IAM actions required for the DisassociateManagedLoginBranding API call. */
+	static readonly DisassociateManagedLoginBranding: string[] = [];
+	/** IAM actions required for the DisassociateTerms API call. */
+	static readonly DisassociateTerms: string[] = [];
 	/** IAM actions required for the ForgetDevice API call. */
 	static readonly ForgetDevice: string[] = ["cognito-idp:ForgetDevice"];
 	/** IAM actions required for the ForgotPassword API call. */
@@ -952,6 +960,10 @@ export class CognitoIdpOperations {
 	static readonly ListIdentityProviders: string[] = [
 		"cognito-idp:ListIdentityProviders",
 	];
+	/** IAM actions required for the ListManagedLoginBrandingAssociations API call. */
+	static readonly ListManagedLoginBrandingAssociations: string[] = [];
+	/** IAM actions required for the ListManagedLoginBrandings API call. */
+	static readonly ListManagedLoginBrandings: string[] = [];
 	/** IAM actions required for the ListPointInTimeRecoveries API call. */
 	static readonly ListPointInTimeRecoveries: string[] = [
 		"cognito-idp:ListPointInTimeRecoveries",
@@ -966,6 +978,8 @@ export class CognitoIdpOperations {
 	];
 	/** IAM actions required for the ListTerms API call. */
 	static readonly ListTerms: string[] = ["cognito-idp:ListTerms"];
+	/** IAM actions required for the ListTermsAssociations API call. */
+	static readonly ListTermsAssociations: string[] = [];
 	/** IAM actions required for the ListUserImportJobs API call. */
 	static readonly ListUserImportJobs: string[] = [
 		"cognito-idp:ListUserImportJobs",

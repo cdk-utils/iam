@@ -1444,6 +1444,7 @@
       "Name": "DisableOrganizationsRootCredentialsManagement",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1459,6 +1460,7 @@
       "Name": "DisableOrganizationsRootSessions",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1585,6 +1587,7 @@
       "Name": "EnableOrganizationsRootCredentialsManagement",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1600,6 +1603,7 @@
       "Name": "EnableOrganizationsRootSessions",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2894,6 +2898,7 @@
       "Name": "ListOrganizationsFeatures",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -4521,8 +4526,8 @@
         }
       ],
       "SupportedBy": {
-        "IAM Access Analyzer Policy Generation": false,
-        "IAM Action Last Accessed": false
+        "IAM Access Analyzer Policy Generation": true,
+        "IAM Action Last Accessed": true
       }
     },
     {
@@ -6190,6 +6195,12 @@
     },
     {
       "Name": "DisableOrganizationsRootCredentialsManagement",
+      "AuthorizedActions": [
+        {
+          "Name": "DisableOrganizationsRootCredentialsManagement",
+          "Service": "iam"
+        }
+      ],
       "SDK": [
         {
           "Name": "iam",
@@ -6200,6 +6211,12 @@
     },
     {
       "Name": "DisableOrganizationsRootSessions",
+      "AuthorizedActions": [
+        {
+          "Name": "DisableOrganizationsRootSessions",
+          "Service": "iam"
+        }
+      ],
       "SDK": [
         {
           "Name": "iam",
@@ -6274,6 +6291,12 @@
     },
     {
       "Name": "EnableOrganizationsRootCredentialsManagement",
+      "AuthorizedActions": [
+        {
+          "Name": "EnableOrganizationsRootCredentialsManagement",
+          "Service": "iam"
+        }
+      ],
       "SDK": [
         {
           "Name": "iam",
@@ -6284,6 +6307,12 @@
     },
     {
       "Name": "EnableOrganizationsRootSessions",
+      "AuthorizedActions": [
+        {
+          "Name": "EnableOrganizationsRootSessions",
+          "Service": "iam"
+        }
+      ],
       "SDK": [
         {
           "Name": "iam",
@@ -7254,6 +7283,12 @@
     },
     {
       "Name": "ListOrganizationsFeatures",
+      "AuthorizedActions": [
+        {
+          "Name": "ListOrganizationsFeatures",
+          "Service": "iam"
+        }
+      ],
       "SDK": [
         {
           "Name": "iam",

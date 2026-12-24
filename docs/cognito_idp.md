@@ -2465,7 +2465,9 @@ new cognito_idp.CognitoIdpOperations()
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AdminUpdateDeviceStatus">AdminUpdateDeviceStatus</a></code> | <code>string[]</code> | IAM actions required for the AdminUpdateDeviceStatus API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AdminUpdateUserAttributes">AdminUpdateUserAttributes</a></code> | <code>string[]</code> | IAM actions required for the AdminUpdateUserAttributes API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AdminUserGlobalSignOut">AdminUserGlobalSignOut</a></code> | <code>string[]</code> | IAM actions required for the AdminUserGlobalSignOut API call. |
+| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AssociateManagedLoginBranding">AssociateManagedLoginBranding</a></code> | <code>string[]</code> | IAM actions required for the AssociateManagedLoginBranding API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AssociateSoftwareToken">AssociateSoftwareToken</a></code> | <code>string[]</code> | IAM actions required for the AssociateSoftwareToken API call. |
+| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AssociateTerms">AssociateTerms</a></code> | <code>string[]</code> | IAM actions required for the AssociateTerms API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.CancelPointInTimeRecovery">CancelPointInTimeRecovery</a></code> | <code>string[]</code> | IAM actions required for the CancelPointInTimeRecovery API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ChangePassword">ChangePassword</a></code> | <code>string[]</code> | IAM actions required for the ChangePassword API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.CompleteWebAuthnRegistration">CompleteWebAuthnRegistration</a></code> | <code>string[]</code> | IAM actions required for the CompleteWebAuthnRegistration API call. |
@@ -2510,6 +2512,8 @@ new cognito_idp.CognitoIdpOperations()
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.DescribeUserPool">DescribeUserPool</a></code> | <code>string[]</code> | IAM actions required for the DescribeUserPool API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.DescribeUserPoolClient">DescribeUserPoolClient</a></code> | <code>string[]</code> | IAM actions required for the DescribeUserPoolClient API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.DescribeUserPoolDomain">DescribeUserPoolDomain</a></code> | <code>string[]</code> | IAM actions required for the DescribeUserPoolDomain API call. |
+| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.DisassociateManagedLoginBranding">DisassociateManagedLoginBranding</a></code> | <code>string[]</code> | IAM actions required for the DisassociateManagedLoginBranding API call. |
+| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.DisassociateTerms">DisassociateTerms</a></code> | <code>string[]</code> | IAM actions required for the DisassociateTerms API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ForgetDevice">ForgetDevice</a></code> | <code>string[]</code> | IAM actions required for the ForgetDevice API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ForgotPassword">ForgotPassword</a></code> | <code>string[]</code> | IAM actions required for the ForgotPassword API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.GlobalSignOut">GlobalSignOut</a></code> | <code>string[]</code> | IAM actions required for the GlobalSignOut API call. |
@@ -2520,10 +2524,13 @@ new cognito_idp.CognitoIdpOperations()
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListDevices">ListDevices</a></code> | <code>string[]</code> | IAM actions required for the ListDevices API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListGroups">ListGroups</a></code> | <code>string[]</code> | IAM actions required for the ListGroups API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListIdentityProviders">ListIdentityProviders</a></code> | <code>string[]</code> | IAM actions required for the ListIdentityProviders API call. |
+| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListManagedLoginBrandingAssociations">ListManagedLoginBrandingAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListManagedLoginBrandingAssociations API call. |
+| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListManagedLoginBrandings">ListManagedLoginBrandings</a></code> | <code>string[]</code> | IAM actions required for the ListManagedLoginBrandings API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListPointInTimeRecoveries">ListPointInTimeRecoveries</a></code> | <code>string[]</code> | IAM actions required for the ListPointInTimeRecoveries API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListResourceServers">ListResourceServers</a></code> | <code>string[]</code> | IAM actions required for the ListResourceServers API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string[]</code> | IAM actions required for the ListTagsForResource API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListTerms">ListTerms</a></code> | <code>string[]</code> | IAM actions required for the ListTerms API call. |
+| <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListTermsAssociations">ListTermsAssociations</a></code> | <code>string[]</code> | IAM actions required for the ListTermsAssociations API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListUserImportJobs">ListUserImportJobs</a></code> | <code>string[]</code> | IAM actions required for the ListUserImportJobs API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListUserPoolClients">ListUserPoolClients</a></code> | <code>string[]</code> | IAM actions required for the ListUserPoolClients API call. |
 | <code><a href="#@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListUserPoolClientSecrets">ListUserPoolClientSecrets</a></code> | <code>string[]</code> | IAM actions required for the ListUserPoolClientSecrets API call. |
@@ -2973,6 +2980,18 @@ IAM actions required for the AdminUserGlobalSignOut API call.
 
 ---
 
+##### `AssociateManagedLoginBranding`<sup>Required</sup> <a name="AssociateManagedLoginBranding" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AssociateManagedLoginBranding"></a>
+
+```typescript
+public readonly AssociateManagedLoginBranding: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateManagedLoginBranding API call.
+
+---
+
 ##### `AssociateSoftwareToken`<sup>Required</sup> <a name="AssociateSoftwareToken" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AssociateSoftwareToken"></a>
 
 ```typescript
@@ -2982,6 +3001,18 @@ public readonly AssociateSoftwareToken: string[];
 - *Type:* string[]
 
 IAM actions required for the AssociateSoftwareToken API call.
+
+---
+
+##### `AssociateTerms`<sup>Required</sup> <a name="AssociateTerms" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.AssociateTerms"></a>
+
+```typescript
+public readonly AssociateTerms: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the AssociateTerms API call.
 
 ---
 
@@ -3513,6 +3544,30 @@ IAM actions required for the DescribeUserPoolDomain API call.
 
 ---
 
+##### `DisassociateManagedLoginBranding`<sup>Required</sup> <a name="DisassociateManagedLoginBranding" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.DisassociateManagedLoginBranding"></a>
+
+```typescript
+public readonly DisassociateManagedLoginBranding: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateManagedLoginBranding API call.
+
+---
+
+##### `DisassociateTerms`<sup>Required</sup> <a name="DisassociateTerms" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.DisassociateTerms"></a>
+
+```typescript
+public readonly DisassociateTerms: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DisassociateTerms API call.
+
+---
+
 ##### `ForgetDevice`<sup>Required</sup> <a name="ForgetDevice" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ForgetDevice"></a>
 
 ```typescript
@@ -3633,6 +3688,30 @@ IAM actions required for the ListIdentityProviders API call.
 
 ---
 
+##### `ListManagedLoginBrandingAssociations`<sup>Required</sup> <a name="ListManagedLoginBrandingAssociations" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListManagedLoginBrandingAssociations"></a>
+
+```typescript
+public readonly ListManagedLoginBrandingAssociations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListManagedLoginBrandingAssociations API call.
+
+---
+
+##### `ListManagedLoginBrandings`<sup>Required</sup> <a name="ListManagedLoginBrandings" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListManagedLoginBrandings"></a>
+
+```typescript
+public readonly ListManagedLoginBrandings: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListManagedLoginBrandings API call.
+
+---
+
 ##### `ListPointInTimeRecoveries`<sup>Required</sup> <a name="ListPointInTimeRecoveries" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListPointInTimeRecoveries"></a>
 
 ```typescript
@@ -3678,6 +3757,18 @@ public readonly ListTerms: string[];
 - *Type:* string[]
 
 IAM actions required for the ListTerms API call.
+
+---
+
+##### `ListTermsAssociations`<sup>Required</sup> <a name="ListTermsAssociations" id="@cdk_utils/iam.cognito_idp.CognitoIdpOperations.property.ListTermsAssociations"></a>
+
+```typescript
+public readonly ListTermsAssociations: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListTermsAssociations API call.
 
 ---
 
