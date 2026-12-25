@@ -505,6 +505,7 @@ export class CodeDeployOperations {
 		"codedeploy:GetApplicationRevision",
 		"codedeploy:GetDeploymentConfig",
 		"codedeploy:RegisterApplicationRevision",
+		"codedeploy:StopDeployment",
 		"codedeploy:UpdateDeploymentGroup",
 	];
 	/** IAM actions required for the CreateDeploymentConfig API call. */

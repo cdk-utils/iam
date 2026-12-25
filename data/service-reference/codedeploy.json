@@ -1170,6 +1170,10 @@
           "Service": "codedeploy"
         },
         {
+          "Name": "StopDeployment",
+          "Service": "codedeploy"
+        },
+        {
           "Name": "UpdateDeploymentGroup",
           "Service": "codedeploy"
         }
