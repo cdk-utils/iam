@@ -4471,7 +4471,10 @@ export class BedrockOperations {
 		"bedrock:InvokeAutomatedReasoningPolicy",
 	];
 	/** IAM actions required for the ArchiveProject API call. */
-	static readonly ArchiveProject: string[] = ["bedrock:ArchiveProject"];
+	static readonly ArchiveProject: string[] = [
+		"bedrock:ArchiveProject",
+		"bedrock:CallWithBearerToken",
+	];
 	/** IAM actions required for the AssociateAgentCollaborator API call. */
 	static readonly AssociateAgentCollaborator: string[] = [
 		"bedrock:AssociateAgentCollaborator",
@@ -5108,6 +5111,7 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the GetTrustedAccessProgramAccountEnrollment API call. */
 	static readonly opGetTrustedAccessProgramAccountEnrollment: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:GetTrustedAccessProgramAccountEnrollment",
 	];
 	/** IAM actions required for the GetTrustedAccessProgramOrganizationEnrollment API call. */
@@ -5407,6 +5411,7 @@ export class BedrockOperations {
 	static readonly PutResourcePolicy: string[] = ["bedrock:PutResourcePolicy"];
 	/** IAM actions required for the PutTrustedAccessProgramAccountEnrollment API call. */
 	static readonly PutTrustedAccessProgramAccountEnrollment: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:PutTrustedAccessProgramAccountEnrollment",
 	];
 	/** IAM actions required for the PutTrustedAccessProgramOrganizationEnrollment API call. */
@@ -5472,6 +5477,7 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the StartTrustedAccessProgramProjectApplication API call. */
 	static readonly StartTrustedAccessProgramProjectApplication: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:StartTrustedAccessProgramProjectApplication",
 	];
 	/** IAM actions required for the StopAdvancedPromptOptimizationJob API call. */

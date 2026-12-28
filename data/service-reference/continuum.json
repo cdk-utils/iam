@@ -2402,6 +2402,10 @@
             ]
           },
           "Service": "iam"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "continuum"
         }
       ],
       "SDK": [

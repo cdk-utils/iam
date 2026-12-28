@@ -1639,6 +1639,10 @@
           "Service": "clouddirectory"
         },
         {
+          "Name": "DetachPolicy",
+          "Service": "clouddirectory"
+        },
+        {
           "Name": "DetachTypedLink",
           "Service": "clouddirectory"
         },

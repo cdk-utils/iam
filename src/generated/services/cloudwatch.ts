@@ -2621,7 +2621,10 @@ export class CloudWatchOperations {
 		"cloudwatch:UpdateIntegration",
 	];
 	/** IAM actions required for the UpdateLookup API call. */
-	static readonly UpdateLookup: string[] = ["cloudwatch:UpdateLookup"];
+	static readonly UpdateLookup: string[] = [
+		"cloudwatch:GetTelemetryQueryResults",
+		"cloudwatch:UpdateLookup",
+	];
 	/** IAM actions required for the UpdateOTelEnrichment API call. */
 	static readonly UpdateOTelEnrichment: string[] = [
 		"cloudwatch:UpdateOTelEnrichment",

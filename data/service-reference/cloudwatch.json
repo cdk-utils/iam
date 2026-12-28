@@ -6695,6 +6695,10 @@
       "Name": "UpdateLookup",
       "AuthorizedActions": [
         {
+          "Name": "GetTelemetryQueryResults",
+          "Service": "cloudwatch"
+        },
+        {
           "Name": "UpdateLookup",
           "Service": "cloudwatch"
         }
