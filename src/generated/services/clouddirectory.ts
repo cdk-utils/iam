@@ -568,6 +568,7 @@ export class ClouddirectoryOperations {
 		"clouddirectory:DeleteObject",
 		"clouddirectory:DetachFromIndex",
 		"clouddirectory:DetachObject",
+		"clouddirectory:DetachPolicy",
 		"clouddirectory:DetachTypedLink",
 		"clouddirectory:RemoveFacetFromObject",
 		"clouddirectory:UpdateLinkAttributes",

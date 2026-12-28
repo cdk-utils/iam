@@ -7818,6 +7818,10 @@
         {
           "Name": "ArchiveProject",
           "Service": "bedrock"
+        },
+        {
+          "Name": "CallWithBearerToken",
+          "Service": "bedrock"
         }
       ],
       "SDK": [
@@ -10695,6 +10699,10 @@
       "Name": "GetTrustedAccessProgramAccountEnrollment",
       "AuthorizedActions": [
         {
+          "Name": "CallWithBearerToken",
+          "Service": "bedrock"
+        },
+        {
           "Name": "GetTrustedAccessProgramAccountEnrollment",
           "Service": "bedrock"
         }
@@ -12125,6 +12133,10 @@
       "Name": "PutTrustedAccessProgramAccountEnrollment",
       "AuthorizedActions": [
         {
+          "Name": "CallWithBearerToken",
+          "Service": "bedrock"
+        },
+        {
           "Name": "PutTrustedAccessProgramAccountEnrollment",
           "Service": "bedrock"
         }
@@ -12408,6 +12420,10 @@
     {
       "Name": "StartTrustedAccessProgramProjectApplication",
       "AuthorizedActions": [
+        {
+          "Name": "CallWithBearerToken",
+          "Service": "bedrock"
+        },
         {
           "Name": "StartTrustedAccessProgramProjectApplication",
           "Service": "bedrock"
