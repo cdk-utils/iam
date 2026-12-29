@@ -1999,7 +1999,7 @@ export class LambdaOperations {
 	/** IAM actions required for the Invoke API call. */
 	static readonly Invoke: string[] = ["lambda:InvokeFunction"];
 	/** IAM actions required for the InvokeAsync API call. */
-	static readonly InvokeAsync: string[] = ["lambda:InvokeAsync"];
+	static readonly InvokeAsync: string[] = ["lambda:InvokeFunction"];
 	/** IAM actions required for the InvokeWithResponseStream API call. */
 	static readonly InvokeWithResponseStream: string[] = [
 		"lambda:InvokeFunction",

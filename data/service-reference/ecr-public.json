@@ -981,12 +981,6 @@
       "Types": [
         "ArrayOfString"
       ]
-    },
-    {
-      "Name": "ecr-public:ResourceTag/${TagKey}",
-      "Types": [
-        "String"
-      ]
     }
   ],
   "Operations": [
@@ -1688,8 +1682,7 @@
         "arn:${Partition}:ecr-public::${Account}:premium-repository/${RepositoryName}"
       ],
       "ConditionKeys": [
-        "aws:ResourceTag/${TagKey}",
-        "ecr-public:ResourceTag/${TagKey}"
+        "aws:ResourceTag/${TagKey}"
       ]
     },
     {
@@ -1704,8 +1697,7 @@
         "arn:${Partition}:ecr-public::${Account}:repository/${RepositoryName}"
       ],
       "ConditionKeys": [
-        "aws:ResourceTag/${TagKey}",
-        "ecr-public:ResourceTag/${TagKey}"
+        "aws:ResourceTag/${TagKey}"
       ]
     }
   ],

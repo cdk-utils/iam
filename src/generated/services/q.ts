@@ -491,6 +491,46 @@ export class QResources {
 }
 
 /**
+ * API operation to required IAM actions mapping for q.
+ */
+export class QOperations {
+	/** IAM actions required for the BatchDescribeGroups API call. */
+	static readonly BatchDescribeGroups: string[] = ["q:BatchDescribeGroups"];
+	/** IAM actions required for the BatchDescribeUsers API call. */
+	static readonly BatchDescribeUsers: string[] = ["q:BatchDescribeUsers"];
+	/** IAM actions required for the CreateAssignment API call. */
+	static readonly CreateAssignment: string[] = ["q:CreateAssignment"];
+	/** IAM actions required for the CreateProfile API call. */
+	static readonly CreateProfile: string[] = [];
+	/** IAM actions required for the DeleteAssignment API call. */
+	static readonly DeleteAssignment: string[] = ["q:DeleteAssignment"];
+	/** IAM actions required for the DeleteProfile API call. */
+	static readonly DeleteProfile: string[] = ["codewhisperer:DeleteProfile"];
+	/** IAM actions required for the GetPaymentModelEligibility API call. */
+	static readonly opGetPaymentModelEligibility: string[] = [
+		"q:GetPaymentModelEligibility",
+	];
+	/** IAM actions required for the ListAssignments API call. */
+	static readonly ListAssignments: string[] = ["q:ListAssignments"];
+	/** IAM actions required for the ListCreditPurchases API call. */
+	static readonly ListCreditPurchases: string[] = ["q:ListCreditPurchases"];
+	/** IAM actions required for the ListGroups API call. */
+	static readonly ListGroups: string[] = ["q:ListGroups"];
+	/** IAM actions required for the ListProfiles API call. */
+	static readonly ListProfiles: string[] = ["codewhisperer:ListProfiles"];
+	/** IAM actions required for the ListUsageLimits API call. */
+	static readonly ListUsageLimits: string[] = ["q:ListUsageLimits"];
+	/** IAM actions required for the ListUsers API call. */
+	static readonly ListUsers: string[] = ["q:ListUsers"];
+	/** IAM actions required for the SetUsageLimit API call. */
+	static readonly opSetUsageLimit: string[] = ["q:SetUsageLimit"];
+	/** IAM actions required for the UpdateAssignment API call. */
+	static readonly UpdateAssignment: string[] = ["q:UpdateAssignment"];
+	/** IAM actions required for the UpdateProfile API call. */
+	static readonly UpdateProfile: string[] = ["codewhisperer:UpdateProfile"];
+}
+
+/**
  * Condition key constants and builders for q.
  */
 export class QConditions {

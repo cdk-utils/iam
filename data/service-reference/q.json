@@ -86,6 +86,7 @@
       "Name": "BatchDescribeGroups",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -106,6 +107,7 @@
       "Name": "BatchDescribeUsers",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -185,6 +187,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -368,6 +371,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -914,6 +918,7 @@
       "Name": "ListAssignments",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -944,6 +949,7 @@
       "Name": "ListCreditPurchases",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1064,6 +1070,7 @@
       "Name": "ListGroups",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1197,6 +1204,7 @@
       "Name": "ListUsageLimits",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1212,6 +1220,7 @@
       "Name": "ListUsers",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1397,6 +1406,7 @@
       "Name": "SetUsageLimit",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1516,6 +1526,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1756,6 +1767,258 @@
       "Name": "identitystore:UserId",
       "Types": [
         "ArrayOfString"
+      ]
+    }
+  ],
+  "Operations": [
+    {
+      "Name": "BatchDescribeGroups",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchDescribeGroups",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "batch_describe_groups",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "BatchDescribeUsers",
+      "AuthorizedActions": [
+        {
+          "Name": "BatchDescribeUsers",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "batch_describe_users",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateAssignment",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateAssignment",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "create_assignment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "CreateProfile",
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "create_profile",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteAssignment",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteAssignment",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "delete_assignment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "DeleteProfile",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteProfile",
+          "Service": "codewhisperer"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "delete_profile",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "GetPaymentModelEligibility",
+      "AuthorizedActions": [
+        {
+          "Name": "GetPaymentModelEligibility",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "get_payment_model_eligibility",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListAssignments",
+      "AuthorizedActions": [
+        {
+          "Name": "ListAssignments",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "list_assignments",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListCreditPurchases",
+      "AuthorizedActions": [
+        {
+          "Name": "ListCreditPurchases",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "list_credit_purchases",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListGroups",
+      "AuthorizedActions": [
+        {
+          "Name": "ListGroups",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "list_groups",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListProfiles",
+      "AuthorizedActions": [
+        {
+          "Name": "ListProfiles",
+          "Service": "codewhisperer"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "list_profiles",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListUsageLimits",
+      "AuthorizedActions": [
+        {
+          "Name": "ListUsageLimits",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "list_usage_limits",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "ListUsers",
+      "AuthorizedActions": [
+        {
+          "Name": "ListUsers",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "list_users",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "SetUsageLimit",
+      "AuthorizedActions": [
+        {
+          "Name": "SetUsageLimit",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "set_usage_limit",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateAssignment",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateAssignment",
+          "Service": "q"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "update_assignment",
+          "Package": "Boto3"
+        }
+      ]
+    },
+    {
+      "Name": "UpdateProfile",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateProfile",
+          "Service": "codewhisperer"
+        }
+      ],
+      "SDK": [
+        {
+          "Name": "kiro-admin",
+          "Method": "update_profile",
+          "Package": "Boto3"
+        }
       ]
     }
   ],

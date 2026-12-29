@@ -6,7 +6,6 @@
       "Name": "AcceptEnvironmentAccountConnection",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -27,7 +26,6 @@
       "Name": "CancelComponentDeployment",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -51,7 +49,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -75,7 +72,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -99,7 +95,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -124,7 +119,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -150,7 +144,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -175,7 +168,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -195,7 +187,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -268,7 +259,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -293,7 +283,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -319,7 +308,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -345,7 +333,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -385,7 +372,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -458,7 +444,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -509,7 +494,6 @@
       "Name": "DeleteComponent",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -530,7 +514,6 @@
       "Name": "DeleteDeployment",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -554,7 +537,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -575,7 +557,6 @@
       "Name": "DeleteEnvironmentAccountConnection",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -596,7 +577,6 @@
       "Name": "DeleteEnvironmentTemplate",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -657,7 +637,6 @@
       "Name": "DeleteEnvironmentTemplateVersion",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -678,7 +657,6 @@
       "Name": "DeleteRepository",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -702,7 +680,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -723,7 +700,6 @@
       "Name": "DeleteServiceSyncConfig",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -739,7 +715,6 @@
       "Name": "DeleteServiceTemplate",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -800,7 +775,6 @@
       "Name": "DeleteServiceTemplateVersion",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -821,7 +795,6 @@
       "Name": "DeleteTemplateSyncConfig",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -852,7 +825,6 @@
       "Name": "GetAccountSettings",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -868,7 +840,6 @@
       "Name": "GetComponent",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -889,7 +860,6 @@
       "Name": "GetDeployment",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -910,7 +880,6 @@
       "Name": "GetEnvironment",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -931,7 +900,6 @@
       "Name": "GetEnvironmentAccountConnection",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -952,7 +920,6 @@
       "Name": "GetEnvironmentTemplate",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1013,7 +980,6 @@
       "Name": "GetEnvironmentTemplateVersion",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1034,7 +1000,6 @@
       "Name": "GetRepository",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1055,7 +1020,6 @@
       "Name": "GetRepositorySyncStatus",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1086,7 +1050,6 @@
       "Name": "GetResourcesSummary",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1102,7 +1065,6 @@
       "Name": "GetService",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1123,7 +1085,6 @@
       "Name": "GetServiceInstance",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1144,7 +1105,6 @@
       "Name": "GetServiceInstanceSyncStatus",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1160,7 +1120,6 @@
       "Name": "GetServiceSyncBlockerSummary",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1176,7 +1135,6 @@
       "Name": "GetServiceSyncConfig",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1192,7 +1150,6 @@
       "Name": "GetServiceTemplate",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1253,7 +1210,6 @@
       "Name": "GetServiceTemplateVersion",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1274,7 +1230,6 @@
       "Name": "GetTemplateSyncConfig",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1290,7 +1245,6 @@
       "Name": "GetTemplateSyncStatus",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1306,7 +1260,6 @@
       "Name": "ListComponentOutputs",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1330,7 +1283,6 @@
       "Name": "ListComponentProvisionedResources",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1351,7 +1303,6 @@
       "Name": "ListComponents",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1378,7 +1329,6 @@
       "Name": "ListDeployments",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1394,7 +1344,6 @@
       "Name": "ListEnvironmentAccountConnections",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1410,7 +1359,6 @@
       "Name": "ListEnvironmentOutputs",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1434,7 +1382,6 @@
       "Name": "ListEnvironmentProvisionedResources",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1495,7 +1442,6 @@
       "Name": "ListEnvironmentTemplateVersions",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1516,7 +1462,6 @@
       "Name": "ListEnvironmentTemplates",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1532,7 +1477,6 @@
       "Name": "ListEnvironments",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1548,7 +1492,6 @@
       "Name": "ListRepositories",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1564,7 +1507,6 @@
       "Name": "ListRepositorySyncDefinitions",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1580,7 +1522,6 @@
       "Name": "ListServiceInstanceOutputs",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1607,7 +1548,6 @@
       "Name": "ListServiceInstanceProvisionedResources",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1631,7 +1571,6 @@
       "Name": "ListServiceInstances",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1647,7 +1586,6 @@
       "Name": "ListServicePipelineOutputs",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1671,7 +1609,6 @@
       "Name": "ListServicePipelineProvisionedResources",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1732,7 +1669,6 @@
       "Name": "ListServiceTemplateVersions",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1753,7 +1689,6 @@
       "Name": "ListServiceTemplates",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1769,7 +1704,6 @@
       "Name": "ListServices",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1785,7 +1719,6 @@
       "Name": "ListTagsForResource",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1845,7 +1778,6 @@
       "Name": "NotifyResourceDeploymentStatusChange",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1869,7 +1801,6 @@
       "Name": "RejectEnvironmentAccountConnection",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1894,7 +1825,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": true,
@@ -1957,7 +1887,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": true,
@@ -2032,7 +1961,6 @@
       "Name": "UpdateAccountSettings",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2048,7 +1976,6 @@
       "Name": "UpdateComponent",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2072,7 +1999,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2093,7 +2019,6 @@
       "Name": "UpdateEnvironmentAccountConnection",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2114,7 +2039,6 @@
       "Name": "UpdateEnvironmentTemplate",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2175,7 +2099,6 @@
       "Name": "UpdateEnvironmentTemplateVersion",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2199,7 +2122,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2223,7 +2145,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2247,7 +2168,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2268,7 +2188,6 @@
       "Name": "UpdateServiceSyncBlocker",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2299,7 +2218,6 @@
       "Name": "UpdateServiceTemplate",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2360,7 +2278,6 @@
       "Name": "UpdateServiceTemplateVersion",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2422,1481 +2339,6 @@
       "Name": "proton:ServiceTemplate",
       "Types": [
         "String"
-      ]
-    }
-  ],
-  "Operations": [
-    {
-      "Name": "AcceptEnvironmentAccountConnection",
-      "AuthorizedActions": [
-        {
-          "Name": "AcceptEnvironmentAccountConnection",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "accept_environment_account_connection",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CancelComponentDeployment",
-      "AuthorizedActions": [
-        {
-          "Name": "CancelComponentDeployment",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "cancel_component_deployment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CancelEnvironmentDeployment",
-      "AuthorizedActions": [
-        {
-          "Name": "CancelEnvironmentDeployment",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "cancel_environment_deployment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CancelServiceInstanceDeployment",
-      "AuthorizedActions": [
-        {
-          "Name": "CancelServiceInstanceDeployment",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "cancel_service_instance_deployment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CancelServicePipelineDeployment",
-      "AuthorizedActions": [
-        {
-          "Name": "CancelServicePipelineDeployment",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "cancel_service_pipeline_deployment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateComponent",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateComponent",
-          "Service": "proton"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_component",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateEnvironment",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateEnvironment",
-          "Service": "proton"
-        },
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "proton.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_environment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateEnvironmentAccountConnection",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateEnvironmentAccountConnection",
-          "Service": "proton"
-        },
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "proton.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_environment_account_connection",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateEnvironmentTemplate",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateEnvironmentTemplate",
-          "Service": "proton"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_environment_template",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateEnvironmentTemplateVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateEnvironmentTemplateVersion",
-          "Service": "proton"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_environment_template_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateRepository",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateRepository",
-          "Service": "proton"
-        },
-        {
-          "Name": "PassConnection",
-          "Service": "codestar-connections"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_repository",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateService",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateService",
-          "Service": "proton"
-        },
-        {
-          "Name": "PassConnection",
-          "Service": "codestar-connections"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_service",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateServiceInstance",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateServiceInstance",
-          "Service": "proton"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_service_instance",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateServiceSyncConfig",
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_service_sync_config",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateServiceTemplate",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateServiceTemplate",
-          "Service": "proton"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_service_template",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateServiceTemplateVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateServiceTemplateVersion",
-          "Service": "proton"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_service_template_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateTemplateSyncConfig",
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "create_template_sync_config",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteComponent",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteComponent",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_component",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteDeployment",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteDeployment",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_deployment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteEnvironment",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteEnvironment",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_environment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteEnvironmentAccountConnection",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteEnvironmentAccountConnection",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_environment_account_connection",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteEnvironmentTemplate",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteEnvironmentTemplate",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_environment_template",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteEnvironmentTemplateVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteEnvironmentTemplateVersion",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_environment_template_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteRepository",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteRepository",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_repository",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteService",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteService",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_service",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteServiceSyncConfig",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteServiceSyncConfig",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_service_sync_config",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteServiceTemplate",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteServiceTemplate",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_service_template",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteServiceTemplateVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteServiceTemplateVersion",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_service_template_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteTemplateSyncConfig",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteTemplateSyncConfig",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "delete_template_sync_config",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetAccountSettings",
-      "AuthorizedActions": [
-        {
-          "Name": "GetAccountSettings",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_account_settings",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetComponent",
-      "AuthorizedActions": [
-        {
-          "Name": "GetComponent",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_component",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetDeployment",
-      "AuthorizedActions": [
-        {
-          "Name": "GetComponent",
-          "Service": "proton"
-        },
-        {
-          "Name": "GetDeployment",
-          "Service": "proton"
-        },
-        {
-          "Name": "GetEnvironment",
-          "Service": "proton"
-        },
-        {
-          "Name": "GetService",
-          "Service": "proton"
-        },
-        {
-          "Name": "GetServiceInstance",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_deployment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetEnvironment",
-      "AuthorizedActions": [
-        {
-          "Name": "GetEnvironment",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_environment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetEnvironmentAccountConnection",
-      "AuthorizedActions": [
-        {
-          "Name": "GetEnvironmentAccountConnection",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_environment_account_connection",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetEnvironmentTemplate",
-      "AuthorizedActions": [
-        {
-          "Name": "GetEnvironmentTemplate",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_environment_template",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetEnvironmentTemplateVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "GetEnvironmentTemplateVersion",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_environment_template_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetRepository",
-      "AuthorizedActions": [
-        {
-          "Name": "GetRepository",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_repository",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetRepositorySyncStatus",
-      "AuthorizedActions": [
-        {
-          "Name": "GetRepositorySyncStatus",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_repository_sync_status",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetResourcesSummary",
-      "AuthorizedActions": [
-        {
-          "Name": "GetResourcesSummary",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_resources_summary",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetService",
-      "AuthorizedActions": [
-        {
-          "Name": "GetService",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_service",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetServiceInstance",
-      "AuthorizedActions": [
-        {
-          "Name": "GetServiceInstance",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_service_instance",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetServiceInstanceSyncStatus",
-      "AuthorizedActions": [
-        {
-          "Name": "GetServiceInstanceSyncStatus",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_service_instance_sync_status",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetServiceSyncBlockerSummary",
-      "AuthorizedActions": [
-        {
-          "Name": "GetServiceSyncBlockerSummary",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_service_sync_blocker_summary",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetServiceSyncConfig",
-      "AuthorizedActions": [
-        {
-          "Name": "GetServiceSyncConfig",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_service_sync_config",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetServiceTemplate",
-      "AuthorizedActions": [
-        {
-          "Name": "GetServiceTemplate",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_service_template",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetServiceTemplateVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "GetServiceTemplateVersion",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_service_template_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetTemplateSyncConfig",
-      "AuthorizedActions": [
-        {
-          "Name": "GetTemplateSyncConfig",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_template_sync_config",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "GetTemplateSyncStatus",
-      "AuthorizedActions": [
-        {
-          "Name": "GetTemplateSyncStatus",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "get_template_sync_status",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListComponentOutputs",
-      "AuthorizedActions": [
-        {
-          "Name": "ListComponentOutputs",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_component_outputs",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListComponentProvisionedResources",
-      "AuthorizedActions": [
-        {
-          "Name": "ListComponentProvisionedResources",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_component_provisioned_resources",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListComponents",
-      "AuthorizedActions": [
-        {
-          "Name": "ListComponents",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_components",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListDeployments",
-      "AuthorizedActions": [
-        {
-          "Name": "ListDeployments",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_deployments",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListEnvironmentAccountConnections",
-      "AuthorizedActions": [
-        {
-          "Name": "ListEnvironmentAccountConnections",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_environment_account_connections",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListEnvironmentOutputs",
-      "AuthorizedActions": [
-        {
-          "Name": "ListEnvironmentOutputs",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_environment_outputs",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListEnvironmentProvisionedResources",
-      "AuthorizedActions": [
-        {
-          "Name": "ListEnvironmentProvisionedResources",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_environment_provisioned_resources",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListEnvironmentTemplateVersions",
-      "AuthorizedActions": [
-        {
-          "Name": "ListEnvironmentTemplateVersions",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_environment_template_versions",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListEnvironmentTemplates",
-      "AuthorizedActions": [
-        {
-          "Name": "ListEnvironmentTemplates",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_environment_templates",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListEnvironments",
-      "AuthorizedActions": [
-        {
-          "Name": "ListEnvironments",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_environments",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListRepositories",
-      "AuthorizedActions": [
-        {
-          "Name": "ListRepositories",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_repositories",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListRepositorySyncDefinitions",
-      "AuthorizedActions": [
-        {
-          "Name": "ListRepositorySyncDefinitions",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_repository_sync_definitions",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListServiceInstanceOutputs",
-      "AuthorizedActions": [
-        {
-          "Name": "ListServiceInstanceOutputs",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_service_instance_outputs",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListServiceInstanceProvisionedResources",
-      "AuthorizedActions": [
-        {
-          "Name": "ListServiceInstanceProvisionedResources",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_service_instance_provisioned_resources",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListServiceInstances",
-      "AuthorizedActions": [
-        {
-          "Name": "ListServiceInstances",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_service_instances",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListServicePipelineOutputs",
-      "AuthorizedActions": [
-        {
-          "Name": "ListServicePipelineOutputs",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_service_pipeline_outputs",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListServicePipelineProvisionedResources",
-      "AuthorizedActions": [
-        {
-          "Name": "ListServicePipelineProvisionedResources",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_service_pipeline_provisioned_resources",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListServiceTemplateVersions",
-      "AuthorizedActions": [
-        {
-          "Name": "ListServiceTemplateVersions",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_service_template_versions",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListServiceTemplates",
-      "AuthorizedActions": [
-        {
-          "Name": "ListServiceTemplates",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_service_templates",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListServices",
-      "AuthorizedActions": [
-        {
-          "Name": "ListServices",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_services",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListTagsForResource",
-      "AuthorizedActions": [
-        {
-          "Name": "ListTagsForResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "list_tags_for_resource",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "NotifyResourceDeploymentStatusChange",
-      "AuthorizedActions": [
-        {
-          "Name": "NotifyResourceDeploymentStatusChange",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "notify_resource_deployment_status_change",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "RejectEnvironmentAccountConnection",
-      "AuthorizedActions": [
-        {
-          "Name": "RejectEnvironmentAccountConnection",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "reject_environment_account_connection",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "TagResource",
-      "AuthorizedActions": [
-        {
-          "Name": "TagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "tag_resource",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UntagResource",
-      "AuthorizedActions": [
-        {
-          "Name": "UntagResource",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "untag_resource",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateAccountSettings",
-      "AuthorizedActions": [
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "proton.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "UpdateAccountSettings",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_account_settings",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateComponent",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateComponent",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_component",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateEnvironment",
-      "AuthorizedActions": [
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "proton.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "UpdateEnvironment",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_environment",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateEnvironmentAccountConnection",
-      "AuthorizedActions": [
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "proton.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "UpdateEnvironmentAccountConnection",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_environment_account_connection",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateEnvironmentTemplate",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateEnvironmentTemplate",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_environment_template",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateEnvironmentTemplateVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateEnvironmentTemplateVersion",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_environment_template_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateService",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateService",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_service",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateServiceInstance",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateServiceInstance",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_service_instance",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateServicePipeline",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateServicePipeline",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_service_pipeline",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateServiceSyncBlocker",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateServiceSyncBlocker",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_service_sync_blocker",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateServiceSyncConfig",
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_service_sync_config",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateServiceTemplate",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateServiceTemplate",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_service_template",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateServiceTemplateVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateServiceTemplateVersion",
-          "Service": "proton"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_service_template_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateTemplateSyncConfig",
-      "SDK": [
-        {
-          "Name": "proton",
-          "Method": "update_template_sync_config",
-          "Package": "Boto3"
-        }
       ]
     }
   ],

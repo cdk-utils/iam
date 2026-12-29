@@ -482,13 +482,63 @@ export class AgentRegistryConditions {
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the DeleteRegistryRecord action. */
+	static readonly DeleteRegistryRecordConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"agent-registry:RecordSourceAccount",
+	];
+	/** Condition keys applicable to the GetDiscoverableRegistryRecord action. */
+	static readonly actionGetDiscoverableRegistryRecordConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"agent-registry:RecordSourceAccount",
+	];
+	/** Condition keys applicable to the GetRegistryRecord action. */
+	static readonly actionGetRegistryRecordConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"agent-registry:RecordSourceAccount",
+	];
+	/** Condition keys applicable to the ListTagsForResource action. */
+	static readonly ListTagsForResourceConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+	];
+	/** Condition keys applicable to the QuarantineRegisteredWorkload action. */
+	static readonly QuarantineRegisteredWorkloadConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"agent-registry:RecordSourceAccount",
+	];
+	/** Condition keys applicable to the SubmitRegistryRecordForApproval action. */
+	static readonly SubmitRegistryRecordForApprovalConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"agent-registry:RecordSourceAccount",
+	];
 	/** Condition keys applicable to the TagResource action. */
 	static readonly TagResourceConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
 		"aws:RequestTag/${TagKey}",
+		"aws:ResourceTag/${TagKey}",
 		"aws:TagKeys",
 	];
+	/** Condition keys applicable to the UnquarantineRegisteredWorkload action. */
+	static readonly UnquarantineRegisteredWorkloadConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"agent-registry:RecordSourceAccount",
+	];
 	/** Condition keys applicable to the UntagResource action. */
-	static readonly UntagResourceConditionKeys: string[] = ["aws:TagKeys"];
+	static readonly UntagResourceConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"aws:ResourceTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the UpdateRegistryRecord action. */
+	static readonly UpdateRegistryRecordConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"agent-registry:RecordSourceAccount",
+	];
+	/** Condition keys applicable to the UpdateRegistryRecordStatus action. */
+	static readonly UpdateRegistryRecordStatusConditionKeys: string[] = [
+		"agent-registry:RecordCreatorAccount",
+		"agent-registry:RecordSourceAccount",
+	];
 
 	/** Condition key: agent-registry:RecordCreatorAccount (String) */
 	static readonly RECORD_CREATOR_ACCOUNT =

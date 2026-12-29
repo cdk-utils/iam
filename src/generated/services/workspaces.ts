@@ -1860,6 +1860,8 @@ export class WorkSpacesOperations {
 		"workspaces:ModifyWorkspaceCreationProperties",
 		"iam:PassRole",
 	];
+	/** IAM actions required for the ModifyWorkspaceIamProperties API call. */
+	static readonly ModifyWorkspaceIamProperties: string[] = ["iam:PassRole"];
 	/** IAM actions required for the ModifyWorkspaceProperties API call. */
 	static readonly ModifyWorkspaceProperties: string[] = [
 		"workspaces:ModifyWorkspaceProperties",

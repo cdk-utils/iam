@@ -2024,6 +2024,241 @@ Condition key: identitystore:UserId (ArrayOfString).
 
 ---
 
+### QOperations <a name="QOperations" id="@cdk_utils/iam.q.QOperations"></a>
+
+API operation to required IAM actions mapping for q.
+
+#### Initializers <a name="Initializers" id="@cdk_utils/iam.q.QOperations.Initializer"></a>
+
+```typescript
+import { q } from '@cdk_utils/iam'
+
+new q.QOperations()
+```
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+
+---
+
+
+
+
+#### Constants <a name="Constants" id="Constants"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.BatchDescribeGroups">BatchDescribeGroups</a></code> | <code>string[]</code> | IAM actions required for the BatchDescribeGroups API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.BatchDescribeUsers">BatchDescribeUsers</a></code> | <code>string[]</code> | IAM actions required for the BatchDescribeUsers API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.CreateAssignment">CreateAssignment</a></code> | <code>string[]</code> | IAM actions required for the CreateAssignment API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.CreateProfile">CreateProfile</a></code> | <code>string[]</code> | IAM actions required for the CreateProfile API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.DeleteAssignment">DeleteAssignment</a></code> | <code>string[]</code> | IAM actions required for the DeleteAssignment API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.DeleteProfile">DeleteProfile</a></code> | <code>string[]</code> | IAM actions required for the DeleteProfile API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.ListAssignments">ListAssignments</a></code> | <code>string[]</code> | IAM actions required for the ListAssignments API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.ListCreditPurchases">ListCreditPurchases</a></code> | <code>string[]</code> | IAM actions required for the ListCreditPurchases API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.ListGroups">ListGroups</a></code> | <code>string[]</code> | IAM actions required for the ListGroups API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.ListProfiles">ListProfiles</a></code> | <code>string[]</code> | IAM actions required for the ListProfiles API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.ListUsageLimits">ListUsageLimits</a></code> | <code>string[]</code> | IAM actions required for the ListUsageLimits API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.ListUsers">ListUsers</a></code> | <code>string[]</code> | IAM actions required for the ListUsers API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.opGetPaymentModelEligibility">opGetPaymentModelEligibility</a></code> | <code>string[]</code> | IAM actions required for the GetPaymentModelEligibility API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.opSetUsageLimit">opSetUsageLimit</a></code> | <code>string[]</code> | IAM actions required for the SetUsageLimit API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.UpdateAssignment">UpdateAssignment</a></code> | <code>string[]</code> | IAM actions required for the UpdateAssignment API call. |
+| <code><a href="#@cdk_utils/iam.q.QOperations.property.UpdateProfile">UpdateProfile</a></code> | <code>string[]</code> | IAM actions required for the UpdateProfile API call. |
+
+---
+
+##### `BatchDescribeGroups`<sup>Required</sup> <a name="BatchDescribeGroups" id="@cdk_utils/iam.q.QOperations.property.BatchDescribeGroups"></a>
+
+```typescript
+public readonly BatchDescribeGroups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchDescribeGroups API call.
+
+---
+
+##### `BatchDescribeUsers`<sup>Required</sup> <a name="BatchDescribeUsers" id="@cdk_utils/iam.q.QOperations.property.BatchDescribeUsers"></a>
+
+```typescript
+public readonly BatchDescribeUsers: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the BatchDescribeUsers API call.
+
+---
+
+##### `CreateAssignment`<sup>Required</sup> <a name="CreateAssignment" id="@cdk_utils/iam.q.QOperations.property.CreateAssignment"></a>
+
+```typescript
+public readonly CreateAssignment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateAssignment API call.
+
+---
+
+##### `CreateProfile`<sup>Required</sup> <a name="CreateProfile" id="@cdk_utils/iam.q.QOperations.property.CreateProfile"></a>
+
+```typescript
+public readonly CreateProfile: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the CreateProfile API call.
+
+---
+
+##### `DeleteAssignment`<sup>Required</sup> <a name="DeleteAssignment" id="@cdk_utils/iam.q.QOperations.property.DeleteAssignment"></a>
+
+```typescript
+public readonly DeleteAssignment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteAssignment API call.
+
+---
+
+##### `DeleteProfile`<sup>Required</sup> <a name="DeleteProfile" id="@cdk_utils/iam.q.QOperations.property.DeleteProfile"></a>
+
+```typescript
+public readonly DeleteProfile: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the DeleteProfile API call.
+
+---
+
+##### `ListAssignments`<sup>Required</sup> <a name="ListAssignments" id="@cdk_utils/iam.q.QOperations.property.ListAssignments"></a>
+
+```typescript
+public readonly ListAssignments: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListAssignments API call.
+
+---
+
+##### `ListCreditPurchases`<sup>Required</sup> <a name="ListCreditPurchases" id="@cdk_utils/iam.q.QOperations.property.ListCreditPurchases"></a>
+
+```typescript
+public readonly ListCreditPurchases: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListCreditPurchases API call.
+
+---
+
+##### `ListGroups`<sup>Required</sup> <a name="ListGroups" id="@cdk_utils/iam.q.QOperations.property.ListGroups"></a>
+
+```typescript
+public readonly ListGroups: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListGroups API call.
+
+---
+
+##### `ListProfiles`<sup>Required</sup> <a name="ListProfiles" id="@cdk_utils/iam.q.QOperations.property.ListProfiles"></a>
+
+```typescript
+public readonly ListProfiles: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListProfiles API call.
+
+---
+
+##### `ListUsageLimits`<sup>Required</sup> <a name="ListUsageLimits" id="@cdk_utils/iam.q.QOperations.property.ListUsageLimits"></a>
+
+```typescript
+public readonly ListUsageLimits: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListUsageLimits API call.
+
+---
+
+##### `ListUsers`<sup>Required</sup> <a name="ListUsers" id="@cdk_utils/iam.q.QOperations.property.ListUsers"></a>
+
+```typescript
+public readonly ListUsers: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ListUsers API call.
+
+---
+
+##### `opGetPaymentModelEligibility`<sup>Required</sup> <a name="opGetPaymentModelEligibility" id="@cdk_utils/iam.q.QOperations.property.opGetPaymentModelEligibility"></a>
+
+```typescript
+public readonly opGetPaymentModelEligibility: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the GetPaymentModelEligibility API call.
+
+---
+
+##### `opSetUsageLimit`<sup>Required</sup> <a name="opSetUsageLimit" id="@cdk_utils/iam.q.QOperations.property.opSetUsageLimit"></a>
+
+```typescript
+public readonly opSetUsageLimit: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the SetUsageLimit API call.
+
+---
+
+##### `UpdateAssignment`<sup>Required</sup> <a name="UpdateAssignment" id="@cdk_utils/iam.q.QOperations.property.UpdateAssignment"></a>
+
+```typescript
+public readonly UpdateAssignment: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateAssignment API call.
+
+---
+
+##### `UpdateProfile`<sup>Required</sup> <a name="UpdateProfile" id="@cdk_utils/iam.q.QOperations.property.UpdateProfile"></a>
+
+```typescript
+public readonly UpdateProfile: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the UpdateProfile API call.
+
+---
+
 ### QResources <a name="QResources" id="@cdk_utils/iam.q.QResources"></a>
 
 ARN builders, validators, and parsers for q resources.
