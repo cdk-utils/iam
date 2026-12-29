@@ -819,6 +819,7 @@ export class AppstreamOperations {
 	static readonly CreateExportImageTask: string[] = [
 		"appstream:CreateExportImageTask",
 		"iam:PassRole",
+		"ec2:CreateTags",
 	];
 	/** IAM actions required for the CreateFleet API call. */
 	static readonly CreateFleet: string[] = [

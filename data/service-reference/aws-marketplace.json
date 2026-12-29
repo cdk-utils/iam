@@ -3823,6 +3823,10 @@
         {
           "Name": "StartDeploymentConfigurationJob",
           "Service": "aws-marketplace"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "aws-marketplace"
         }
       ],
       "SDK": [

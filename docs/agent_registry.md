@@ -1174,16 +1174,49 @@ Generates a condition block for `aws:TagKeys`.
 
 | **Name** | **Type** | **Description** |
 | --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.actionGetDiscoverableRegistryRecordConditionKeys">actionGetDiscoverableRegistryRecordConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetDiscoverableRegistryRecord action. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.actionGetRegistryRecordConditionKeys">actionGetRegistryRecordConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the GetRegistryRecord action. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.AWS_REQUEST_TAG">AWS_REQUEST_TAG</a></code> | <code>string</code> | Condition key: aws:RequestTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.AWS_RESOURCE_TAG">AWS_RESOURCE_TAG</a></code> | <code>string</code> | Condition key: aws:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.CreatePublisherConditionKeys">CreatePublisherConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreatePublisher action. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.CreateRegistryConditionKeys">CreateRegistryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRegistry action. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.CreateRegistryRecordConditionKeys">CreateRegistryRecordConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRegistryRecord action. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.DeleteRegistryRecordConditionKeys">DeleteRegistryRecordConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the DeleteRegistryRecord action. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.ListTagsForResourceConditionKeys">ListTagsForResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the ListTagsForResource action. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.QuarantineRegisteredWorkloadConditionKeys">QuarantineRegisteredWorkloadConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the QuarantineRegisteredWorkload action. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.RECORD_CREATOR_ACCOUNT">RECORD_CREATOR_ACCOUNT</a></code> | <code>string</code> | Condition key: agent-registry:RecordCreatorAccount (String). |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.RECORD_SOURCE_ACCOUNT">RECORD_SOURCE_ACCOUNT</a></code> | <code>string</code> | Condition key: agent-registry:RecordSourceAccount (String). |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.SubmitRegistryRecordForApprovalConditionKeys">SubmitRegistryRecordForApprovalConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the SubmitRegistryRecordForApproval action. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.UnquarantineRegisteredWorkloadConditionKeys">UnquarantineRegisteredWorkloadConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UnquarantineRegisteredWorkload action. |
 | <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.UpdateRegistryRecordConditionKeys">UpdateRegistryRecordConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateRegistryRecord action. |
+| <code><a href="#@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.UpdateRegistryRecordStatusConditionKeys">UpdateRegistryRecordStatusConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UpdateRegistryRecordStatus action. |
+
+---
+
+##### `actionGetDiscoverableRegistryRecordConditionKeys`<sup>Required</sup> <a name="actionGetDiscoverableRegistryRecordConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.actionGetDiscoverableRegistryRecordConditionKeys"></a>
+
+```typescript
+public readonly actionGetDiscoverableRegistryRecordConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetDiscoverableRegistryRecord action.
+
+---
+
+##### `actionGetRegistryRecordConditionKeys`<sup>Required</sup> <a name="actionGetRegistryRecordConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.actionGetRegistryRecordConditionKeys"></a>
+
+```typescript
+public readonly actionGetRegistryRecordConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the GetRegistryRecord action.
 
 ---
 
@@ -1259,6 +1292,42 @@ Condition keys applicable to the CreateRegistryRecord action.
 
 ---
 
+##### `DeleteRegistryRecordConditionKeys`<sup>Required</sup> <a name="DeleteRegistryRecordConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.DeleteRegistryRecordConditionKeys"></a>
+
+```typescript
+public readonly DeleteRegistryRecordConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the DeleteRegistryRecord action.
+
+---
+
+##### `ListTagsForResourceConditionKeys`<sup>Required</sup> <a name="ListTagsForResourceConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.ListTagsForResourceConditionKeys"></a>
+
+```typescript
+public readonly ListTagsForResourceConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the ListTagsForResource action.
+
+---
+
+##### `QuarantineRegisteredWorkloadConditionKeys`<sup>Required</sup> <a name="QuarantineRegisteredWorkloadConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.QuarantineRegisteredWorkloadConditionKeys"></a>
+
+```typescript
+public readonly QuarantineRegisteredWorkloadConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the QuarantineRegisteredWorkload action.
+
+---
+
 ##### `RECORD_CREATOR_ACCOUNT`<sup>Required</sup> <a name="RECORD_CREATOR_ACCOUNT" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.RECORD_CREATOR_ACCOUNT"></a>
 
 ```typescript
@@ -1283,6 +1352,18 @@ Condition key: agent-registry:RecordSourceAccount (String).
 
 ---
 
+##### `SubmitRegistryRecordForApprovalConditionKeys`<sup>Required</sup> <a name="SubmitRegistryRecordForApprovalConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.SubmitRegistryRecordForApprovalConditionKeys"></a>
+
+```typescript
+public readonly SubmitRegistryRecordForApprovalConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the SubmitRegistryRecordForApproval action.
+
+---
+
 ##### `TagResourceConditionKeys`<sup>Required</sup> <a name="TagResourceConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.TagResourceConditionKeys"></a>
 
 ```typescript
@@ -1295,6 +1376,18 @@ Condition keys applicable to the TagResource action.
 
 ---
 
+##### `UnquarantineRegisteredWorkloadConditionKeys`<sup>Required</sup> <a name="UnquarantineRegisteredWorkloadConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.UnquarantineRegisteredWorkloadConditionKeys"></a>
+
+```typescript
+public readonly UnquarantineRegisteredWorkloadConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UnquarantineRegisteredWorkload action.
+
+---
+
 ##### `UntagResourceConditionKeys`<sup>Required</sup> <a name="UntagResourceConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.UntagResourceConditionKeys"></a>
 
 ```typescript
@@ -1304,6 +1397,30 @@ public readonly UntagResourceConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the UntagResource action.
+
+---
+
+##### `UpdateRegistryRecordConditionKeys`<sup>Required</sup> <a name="UpdateRegistryRecordConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.UpdateRegistryRecordConditionKeys"></a>
+
+```typescript
+public readonly UpdateRegistryRecordConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateRegistryRecord action.
+
+---
+
+##### `UpdateRegistryRecordStatusConditionKeys`<sup>Required</sup> <a name="UpdateRegistryRecordStatusConditionKeys" id="@cdk_utils/iam.agent_registry.AgentRegistryConditions.property.UpdateRegistryRecordStatusConditionKeys"></a>
+
+```typescript
+public readonly UpdateRegistryRecordStatusConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the UpdateRegistryRecordStatus action.
 
 ---
 

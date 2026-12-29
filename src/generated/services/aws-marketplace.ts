@@ -2269,6 +2269,7 @@ export class AWSMarketplaceOperations {
 	/** IAM actions required for the StartDeploymentConfigurationJob API call. */
 	static readonly StartDeploymentConfigurationJob: string[] = [
 		"aws-marketplace:StartDeploymentConfigurationJob",
+		"aws-marketplace:TagResource",
 	];
 	/** IAM actions required for the TagResource API call. */
 	static readonly TagResource: string[] = ["aws-marketplace:TagResource"];

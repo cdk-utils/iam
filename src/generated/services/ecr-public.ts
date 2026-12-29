@@ -613,8 +613,6 @@ export class ECRPublicConditions {
 	static readonly AWS_RESOURCE_TAG = "aws:ResourceTag/${TagKey}";
 	/** Condition key: aws:TagKeys (ArrayOfString) */
 	static readonly AWS_TAG_KEYS = "aws:TagKeys";
-	/** Condition key: ecr-public:ResourceTag/${TagKey} (String) */
-	static readonly RESOURCE_TAG = "ecr-public:ResourceTag/${TagKey}";
 
 	/**
 	 * Generates a condition block for `aws:RequestTag/${TagKey}`.

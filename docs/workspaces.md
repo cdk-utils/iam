@@ -4579,6 +4579,7 @@ new workspaces.WorkSpacesOperations()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyStreamingProperties">ModifyStreamingProperties</a></code> | <code>string[]</code> | IAM actions required for the ModifyStreamingProperties API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyWorkspaceAccessProperties">ModifyWorkspaceAccessProperties</a></code> | <code>string[]</code> | IAM actions required for the ModifyWorkspaceAccessProperties API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyWorkspaceCreationProperties">ModifyWorkspaceCreationProperties</a></code> | <code>string[]</code> | IAM actions required for the ModifyWorkspaceCreationProperties API call. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyWorkspaceIamProperties">ModifyWorkspaceIamProperties</a></code> | <code>string[]</code> | IAM actions required for the ModifyWorkspaceIamProperties API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyWorkspaceProperties">ModifyWorkspaceProperties</a></code> | <code>string[]</code> | IAM actions required for the ModifyWorkspaceProperties API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyWorkspaceState">ModifyWorkspaceState</a></code> | <code>string[]</code> | IAM actions required for the ModifyWorkspaceState API call. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesOperations.property.opGetAccountLink">opGetAccountLink</a></code> | <code>string[]</code> | IAM actions required for the GetAccountLink API call. |
@@ -5818,6 +5819,18 @@ public readonly ModifyWorkspaceCreationProperties: string[];
 - *Type:* string[]
 
 IAM actions required for the ModifyWorkspaceCreationProperties API call.
+
+---
+
+##### `ModifyWorkspaceIamProperties`<sup>Required</sup> <a name="ModifyWorkspaceIamProperties" id="@cdk_utils/iam.workspaces.WorkSpacesOperations.property.ModifyWorkspaceIamProperties"></a>
+
+```typescript
+public readonly ModifyWorkspaceIamProperties: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the ModifyWorkspaceIamProperties API call.
 
 ---
 

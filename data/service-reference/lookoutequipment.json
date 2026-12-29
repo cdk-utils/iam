@@ -10,7 +10,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -35,7 +34,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -59,7 +57,6 @@
       "Name": "CreateLabel",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -84,7 +81,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -109,7 +105,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -136,7 +131,6 @@
       "Name": "CreateRetrainingScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -157,7 +151,6 @@
       "Name": "DeleteDataset",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -178,7 +171,6 @@
       "Name": "DeleteInferenceScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -199,7 +191,6 @@
       "Name": "DeleteLabel",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -220,7 +211,6 @@
       "Name": "DeleteLabelGroup",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -241,7 +231,6 @@
       "Name": "DeleteModel",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -262,7 +251,6 @@
       "Name": "DeleteResourcePolicy",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -289,7 +277,6 @@
       "Name": "DeleteRetrainingScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -310,7 +297,6 @@
       "Name": "DescribeDataIngestionJob",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -326,7 +312,6 @@
       "Name": "DescribeDataset",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -347,7 +332,6 @@
       "Name": "DescribeInferenceScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -368,7 +352,6 @@
       "Name": "DescribeLabelGroup",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -389,7 +372,6 @@
       "Name": "DescribeModel",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -410,7 +392,6 @@
       "Name": "DescribeModelVersion",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -431,7 +412,6 @@
       "Name": "DescribeResourcePolicy",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -458,7 +438,6 @@
       "Name": "DescribeRetrainingScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -503,7 +482,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -529,7 +507,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -556,7 +533,6 @@
       "Name": "ListDataIngestionJobs",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -577,7 +553,6 @@
       "Name": "ListDatasets",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -593,7 +568,6 @@
       "Name": "ListInferenceEvents",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -614,7 +588,6 @@
       "Name": "ListInferenceExecutions",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -635,7 +608,6 @@
       "Name": "ListInferenceSchedulers",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -651,7 +623,6 @@
       "Name": "ListLabelGroups",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -672,7 +643,6 @@
       "Name": "ListLabels",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -693,7 +663,6 @@
       "Name": "ListModelVersions",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -714,7 +683,6 @@
       "Name": "ListModels",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -730,7 +698,6 @@
       "Name": "ListRetrainingSchedulers",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -746,7 +713,6 @@
       "Name": "ListSensorStatistics",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": true,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -767,7 +733,6 @@
       "Name": "ListTagsForResource",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -800,7 +765,6 @@
       "Name": "PutResourcePolicy",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -827,7 +791,6 @@
       "Name": "StartDataIngestionJob",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -848,7 +811,6 @@
       "Name": "StartInferenceScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -869,7 +831,6 @@
       "Name": "StartRetrainingScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -890,7 +851,6 @@
       "Name": "StopInferenceScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -911,7 +871,6 @@
       "Name": "StopRetrainingScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -936,7 +895,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": true,
@@ -972,7 +930,6 @@
       ],
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": true,
@@ -1005,7 +962,6 @@
       "Name": "UpdateActiveModelVersion",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1029,7 +985,6 @@
       "Name": "UpdateInferenceScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1050,7 +1005,6 @@
       "Name": "UpdateLabelGroup",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1071,7 +1025,6 @@
       "Name": "UpdateModel",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1092,7 +1045,6 @@
       "Name": "UpdateRetrainingScheduler",
       "Annotations": {
         "Properties": {
-          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1133,861 +1085,6 @@
       "Name": "lookoutequipment:IsImportingData",
       "Types": [
         "Bool"
-      ]
-    }
-  ],
-  "Operations": [
-    {
-      "Name": "CreateDataset",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateDataset",
-          "Service": "lookoutequipment"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "create_dataset",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateInferenceScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateInferenceScheduler",
-          "Service": "lookoutequipment"
-        },
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "lookoutequipment.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "create_inference_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateLabel",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateLabel",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "create_label",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateLabelGroup",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateLabelGroup",
-          "Service": "lookoutequipment"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "create_label_group",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateModel",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateModel",
-          "Service": "lookoutequipment"
-        },
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "lookoutequipment.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "create_model",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "CreateRetrainingScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "CreateRetrainingScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "create_retraining_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteDataset",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteDataset",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "delete_dataset",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteInferenceScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteInferenceScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "delete_inference_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteLabel",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteLabel",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "delete_label",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteLabelGroup",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteLabelGroup",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "delete_label_group",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteModel",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteModel",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "delete_model",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteResourcePolicy",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteResourcePolicy",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "delete_resource_policy",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DeleteRetrainingScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "DeleteRetrainingScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "delete_retraining_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeDataIngestionJob",
-      "AuthorizedActions": [
-        {
-          "Name": "DescribeDataIngestionJob",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_data_ingestion_job",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeDataset",
-      "AuthorizedActions": [
-        {
-          "Name": "DescribeDataset",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_dataset",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeInferenceScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "DescribeInferenceScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_inference_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeLabel",
-      "AuthorizedActions": [
-        {
-          "Name": "Describelabel",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_label",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeLabelGroup",
-      "AuthorizedActions": [
-        {
-          "Name": "DescribeLabelGroup",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_label_group",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeModel",
-      "AuthorizedActions": [
-        {
-          "Name": "DescribeModel",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_model",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeModelVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "DescribeModelVersion",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_model_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeResourcePolicy",
-      "AuthorizedActions": [
-        {
-          "Name": "DescribeResourcePolicy",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_resource_policy",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "DescribeRetrainingScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "DescribeRetrainingScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "describe_retraining_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ImportDataset",
-      "AuthorizedActions": [
-        {
-          "Name": "ImportDataset",
-          "Service": "lookoutequipment"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "import_dataset",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ImportModelVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "ImportModelVersion",
-          "Service": "lookoutequipment"
-        },
-        {
-          "Name": "TagResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "import_model_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListDataIngestionJobs",
-      "AuthorizedActions": [
-        {
-          "Name": "ListDataIngestionJobs",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_data_ingestion_jobs",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListDatasets",
-      "AuthorizedActions": [
-        {
-          "Name": "ListDatasets",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_datasets",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListInferenceEvents",
-      "AuthorizedActions": [
-        {
-          "Name": "ListInferenceEvents",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_inference_events",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListInferenceExecutions",
-      "AuthorizedActions": [
-        {
-          "Name": "ListInferenceExecutions",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_inference_executions",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListInferenceSchedulers",
-      "AuthorizedActions": [
-        {
-          "Name": "ListInferenceSchedulers",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_inference_schedulers",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListLabelGroups",
-      "AuthorizedActions": [
-        {
-          "Name": "ListLabelGroups",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_label_groups",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListLabels",
-      "AuthorizedActions": [
-        {
-          "Name": "ListLabels",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_labels",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListModelVersions",
-      "AuthorizedActions": [
-        {
-          "Name": "ListModelVersions",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_model_versions",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListModels",
-      "AuthorizedActions": [
-        {
-          "Name": "ListModels",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_models",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListRetrainingSchedulers",
-      "AuthorizedActions": [
-        {
-          "Name": "ListRetrainingSchedulers",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_retraining_schedulers",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListSensorStatistics",
-      "AuthorizedActions": [
-        {
-          "Name": "ListSensorStatistics",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_sensor_statistics",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "ListTagsForResource",
-      "AuthorizedActions": [
-        {
-          "Name": "ListTagsForResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "list_tags_for_resource",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "PutResourcePolicy",
-      "AuthorizedActions": [
-        {
-          "Name": "PutResourcePolicy",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "put_resource_policy",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "StartDataIngestionJob",
-      "AuthorizedActions": [
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "lookoutequipment.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "StartDataIngestionJob",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "start_data_ingestion_job",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "StartInferenceScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "StartInferenceScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "start_inference_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "StartRetrainingScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "StartRetrainingScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "start_retraining_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "StopInferenceScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "StopInferenceScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "stop_inference_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "StopRetrainingScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "StopRetrainingScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "stop_retraining_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "TagResource",
-      "AuthorizedActions": [
-        {
-          "Name": "TagResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "tag_resource",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UntagResource",
-      "AuthorizedActions": [
-        {
-          "Name": "UntagResource",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "untag_resource",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateActiveModelVersion",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateActiveModelVersion",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "update_active_model_version",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateInferenceScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "lookoutequipment.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "UpdateInferenceScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "update_inference_scheduler",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateLabelGroup",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateLabelGroup",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "update_label_group",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateModel",
-      "AuthorizedActions": [
-        {
-          "Name": "PassRole",
-          "Context": {
-            "iam:PassedToService": [
-              "lookoutequipment.amazonaws.com"
-            ]
-          },
-          "Service": "iam"
-        },
-        {
-          "Name": "UpdateModel",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "update_model",
-          "Package": "Boto3"
-        }
-      ]
-    },
-    {
-      "Name": "UpdateRetrainingScheduler",
-      "AuthorizedActions": [
-        {
-          "Name": "UpdateRetrainingScheduler",
-          "Service": "lookoutequipment"
-        }
-      ],
-      "SDK": [
-        {
-          "Name": "lookoutequipment",
-          "Method": "update_retraining_scheduler",
-          "Package": "Boto3"
-        }
       ]
     }
   ],

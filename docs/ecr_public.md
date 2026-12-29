@@ -1289,7 +1289,6 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.ecr_public.ECRPublicConditions.property.AWS_TAG_KEYS">AWS_TAG_KEYS</a></code> | <code>string</code> | Condition key: aws:TagKeys (ArrayOfString). |
 | <code><a href="#@cdk_utils/iam.ecr_public.ECRPublicConditions.property.CreatePremiumRepositoryConditionKeys">CreatePremiumRepositoryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreatePremiumRepository action. |
 | <code><a href="#@cdk_utils/iam.ecr_public.ECRPublicConditions.property.CreateRepositoryConditionKeys">CreateRepositoryConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRepository action. |
-| <code><a href="#@cdk_utils/iam.ecr_public.ECRPublicConditions.property.RESOURCE_TAG">RESOURCE_TAG</a></code> | <code>string</code> | Condition key: ecr-public:ResourceTag/${TagKey} (String). |
 | <code><a href="#@cdk_utils/iam.ecr_public.ECRPublicConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.ecr_public.ECRPublicConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
 
@@ -1352,18 +1351,6 @@ public readonly CreateRepositoryConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateRepository action.
-
----
-
-##### `RESOURCE_TAG`<sup>Required</sup> <a name="RESOURCE_TAG" id="@cdk_utils/iam.ecr_public.ECRPublicConditions.property.RESOURCE_TAG"></a>
-
-```typescript
-public readonly RESOURCE_TAG: string;
-```
-
-- *Type:* string
-
-Condition key: ecr-public:ResourceTag/${TagKey} (String).
 
 ---
 

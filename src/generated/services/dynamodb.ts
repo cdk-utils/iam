@@ -1088,7 +1088,6 @@ export class DynamoDBOperations {
 		"dynamodb:Query",
 		"dynamodb:ReplicateSettings",
 		"dynamodb:Scan",
-		"dynamodb:TagResource",
 		"dynamodb:UpdateItem",
 		"dynamodb:UpdateTable",
 		"dynamodb:WriteDataForReplication",

@@ -5072,6 +5072,7 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the GetOrganizationDataRetentionStorage API call. */
 	static readonly opGetOrganizationDataRetentionStorage: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:GetOrganizationDataRetentionStorage",
 	];
 	/** IAM actions required for the GetProject API call. */
