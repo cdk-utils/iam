@@ -389,6 +389,7 @@ new dsql.DsqlActions()
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] dsql:UntagResource. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UpdateCluster">UpdateCluster</a></code> | <code>string</code> | [Write] dsql:UpdateCluster. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UpdateClusterRecoveryConfiguration">UpdateClusterRecoveryConfiguration</a></code> | <code>string</code> | [Write] dsql:UpdateClusterRecoveryConfiguration. |
+| <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UpdateClusterVersions">UpdateClusterVersions</a></code> | <code>string</code> | [Write] dsql:UpdateClusterVersions. |
 | <code><a href="#@cdk_utils/iam.dsql.DsqlActions.property.UpdateStream">UpdateStream</a></code> | <code>string</code> | [Write] dsql:UpdateStream. |
 
 ---
@@ -846,6 +847,18 @@ public readonly UpdateClusterRecoveryConfiguration: string;
 - *Type:* string
 
 [Write] dsql:UpdateClusterRecoveryConfiguration.
+
+---
+
+##### `UpdateClusterVersions`<sup>Required</sup> <a name="UpdateClusterVersions" id="@cdk_utils/iam.dsql.DsqlActions.property.UpdateClusterVersions"></a>
+
+```typescript
+public readonly UpdateClusterVersions: string;
+```
+
+- *Type:* string
+
+[Write] dsql:UpdateClusterVersions.
 
 ---
 

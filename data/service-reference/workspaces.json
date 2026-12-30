@@ -2540,6 +2540,36 @@
       }
     },
     {
+      "Name": "ModifyWorkspaceIamProperties",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "directoryid",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        },
+        {
+          "Name": "workspaceid",
+          "ConditionKeys": [
+            "aws:ResourceTag/${TagKey}"
+          ]
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ModifyWorkspaceProperties",
       "Annotations": {
         "Properties": {
@@ -4883,6 +4913,10 @@
     {
       "Name": "ModifyWorkspaceIamProperties",
       "AuthorizedActions": [
+        {
+          "Name": "ModifyWorkspaceIamProperties",
+          "Service": "workspaces"
+        },
         {
           "Name": "PassRole",
           "Context": {

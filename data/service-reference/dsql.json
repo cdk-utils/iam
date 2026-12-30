@@ -690,6 +690,27 @@
       }
     },
     {
+      "Name": "UpdateClusterVersions",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Cluster"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "UpdateStream",
       "Annotations": {
         "Properties": {
@@ -1067,6 +1088,10 @@
         },
         {
           "Name": "UpdateClusterRecoveryConfiguration",
+          "Service": "dsql"
+        },
+        {
+          "Name": "UpdateClusterVersions",
           "Service": "dsql"
         }
       ],

@@ -79,6 +79,8 @@ export class DsqlActions {
 	/** [Write] dsql:UpdateClusterRecoveryConfiguration */
 	static readonly UpdateClusterRecoveryConfiguration =
 		"dsql:UpdateClusterRecoveryConfiguration";
+	/** [Write] dsql:UpdateClusterVersions */
+	static readonly UpdateClusterVersions = "dsql:UpdateClusterVersions";
 	/** [Write] dsql:UpdateStream */
 	static readonly UpdateStream = "dsql:UpdateStream";
 
@@ -114,6 +116,7 @@ export class DsqlActions {
 		DsqlActions.StopRestoreJob,
 		DsqlActions.UpdateCluster,
 		DsqlActions.UpdateClusterRecoveryConfiguration,
+		DsqlActions.UpdateClusterVersions,
 		DsqlActions.UpdateStream,
 	];
 	/** All list-level actions. */
@@ -327,6 +330,7 @@ export class DsqlOperations {
 		"dsql:RemovePeerCluster",
 		"dsql:UpdateCluster",
 		"dsql:UpdateClusterRecoveryConfiguration",
+		"dsql:UpdateClusterVersions",
 	];
 }
 

@@ -320,6 +320,9 @@ export class WorkSpacesActions {
 	/** [Write] workspaces:ModifyWorkspaceCreationProperties */
 	static readonly ModifyWorkspaceCreationProperties =
 		"workspaces:ModifyWorkspaceCreationProperties";
+	/** [Write] workspaces:ModifyWorkspaceIamProperties */
+	static readonly ModifyWorkspaceIamProperties =
+		"workspaces:ModifyWorkspaceIamProperties";
 	/** [Write] workspaces:ModifyWorkspaceProperties */
 	static readonly ModifyWorkspaceProperties =
 		"workspaces:ModifyWorkspaceProperties";
@@ -481,6 +484,7 @@ export class WorkSpacesActions {
 		WorkSpacesActions.ModifyStreamingProperties,
 		WorkSpacesActions.ModifyWorkspaceAccessProperties,
 		WorkSpacesActions.ModifyWorkspaceCreationProperties,
+		WorkSpacesActions.ModifyWorkspaceIamProperties,
 		WorkSpacesActions.ModifyWorkspaceProperties,
 		WorkSpacesActions.ModifyWorkspaceState,
 		WorkSpacesActions.Personalization,
@@ -1861,7 +1865,10 @@ export class WorkSpacesOperations {
 		"iam:PassRole",
 	];
 	/** IAM actions required for the ModifyWorkspaceIamProperties API call. */
-	static readonly ModifyWorkspaceIamProperties: string[] = ["iam:PassRole"];
+	static readonly ModifyWorkspaceIamProperties: string[] = [
+		"workspaces:ModifyWorkspaceIamProperties",
+		"iam:PassRole",
+	];
 	/** IAM actions required for the ModifyWorkspaceProperties API call. */
 	static readonly ModifyWorkspaceProperties: string[] = [
 		"workspaces:ModifyWorkspaceProperties",

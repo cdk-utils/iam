@@ -4419,6 +4419,10 @@
       "Name": "PutIntegration",
       "AuthorizedActions": [
         {
+          "Name": "POST",
+          "Service": "apigateway"
+        },
+        {
           "Name": "PUT",
           "Service": "apigateway"
         },
@@ -4955,6 +4959,10 @@
       "AuthorizedActions": [
         {
           "Name": "PATCH",
+          "Service": "apigateway"
+        },
+        {
+          "Name": "POST",
           "Service": "apigateway"
         },
         {

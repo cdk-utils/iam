@@ -5297,7 +5297,11 @@ export class ApiGatewayOperations {
 	/** IAM actions required for the PutGatewayResponse API call. */
 	static readonly PutGatewayResponse: string[] = ["apigateway:PUT"];
 	/** IAM actions required for the PutIntegration API call. */
-	static readonly PutIntegration: string[] = ["apigateway:PUT", "iam:PassRole"];
+	static readonly PutIntegration: string[] = [
+		"apigateway:POST",
+		"apigateway:PUT",
+		"iam:PassRole",
+	];
 	/** IAM actions required for the PutIntegrationResponse API call. */
 	static readonly PutIntegrationResponse: string[] = ["apigateway:PUT"];
 	/** IAM actions required for the PutMethod API call. */
@@ -5383,6 +5387,7 @@ export class ApiGatewayOperations {
 	/** IAM actions required for the UpdateIntegration API call. */
 	static readonly UpdateIntegration: string[] = [
 		"apigateway:PATCH",
+		"apigateway:POST",
 		"iam:PassRole",
 	];
 	/** IAM actions required for the UpdateIntegrationResponse API call. */

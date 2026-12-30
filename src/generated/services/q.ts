@@ -501,7 +501,11 @@ export class QOperations {
 	/** IAM actions required for the CreateAssignment API call. */
 	static readonly CreateAssignment: string[] = ["q:CreateAssignment"];
 	/** IAM actions required for the CreateProfile API call. */
-	static readonly CreateProfile: string[] = [];
+	static readonly CreateProfile: string[] = [
+		"codewhisperer:CreateProfile",
+		"iam:PassRole",
+		"codewhisperer:TagResource",
+	];
 	/** IAM actions required for the DeleteAssignment API call. */
 	static readonly DeleteAssignment: string[] = ["q:DeleteAssignment"];
 	/** IAM actions required for the DeleteProfile API call. */
