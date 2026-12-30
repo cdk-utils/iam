@@ -2223,6 +2223,7 @@ new workspaces.WorkSpacesActions()
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ModifyStreamingProperties">ModifyStreamingProperties</a></code> | <code>string</code> | [Write] workspaces:ModifyStreamingProperties. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ModifyWorkspaceAccessProperties">ModifyWorkspaceAccessProperties</a></code> | <code>string</code> | [Write] workspaces:ModifyWorkspaceAccessProperties. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ModifyWorkspaceCreationProperties">ModifyWorkspaceCreationProperties</a></code> | <code>string</code> | [Write] workspaces:ModifyWorkspaceCreationProperties. |
+| <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ModifyWorkspaceIamProperties">ModifyWorkspaceIamProperties</a></code> | <code>string</code> | [Write] workspaces:ModifyWorkspaceIamProperties. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ModifyWorkspaceProperties">ModifyWorkspaceProperties</a></code> | <code>string</code> | [Write] workspaces:ModifyWorkspaceProperties. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.ModifyWorkspaceState">ModifyWorkspaceState</a></code> | <code>string</code> | [Write] workspaces:ModifyWorkspaceState. |
 | <code><a href="#@cdk_utils/iam.workspaces.WorkSpacesActions.property.Personalization">Personalization</a></code> | <code>string</code> | [Write] workspaces:Personalization. |
@@ -3715,6 +3716,18 @@ public readonly ModifyWorkspaceCreationProperties: string;
 - *Type:* string
 
 [Write] workspaces:ModifyWorkspaceCreationProperties.
+
+---
+
+##### `ModifyWorkspaceIamProperties`<sup>Required</sup> <a name="ModifyWorkspaceIamProperties" id="@cdk_utils/iam.workspaces.WorkSpacesActions.property.ModifyWorkspaceIamProperties"></a>
+
+```typescript
+public readonly ModifyWorkspaceIamProperties: string;
+```
+
+- *Type:* string
+
+[Write] workspaces:ModifyWorkspaceIamProperties.
 
 ---
 

@@ -2557,11 +2557,7 @@ export class CloudWatchOperations {
 		"cloudwatch:StartOTelEnrichment",
 	];
 	/** IAM actions required for the StartTelemetryQuery API call. */
-	static readonly StartTelemetryQuery: string[] = [
-		"cloudwatch:GetMetricData",
-		"cloudwatch:GetRecords",
-		"cloudwatch:ListMetrics",
-	];
+	static readonly StartTelemetryQuery: string[] = ["cloudwatch:GetRecords"];
 	/** IAM actions required for the StartTelemetryQuerySession API call. */
 	static readonly StartTelemetryQuerySession: string[] = [
 		"cloudwatch:StartTelemetryQuerySession",

@@ -1083,7 +1083,10 @@ export class BackupOperations {
 		"backup:TagResource",
 	];
 	/** IAM actions required for the CreateLocalBackupVault API call. */
-	static readonly CreateLocalBackupVault: string[] = [];
+	static readonly CreateLocalBackupVault: string[] = [
+		"backup:CreateLocalBackupVault",
+		"backup:TagResource",
+	];
 	/** IAM actions required for the CreateLogicallyAirGappedBackupVault API call. */
 	static readonly CreateLogicallyAirGappedBackupVault: string[] = [
 		"backup:CreateLogicallyAirGappedBackupVault",

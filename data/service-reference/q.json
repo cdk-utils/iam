@@ -820,6 +820,7 @@
       "Name": "GetPaymentModelEligibility",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1821,6 +1822,25 @@
     },
     {
       "Name": "CreateProfile",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateProfile",
+          "Service": "codewhisperer"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "q.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "codewhisperer"
+        }
+      ],
       "SDK": [
         {
           "Name": "kiro-admin",

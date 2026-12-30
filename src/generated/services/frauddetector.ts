@@ -1381,7 +1381,10 @@ export class FrauddetectorOperations {
 	/** IAM actions required for the UpdateModel API call. */
 	static readonly UpdateModel: string[] = ["frauddetector:UpdateModel"];
 	/** IAM actions required for the UpdateModelVersion API call. */
-	static readonly UpdateModelVersion: string[] = [];
+	static readonly UpdateModelVersion: string[] = [
+		"iam:PassRole",
+		"frauddetector:UpdateModelVersion",
+	];
 	/** IAM actions required for the UpdateModelVersionStatus API call. */
 	static readonly UpdateModelVersionStatus: string[] = [
 		"frauddetector:UpdateModelVersionStatus",

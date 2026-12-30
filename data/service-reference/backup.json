@@ -248,6 +248,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2747,6 +2748,16 @@
     },
     {
       "Name": "CreateLocalBackupVault",
+      "AuthorizedActions": [
+        {
+          "Name": "CreateLocalBackupVault",
+          "Service": "backup"
+        },
+        {
+          "Name": "TagResource",
+          "Service": "backup"
+        }
+      ],
       "SDK": [
         {
           "Name": "backup",

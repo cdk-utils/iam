@@ -1111,7 +1111,10 @@ export class OdbOperations {
 		"odb:DisassociateIamRoleFromResource",
 	];
 	/** IAM actions required for the DisassociateVirtualMachinesFromCloudVmCluster API call. */
-	static readonly DisassociateVirtualMachinesFromCloudVmCluster: string[] = [];
+	static readonly DisassociateVirtualMachinesFromCloudVmCluster: string[] = [
+		"odb:DeleteDbNode",
+		"odb:DisassociateVirtualMachinesFromCloudVmCluster",
+	];
 	/** IAM actions required for the DisassociateVirtualMachinesFromExadbVmCluster API call. */
 	static readonly DisassociateVirtualMachinesFromExadbVmCluster: string[] = [];
 	/** IAM actions required for the FailoverAutonomousDatabase API call. */

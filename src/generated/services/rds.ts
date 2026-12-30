@@ -3292,7 +3292,12 @@ export class RDSOperations {
 		"rds:RestoreDBClusterFromSnapshot",
 	];
 	/** IAM actions required for the RestoreDBClusterGroupFromSnapshot API call. */
-	static readonly RestoreDBClusterGroupFromSnapshot: string[] = [];
+	static readonly RestoreDBClusterGroupFromSnapshot: string[] = [
+		"rds:AddTagsToResource",
+		"rds:CreateDBClusterGroupAutomatedBackup",
+		"rds:RestoreDBClusterFromSnapshot",
+		"rds:RestoreDBClusterGroupFromSnapshot",
+	];
 	/** IAM actions required for the RestoreDBClusterGroupToPointInTime API call. */
 	static readonly RestoreDBClusterGroupToPointInTime: string[] = [
 		"rds:AddTagsToResource",
@@ -3632,6 +3637,7 @@ export class RDSConditions {
 	/** Condition keys applicable to the ModifyDBInstance action. */
 	static readonly ModifyDBInstanceConditionKeys: string[] = [
 		"rds:ManageMasterUserPassword",
+		"rds:PubliclyAccessible",
 	];
 	/** Condition keys applicable to the ModifyTenantDatabase action. */
 	static readonly ModifyTenantDatabaseConditionKeys: string[] = [

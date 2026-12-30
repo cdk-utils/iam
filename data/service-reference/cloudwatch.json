@@ -6405,15 +6405,7 @@
       "Name": "StartTelemetryQuery",
       "AuthorizedActions": [
         {
-          "Name": "GetMetricData",
-          "Service": "cloudwatch"
-        },
-        {
           "Name": "GetRecords",
-          "Service": "cloudwatch"
-        },
-        {
-          "Name": "ListMetrics",
           "Service": "cloudwatch"
         }
       ],
