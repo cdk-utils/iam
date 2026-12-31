@@ -42,6 +42,9 @@ export class WorkspacesInstancesActions {
 		"workspaces-instances:ListWorkspaceInstances";
 	/** [Write] workspaces-instances:ModifyVolume */
 	static readonly ModifyVolume = "workspaces-instances:ModifyVolume";
+	/** [Write] workspaces-instances:ModifyWorkspaceInstance */
+	static readonly ModifyWorkspaceInstance =
+		"workspaces-instances:ModifyWorkspaceInstance";
 	/** [Tagging] workspaces-instances:TagResource */
 	static readonly TagResource = "workspaces-instances:TagResource";
 	/** [Tagging] workspaces-instances:UntagResource */
@@ -60,6 +63,7 @@ export class WorkspacesInstancesActions {
 		WorkspacesInstancesActions.DeleteWorkspaceInstance,
 		WorkspacesInstancesActions.DisassociateVolume,
 		WorkspacesInstancesActions.ModifyVolume,
+		WorkspacesInstancesActions.ModifyWorkspaceInstance,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [

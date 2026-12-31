@@ -130,6 +130,22 @@
       }
     },
     {
+      "Name": "CheckSubdomainAvailability",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "CloseInstancePublicPorts",
       "Annotations": {
         "Properties": {
@@ -672,6 +688,26 @@
       }
     },
     {
+      "Name": "CreateSubdomain",
+      "ActionConditionKeys": [
+        "aws:RequestTag/${TagKey}",
+        "aws:TagKeys"
+      ],
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "DeleteAlarm",
       "Annotations": {
         "Properties": {
@@ -1100,6 +1136,27 @@
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
+      }
+    },
+    {
+      "Name": "DeleteSubdomain",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Subdomain"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
       }
     },
     {
@@ -2322,6 +2379,22 @@
       }
     },
     {
+      "Name": "GetSubdomains",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": false
+        }
+      },
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
+    },
+    {
       "Name": "ImportKeyPair",
       "Annotations": {
         "Properties": {
@@ -2818,6 +2891,9 @@
         },
         {
           "Name": "StaticIp"
+        },
+        {
+          "Name": "Subdomain"
         }
       ],
       "SupportedBy": {
@@ -2924,6 +3000,9 @@
         },
         {
           "Name": "StaticIp"
+        },
+        {
+          "Name": "Subdomain"
         }
       ],
       "SupportedBy": {
@@ -3140,6 +3219,27 @@
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
       }
+    },
+    {
+      "Name": "UpdateSubdomainAssociation",
+      "Annotations": {
+        "Properties": {
+          "IsDataPlane": false,
+          "IsList": false,
+          "IsPermissionManagement": false,
+          "IsTaggingOnly": false,
+          "IsWrite": true
+        }
+      },
+      "Resources": [
+        {
+          "Name": "Subdomain"
+        }
+      ],
+      "SupportedBy": {
+        "IAM Access Analyzer Policy Generation": false,
+        "IAM Action Last Accessed": false
+      }
     }
   ],
   "ConditionKeys": [
@@ -3261,6 +3361,12 @@
     },
     {
       "Name": "CheckSubdomainAvailability",
+      "AuthorizedActions": [
+        {
+          "Name": "CheckSubdomainAvailability",
+          "Service": "lightsail"
+        }
+      ],
       "SDK": [
         {
           "Name": "lightsail",
@@ -3517,7 +3623,15 @@
           "Service": "lightsail"
         },
         {
+          "Name": "CreateSubdomain",
+          "Service": "lightsail"
+        },
+        {
           "Name": "TagResource",
+          "Service": "lightsail"
+        },
+        {
+          "Name": "UpdateSubdomainAssociation",
           "Service": "lightsail"
         }
       ],
@@ -3760,6 +3874,10 @@
     {
       "Name": "CreateSubdomain",
       "AuthorizedActions": [
+        {
+          "Name": "CreateSubdomain",
+          "Service": "lightsail"
+        },
         {
           "Name": "TagResource",
           "Service": "lightsail"
@@ -4111,6 +4229,12 @@
     },
     {
       "Name": "DeleteSubdomain",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteSubdomain",
+          "Service": "lightsail"
+        }
+      ],
       "SDK": [
         {
           "Name": "lightsail",
@@ -5299,6 +5423,12 @@
     },
     {
       "Name": "GetSubdomains",
+      "AuthorizedActions": [
+        {
+          "Name": "GetSubdomains",
+          "Service": "lightsail"
+        }
+      ],
       "SDK": [
         {
           "Name": "lightsail",
@@ -5881,6 +6011,10 @@
         {
           "Name": "DetachCertificateFromDistribution",
           "Service": "lightsail"
+        },
+        {
+          "Name": "UpdateSubdomainAssociation",
+          "Service": "lightsail"
         }
       ],
       "SDK": [
@@ -6044,6 +6178,15 @@
       "Name": "StaticIp",
       "ARNFormats": [
         "arn:${Partition}:lightsail:${Region}:${Account}:StaticIp/${Id}"
+      ],
+      "ConditionKeys": [
+        "aws:ResourceTag/${TagKey}"
+      ]
+    },
+    {
+      "Name": "Subdomain",
+      "ARNFormats": [
+        "arn:${Partition}:lightsail:${Region}:${Account}:Subdomain/${Id}"
       ],
       "ConditionKeys": [
         "aws:ResourceTag/${TagKey}"

@@ -1088,6 +1088,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1365,6 +1366,7 @@
       ],
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -5805,6 +5807,12 @@
     },
     {
       "Name": "DeleteBusinessPlanItem",
+      "AuthorizedActions": [
+        {
+          "Name": "DeleteBusinessPlanItem",
+          "Service": "partnercentral"
+        }
+      ],
       "SDK": [
         {
           "Name": "partnercentral-account",
@@ -5975,6 +5983,12 @@
     },
     {
       "Name": "DisassociateBusinessPlan",
+      "AuthorizedActions": [
+        {
+          "Name": "DisassociateBusinessPlan",
+          "Service": "partnercentral"
+        }
+      ],
       "SDK": [
         {
           "Name": "partnercentral-account",

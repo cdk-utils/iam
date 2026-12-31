@@ -3313,7 +3313,9 @@ export class PartnercentralOperations {
 		"partnercentral:DeleteBusinessPlanAttachment",
 	];
 	/** IAM actions required for the DeleteBusinessPlanItem API call. */
-	static readonly DeleteBusinessPlanItem: string[] = [];
+	static readonly DeleteBusinessPlanItem: string[] = [
+		"partnercentral:DeleteBusinessPlanItem",
+	];
 	/** IAM actions required for the DeleteCampaign API call. */
 	static readonly DeleteCampaign: string[] = ["partnercentral:DeleteCampaign"];
 	/** IAM actions required for the DeleteCampaignAsset API call. */
@@ -3353,7 +3355,9 @@ export class PartnercentralOperations {
 		"partnercentral:DisassociateBenefitApplicationResource",
 	];
 	/** IAM actions required for the DisassociateBusinessPlan API call. */
-	static readonly DisassociateBusinessPlan: string[] = [];
+	static readonly DisassociateBusinessPlan: string[] = [
+		"partnercentral:DisassociateBusinessPlan",
+	];
 	/** IAM actions required for the DisassociateOpportunity API call. */
 	static readonly DisassociateOpportunity: string[] = [
 		"partnercentral:DisassociateOpportunity",

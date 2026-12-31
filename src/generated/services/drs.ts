@@ -1111,7 +1111,9 @@ export class DRSOperations {
 	/** IAM actions required for the RetryDataReplication API call. */
 	static readonly RetryDataReplication: string[] = ["drs:RetryDataReplication"];
 	/** IAM actions required for the RetryRecoveryPlanExecutionStep API call. */
-	static readonly RetryRecoveryPlanExecutionStep: string[] = [];
+	static readonly RetryRecoveryPlanExecutionStep: string[] = [
+		"drs:RetryRecoveryPlanExecutionStep",
+	];
 	/** IAM actions required for the ReverseReplication API call. */
 	static readonly ReverseReplication: string[] = ["drs:ReverseReplication"];
 	/** IAM actions required for the StartFailbackLaunch API call. */
@@ -1171,7 +1173,9 @@ export class DRSOperations {
 	/** IAM actions required for the UpdateRecoveryPlan API call. */
 	static readonly UpdateRecoveryPlan: string[] = ["drs:UpdateRecoveryPlan"];
 	/** IAM actions required for the UpdateRecoveryPlanExecutionStep API call. */
-	static readonly UpdateRecoveryPlanExecutionStep: string[] = [];
+	static readonly UpdateRecoveryPlanExecutionStep: string[] = [
+		"drs:UpdateRecoveryPlanExecutionStep",
+	];
 	/** IAM actions required for the UpdateRecoveryPlanStep API call. */
 	static readonly UpdateRecoveryPlanStep: string[] = [
 		"drs:UpdateRecoveryPlanStep",

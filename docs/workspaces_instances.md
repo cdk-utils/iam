@@ -342,6 +342,7 @@ new workspaces_instances.WorkspacesInstancesActions()
 | <code><a href="#@cdk_utils/iam.workspaces_instances.WorkspacesInstancesActions.property.ListTagsForResource">ListTagsForResource</a></code> | <code>string</code> | [List] workspaces-instances:ListTagsForResource. |
 | <code><a href="#@cdk_utils/iam.workspaces_instances.WorkspacesInstancesActions.property.ListWorkspaceInstances">ListWorkspaceInstances</a></code> | <code>string</code> | [List] workspaces-instances:ListWorkspaceInstances. |
 | <code><a href="#@cdk_utils/iam.workspaces_instances.WorkspacesInstancesActions.property.ModifyVolume">ModifyVolume</a></code> | <code>string</code> | [Write] workspaces-instances:ModifyVolume. |
+| <code><a href="#@cdk_utils/iam.workspaces_instances.WorkspacesInstancesActions.property.ModifyWorkspaceInstance">ModifyWorkspaceInstance</a></code> | <code>string</code> | [Write] workspaces-instances:ModifyWorkspaceInstance. |
 | <code><a href="#@cdk_utils/iam.workspaces_instances.WorkspacesInstancesActions.property.SERVICE_PREFIX">SERVICE_PREFIX</a></code> | <code>string</code> | The IAM service prefix. |
 | <code><a href="#@cdk_utils/iam.workspaces_instances.WorkspacesInstancesActions.property.TagResource">TagResource</a></code> | <code>string</code> | [Tagging] workspaces-instances:TagResource. |
 | <code><a href="#@cdk_utils/iam.workspaces_instances.WorkspacesInstancesActions.property.UntagResource">UntagResource</a></code> | <code>string</code> | [Tagging] workspaces-instances:UntagResource. |
@@ -549,6 +550,18 @@ public readonly ModifyVolume: string;
 - *Type:* string
 
 [Write] workspaces-instances:ModifyVolume.
+
+---
+
+##### `ModifyWorkspaceInstance`<sup>Required</sup> <a name="ModifyWorkspaceInstance" id="@cdk_utils/iam.workspaces_instances.WorkspacesInstancesActions.property.ModifyWorkspaceInstance"></a>
+
+```typescript
+public readonly ModifyWorkspaceInstance: string;
+```
+
+- *Type:* string
+
+[Write] workspaces-instances:ModifyWorkspaceInstance.
 
 ---
 

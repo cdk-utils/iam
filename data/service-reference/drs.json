@@ -1526,6 +1526,7 @@
       "Name": "RetryRecoveryPlanExecutionStep",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -2243,6 +2244,7 @@
       "Name": "UpdateRecoveryPlanExecutionStep",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -3166,6 +3168,12 @@
     },
     {
       "Name": "RetryRecoveryPlanExecutionStep",
+      "AuthorizedActions": [
+        {
+          "Name": "RetryRecoveryPlanExecutionStep",
+          "Service": "drs"
+        }
+      ],
       "SDK": [
         {
           "Name": "drs",
@@ -3464,6 +3472,12 @@
     },
     {
       "Name": "UpdateRecoveryPlanExecutionStep",
+      "AuthorizedActions": [
+        {
+          "Name": "UpdateRecoveryPlanExecutionStep",
+          "Service": "drs"
+        }
+      ],
       "SDK": [
         {
           "Name": "drs",

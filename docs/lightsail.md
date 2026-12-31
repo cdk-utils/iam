@@ -2667,6 +2667,154 @@ Defaults to "*".
 
 ---
 
+### LightSailSubdomainArnComponents <a name="LightSailSubdomainArnComponents" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents"></a>
+
+Parsed components of a Subdomain ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.Initializer"></a>
+
+```typescript
+import { lightsail } from '@cdk_utils/iam'
+
+const lightSailSubdomainArnComponents: lightsail.LightSailSubdomainArnComponents = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.property.id">id</a></code> | <code>string</code> | The Id component. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `account`<sup>Required</sup> <a name="account" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.property.id"></a>
+
+```typescript
+public readonly id: string;
+```
+
+- *Type:* string
+
+The Id component.
+
+---
+
+##### `partition`<sup>Required</sup> <a name="partition" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+---
+
+##### `region`<sup>Required</sup> <a name="region" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnComponents.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+---
+
+### LightSailSubdomainArnProps <a name="LightSailSubdomainArnProps" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnProps"></a>
+
+Properties for building a Subdomain ARN.
+
+#### Initializer <a name="Initializer" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.Initializer"></a>
+
+```typescript
+import { lightsail } from '@cdk_utils/iam'
+
+const lightSailSubdomainArnProps: lightsail.LightSailSubdomainArnProps = { ... }
+```
+
+#### Properties <a name="Properties" id="Properties"></a>
+
+| **Name** | **Type** | **Description** |
+| --- | --- | --- |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.property.id">id</a></code> | <code>string</code> | The Id component of the ARN. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.property.account">account</a></code> | <code>string</code> | AWS account ID. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.property.partition">partition</a></code> | <code>string</code> | AWS partition. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.property.region">region</a></code> | <code>string</code> | AWS region. |
+
+---
+
+##### `id`<sup>Required</sup> <a name="id" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.property.id"></a>
+
+```typescript
+public readonly id: string;
+```
+
+- *Type:* string
+
+The Id component of the ARN.
+
+---
+
+##### `account`<sup>Optional</sup> <a name="account" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.property.account"></a>
+
+```typescript
+public readonly account: string;
+```
+
+- *Type:* string
+
+AWS account ID.
+
+Defaults to "*".
+
+---
+
+##### `partition`<sup>Optional</sup> <a name="partition" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.property.partition"></a>
+
+```typescript
+public readonly partition: string;
+```
+
+- *Type:* string
+
+AWS partition.
+
+Defaults to "aws".
+
+---
+
+##### `region`<sup>Optional</sup> <a name="region" id="@cdk_utils/iam.lightsail.LightSailSubdomainArnProps.property.region"></a>
+
+```typescript
+public readonly region: string;
+```
+
+- *Type:* string
+
+AWS region.
+
+Defaults to "*".
+
+---
+
 ## Classes <a name="Classes" id="Classes"></a>
 
 ### LightSailActions <a name="LightSailActions" id="@cdk_utils/iam.lightsail.LightSailActions"></a>
@@ -2758,6 +2906,7 @@ new lightsail.LightSailActions()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.actionGetSetupHistory">actionGetSetupHistory</a></code> | <code>string</code> | [Read] lightsail:GetSetupHistory. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.actionGetStaticIp">actionGetStaticIp</a></code> | <code>string</code> | [Read] lightsail:GetStaticIp. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.actionGetStaticIps">actionGetStaticIps</a></code> | <code>string</code> | [Read] lightsail:GetStaticIps. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.actionGetSubdomains">actionGetSubdomains</a></code> | <code>string</code> | [Read] lightsail:GetSubdomains. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.actionSetIpAddressType">actionSetIpAddressType</a></code> | <code>string</code> | [Write] lightsail:SetIpAddressType. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.actionSetResourceAccessForBucket">actionSetResourceAccessForBucket</a></code> | <code>string</code> | [Write] lightsail:SetResourceAccessForBucket. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.AllListActions">AllListActions</a></code> | <code>string[]</code> | All list-level actions. |
@@ -2771,6 +2920,7 @@ new lightsail.LightSailActions()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.AttachInstancesToLoadBalancer">AttachInstancesToLoadBalancer</a></code> | <code>string</code> | [Write] lightsail:AttachInstancesToLoadBalancer. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.AttachLoadBalancerTlsCertificate">AttachLoadBalancerTlsCertificate</a></code> | <code>string</code> | [Write] lightsail:AttachLoadBalancerTlsCertificate. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.AttachStaticIp">AttachStaticIp</a></code> | <code>string</code> | [Write] lightsail:AttachStaticIp. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.CheckSubdomainAvailability">CheckSubdomainAvailability</a></code> | <code>string</code> | [Write] lightsail:CheckSubdomainAvailability. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.CloseInstancePublicPorts">CloseInstancePublicPorts</a></code> | <code>string</code> | [Write] lightsail:CloseInstancePublicPorts. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.CopySnapshot">CopySnapshot</a></code> | <code>string</code> | [Write] lightsail:CopySnapshot. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.CreateBucket">CreateBucket</a></code> | <code>string</code> | [Write] lightsail:CreateBucket. |
@@ -2797,6 +2947,7 @@ new lightsail.LightSailActions()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.CreateRelationalDatabase">CreateRelationalDatabase</a></code> | <code>string</code> | [Write] lightsail:CreateRelationalDatabase. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.CreateRelationalDatabaseFromSnapshot">CreateRelationalDatabaseFromSnapshot</a></code> | <code>string</code> | [Write] lightsail:CreateRelationalDatabaseFromSnapshot. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.CreateRelationalDatabaseSnapshot">CreateRelationalDatabaseSnapshot</a></code> | <code>string</code> | [Write] lightsail:CreateRelationalDatabaseSnapshot. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.CreateSubdomain">CreateSubdomain</a></code> | <code>string</code> | [Write] lightsail:CreateSubdomain. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DeleteAlarm">DeleteAlarm</a></code> | <code>string</code> | [Write] lightsail:DeleteAlarm. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DeleteAutoSnapshot">DeleteAutoSnapshot</a></code> | <code>string</code> | [Write] lightsail:DeleteAutoSnapshot. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DeleteBucket">DeleteBucket</a></code> | <code>string</code> | [Write] lightsail:DeleteBucket. |
@@ -2818,6 +2969,7 @@ new lightsail.LightSailActions()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DeleteLoadBalancerTlsCertificate">DeleteLoadBalancerTlsCertificate</a></code> | <code>string</code> | [Write] lightsail:DeleteLoadBalancerTlsCertificate. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DeleteRelationalDatabase">DeleteRelationalDatabase</a></code> | <code>string</code> | [Write] lightsail:DeleteRelationalDatabase. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DeleteRelationalDatabaseSnapshot">DeleteRelationalDatabaseSnapshot</a></code> | <code>string</code> | [Write] lightsail:DeleteRelationalDatabaseSnapshot. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DeleteSubdomain">DeleteSubdomain</a></code> | <code>string</code> | [Write] lightsail:DeleteSubdomain. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DetachCertificateFromDistribution">DetachCertificateFromDistribution</a></code> | <code>string</code> | [Write] lightsail:DetachCertificateFromDistribution. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DetachDisk">DetachDisk</a></code> | <code>string</code> | [Write] lightsail:DetachDisk. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.DetachInstancesFromLoadBalancer">DetachInstancesFromLoadBalancer</a></code> | <code>string</code> | [Write] lightsail:DetachInstancesFromLoadBalancer. |
@@ -2860,6 +3012,7 @@ new lightsail.LightSailActions()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.UpdateLoadBalancerAttribute">UpdateLoadBalancerAttribute</a></code> | <code>string</code> | [Write] lightsail:UpdateLoadBalancerAttribute. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.UpdateRelationalDatabase">UpdateRelationalDatabase</a></code> | <code>string</code> | [Write] lightsail:UpdateRelationalDatabase. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.UpdateRelationalDatabaseParameters">UpdateRelationalDatabaseParameters</a></code> | <code>string</code> | [Write] lightsail:UpdateRelationalDatabaseParameters. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailActions.property.UpdateSubdomainAssociation">UpdateSubdomainAssociation</a></code> | <code>string</code> | [Write] lightsail:UpdateSubdomainAssociation. |
 
 ---
 
@@ -3643,6 +3796,18 @@ public readonly actionGetStaticIps: string;
 
 ---
 
+##### `actionGetSubdomains`<sup>Required</sup> <a name="actionGetSubdomains" id="@cdk_utils/iam.lightsail.LightSailActions.property.actionGetSubdomains"></a>
+
+```typescript
+public readonly actionGetSubdomains: string;
+```
+
+- *Type:* string
+
+[Read] lightsail:GetSubdomains.
+
+---
+
 ##### `actionSetIpAddressType`<sup>Required</sup> <a name="actionSetIpAddressType" id="@cdk_utils/iam.lightsail.LightSailActions.property.actionSetIpAddressType"></a>
 
 ```typescript
@@ -3796,6 +3961,18 @@ public readonly AttachStaticIp: string;
 - *Type:* string
 
 [Write] lightsail:AttachStaticIp.
+
+---
+
+##### `CheckSubdomainAvailability`<sup>Required</sup> <a name="CheckSubdomainAvailability" id="@cdk_utils/iam.lightsail.LightSailActions.property.CheckSubdomainAvailability"></a>
+
+```typescript
+public readonly CheckSubdomainAvailability: string;
+```
+
+- *Type:* string
+
+[Write] lightsail:CheckSubdomainAvailability.
 
 ---
 
@@ -4111,6 +4288,18 @@ public readonly CreateRelationalDatabaseSnapshot: string;
 
 ---
 
+##### `CreateSubdomain`<sup>Required</sup> <a name="CreateSubdomain" id="@cdk_utils/iam.lightsail.LightSailActions.property.CreateSubdomain"></a>
+
+```typescript
+public readonly CreateSubdomain: string;
+```
+
+- *Type:* string
+
+[Write] lightsail:CreateSubdomain.
+
+---
+
 ##### `DeleteAlarm`<sup>Required</sup> <a name="DeleteAlarm" id="@cdk_utils/iam.lightsail.LightSailActions.property.DeleteAlarm"></a>
 
 ```typescript
@@ -4360,6 +4549,18 @@ public readonly DeleteRelationalDatabaseSnapshot: string;
 - *Type:* string
 
 [Write] lightsail:DeleteRelationalDatabaseSnapshot.
+
+---
+
+##### `DeleteSubdomain`<sup>Required</sup> <a name="DeleteSubdomain" id="@cdk_utils/iam.lightsail.LightSailActions.property.DeleteSubdomain"></a>
+
+```typescript
+public readonly DeleteSubdomain: string;
+```
+
+- *Type:* string
+
+[Write] lightsail:DeleteSubdomain.
 
 ---
 
@@ -4867,6 +5068,18 @@ public readonly UpdateRelationalDatabaseParameters: string;
 
 ---
 
+##### `UpdateSubdomainAssociation`<sup>Required</sup> <a name="UpdateSubdomainAssociation" id="@cdk_utils/iam.lightsail.LightSailActions.property.UpdateSubdomainAssociation"></a>
+
+```typescript
+public readonly UpdateSubdomainAssociation: string;
+```
+
+- *Type:* string
+
+[Write] lightsail:UpdateSubdomainAssociation.
+
+---
+
 ### LightSailConditions <a name="LightSailConditions" id="@cdk_utils/iam.lightsail.LightSailConditions"></a>
 
 Condition key constants and builders for lightsail.
@@ -4968,6 +5181,7 @@ Generates a condition block for `aws:TagKeys`.
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailConditions.property.CreateRelationalDatabaseConditionKeys">CreateRelationalDatabaseConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRelationalDatabase action. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailConditions.property.CreateRelationalDatabaseFromSnapshotConditionKeys">CreateRelationalDatabaseFromSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRelationalDatabaseFromSnapshot action. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailConditions.property.CreateRelationalDatabaseSnapshotConditionKeys">CreateRelationalDatabaseSnapshotConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateRelationalDatabaseSnapshot action. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailConditions.property.CreateSubdomainConditionKeys">CreateSubdomainConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the CreateSubdomain action. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailConditions.property.PutAlarmConditionKeys">PutAlarmConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the PutAlarm action. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailConditions.property.TagResourceConditionKeys">TagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the TagResource action. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailConditions.property.UntagResourceConditionKeys">UntagResourceConditionKeys</a></code> | <code>string[]</code> | Condition keys applicable to the UntagResource action. |
@@ -5211,6 +5425,18 @@ public readonly CreateRelationalDatabaseSnapshotConditionKeys: string[];
 - *Type:* string[]
 
 Condition keys applicable to the CreateRelationalDatabaseSnapshot action.
+
+---
+
+##### `CreateSubdomainConditionKeys`<sup>Required</sup> <a name="CreateSubdomainConditionKeys" id="@cdk_utils/iam.lightsail.LightSailConditions.property.CreateSubdomainConditionKeys"></a>
+
+```typescript
+public readonly CreateSubdomainConditionKeys: string[];
+```
+
+- *Type:* string[]
+
+Condition keys applicable to the CreateSubdomain action.
 
 ---
 
@@ -7501,6 +7727,7 @@ new lightsail.LightSailResources()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidRelationalDatabaseArn">isValidRelationalDatabaseArn</a></code> | Validates whether a string is a valid ARN for the RelationalDatabase resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidRelationalDatabaseSnapshotArn">isValidRelationalDatabaseSnapshotArn</a></code> | Validates whether a string is a valid ARN for the RelationalDatabaseSnapshot resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidStaticIPArn">isValidStaticIPArn</a></code> | Validates whether a string is a valid ARN for the StaticIp resource. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.isValidSubdomainArn">isValidSubdomainArn</a></code> | Validates whether a string is a valid ARN for the Subdomain resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.keyPair">keyPair</a></code> | Builds an ARN for the KeyPair resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.loadBalancer">loadBalancer</a></code> | Builds an ARN for the LoadBalancer resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseAlarmArn">parseAlarmArn</a></code> | Parses a Alarm ARN into its components. |
@@ -7521,9 +7748,11 @@ new lightsail.LightSailResources()
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseRelationalDatabaseArn">parseRelationalDatabaseArn</a></code> | Parses a RelationalDatabase ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseRelationalDatabaseSnapshotArn">parseRelationalDatabaseSnapshotArn</a></code> | Parses a RelationalDatabaseSnapshot ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseStaticIPArn">parseStaticIPArn</a></code> | Parses a StaticIp ARN into its components. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.parseSubdomainArn">parseSubdomainArn</a></code> | Parses a Subdomain ARN into its components. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.relationalDatabase">relationalDatabase</a></code> | Builds an ARN for the RelationalDatabase resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.relationalDatabaseSnapshot">relationalDatabaseSnapshot</a></code> | Builds an ARN for the RelationalDatabaseSnapshot resource. |
 | <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.staticIP">staticIP</a></code> | Builds an ARN for the StaticIp resource. |
+| <code><a href="#@cdk_utils/iam.lightsail.LightSailResources.subdomain">subdomain</a></code> | Builds an ARN for the Subdomain resource. |
 
 ---
 
@@ -8023,6 +8252,22 @@ Validates whether a string is a valid ARN for the StaticIp resource.
 
 ---
 
+##### `isValidSubdomainArn` <a name="isValidSubdomainArn" id="@cdk_utils/iam.lightsail.LightSailResources.isValidSubdomainArn"></a>
+
+```typescript
+import { lightsail } from '@cdk_utils/iam'
+
+lightsail.LightSailResources.isValidSubdomainArn(arn: string)
+```
+
+Validates whether a string is a valid ARN for the Subdomain resource.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.lightsail.LightSailResources.isValidSubdomainArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `keyPair` <a name="keyPair" id="@cdk_utils/iam.lightsail.LightSailResources.keyPair"></a>
 
 ```typescript
@@ -8343,6 +8588,22 @@ Parses a StaticIp ARN into its components.
 
 ---
 
+##### `parseSubdomainArn` <a name="parseSubdomainArn" id="@cdk_utils/iam.lightsail.LightSailResources.parseSubdomainArn"></a>
+
+```typescript
+import { lightsail } from '@cdk_utils/iam'
+
+lightsail.LightSailResources.parseSubdomainArn(arn: string)
+```
+
+Parses a Subdomain ARN into its components.
+
+###### `arn`<sup>Required</sup> <a name="arn" id="@cdk_utils/iam.lightsail.LightSailResources.parseSubdomainArn.parameter.arn"></a>
+
+- *Type:* string
+
+---
+
 ##### `relationalDatabase` <a name="relationalDatabase" id="@cdk_utils/iam.lightsail.LightSailResources.relationalDatabase"></a>
 
 ```typescript
@@ -8388,6 +8649,22 @@ Builds an ARN for the StaticIp resource.
 ###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.lightsail.LightSailResources.staticIP.parameter.props"></a>
 
 - *Type:* <a href="#@cdk_utils/iam.lightsail.LightSailStaticIPArnProps">LightSailStaticIPArnProps</a>
+
+---
+
+##### `subdomain` <a name="subdomain" id="@cdk_utils/iam.lightsail.LightSailResources.subdomain"></a>
+
+```typescript
+import { lightsail } from '@cdk_utils/iam'
+
+lightsail.LightSailResources.subdomain(props: LightSailSubdomainArnProps)
+```
+
+Builds an ARN for the Subdomain resource.
+
+###### `props`<sup>Required</sup> <a name="props" id="@cdk_utils/iam.lightsail.LightSailResources.subdomain.parameter.props"></a>
+
+- *Type:* <a href="#@cdk_utils/iam.lightsail.LightSailSubdomainArnProps">LightSailSubdomainArnProps</a>
 
 ---
 
