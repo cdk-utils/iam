@@ -330,7 +330,10 @@ export class KinesisanalyticsOperations {
 		"iam:PassRole",
 	];
 	/** IAM actions required for the AddApplicationInputProcessingConfiguration API call. */
-	static readonly AddApplicationInputProcessingConfiguration: string[] = [];
+	static readonly AddApplicationInputProcessingConfiguration: string[] = [
+		"kinesisanalytics:AddApplicationInputProcessingConfiguration",
+		"iam:PassRole",
+	];
 	/** IAM actions required for the AddApplicationOutput API call. */
 	static readonly AddApplicationOutput: string[] = [
 		"kinesisanalytics:AddApplicationOutput",

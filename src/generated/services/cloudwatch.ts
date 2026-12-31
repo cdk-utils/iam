@@ -2467,10 +2467,7 @@ export class CloudWatchOperations {
 		"oam:ListTagsForResource",
 	];
 	/** IAM actions required for the ListTelemetryFields API call. */
-	static readonly ListTelemetryFields: string[] = [
-		"cloudwatch:GetRecords",
-		"cloudwatch:ListMetrics",
-	];
+	static readonly ListTelemetryFields: string[] = ["cloudwatch:GetRecords"];
 	/** IAM actions required for the ListTelemetryQuerySessions API call. */
 	static readonly ListTelemetryQuerySessions: string[] = [
 		"cloudwatch:ListTelemetryQuerySessions",

@@ -5670,6 +5670,8 @@ export class ConnectOperations {
 		"connect:DescribeSecurityProfile",
 		"connect:SearchSecurityProfiles",
 	];
+	/** IAM actions required for the SearchTaskTemplates API call. */
+	static readonly SearchTaskTemplates: string[] = ["connect:GetTaskTemplate"];
 	/** IAM actions required for the SearchTestCases API call. */
 	static readonly SearchTestCases: string[] = [];
 	/** IAM actions required for the SearchUserHierarchyGroups API call. */

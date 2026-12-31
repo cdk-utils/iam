@@ -27,6 +27,9 @@ export class LightSailActions {
 		"lightsail:AttachLoadBalancerTlsCertificate";
 	/** [Write] lightsail:AttachStaticIp */
 	static readonly AttachStaticIp = "lightsail:AttachStaticIp";
+	/** [Write] lightsail:CheckSubdomainAvailability */
+	static readonly CheckSubdomainAvailability =
+		"lightsail:CheckSubdomainAvailability";
 	/** [Write] lightsail:CloseInstancePublicPorts */
 	static readonly CloseInstancePublicPorts =
 		"lightsail:CloseInstancePublicPorts";
@@ -89,6 +92,8 @@ export class LightSailActions {
 	/** [Write] lightsail:CreateRelationalDatabaseSnapshot */
 	static readonly CreateRelationalDatabaseSnapshot =
 		"lightsail:CreateRelationalDatabaseSnapshot";
+	/** [Write] lightsail:CreateSubdomain */
+	static readonly CreateSubdomain = "lightsail:CreateSubdomain";
 	/** [Write] lightsail:DeleteAlarm */
 	static readonly DeleteAlarm = "lightsail:DeleteAlarm";
 	/** [Write] lightsail:DeleteAutoSnapshot */
@@ -134,6 +139,8 @@ export class LightSailActions {
 	/** [Write] lightsail:DeleteRelationalDatabaseSnapshot */
 	static readonly DeleteRelationalDatabaseSnapshot =
 		"lightsail:DeleteRelationalDatabaseSnapshot";
+	/** [Write] lightsail:DeleteSubdomain */
+	static readonly DeleteSubdomain = "lightsail:DeleteSubdomain";
 	/** [Write] lightsail:DetachCertificateFromDistribution */
 	static readonly DetachCertificateFromDistribution =
 		"lightsail:DetachCertificateFromDistribution";
@@ -310,6 +317,8 @@ export class LightSailActions {
 	static readonly actionGetStaticIp = "lightsail:GetStaticIp";
 	/** [Read] lightsail:GetStaticIps */
 	static readonly actionGetStaticIps = "lightsail:GetStaticIps";
+	/** [Read] lightsail:GetSubdomains */
+	static readonly actionGetSubdomains = "lightsail:GetSubdomains";
 	/** [Write] lightsail:ImportKeyPair */
 	static readonly ImportKeyPair = "lightsail:ImportKeyPair";
 	/** [Read] lightsail:IsVpcPeered */
@@ -388,6 +397,9 @@ export class LightSailActions {
 	/** [Write] lightsail:UpdateRelationalDatabaseParameters */
 	static readonly UpdateRelationalDatabaseParameters =
 		"lightsail:UpdateRelationalDatabaseParameters";
+	/** [Write] lightsail:UpdateSubdomainAssociation */
+	static readonly UpdateSubdomainAssociation =
+		"lightsail:UpdateSubdomainAssociation";
 
 	/** All read-level actions. */
 	static readonly AllReadActions: string[] = [
@@ -454,6 +466,7 @@ export class LightSailActions {
 		LightSailActions.actionGetSetupHistory,
 		LightSailActions.actionGetStaticIp,
 		LightSailActions.actionGetStaticIps,
+		LightSailActions.actionGetSubdomains,
 		LightSailActions.IsVpcPeered,
 	];
 	/** All write-level actions. */
@@ -464,6 +477,7 @@ export class LightSailActions {
 		LightSailActions.AttachInstancesToLoadBalancer,
 		LightSailActions.AttachLoadBalancerTlsCertificate,
 		LightSailActions.AttachStaticIp,
+		LightSailActions.CheckSubdomainAvailability,
 		LightSailActions.CloseInstancePublicPorts,
 		LightSailActions.CopySnapshot,
 		LightSailActions.CreateBucket,
@@ -490,6 +504,7 @@ export class LightSailActions {
 		LightSailActions.CreateRelationalDatabase,
 		LightSailActions.CreateRelationalDatabaseFromSnapshot,
 		LightSailActions.CreateRelationalDatabaseSnapshot,
+		LightSailActions.CreateSubdomain,
 		LightSailActions.DeleteAlarm,
 		LightSailActions.DeleteAutoSnapshot,
 		LightSailActions.DeleteBucket,
@@ -511,6 +526,7 @@ export class LightSailActions {
 		LightSailActions.DeleteLoadBalancerTlsCertificate,
 		LightSailActions.DeleteRelationalDatabase,
 		LightSailActions.DeleteRelationalDatabaseSnapshot,
+		LightSailActions.DeleteSubdomain,
 		LightSailActions.DetachCertificateFromDistribution,
 		LightSailActions.DetachDisk,
 		LightSailActions.DetachInstancesFromLoadBalancer,
@@ -553,6 +569,7 @@ export class LightSailActions {
 		LightSailActions.UpdateLoadBalancerAttribute,
 		LightSailActions.UpdateRelationalDatabase,
 		LightSailActions.UpdateRelationalDatabaseParameters,
+		LightSailActions.UpdateSubdomainAssociation,
 	];
 	/** All list-level actions. */
 	static readonly AllListActions: string[] = [];
@@ -1069,6 +1086,34 @@ export interface LightSailStaticIPArnComponents {
 	readonly id: string;
 }
 
+/**
+ * Properties for building a Subdomain ARN.
+ */
+export interface LightSailSubdomainArnProps {
+	/** The Id component of the ARN. */
+	readonly id: string;
+	/** AWS region. Defaults to "*". */
+	readonly region?: string;
+	/** AWS account ID. Defaults to "*". */
+	readonly account?: string;
+	/** AWS partition. Defaults to "aws". */
+	readonly partition?: string;
+}
+
+/**
+ * Parsed components of a Subdomain ARN.
+ */
+export interface LightSailSubdomainArnComponents {
+	/** AWS partition. */
+	readonly partition: string;
+	/** AWS region. */
+	readonly region: string;
+	/** AWS account ID. */
+	readonly account: string;
+	/** The Id component. */
+	readonly id: string;
+}
+
 const AlarmArnRegex =
 	/^arn:(?<partition>[^:]+):lightsail:(?<region>[^:]*):(?<account>[^:]*):Alarm\/(?<id>[^:/?]+)$/;
 const BucketArnRegex =
@@ -1105,6 +1150,8 @@ const RelationalDatabaseSnapshotArnRegex =
 	/^arn:(?<partition>[^:]+):lightsail:(?<region>[^:]*):(?<account>[^:]*):RelationalDatabaseSnapshot\/(?<id>[^:/?]+)$/;
 const StaticIPArnRegex =
 	/^arn:(?<partition>[^:]+):lightsail:(?<region>[^:]*):(?<account>[^:]*):StaticIp\/(?<id>[^:/?]+)$/;
+const SubdomainArnRegex =
+	/^arn:(?<partition>[^:]+):lightsail:(?<region>[^:]*):(?<account>[^:]*):Subdomain\/(?<id>[^:/?]+)$/;
 
 /**
  * ARN builders, validators, and parsers for lightsail resources.
@@ -1689,6 +1736,37 @@ export class LightSailResources {
 			id: match.groups!.id,
 		};
 	}
+
+	/**
+	 * Builds an ARN for the Subdomain resource.
+	 */
+	static subdomain(props: LightSailSubdomainArnProps): string {
+		return `arn:${props.partition ?? "aws"}:lightsail:${props.region ?? "*"}:${props.account ?? "*"}:Subdomain/${props.id}`;
+	}
+
+	/**
+	 * Validates whether a string is a valid ARN for the Subdomain resource.
+	 */
+	static isValidSubdomainArn(arn: string): boolean {
+		return SubdomainArnRegex.test(arn);
+	}
+
+	/**
+	 * Parses a Subdomain ARN into its components.
+	 * @throws Error if the ARN does not match the expected format.
+	 */
+	static parseSubdomainArn(arn: string): LightSailSubdomainArnComponents {
+		const match = SubdomainArnRegex.exec(arn);
+		if (!match?.groups) {
+			throw new Error(`Invalid Subdomain ARN: ${arn}`);
+		}
+		return {
+			partition: match.groups.partition,
+			region: match.groups.region,
+			account: match.groups.account,
+			id: match.groups!.id,
+		};
+	}
 }
 
 /**
@@ -1714,7 +1792,9 @@ export class LightSailOperations {
 	/** IAM actions required for the AttachStaticIp API call. */
 	static readonly AttachStaticIp: string[] = ["lightsail:AttachStaticIp"];
 	/** IAM actions required for the CheckSubdomainAvailability API call. */
-	static readonly CheckSubdomainAvailability: string[] = [];
+	static readonly CheckSubdomainAvailability: string[] = [
+		"lightsail:CheckSubdomainAvailability",
+	];
 	/** IAM actions required for the CloseInstancePublicPorts API call. */
 	static readonly CloseInstancePublicPorts: string[] = [
 		"lightsail:CloseInstancePublicPorts",
@@ -1776,7 +1856,9 @@ export class LightSailOperations {
 	static readonly CreateDistribution: string[] = [
 		"lightsail:AttachCertificateToDistribution",
 		"lightsail:CreateDistribution",
+		"lightsail:CreateSubdomain",
 		"lightsail:TagResource",
+		"lightsail:UpdateSubdomainAssociation",
 	];
 	/** IAM actions required for the CreateDomain API call. */
 	static readonly CreateDomain: string[] = [
@@ -1834,7 +1916,10 @@ export class LightSailOperations {
 		"lightsail:TagResource",
 	];
 	/** IAM actions required for the CreateSubdomain API call. */
-	static readonly CreateSubdomain: string[] = ["lightsail:TagResource"];
+	static readonly CreateSubdomain: string[] = [
+		"lightsail:CreateSubdomain",
+		"lightsail:TagResource",
+	];
 	/** IAM actions required for the DeleteAlarm API call. */
 	static readonly DeleteAlarm: string[] = ["lightsail:DeleteAlarm"];
 	/** IAM actions required for the DeleteAutoSnapshot API call. */
@@ -1904,7 +1989,7 @@ export class LightSailOperations {
 		"lightsail:DeleteRelationalDatabaseSnapshot",
 	];
 	/** IAM actions required for the DeleteSubdomain API call. */
-	static readonly DeleteSubdomain: string[] = [];
+	static readonly DeleteSubdomain: string[] = ["lightsail:DeleteSubdomain"];
 	/** IAM actions required for the DetachCertificateFromDistribution API call. */
 	static readonly DetachCertificateFromDistribution: string[] = [
 		"lightsail:DetachCertificateFromDistribution",
@@ -2130,7 +2215,7 @@ export class LightSailOperations {
 	/** IAM actions required for the GetStaticIps API call. */
 	static readonly opGetStaticIps: string[] = ["lightsail:GetStaticIps"];
 	/** IAM actions required for the GetSubdomains API call. */
-	static readonly opGetSubdomains: string[] = [];
+	static readonly opGetSubdomains: string[] = ["lightsail:GetSubdomains"];
 	/** IAM actions required for the ImportKeyPair API call. */
 	static readonly ImportKeyPair: string[] = ["lightsail:ImportKeyPair"];
 	/** IAM actions required for the IsVpcPeered API call. */
@@ -2244,6 +2329,7 @@ export class LightSailOperations {
 	static readonly UpdateSubdomainAssociation: string[] = [
 		"lightsail:AttachCertificateToDistribution",
 		"lightsail:DetachCertificateFromDistribution",
+		"lightsail:UpdateSubdomainAssociation",
 	];
 }
 
@@ -2331,6 +2417,11 @@ export class LightSailConditions {
 		["aws:RequestTag/${TagKey}", "aws:TagKeys"];
 	/** Condition keys applicable to the CreateRelationalDatabaseSnapshot action. */
 	static readonly CreateRelationalDatabaseSnapshotConditionKeys: string[] = [
+		"aws:RequestTag/${TagKey}",
+		"aws:TagKeys",
+	];
+	/** Condition keys applicable to the CreateSubdomain action. */
+	static readonly CreateSubdomainConditionKeys: string[] = [
 		"aws:RequestTag/${TagKey}",
 		"aws:TagKeys",
 	];

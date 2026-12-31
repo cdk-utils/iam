@@ -19611,6 +19611,7 @@ new connect.ConnectOperations()
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchRoutingProfiles">SearchRoutingProfiles</a></code> | <code>string[]</code> | IAM actions required for the SearchRoutingProfiles API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchRules">SearchRules</a></code> | <code>string[]</code> | IAM actions required for the SearchRules API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchSecurityProfiles">SearchSecurityProfiles</a></code> | <code>string[]</code> | IAM actions required for the SearchSecurityProfiles API call. |
+| <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchTaskTemplates">SearchTaskTemplates</a></code> | <code>string[]</code> | IAM actions required for the SearchTaskTemplates API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchTestCases">SearchTestCases</a></code> | <code>string[]</code> | IAM actions required for the SearchTestCases API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchUserHierarchyGroups">SearchUserHierarchyGroups</a></code> | <code>string[]</code> | IAM actions required for the SearchUserHierarchyGroups API call. |
 | <code><a href="#@cdk_utils/iam.connect.ConnectOperations.property.SearchUsers">SearchUsers</a></code> | <code>string[]</code> | IAM actions required for the SearchUsers API call. |
@@ -23556,6 +23557,18 @@ public readonly SearchSecurityProfiles: string[];
 - *Type:* string[]
 
 IAM actions required for the SearchSecurityProfiles API call.
+
+---
+
+##### `SearchTaskTemplates`<sup>Required</sup> <a name="SearchTaskTemplates" id="@cdk_utils/iam.connect.ConnectOperations.property.SearchTaskTemplates"></a>
+
+```typescript
+public readonly SearchTaskTemplates: string[];
+```
+
+- *Type:* string[]
+
+IAM actions required for the SearchTaskTemplates API call.
 
 ---
 

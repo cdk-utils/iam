@@ -48,6 +48,7 @@
       "Name": "AddApplicationInputProcessingConfiguration",
       "Annotations": {
         "Properties": {
+          "IsDataPlane": false,
           "IsList": false,
           "IsPermissionManagement": false,
           "IsTaggingOnly": false,
@@ -1018,6 +1019,21 @@
     },
     {
       "Name": "AddApplicationInputProcessingConfiguration",
+      "AuthorizedActions": [
+        {
+          "Name": "AddApplicationInputProcessingConfiguration",
+          "Service": "kinesisanalytics"
+        },
+        {
+          "Name": "PassRole",
+          "Context": {
+            "iam:PassedToService": [
+              "kinesisanalytics.amazonaws.com"
+            ]
+          },
+          "Service": "iam"
+        }
+      ],
       "SDK": [
         {
           "Name": "kinesisanalytics",
