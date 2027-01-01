@@ -233,11 +233,6 @@
           "IsWrite": true
         }
       },
-      "Resources": [
-        {
-          "Name": "KnowledgeBase"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -258,11 +253,6 @@
           "IsWrite": true
         }
       },
-      "Resources": [
-        {
-          "Name": "Content"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -303,11 +293,6 @@
           "IsWrite": true
         }
       },
-      "Resources": [
-        {
-          "Name": "KnowledgeBase"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": false,
         "IAM Action Last Accessed": false
@@ -618,9 +603,6 @@
       },
       "Resources": [
         {
-          "Name": "Content"
-        },
-        {
           "Name": "ContentAssociation"
         }
       ],
@@ -872,9 +854,6 @@
         }
       },
       "Resources": [
-        {
-          "Name": "Content"
-        },
         {
           "Name": "ContentAssociation"
         }
@@ -1209,11 +1188,6 @@
           "IsWrite": false
         }
       },
-      "Resources": [
-        {
-          "Name": "Content"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1230,11 +1204,6 @@
           "IsWrite": false
         }
       },
-      "Resources": [
-        {
-          "Name": "KnowledgeBase"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1622,11 +1591,6 @@
           "IsWrite": false
         }
       },
-      "Resources": [
-        {
-          "Name": "KnowledgeBase"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
@@ -1754,11 +1718,6 @@
           "IsWrite": true
         }
       },
-      "Resources": [
-        {
-          "Name": "KnowledgeBase"
-        }
-      ],
       "SupportedBy": {
         "IAM Access Analyzer Policy Generation": true,
         "IAM Action Last Accessed": true
