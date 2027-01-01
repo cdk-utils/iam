@@ -5117,6 +5117,7 @@ export class BedrockOperations {
 	];
 	/** IAM actions required for the GetTrustedAccessProgramOrganizationEnrollment API call. */
 	static readonly opGetTrustedAccessProgramOrganizationEnrollment: string[] = [
+		"bedrock:CallWithBearerToken",
 		"bedrock:GetTrustedAccessProgramOrganizationEnrollment",
 	];
 	/** IAM actions required for the GetTrustedAccessProgramProjectEnrollment API call. */

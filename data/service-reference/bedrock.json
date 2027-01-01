@@ -10723,6 +10723,10 @@
       "Name": "GetTrustedAccessProgramOrganizationEnrollment",
       "AuthorizedActions": [
         {
+          "Name": "CallWithBearerToken",
+          "Service": "bedrock"
+        },
+        {
           "Name": "GetTrustedAccessProgramOrganizationEnrollment",
           "Service": "bedrock"
         }
